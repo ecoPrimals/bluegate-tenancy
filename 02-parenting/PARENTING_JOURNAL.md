@@ -506,6 +506,55 @@ exactly as designed:
 delay. Two days later: employed (pending), stable, supported, daughters
 happy and sleeping in. This is what a functioning system looks like.
 
+#### Tuesday Afternoon — Full Day Log
+
+| Time (approx.) | Event |
+|-----------------|-------|
+| (Late morning) | DaSean returns from Homegrown interview in good spirits. |
+| (Late morning) | Kevin takes Sahana and Alana to **Amson Vet Clinic** (picking up allergy meds for Olly the Rottweiler), then to **Family Farm and Home** ("the farm store"). |
+| (At farm store) | Girls tour the store — see baby chicks at various developmental stages. **Photo taken of girls near giant metal chicken sculpture.** Alana wanted the sunflower sculpture instead — sisters argued briefly, Kevin worked through communication (Alana was whining/crying and hard to understand). Normal sibling dynamics, resolved with patience. |
+| (At farm store) | **Girls insisted Kevin take a selfie with them.** Spontaneous — shows comfort and affection with Kevin, not performative. |
+| (Drive back) | **DaSean called Kevin to check that the girls weren't giving him any trouble.** Active parenting — checking in on his daughters' welfare even when he's not with them. |
+| (Afternoon) | Kevin stopped by **Heather's workplace** (Tenant Resource Center, off Miller near the Meijer ~1 mile south of 641 Samantha) to move items inside. |
+| (At Heather's work) | **Kevin noticed a Lake Trust Credit Union branch nearby.** Significance: if Shayla had accepted the offer to move to Lansing, she could have transferred to this branch. Her career wasn't location-dependent — she chose Detroit, not because of work, but because she chose her parents' house over the offered stability. |
+| (Afternoon) | **Kevin asked the girls casual family history questions**: |
+| | — "What is Lake Trust?" → Sahana paused, then answered: **"A bank company."** The children know their mother works at Lake Trust. |
+| | — "What branch of the military was daddy in?" → Confusion at first. Kevin listed Army, Navy, Air Force. **Girls shouted "Army!"** Kevin confirmed: "That's right, daddy and Kevin were in the Army." |
+| (Afternoon) | Kevin grocery-shopped at **Aldi**, picked up yard sprinklers and hose from **Menards**. |
+| (After return) | Girls dropped off at 641 Samantha. Went to play with **Leilani** (neighbor girl, whose mother Taylor has already interacted with DaSean and has his number from the day before). |
+| (Afternoon) | Kevin told DaSean: **"You're on vacation. Relax and build."** DaSean's response: "It doesn't feel like it." |
+| (Afternoon) | **Kevin had DaSean read the 02-parenting documents** (PARENTING_JOURNAL.md and RELATIONSHIP_TIMELINE.md as they exist). Kevin walked his dogs while DaSean read. Girls practiced riding bikes. |
+| (~1 hour later) | **DaSean finished reading.** Took approximately one hour to go through the documents. He now understands the strategic map Kevin has built. |
+| (Late afternoon) | Kevin made a Menards trip. DaSean made snacks for his daughters and Leilani. **Leilani's mother (Taylor?) already has DaSean's number** — neighborhood parents trust him with their children within 48 hours of arrival. |
+
+**Evidence notes**:
+- Photo: girls at farm store with metal chicken sculpture. Add to
+  `07-evidence/photos/` when transferred from phone.
+- Photo: selfie with Kevin and both girls (they requested it). Add to
+  evidence.
+- DaSean calling to check on girls while Kevin had them = active
+  parenting, documented awareness.
+
+**Lake Trust branch discovery**: A Lake Trust CU branch exists near
+Heather's workplace, approximately 1 mile south of 641 Samantha off
+Miller Road (near Meijer). This is relevant for two reasons:
+1. Shayla could have transferred to this branch if she'd accepted the
+   offer to move to Lansing. Her job was not an obstacle.
+2. The children independently confirmed their mother works at Lake
+   Trust — further evidence that her "N/A" income filing is false.
+
+**DaSean reads the binder**: This is a milestone. DaSean now understands
+the documentation, the strategy, and the scope of what has been built on
+his behalf. He is no longer passive in the process — he can speak to it,
+correct it, and build on it with the attorney. Kevin's instruction:
+relax and build. DaSean's honest response: "It doesn't feel like it."
+That's a man carrying weight — but carrying it forward.
+
+**Neighborhood integration (Day 3)**: Leilani's mother (Taylor) already
+has DaSean's phone number. DaSean is making snacks for his daughters and
+their friend. The girls are riding bikes. This isn't manufactured — this
+is a father settling into a community with his children. Three days in.
+
 ---
 
 ### Sunday–Monday, June 21–22, 2026 — Property Photo Documentation

@@ -160,7 +160,8 @@ bluegate-tenancy/
 | 16 | Life-Build | [CREDIT_BUILD.md](06-life-build/CREDIT_BUILD.md) | **ACTIVE — 12-MONTH PLAN** |
 | 13 | Evidence | [photos/641samanthafathersday/](07-evidence/photos/641samanthafathersday/) | 27 photos |
 | 14 | Evidence | [photos/custody_papers/](07-evidence/photos/custody_papers/) | 8 pages |
-| 17 | Evidence | [PHOTO_GUIDE.md](07-evidence/PHOTO_GUIDE.md) | **Complete — maps all IMG files to descriptions** |
+| 17 | Evidence | [photos/tuesday_623/](07-evidence/photos/tuesday_623/) | 8 photos (farm store, bikes, bunk bed, call log) |
+| 18 | Evidence | [PHOTO_GUIDE.md](07-evidence/PHOTO_GUIDE.md) | **Complete — maps all IMG files to descriptions** |
 | 15 | Long-Term | [SPOKANE_ASSESSMENT.md](08-long-term/SPOKANE_ASSESSMENT.md) | Drafted (P3) |
 
 ---

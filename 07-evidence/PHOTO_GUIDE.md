@@ -149,5 +149,58 @@ but always keep the originals untouched in a separate backup.
 
 ---
 
+## Tuesday June 23, 2026 — `photos/tuesday_623/`
+
+8 photos from Kevin's outing with the girls and a screenshot of
+DaSean's phone call check-in.
+
+| File | Subject | What It Shows | Custody Relevance |
+|------|---------|---------------|-------------------|
+| **IMG_5407** | Bunk beds — DaSean with one daughter | DaSean lying on lower bunk with daughter (green braids). She's sitting up next to him. Blankets, pillows, Minnie Mouse pillow visible. | Father-daughter bonding in their bedroom. Dedicated sleeping area in use. Comfortable, lived-in. |
+| **IMG_5408** | Neighborhood — kids on bikes | View from 641 Samantha yard. Children with bikes on the street under large shade trees. Blue/green bins visible. Sunny day. | Girls riding bikes in neighborhood. Community integration, safe residential street, outdoor activity. |
+| **IMG_5409** | Farm store — girls with chicken sculpture | Sahana (rainbow sparkle hoodie) smiling big, Alana (pink sequin jacket, green braids) reaching toward giant metal rooster sculpture. Sunflower sculptures visible. | **Enrichment outing with Kevin.** Both girls happy, engaged, laughing. Natural moment. |
+| **IMG_5410** | Farm store — girls with chicken (Alana covering face) | Same scene — Alana playfully covering her face (shy/laughing), Sahana still grinning. | Candid moment. Kids being kids. |
+| **IMG_5412** | Farm store — girls posing | Alana squish-face laughing, Sahana posing confidently. Both having fun. | Happy, healthy children on a community outing. |
+| **IMG_5413** | **Farm store — selfie with Kevin and both girls** | Kevin in front, big goofy face. Sahana behind him grinning. Alana to the side smiling. **The girls insisted on this selfie.** | Key photo: children spontaneously wanted a photo with Kevin. Shows genuine affection and comfort with support network — not staged. |
+| **IMG_5415** | Farm store — second selfie | Kevin smiling, Alana (green braids, pink jacket) leaning in happily, Sahana behind. All three looking at camera, genuine smiles. | Same: natural affection, trust, comfort. Two selfies = the girls wanted more. |
+| **IMG_5418** | **Screenshot — Kevin's phone call log** | Shows "Desean Mitchell" incoming call at 13:10 (1:10 PM). Kevin's phone recents screen. | **DaSean called Kevin to check on the girls while Kevin had them.** Timestamped evidence of active parenting — father checking on his daughters' welfare during the outing. |
+
+### Key Observations
+
+- **IMG_5413 and 5415** (selfies): The girls asked Kevin to take these.
+  This wasn't Kevin documenting for the case — the children wanted the
+  photo. A judge seeing these will understand: these kids know this man,
+  love this man, and feel safe with him.
+- **IMG_5418** (call log): DaSean called at 1:10 PM to check that the
+  girls weren't giving Kevin any trouble. Active parenting while
+  co-parenting with the support network. Timestamp preserved.
+- **IMG_5407** (bunk bed): Father and daughter in their bedroom.
+  Relaxed, comfortable, domestic. The bunk beds from the Father's Day
+  photos are in active use.
+- **IMG_5408** (bikes): Same neighborhood, same street, kids riding.
+  Day 3 and they're already outdoor kids with friends.
+
+### Suggested Renames (if desired)
+```
+IMG_5407.jpeg → 28_bunkbed_dasean_daughter.jpeg
+IMG_5408.jpeg → 29_neighborhood_bikes.jpeg
+IMG_5409.jpeg → 30_farmstore_chicken_sculpture.jpeg
+IMG_5410.jpeg → 31_farmstore_chicken_candid.jpeg
+IMG_5412.jpeg → 32_farmstore_girls_posing.jpeg
+IMG_5413.jpeg → 33_farmstore_selfie_kevin_girls.jpeg
+IMG_5415.jpeg → 34_farmstore_selfie2_kevin_girls.jpeg
+IMG_5418.PNG  → 35_phonelog_dasean_checkin_call.jpeg
+```
+
+---
+
+**Recommendation**: Keep originals for legal chain-of-custody (phone
+EXIF metadata references IMG_XXXX). Use this guide as the human-readable
+index. If creating a USB binder for attorney, you can copy and rename —
+but always keep the originals untouched in a separate backup.
+
+---
+
 *Created: June 23, 2026*
-*Updated: —*
+*Updated: June 23, 2026 — added Tuesday photos (farm store, bunk bed,
+bikes, DaSean call log)*
