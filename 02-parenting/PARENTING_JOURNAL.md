@@ -127,7 +127,7 @@ Lansing. These are documented retroactively with supporting evidence
 | Child support | Per Michigan Child Support Formula | She lists income N/A, employer N/A, receiving public assistance |
 | DaSean's residence (per filing) | Mailing: 641 Samantha Ave, Lansing, MI 48810 (wrong zip — should be 48910). Residence: 3409 Cornerstone Blvd, Detroit, MI 48201 | Two different addresses listed. Lansing zip wrong. Detroit address may be stale. |
 | Jurisdiction claim | "Defendant is a resident of Wayne County, Michigan" | **Incorrect.** DaSean resides in Ingham County (Lansing). Attorney should evaluate venue challenge. |
-| Children's residence (per filing) | 17370 Dresden, Detroit, MI 48205 (Shayla's mother's house) | Children were with DaSean in Lansing for weeks prior to filing |
+| Children's residence (per filing) | 17370 Dresden, Detroit, MI 48205 (Shayla's mother's house) | **False.** Children were with DaSean at Cornerstone (his mother's) for ~10 days while Shayla was in Senegal. The day she filed, they were physically at 641 Samantha, Lansing — with DaSean. Lansing arrival was delayed only due to her family's disruption tactics. Children have been with DaSean continuously. |
 | Paternity | Acknowledged via affidavit for both Sahana and Allanna | DaSean is on birth certificates |
 | Health insurance | Shayla listed as policy holder; insurance company N/A, policy N/A | No current coverage documented |
 | International travel | Parenting time attachment requests Mother have authority to travel domestically and internationally, receive passport control | Given undisclosed Senegal trip, this is her trying to formalize unilateral international travel |
