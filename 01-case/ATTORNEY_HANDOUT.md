@@ -73,14 +73,26 @@ incorrect zip code (48810 instead of 48910).
 
 A complete digital documentation binder is available, including:
 
-- Relationship timeline (2017-2026) with witness accounts
+- Relationship timeline (2017--2026) with witness accounts
 - Parenting journal with timestamped photo evidence
 - Stability comparison (housing, schools, support networks)
 - Financial architecture plan (credit building, banking, homeownership path)
 - Court filing analysis with flagged errors and misrepresentations
-- Photo evidence: 39 photos across 3 sessions, all cataloged
 - Communication log showing good-faith outreach ignored by the mother
 - All documentation version-controlled with cryptographic timestamps
+
+**Current photo evidence (first 72 hours post-service only)**:
+39 photos across 3 sessions — property condition, children's living
+space, enrichment outings, neighborhood activities, call logs.
+
+**Not yet collected but available**: Years of historic photos and
+records including the children as flower girls at Kevin and Heather's
+wedding (April 2024), the Hawaii wedding (2022, Heather was Shayla's
+witness), family outings and holidays (2017--2026), Heather's text
+thread with Shayla (Senegal disclosure, "betrayal" message, sleeping
+arrangement question), DaSean's text threads with Shayla, and additional
+witness accounts. The current binder is the documented foundation —
+the full evidence base is substantially deeper.
 
 Full binder available on USB, online, or printed on request.
 
