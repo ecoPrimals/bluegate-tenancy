@@ -1,0 +1,577 @@
+# Parenting Journal — DaSean Mitchell
+
+**Purpose**: Factual record of parenting time, exchanges, involvement, and
+relevant events. Entries are contemporaneous (written same day or next day).
+This journal supports documentation of stability, caregiving, and continuity.
+
+**Guiding Principle**: Record facts — times, locations, activities, who was
+present. No editorializing, no accusations, no emotional language. Let the
+facts speak.
+
+---
+
+## Retroactive Documentation (Pre-Service Period)
+
+**Context**: Papers served June 21, 2026. The following actions were taken
+in the weeks prior as part of planned preparation for DaSean's move to
+Lansing. These are documented retroactively with supporting evidence
+(timestamped texts, photos, digital records).
+
+### Early–Mid June 2026 — Preparation Phase
+
+| Date (approx.) | Action | Evidence |
+|----------------|--------|----------|
+| **June 5** | Bio mom (Shayla) departed — told DaSean "out of state." Did NOT disclose she left the country (Senegal). DaSean became sole parent for daughters. School year had just ended. | Text from Shayla to Heather Hannon (Kevin's partner) confirms international travel. DaSean has not been informed of Senegal to this day. |
+| June 5 onward | **DaSean sole caregiver for daughters.** This is the same period he had been stabilizing the girls through the end of the school year in Detroit — staying specifically so they could finish school without disruption. | Timeline alignment: school ends → Shayla leaves immediately → DaSean is parent. |
+| Early June | Kevin & Heather agreed to lease 641 Samantha to DaSean at phased rent (free → utilities → full) | Written lease prepared (see `../03-housing/LEASE_641_SAMANTHA.md`) |
+| Early June | Children's rooms at 641 Samantha set up — beds, storage, dedicated space | **Timestamped text photos on Kevin's phone** |
+| Early June | Property assessed for safety — smoke detectors, CO detectors, general condition | Photos to be extracted from phone |
+| Early–Mid June | DaSean attended job fairs (Michigan Works engagement) | Ongoing |
+| Mid June | Research: local schools, parks, community resources near 641 Samantha compiled | `../03-housing/ROUTES_AND_RESOURCES.md` |
+| Mid June | Research: stability comparison between Lansing (641 Samantha) and Detroit (bio mom's residence) | `../01-case/STABILITY_COMPARISON.md` |
+| Mid June | Custody preparation framework created based on Michigan law (MCL 722.23) | `../01-case/CUSTODY_PREP_CHECKLIST.md` |
+| Mid June | Document warehouse structure created for organizing records | `../06-life-build/DOCUMENT_WAREHOUSE.md`, `../records/` |
+| Mid June | DaSean's resume polished for job fairs and employment | `../05-employment/RESUME_DASEAN_MITCHELL.md` |
+| Mid June | VA tinnitus claim path researched and documented | `../06-life-build/DASEAN_ONBOARDING.md` |
+| Mid June | Vehicle strategy developed (Uber rental → car purchase) | `../06-life-build/VEHICLE_SEARCH.md` |
+| June 20 | Pickup confirmed with bio mom for "in the morning" on Father's Day | Text messages (DaSean's phone) |
+| **June 21** | **Papers served.** Clock starts. | Physical papers (photographed) |
+
+---
+
+### Senegal Trip — Key Facts for Attorney
+
+| Fact | Detail | Evidence Source |
+|------|--------|----------------|
+| Departure | Approximately late May / early June 2026 — possibly while school was still in session. ~10 days away. | Timeline / text records. Exact dates TBD — confirm with DaSean. |
+| Destination | Senegal (international) | Text from Shayla to Heather Hannon (Kevin's partner's phone). See "Senegal Disclosure Chain" below for full communication sequence. |
+| What DaSean was told | "Out of state" — NOT informed of international travel | DaSean's own account; absence of any text disclosing Senegal |
+| Return delay | **Friday June 11**: Storm delayed Shayla's return flight from New York. She was stuck in NY additional days. | Weather records can confirm storms Jun 11. |
+| Back in US | ~June 11–13 (once storm cleared). Was back in the country **2–3 days** before she saw her children. | |
+| Children during trip | With DaSean — sole caregiver for ~10 days + weather delay days | |
+| Kids in Detroit with DaSean | DaSean remained in Detroit as sole caregiver. He had visited Lansing over Memorial Day weekend (planning the move), then returned to Detroit specifically so as not to disrupt the girls before school ended. Plan was to move to Lansing once school year completed. | |
+| Emergency consent | None arranged. DaSean did not know mother was unreachable internationally. | |
+| Impact | Had DaSean known the true duration/nature, girls could have been in Lansing ~10 days earlier, establishing residence and stability record sooner. |
+| Pattern | Unilateral decisions without consulting co-parent: (1) ~~school change Warren→Detroit~~ Senegal trip without disclosure, (2) filing papers without notice. **Note**: School change (Warren charter → Detroit) WAS discussed with DaSean — he agreed because the arrangement included his mother (paternal grandmother) providing after-school childcare, which gave DaSean daily access to daughters via his mom's house. |
+
+### Senegal Disclosure Chain — How Kevin and DaSean Learned
+
+| Step | What Happened | Evidence |
+|------|---------------|----------|
+| 1 | **Shayla told Heather** (via text) that she visited Senegal. | Text messages on Heather's phone. |
+| 2 | Heather realized DaSean and Kevin did not know about the international travel. She wrestled with whether to tell Kevin. | Heather's account. |
+| 3 | **Heather told Kevin.** Kevin made the decision to hold off telling DaSean — he was already fragile and the information would be destabilizing without context. | Kevin's account. |
+| 4 | After Shayla picked up the girls (~June 17) and sent the soiled underwear photo to DaSean, **Shayla sent a message to Heather about "feeling betrayed."** | Text on Heather's phone. |
+| 5 | **Heather responded by questioning whether the girls had a place to sleep with Shayla.** | Text on Heather's phone. |
+| 6 | **Silence.** Shayla has not responded to Heather since. Communication severed. | Heather's phone — no further messages. |
+| 7 | **June 21 (morning of service)**: Kevin told DaSean about Senegal while reviewing the custody papers and passport authority clause. DaSean's response: *"She wants to take my daughters out of the country?"* | Kevin — direct witness. |
+
+**For attorney**:
+- Heather's texts are **documentary evidence** of the Senegal trip, timestamped on her phone.
+- Shayla's "feeling betrayed" message shows she felt entitled to control the narrative about her own absence — and cut off communication when questioned about basic child welfare (do the girls have beds?).
+- Heather's question about sleeping arrangements is professionally informed — she works at the Tenant Resource Center. It's not a dig; it's a housing stability professional asking a housing stability question.
+- Kevin's decision to delay telling DaSean was protective — he judged DaSean was too fragile and wanted to give him context (the court filing) before dropping the Senegal information.
+- This chain establishes that **Kevin is now the sole communication channel** between the households. Shayla severed ties with Heather after being questioned. Kevin became the neutral third party by default, not by design.
+
+---
+
+### June 16–17, 2026 — Pickup and Soiled Underwear Accusation
+
+| Time | Event |
+|------|-------|
+| June 16 (Mon) | Shayla told DaSean she would pick up the girls "in the next day or two." |
+| June 16–17 | Kevin & DaSean offered to drive the girls all the way to Shayla to give her more time. She declined / chose to come to Lansing. |
+| June 17 (Wed), AM | Kevin & DaSean attended job fair. |
+| June 17, ~3:00 PM | Shayla arrived in Lansing to pick up girls. Pickup completed. Kevin mentioned Father's Day BBQ / smores plans for upcoming Sunday. |
+| June 17, evening | **Shayla sent DaSean a photo of soiled underwear from younger daughter (~6–7 yrs old) and accused him of neglecting her.** |
+
+**Notes on the underwear accusation**:
+- A 6–7 year old having a bathroom accident is developmentally normal and not
+  evidence of neglect.
+- The timing is significant: same day she retrieves the children, same week
+  she serves papers. This appears to be building a paper trail for the filing.
+- DaSean should **not respond defensively or emotionally** to this text.
+  Ideal response (if any): factual, brief. "She had an accident. I handled it.
+  She's fine." Or no response at all. Attorney should advise.
+- **Preserve the text with timestamp.** Screenshot it. It shows her building
+  a narrative, not a genuine concern — a genuinely concerned parent calls and
+  discusses, they don't text photos for documentation purposes.
+- This will likely appear in her filing. The attorney needs to know now.
+
+---
+
+### Filing & Service Timeline — Key Dates from Court Documents
+
+| Date | Event | Source |
+|------|-------|--------|
+| **June 13** | **Shayla signed the Complaint for Custody, Parenting Time, and Child Support.** Filed pro se (no attorney). Requested SOLE legal and SOLE physical custody. | IMG_5395 — signature page |
+| **June 15** | Shayla completed the PII Addendum (MC 97a). | IMG_5400 |
+| **June 17** | **Summons issued by Wayne County Clerk** (Claire Oliver). Expiration: 9/16/2026. | IMG_5393 — summons |
+| **June 17** | Same day: Shayla picked up daughters from Lansing at 3 PM. Could have served papers then. Did not. Sent soiled underwear photo that evening accusing neglect. | Texts on DaSean's phone |
+| June 20 | Confirmed "morning" pickup for Father's Day. | Texts |
+| **June 21** | **Served DaSean via her sister at maternal grandmother's residence at ~2:38 PM. Father's Day.** | Physical papers (photographed: `../07-evidence/photos/custody_papers/`) |
+
+**4-day gap**: She had the summons in hand on June 17, picked up the kids face-to-face that day, and chose to wait until Father's Day to serve. The timing was deliberate.
+
+---
+
+### Court Filing — Summary for Attorney
+
+**Case**: 26-108221-DC, Wayne County 3rd Judicial Circuit, Hon. Regina Triplett
+**Filed**: Pro se by Shayla Smith (17370 Dresden, Detroit, MI 48205)
+**Photos of all 8 pages**: `../07-evidence/photos/custody_papers/IMG_5393–IMG_5400.jpeg`
+
+| Item | Detail | Flag |
+|------|--------|------|
+| Custody requested | **SOLE legal and SOLE physical** to Plaintiff | Aggressive — not joint |
+| Child support | Per Michigan Child Support Formula | She lists income N/A, employer N/A, receiving public assistance |
+| DaSean's residence (per filing) | Mailing: 641 Samantha Ave, Lansing, MI 48810 (wrong zip — should be 48910). Residence: 3409 Cornerstone Blvd, Detroit, MI 48201 | Two different addresses listed. Lansing zip wrong. Detroit address may be stale. |
+| Jurisdiction claim | "Defendant is a resident of Wayne County, Michigan" | **Incorrect.** DaSean resides in Ingham County (Lansing). Attorney should evaluate venue challenge. |
+| Children's residence (per filing) | 17370 Dresden, Detroit, MI 48205 (Shayla's mother's house) | Children were with DaSean in Lansing for weeks prior to filing |
+| Paternity | Acknowledged via affidavit for both Sahana and Allanna | DaSean is on birth certificates |
+| Health insurance | Shayla listed as policy holder; insurance company N/A, policy N/A | No current coverage documented |
+| International travel | Parenting time attachment requests Mother have authority to travel domestically and internationally, receive passport control | Given undisclosed Senegal trip, this is her trying to formalize unilateral international travel |
+| Other parties with custody | None listed | |
+
+**Children (from Verified Statement)**:
+- Sahana Mitchell, F, DOB 05/07/2017, age 9
+- Allanna Mitchell, F, DOB 01/14/2019, age 7
+
+**Shayla's info**: DOB 08/17/1995, (313) 957-1802, smith.shayla2013@yahoo.com
+**DaSean's info**: DOB 08/08/1991, SSN on file, (313) 458-9882, daseanmitchell1991@gmail.com
+
+**Response deadline**: 21 days from service (June 21) = **approximately July 12, 2026**. Attorney must confirm exact deadline.
+
+---
+
+### June 13–21 Summary: The Full Pattern in Context
+
+| Date | Her Action | His Action |
+|------|-----------|-----------|
+| **Jun 13** | **Signs custody complaint requesting SOLE custody. Pro se.** | Unaware. Preparing home in Lansing. |
+| Jun 15 | Completes PII addendum for court | Unaware |
+| Jun 16 | Says she'll pick up kids "next day or two" | Offers to drive girls to her |
+| **Jun 17** | **Summons issued. Picks up kids 3 PM. Has papers in hand. Does not serve.** Sends soiled underwear photo that night accusing neglect. | Attended job fair. Cooperative at pickup. |
+| Jun 20 | Confirms "morning" pickup for Father's Day | Confirms. Plans BBQ/smores. |
+| **Jun 21** | Delays daughters 5 hours. **Serves papers at exchange via sister. Father's Day.** | Drove 90 min at 9:30 AM. Waited all day. Got girls at 2:38 PM. Father's Day BBQ with daughters. |
+
+**For the attorney**: The complaint was signed June 13 and the summons issued
+June 17 — the same day she picked up the children face-to-face. She had every
+opportunity to serve that day. Instead, she waited four days and served on
+Father's Day via her sister at the moment of exchange, after delaying the
+confirmed pickup by nearly five hours. The soiled underwear photo sent the
+evening of June 17 appears to be paper-trail construction for the filing she
+had already prepared.
+
+Meanwhile, the father attended a job fair, offered to drive the children to
+her, cooperated at every turn, and spent Father's Day with his daughters at
+a community BBQ.
+
+---
+
+### Anticipated Accusations — Preemptive Context
+
+Document potential weaknesses now with full context, before they're used
+out of context by opposing counsel.
+
+| Potential Accusation | Full Context | Evidence |
+|---------------------|--------------|----------|
+| "DaSean has no income or resources" | He was the **primary caregiver** while Shayla was the breadwinner — by their mutual arrangement. His current lack of resources is a direct result of the caregiving role, not irresponsibility. Additionally, any money he brought in (VA funds) was treated as household money, while her income was treated as hers. He used VA funds to pay the lease to prevent eviction. She bailed on the last month(s) of the lease. | VA payment records, lease/eviction records, timeline of caregiving |
+| "DaSean missed daughter's dental appointment" | His vehicle (Kia) was stolen that same morning. He was dealing with a car theft while trying to parent solo. The appointment was missed due to a crime committed against him, not neglect. | Police report for stolen Kia. Date of dental appointment. Timeline shows same-day conflict. |
+| (Add others as they arise) | | |
+
+---
+
+### Financial History — For Attorney
+
+**Pattern**: Shayla was the historic breadwinner. DaSean was the primary
+caregiver. Despite this, the financial dynamic was one-sided:
+
+| Fact | Detail | Evidence Needed |
+|------|--------|----------------|
+| Her income treated as "hers" | Despite being the breadwinner in a household with children, her earnings were not treated as shared family resources. | DaSean's account; any texts about money; bank records if available |
+| His income treated as "theirs" | Any money DaSean brought in (including VA funds) was expected to go to household expenses. | VA payment records showing deposits used for rent/household |
+| VA money used to prevent eviction | DaSean received VA funds and used them to pay the lease when Shayla stopped contributing. | VA payment timing vs. lease payment records |
+| Shayla bailed on lease | She abandoned financial responsibility for the final month(s) of their shared lease. | Lease records, eviction records/notices |
+| Senegal trip funded from household | Money for international travel to Senegal came from household/shared resources — while the lease went unpaid. | Timeline: trip dates vs. lease default dates |
+| "He hasn't sent me any money" | Upon return from Senegal, Shayla made a point to tell Kevin Mok that DaSean had not sent her money. **The children were with DaSean during this period.** He was the one feeding and housing them with no income. She was the earner, out of the country, without the children. There is no child support order. | Kevin Mok — direct witness to statement. |
+| Girls' belongings lost | As a result of the lease default/eviction, the daughters' belongings were thrown away/lost. | DaSean's account; any photos of lost items; eviction records |
+
+### Employment / Income Discrepancy — CRITICAL FLAG
+
+**Shayla has been employed at Lake Trust Credit Union for years.** Both DaSean
+and Kevin Mok can attest to this — she was the household breadwinner for the
+girls' entire lives. Pickup/visitation scheduling has been coordinated around
+her work schedule, which is behavioral evidence of current employment.
+
+On her **Verified Statement** (signed June 13, 2026, under penalty of perjury):
+- Business/Employer: **N/A**
+- Gross weekly income: **N/A**
+- Receives public assistance: **Yes**
+
+| Question | Detail | Evidence |
+|----------|--------|----------|
+| Is she still employed at Lake Trust? | DaSean and Kevin both understand her to be employed there. Scheduling has been built around her work. | DaSean's testimony; Kevin's testimony; text messages coordinating pickup around her work schedule |
+| Did she misrepresent income on the filing? | If currently employed at Lake Trust and listed N/A — this is perjury on a court document signed under penalty of perjury. | Verified Statement (IMG_5397); employment verification from Lake Trust |
+| Did she recently lose the job? | If so, when? Before or after Senegal trip? Before or after lease default? This is a material change in financial circumstances. | Employment records; unemployment filings; public assistance application date |
+| Lake Trust / Dresden mortgage connection | Her parents (Leon & Marquita Smith) took a $68,000 mortgage through **Lake Trust CU** in June 2025 — the institution where Shayla works. Employee referral or benefit rate possible. Confirms she was employed there at least as of June 2025. | Property records for 17370 Dresden; mortgage recording June 30, 2025, lender: Lake Trust CU |
+| Child support inversion | She was the breadwinner. He was the homemaker/caregiver. Under MCSF, support follows income and parenting time. The formula would historically point FROM her TO him, not the reverse. Requesting support from the stay-at-home parent is either dishonest or a fundamental misunderstanding. | Testimony; financial records; employment history |
+
+**For the attorney**: This may be the single most important factual
+discrepancy in her filing. If she is employed and listed income as N/A,
+the court needs to know. If she lost her job, the timeline matters. Either
+way, requesting child support from the historic primary caregiver while
+being (or having recently been) the breadwinner inverts the MCSF logic.
+An employment verification subpoena to Lake Trust CU would resolve this
+immediately.
+
+---
+
+**Why this matters legally:**
+
+1. **It explains his financial position** — he can't be punished for having no
+   money when his role was caregiver, not earner, and what he did earn was
+   consumed by her financial irresponsibility.
+
+2. **Factor (c) — capacity to provide**: She had the capacity (income) and
+   failed to provide (didn't pay rent, children's belongings lost). He had
+   no income because he was raising the children.
+
+3. **Factor (k) — domestic violence**: Financial abuse is increasingly
+   recognized as coercive control. One partner controlling all resources,
+   taking household money for personal use (international trip) while the
+   family faces eviction, is a pattern of financial abuse. The attorney can
+   decide whether to raise this formally.
+
+4. **Undermines her "stability" argument**: She's presenting herself as the
+   stable parent, but she let the lease go, the girls lost their belongings,
+   and she used family money for a trip to Senegal. That's not stability.
+
+5. **Childcare dependency on paternal family**: Both Shayla and her sister
+   (Simone) rely on DaSean's mother (paternal grandmother) for regular
+   childcare/babysitting — including for Simone's son Amir (the girls'
+   cousin). DaSean has been a father figure to Amir even during the past
+   year of conflict with Shayla. Shayla's after-school care plan for the
+   upcoming school year explicitly depends on paternal grandmother. This
+   means her sole custody request would grant her full control while her
+   childcare infrastructure runs through the Defendant's family. If the
+   relationship deteriorates further, that plan collapses.
+
+6. **Household composition at 17370 Dresden**: The daughters reported
+   displacing cousin Amir from his bedroom when Shayla moved in. Amir was
+   sleeping in his mother Simone's bed while Simone works nights. Amir is
+   currently with his father (believed to be in Washington state, possibly
+   for summer). This confirms overcrowding and instability in the household
+   composition — people rotating in and out, children sharing/losing rooms.
+
+**Note**: This section is DaSean's and Kevin's account. The attorney will need
+supporting documentation (bank records, VA payment dates, lease/eviction
+paperwork, any texts discussing money or the lease). Gather what's available.
+
+### How to Preserve the Text Evidence
+
+**Kevin's phone** (room setup photos with timestamps):
+1. Screenshot each relevant text/photo — make sure the **date and time** are visible in the screenshot
+2. Save to `bluegate-tenancy/photos/` with naming: `YYYY-MM-DD_description.jpg`
+3. Also email them to yourself (creates a second timestamp in email metadata)
+
+**DaSean's phone** (texts with bio mom, texts to Kevin):
+1. Screenshot the full thread showing June 20 "morning" confirmation
+2. Screenshot the June 21 texts to Kevin (waiting, then "got the kids")
+3. Do NOT delete any texts with bio mom — ever. Even mundane ones.
+4. Consider a full-thread export (Android: SMS Backup & Restore app, iPhone: iMazing or iTunes backup)
+
+### Why This Matters
+
+An attorney can present this as: "Before any filing occurred, the father and
+his support network were actively preparing a stable home, documenting
+resources, and building infrastructure for the children's benefit. This was
+not reactive — it was planned, methodical caregiving preparation."
+
+The timestamped texts of the rooms being set up BEFORE papers were served
+show intent and preparation — not a scramble in response to a lawsuit.
+
+---
+
+## June 2026
+
+### ~June 13–14, 2026 — Kevin Picks Up DaSean and Girls from Detroit
+
+`[CONFIRM WITH DASEAN]`: Exact date needed.
+
+**Context**: After days of delay tactics from Shayla's family (shifting
+excuses about laundry, flight delays, guilt trips), Kevin drove to
+Detroit to pick up DaSean and both daughters for their summer in Lansing.
+
+**Location**: 3409 Cornerstone Blvd — DaSean's bio mom's residence.
+This was neutral ground. (The June 21 service happened at 17370 Dresden,
+on Shayla's turf. Everything else was at Cornerstone.)
+
+| Time (approx.) | Event |
+|-----------------|-------|
+| ~1:00 PM | Kevin departs Lansing early — "done with this game." Stops at Micro Center en route. |
+| (Arrival) | Kevin arrives at Cornerstone. **DaSean's bio mom** greets him — hugs Kevin, calls him "baby." (In previous pickups of a despondent DaSean, Kevin thanked her for taking care of his family. Her response: "He's MY family." Kevin: "I know, and I want to thank you for taking care of my family.") |
+| (Waiting period) | Waiting for Shayla at Cornerstone. Simone and her children (Amir and Journey) also present. |
+| (While waiting) | **Kevin plays with Simone's children — Amir and Journey.** Amir asks Kevin about tech (has a Switch with busted joycon from attempting self-repair). Kevin offers to teach Amir to build computers someday. Journey plays constantly with DaSean and Kevin. Kevin brought a ukulele and strummed with the kids while waiting. |
+| (While waiting) | **Kevin tells Simone directly that 641 Samantha is a safe spot for any of the kids. Offers to put it on paper that the space is for the girls over the summer — Shayla and Simone could visit whenever, even overnight. DaSean would make himself scarce (crash in Kevin's basement). Kevin offered a summer of free, safe childcare with open access for both parents.** |
+| ~5–6 PM | Shayla arrives at Cornerstone (2–3 hours after reported 3 PM flight). Asks the KIDS if they're hungry (not DaSean, not Kevin). Orders pizza — further delays departure. Kevin had food waiting at 641 Samantha but they'd been delayed for hours already. **At no point did Shayla make any attempt to discuss future plans with Kevin, while Kevin shared his and DaSean's plans openly.** |
+| (During pizza wait) | **DaSean stays upstairs inside his mother's house to keep the peace.** Voluntarily removes himself from the situation to avoid conflict in front of the children. |
+| (During pizza wait) | **Kevin talks with Shayla and Simone about summer camping plans** — offers to organize a group camping trip as neutral-ground activity where both parents and extended family could be around the kids. Same spirit as the 641 Samantha offer: facilitating co-parenting, not taking sides. |
+| (During visit) | **Shayla talks negatively about DaSean to Kevin's face, in front of her daughter:** "He hasn't been sending me money." "He hasn't taken the girls." Kevin observes the contradiction: DaSean lives at his mother's house and IS the primary caregiver. |
+| (During visit) | **Shayla asks Kevin about DaSean's plans for Lansing for the summer.** Says nothing about her own plans. **She filed the custody complaint the next day.** |
+| (Departure) | **Shayla provides 1–2 sets of clothes** for the girls — after days of "we need to wash their clothes." |
+| (Evening) | Kevin, DaSean, and girls depart for Lansing. |
+
+**Kevin's observations — firsthand witness**:
+- DaSean's bio mom welcoming and affectionate toward Kevin — trusts the
+  support network, understands the relationship
+- Shayla disparaged DaSean in front of the children
+- Shayla's claims about DaSean contradicted reality
+- Minimal clothing provided after extended delay
+- Kevin offered co-parenting housing to Shayla's family; Shayla was
+  simultaneously preparing to file for sole custody
+- Shayla gathered intelligence about DaSean's summer plans the day
+  before filing — disclosed nothing about her own intent
+- Amir and the girls had already visited 641 Samantha with DaSean on
+  prior occasions; rapport between Kevin and extended family was
+  established and genuine
+
+See also: `RELATIONSHIP_TIMELINE.md` → "The Pickup Saga" for full
+narrative context.
+
+---
+
+### Saturday, June 20, 2026
+
+- DaSean contacted bio mom (Shayla) to confirm pickup of daughters for
+  Father's Day weekend.
+- Pickup confirmed for Sunday morning.
+
+---
+
+### Sunday, June 21, 2026 — Father's Day
+
+| Time | Event |
+|------|-------|
+| ~9:30 AM | DaSean departed Lansing for Detroit (~90 min drive) to pick up daughters. Pickup had been confirmed the day prior as "in the morning." |
+| (Morning) | Arrived in Detroit. Daughters were not at paternal grandmother's residence (where Shayla expects paternal grandmother to provide after-school childcare during the upcoming school year). |
+| (Morning–Early Afternoon) | DaSean waited in Detroit. Spent time with his convalescing grandfather at paternal grandmother's (DaSean's bio mom's) house. Grandfather = daughters' great-grandfather. |
+| ~1:30 PM | DaSean summoned to maternal grandmother's residence (Shayla's current residence) for pickup. Arrived and waited. |
+| 2:00 PM | DaSean texted Kevin Mok stating he had been waiting approximately 30 minutes. Daughters still not ready. |
+| 2:38 PM | DaSean texted Kevin confirming he had his daughters. |
+| 2:38 PM | Shayla served DaSean papers via her sister at the exchange. |
+| (Afternoon) | DaSean spent time in Detroit at paternal grandmother's after pickup — discussed convalescing grandfather and other family matters. |
+| ~8:45 PM | DaSean arrived at Lansing (4422 Southgate / 641 Samantha area) with daughters. Girls in good spirits, freshly braided hair. |
+| Evening | Father's Day smores with daughters, Kevin, Heather. Girls happy and comfortable. Photos taken. |
+
+**Notes**:
+- "In the morning" pickup was confirmed day prior (June 20). DaSean drove
+  90 minutes to Detroit by 9:30 AM. Daughters were not made available until
+  approximately 2:38 PM — nearly 5 hours after arrival in Detroit.
+- DaSean spent Father's Day morning waiting in Detroit rather than at the
+  planned BBQ in Lansing with his daughters.
+- The 30-minute wait at maternal grandmother's house occurred after DaSean
+  was summoned there — he was already in town, available, and waiting.
+- Papers served at the moment of exchange on Father's Day.
+- Bio mom's sister performed service.
+- Paternal grandmother (DaSean's mother) had DaSean's grandfather (convalescing)
+  at her home. Daughters were not there despite this being the proposed
+  after-school childcare arrangement for the upcoming school year.
+- **Exchange became verbal** — DaSean and Shayla argued during the handoff.
+  Unclear whether the girls witnessed the exchange. Kevin was not present at
+  the exchange itself. **For attorney**: DaSean should avoid verbal conflict at
+  future exchanges. If possible, exchanges should happen at a neutral public
+  location with a witness present, or ideally via a third party (Kevin).
+- Girls' hair was freshly braided by a professional — bio mom arranged and
+  paid for professional braiding before the exchange.
+
+---
+
+---
+
+### Monday, June 22, 2026
+
+**Parenting time**: Girls with DaSean at 641 Samantha (overnight from June 21).
+
+| Event | Detail |
+|-------|--------|
+| Morning | **Alana (7) wet the bed.** Per DaSean, bedwetting was **not common before the separation.** This is the first overnight at 641 Samantha following papers being served the day prior. |
+| Daytime | Kevin purchased a second bicycle and helmets for both daughters. Both girls now have bikes at 641 Samantha. |
+| Daytime | **Both daughters riding bikes and playing with a neighbor girl across the street (same age).** Community integration — the girls are making friends in the neighborhood organically. |
+| | DaSean has job interview scheduled for Tuesday June 23 with **Homegrown** (cannabis dispensary, Lansing). |
+
+**Bedwetting note for attorney**: Stress-related regression (bedwetting,
+thumb-sucking, clinginess) in children ages 5–10 is well-documented in family
+law as a response to parental conflict and instability. The timing — first
+night after papers were served, following a contentious exchange — is relevant.
+If this becomes a pattern, DaSean should note each occurrence with the date.
+A pediatrician visit to document it (and rule out medical causes) would
+strengthen the record. This is not ammunition against bio mom — it's evidence
+that the conflict she initiated is affecting the children.
+
+**Bikes/neighborhood note**: Two bicycles with helmets + active play with a
+same-age neighbor is exactly the kind of community integration that
+MCL 722.23 Factor (d) (stability/continuity) and Factor (h)
+(school/community record) are designed to evaluate. Photo the bikes in
+the yard when convenient.
+
+**Upcoming**: DaSean to do daughters' hair himself in coming weeks — photo
+opportunity showing hands-on daily parenting (vs. outsourcing to a
+professional). Not a criticism of bio mom's choice, but a demonstration
+of DaSean's direct caregiving capability.
+
+**Afternoon updates**:
+
+| Event | Detail |
+|-------|--------|
+| ~Early afternoon | Kevin reviewed court papers with DaSean and broke down the filing — including the parenting time attachment requesting international travel authority and passport control for bio mom. |
+| | **DaSean did not know Shayla had left the country.** Upon learning about the passport/travel clause and the Senegal trip, DaSean's response: *"She wants to take my daughters out of the country?"* He appeared dazed. This confirms DaSean was never informed of the Senegal trip and does not consent to unilateral international travel with the children. |
+| ~Afternoon | DaSean left a voicemail with **DeBruin Law, PLLC** (East Lansing). Attorney outreach initiated. |
+| ~Afternoon | DaSean began reaching out to family. **Multiple family members responded with family lawyer referrals and offers of support.** The filing has mobilized his support network. |
+| ~Afternoon | **Homegrown (dispensary) contacted DaSean** while he was on the phone with family — confirms active employer interest. Interview still scheduled for Tuesday June 23. |
+
+**For attorney — Senegal disclosure**: DaSean's genuine shock at the
+international travel clause is significant. He still believed Shayla had
+been "out of state." Kevin disclosed the Senegal information (sourced from
+Shayla's text to Heather Hannon) in the context of reviewing the court
+papers. DaSean's reaction — dazed, immediate concern about his daughters
+being taken abroad — is the reaction of a parent who was never consulted.
+This undermines any claim that the international travel clause is routine;
+it was drafted by someone who already travels internationally with no
+notice to the co-parent and wants court permission to continue.
+
+**Evening updates**:
+
+| Event | Detail |
+|-------|--------|
+| 7:46 PM | Kevin sent message to Shayla via Facebook Messenger: coordination text for pickup, photo of DaSean with daughters and neighborhood children around the fire making hot dogs. Photo shows other parents' children with DaSean — neighborhood parents already trust him with their kids, less than 24 hours after arrival. |
+| | If no response within 48 hours, Kevin will follow up via SMS text to establish repeated contact attempts. |
+| Evening | Dinner: girls making hot dogs around fire with DaSean, neighborhood children present. |
+
+**Amir clarification (from DaSean)**: DaSean was not Amir's assigned
+caregiver, but because he was frequently at his mother's house (where
+Amir was also present), he became the de facto babysitter and male role
+model. This continued even after the conflict with Shayla escalated over
+the past year. Both Shayla and Simone relied on DaSean's presence at
+paternal grandmother's house as part of the childcare arrangement.
+
+DaSean is the de facto male role model for the extended family. Example:
+a couple months ago, Amir borrowed DaSean's phone. When DaSean got it
+back, he discovered Amir had accessed age-inappropriate content. DaSean
+asked Amir where and how he found it — investigating, not punishing.
+The exact pathway is unclear (possibly through a gaming/social platform
+like Roblox or similar — Kevin's recollection of the conversation, not
+a confirmed detail). DaSean then sat down with Amir and had a direct,
+age-appropriate conversation about how the content wasn't for him yet
+and he was too young. Amir was receptive. This is active, hands-on
+parenting of another person's child — curiosity first, guidance second,
+no punishment — from a man who stepped into the role because no one
+else was filling it.
+
+**For attorney — childcare correction**: The after-school care plan Shayla
+proposed in her filing (paternal grandmother provides care) is based on
+DaSean being physically present at his mother's house during those hours.
+Remove DaSean from the equation (which sole custody to Shayla effectively
+does), and the childcare plan loses its actual caregiver. Shayla's plan
+depends on DaSean's labor while simultaneously seeking to limit his
+parental rights. The attorney should probe this directly.
+
+---
+
+### Tuesday, June 23, 2026
+
+**Parenting time**: Girls with DaSean at 641 Samantha (3rd consecutive night).
+
+| Time | Event |
+|------|-------|
+| (Morning) | Girls sleeping in after playing with neighborhood kids the day before. DaSean lets them sleep — "because it's summer." He's been up, getting ready for his interview. |
+| ~10:15 AM | Kevin speaks with DaSean. He's alert, prepared, in good spirits. Kevin observes: "My brother is recovering." |
+| ~10:15 AM | Kevin tells DaSean to wake the girls up — Kevin is going to grab allergy meds for Jolly (one of two Rottweilers at 4422 Southgate; both dogs love the girls) and will take the daughters to the **farm store to see baby chicks** while DaSean interviews. |
+| | DaSean's response: big grin. |
+| (Mid-morning) | **DaSean interviews at Homegrown** (cannabis dispensary, ~0.5 mi from 641 Samantha). |
+| (Mid-morning) | **Kevin takes Sahana and Alana to farm store.** Enrichment activity, childcare covered, DaSean free to focus on employment. |
+
+**For the record**: This morning shows the support system functioning
+exactly as designed:
+- DaSean has a job interview — no scramble for childcare.
+- Kevin is next door and available within minutes.
+- The girls get an enrichment outing (baby chicks at the farm store)
+  rather than being parked in front of a screen.
+- Two Rottweilers (Jolly + one other) at 4422 Southgate are familiar to
+  and loved by the girls — the household is known to them, not new.
+- DaSean is letting his daughters sleep in during summer — relaxed,
+  confident parenting. No stress. No crisis mode.
+
+**Contrast with 48 hours ago**: Served on Father's Day after a 5-hour
+delay. Two days later: employed (pending), stable, supported, daughters
+happy and sleeping in. This is what a functioning system looks like.
+
+---
+
+### Sunday–Monday, June 21–22, 2026 — Property Photo Documentation
+
+**Context**: Photos taken of 641 Samantha during/after Father's Day BBQ.
+Property is in transition as DaSean finishes setting up the space. 27 photos
+stored in `../07-evidence/photos/641samanthafathersday/` (IMG_5361–IMG_5389).
+
+**Photo Index**:
+
+| File(s) | Subject | Custody Relevance |
+|---------|---------|-------------------|
+| IMG_5361, 5363, 5364 | Father's Day BBQ — smoked brisket, potatoes on smoker, coolers with hot dogs and supplies | Active family gathering; Father's Day with daughters |
+| IMG_5365, 5367 | Exterior of 641 Samantha — front/side views, white siding, sunflower yard decorations, green lawn | Property condition, residential neighborhood |
+| IMG_5368, 5375, 5389 | Backyard — fenced yard, covered porch, trampoline, kids' bicycle, picnic table, shed, clothesline | Safe outdoor play space for children |
+| IMG_5369 | Living room — couch, TV, ceiling fan, kitchen visible through doorway | Functional living space |
+| IMG_5370, 5371 | Bathroom — new modern vanity, clean tub/shower, kids' towels, child's toy vanity on floor | Clean, maintained; children's items present |
+| IMG_5372, 5373 | Bedroom — full bunk beds (girls' sleeping area), dresser, window AC, storage shelving | Dedicated sleeping area for daughters per lease |
+| IMG_5386 | Kitchen nook — cube shelving (being set up), chair, cereal boxes | Kitchen area, food present |
+| IMG_5387 | Kitchen — cabinets, refrigerator, stove, large window to backyard | Functional kitchen, all appliances per lease |
+| IMG_5376, 5377, 5378 | Basement — washer/dryer, rugs, workstation area, music corner with keyboard | Laundry per lease; enrichment activities |
+| IMG_5379, 5383, 5384, 5385 | Basement play area — play kitchen, Barbie dollhouse, pop-up tent/camper, world map, TV, children's books, bookshelf, rocking chair | Extensive children's play and learning space |
+| IMG_5380, 5381, 5382 | Basement art/craft station — paint, brushes, easels, stickers, colored paper, rainbow storage drawers, stools | Active art/creative space for daughters |
+| IMG_5388 | Children's books in basket — Scholastic titles ("Baby Butterfly and His Cousin," others), pom-poms | Reading materials, educational items |
+
+**Honest condition note**: The house is in transition — items being unpacked,
+some clutter in kitchen and basement. This is consistent with a recent move-in.
+The key elements are present and documented: dedicated children's sleeping area,
+functioning kitchen and bathroom, extensive play/creative space, safe fenced
+yard with outdoor activities, and active family life (BBQ).
+
+**For the attorney**: These photos were taken the same evening papers were
+served. The home was already set up for the children — not staged after the
+fact. Timestamped photos on Kevin's phone corroborate the preparation timeline.
+
+---
+
+## How to Use This Journal
+
+**DaSean**: Add an entry every time you have your daughters, participate in
+their lives, or have a notable exchange with bio mom. Include:
+
+- Date and day of week
+- Times (pickup, dropoff, activities)
+- Who was present
+- What you did together (meals, park, homework, bedtime routine, etc.)
+- Any delays, cancellations, or changes to agreed schedule
+- Screenshots of relevant texts (save separately in `records/parenting/`)
+
+**Format**: Keep it simple. A few bullet points per day is fine. Consistency
+matters more than length. An unbroken record of involvement is powerful.
+
+**Storage**: This file + physical copy in the binder (Section 9: Parenting
+Documentation). Photos from parenting time go in `../07-evidence/photos/` with dates.
+
+---
+
+## See Also
+
+- **`RELATIONSHIP_TIMELINE.md`** (same folder) — Multi-year relationship history
+  (2017–June 2026), drafted from Kevin Mok's recollections. Covers the
+  wedding, the good years, financial abuse escalation, mental health crisis,
+  lease collapse, car theft, Cinderella exclusion, the June pickup saga, and
+  Shayla's firsthand disparagement witnessed by Kevin. **DaSean must review
+  and confirm before presenting to attorney.**
+
+---
+
+*Last updated: June 22, 2026*

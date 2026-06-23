@@ -1,0 +1,153 @@
+# Photo Evidence Guide
+
+**Purpose**: Quick reference for all photos in evidence folders. Maps
+IMG filenames to descriptions so attorneys, DaSean, or Kevin can find
+what they need without guessing.
+
+---
+
+## Custody Papers — `photos/custody_papers/`
+
+8 pages photographed from the physical summons and complaint served
+on DaSean Mitchell, Father's Day (June 21, 2026) at ~2:38 PM.
+
+| File | Document | Key Content |
+|------|----------|-------------|
+| **IMG_5393** | **Summons** (MC 01) | State of Michigan, 3rd Judicial Circuit, Wayne County. Case 26-108221-DC. Hon. Regina Triplett. Issued 6/17/2026, expires 9/16/2026. Clerk: Cathy M. Garrett (Claire Oliver). Plaintiff: Shayla Smith, 17370 Dresden, Detroit MI 48205. Defendant: DaSean Eddie Mitchell, 641 Samantha Ave, Lansing MI 48810 [**wrong zip — should be 48910**]. |
+| **IMG_5394** | **Complaint for Custody, Parenting Time, and Child Support** (p.1) | Filed pro se. Requests SOLE legal and SOLE physical custody to Plaintiff. Children: Sahana Mitchell (age 9), Allanna Mitchell (age 7). Parties not married. Paternity acknowledged via affidavit. |
+| **IMG_5395** | **Complaint** (p.2 — signature page) | Requests: sole legal custody, sole physical custody, child support per MCSF, medical/dental/orthodontic coverage, fair division of costs. **Signed under penalties of perjury, June 13, 2026** by Shayla Smith. |
+| **IMG_5396** | **Parenting Time Attachment** (p.3 of 3) | Detailed parenting time schedule. Children reside primarily with Mother during school year. Father gets every Wednesday + 2 weekdays + alternating weekends. **Requests Mother have authority to travel domestically and internationally.** Passport control to Mother. Right of First Refusal (4-hr threshold). Location sharing on devices not permitted on other parent's time. |
+| **IMG_5397** | **Verified Statement** (FOC 23, p.1) | Shayla Smith info: DOB 08/17/1995, 17370 Dresden Detroit MI 48205, email smith.shayla2013@yahoo.com, mobile (313) 957-1802. **Business/Employer: N/A. Gross weekly income: N/A.** Public assistance: Yes. DaSean info: DOB 08/08/1991, SSN [REDACTED — see IMG_5397], mailing 641 Samantha Ave Lansing MI 48810 [wrong zip], residence 3409 Cornerstone Blvd Detroit MI 48201, email daseanmitchell1991@gmail.com, mobile (313) 458-8982. **His employer: N/A. His income: N/A.** Height 5'9", African American, male, brown eyes, BRO hair. |
+| **IMG_5398** | **Verified Statement** (FOC 23, p.2) | Children: Sahana Mitchell F, DOB 05/07/2017, age 9, 17370 Dresden Detroit MI 48205. Allanna Mitchell F, DOB 01/14/2019, age 7, same address. Health care: Shayla Smith listed as policy holder for both; insurance company N/A, policy N/A. **Signed under penalties of perjury, June 13, 2026** by Shayla Smith. |
+| **IMG_5399** | **Attachment to Verified Statement** | Field 37 (Scars, tattoos): "Lion Tattoo on upper arm, wedding band tattoo on left ring finger, Cross on forearm with road, Large tattoo on torso/chest." (Describes DaSean's identifying marks.) |
+| **IMG_5400** | **Addendum to Protected Personal Identifying Information** (MC 97a) | PII addendum. Lists DOBs and SSN partials for all parties. Shayla Smith 08/17/1195 [likely typo for 1995]. DaSean Eddie Mitchell 08/08/1991, SSN [REDACTED]. Sahana Mitchell 05/07/2017. Allanna Mitchell 01/14/2019. **Completed by Shayla Smith, dated 6/15/2026.** |
+
+### Key Flags from Custody Papers
+
+| Flag | Where | Why It Matters |
+|------|-------|----------------|
+| **Income: N/A for both** | IMG_5397 | Shayla is employed at Lake Trust CU. Listing N/A is potential perjury on sworn statement. She also listed DaSean's income as N/A — he's the stay-at-home caregiver; requesting child support FROM him is inverted. |
+| **Wrong zip code** | IMG_5393, 5397 | Lansing zip is 48910, not 48810. Pro se error — shows no attorney review. |
+| **Stale Detroit address for DaSean** | IMG_5397 | Lists 3409 Cornerstone as "residence" — this is his mother's address, not his current home. He lives at 641 Samantha, Lansing (Ingham County). Supports venue challenge. |
+| **International travel authority** | IMG_5396 | Requests Mother have full passport and international travel authority — after an undisclosed trip to Senegal. |
+| **Passport control** | IMG_5396 | "Mother shall maintain possession of the children's passports." Combined with travel authority = unilateral international movement. |
+| **Public assistance: Yes** | IMG_5397 | Shayla claims public assistance while employed at Lake Trust CU. |
+| **Signed June 13, filed/served June 21** | IMG_5395, 5393 | 4-day gap between summons issuance (June 17) and service (June 21). She picked up kids face-to-face on June 17 and chose not to serve then. Waited for Father's Day. |
+| **PII addendum dated June 15** | IMG_5400 | Filed 2 days after complaint signature. Multi-day preparation. |
+
+---
+
+## 641 Samantha — Father's Day Photos — `photos/641samanthafathersday/`
+
+27 photos taken June 21–22, 2026 (Father's Day evening / next morning).
+Property in transition — recent move-in. Kevin's phone, timestamped.
+
+| File | Room/Area | What It Shows | Custody Relevance |
+|------|-----------|---------------|-------------------|
+| **IMG_5361** | Exterior/BBQ | Father's Day BBQ — smoked brisket on smoker | Active family gathering |
+| **IMG_5363** | Exterior/BBQ | Potatoes on smoker, BBQ supplies | Father providing dinner for family |
+| **IMG_5364** | Exterior/BBQ | Coolers with hot dogs and supplies | Feeding children and guests |
+| **IMG_5365** | Exterior front | Front of 641 Samantha — white siding, sunflower yard decorations | Property condition, residential neighborhood |
+| **IMG_5367** | Exterior side | Side view of house, green lawn | Maintained property |
+| **IMG_5368** | Backyard | Fenced backyard, covered porch | Safe enclosed outdoor space |
+| **IMG_5369** | Living room | Couch, TV, ceiling fan, kitchen visible | Functional living space |
+| **IMG_5370** | Bathroom | New modern vanity, clean tub/shower | Clean, updated bathroom |
+| **IMG_5371** | Bathroom | Kids' towels visible, child's toy vanity on floor | Children's belongings present |
+| **IMG_5372** | Bedroom (girls') | Full bunk beds — girls' sleeping area | **Dedicated sleeping area per lease** |
+| **IMG_5373** | Bedroom (girls') | Dresser, window AC, storage shelving | Climate control, storage for clothing |
+| **IMG_5374** | [Verify] | Additional bedroom/room shot | [Kevin to confirm] |
+| **IMG_5375** | Backyard | Trampoline, kids' bicycle, fenced area | Children's outdoor play equipment |
+| **IMG_5376** | Basement | Washer/dryer | Laundry facilities per lease |
+| **IMG_5377** | Basement | Rugs, workstation area | Living space |
+| **IMG_5378** | Basement | Music corner — keyboard | Enrichment activity |
+| **IMG_5379** | Basement play | Play kitchen, Barbie dollhouse | Children's imaginative play |
+| **IMG_5380** | Basement art | Paint, brushes, easels | Art/creative supplies |
+| **IMG_5381** | Basement art | Stickers, colored paper, rainbow storage drawers | Organized art materials |
+| **IMG_5382** | Basement art | Stools, craft workspace | Dedicated workspace for daughters |
+| **IMG_5383** | Basement play | Pop-up tent/camper, world map | Play + educational (geography) |
+| **IMG_5384** | Basement play | TV, children's books, bookshelf | Entertainment + reading |
+| **IMG_5385** | Basement play | Rocking chair, additional play items | Cozy reading/play corner |
+| **IMG_5386** | Kitchen nook | Cube shelving (being set up), chair, cereal boxes | Kitchen area, food present |
+| **IMG_5387** | Kitchen | Cabinets, refrigerator, stove, large window to backyard | Fully functional kitchen |
+| **IMG_5388** | Reading area | Children's books in basket — Scholastic titles, pom-poms | Educational materials |
+| **IMG_5389** | Backyard | Picnic table, shed, clothesline | Additional outdoor space |
+
+### Condition Note
+
+The house is in transition — items being unpacked, some clutter in
+kitchen and basement. This is consistent with a recent move-in (less
+than 2 weeks at time of photos). The key elements are present:
+
+- [x] Dedicated children's sleeping area (bunk beds)
+- [x] Functioning kitchen with appliances and food
+- [x] Clean bathroom with children's items
+- [x] Safe fenced backyard with play equipment
+- [x] Extensive play/creative/art space in basement
+- [x] Enrichment items: keyboard, books, art supplies, world map
+- [x] Active family life documented (BBQ on same day)
+
+Photos were taken the same evening papers were served — home was already
+set up for the children, not staged after the fact.
+
+---
+
+## Suggested Renames (if desired)
+
+If you want to rename files for clarity, here's a mapping. Original
+filenames preserved for chain-of-custody (phone metadata matches IMG_XXXX).
+Recommended: **keep originals, use this guide as the index.**
+
+If renaming is preferred for the binder USB:
+
+### Custody Papers
+```
+IMG_5393.jpeg → 01_summons_wayne_county.jpeg
+IMG_5394.jpeg → 02_complaint_page1.jpeg
+IMG_5395.jpeg → 03_complaint_page2_signature.jpeg
+IMG_5396.jpeg → 04_parenting_time_attachment.jpeg
+IMG_5397.jpeg → 05_verified_statement_page1.jpeg
+IMG_5398.jpeg → 06_verified_statement_page2_children.jpeg
+IMG_5399.jpeg → 07_attachment_tattoos_identifying.jpeg
+IMG_5400.jpeg → 08_pii_addendum_mc97a.jpeg
+```
+
+### 641 Samantha (suggested grouping)
+```
+IMG_5361.jpeg → 01_bbq_brisket_smoker.jpeg
+IMG_5363.jpeg → 02_bbq_potatoes.jpeg
+IMG_5364.jpeg → 03_bbq_supplies_coolers.jpeg
+IMG_5365.jpeg → 04_exterior_front.jpeg
+IMG_5367.jpeg → 05_exterior_side.jpeg
+IMG_5368.jpeg → 06_backyard_fenced_porch.jpeg
+IMG_5369.jpeg → 07_living_room.jpeg
+IMG_5370.jpeg → 08_bathroom_vanity.jpeg
+IMG_5371.jpeg → 09_bathroom_kids_items.jpeg
+IMG_5372.jpeg → 10_bedroom_bunk_beds.jpeg
+IMG_5373.jpeg → 11_bedroom_dresser_ac.jpeg
+IMG_5374.jpeg → 12_room_additional.jpeg
+IMG_5375.jpeg → 13_backyard_trampoline_bike.jpeg
+IMG_5376.jpeg → 14_basement_laundry.jpeg
+IMG_5377.jpeg → 15_basement_workstation.jpeg
+IMG_5378.jpeg → 16_basement_keyboard_music.jpeg
+IMG_5379.jpeg → 17_basement_play_kitchen_dollhouse.jpeg
+IMG_5380.jpeg → 18_basement_art_easels.jpeg
+IMG_5381.jpeg → 19_basement_art_supplies.jpeg
+IMG_5382.jpeg → 20_basement_art_stools.jpeg
+IMG_5383.jpeg → 21_basement_tent_worldmap.jpeg
+IMG_5384.jpeg → 22_basement_tv_books.jpeg
+IMG_5385.jpeg → 23_basement_rocking_chair.jpeg
+IMG_5386.jpeg → 24_kitchen_nook_shelving.jpeg
+IMG_5387.jpeg → 25_kitchen_full.jpeg
+IMG_5388.jpeg → 26_books_basket_scholastic.jpeg
+IMG_5389.jpeg → 27_backyard_picnic_shed.jpeg
+```
+
+**Recommendation**: Keep originals for legal chain-of-custody (phone
+EXIF metadata references IMG_XXXX). Use this guide as the human-readable
+index. If creating a USB binder for attorney, you can copy and rename —
+but always keep the originals untouched in a separate backup.
+
+---
+
+*Created: June 23, 2026*
+*Updated: —*
