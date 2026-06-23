@@ -24,13 +24,13 @@ DaSean with a Complaint for Custody filed pro se in Wayne County. She
 requests sole legal custody, sole physical custody, child support from
 DaSean, and international travel/passport authority.
 
-She was served via her sister after delaying the children's Father's Day
+She served via her sister after delaying the children's Father's Day
 pickup by nearly five hours. She had the summons in hand four days
 earlier and chose to wait.
 
 ## Why This Case Is Strong
 
-**Income perjury**: Shayla listed her income as "N/A" on a Verified
+**Income perjury**: Shayla listed his income as "N/A" and hers blank on a Verified
 Statement signed under penalty of perjury. She is employed at Lake Trust
 Credit Union and has been for years. Her own children confirm she works
 there. Her parents' home (where she now lives) carries a $68,000
@@ -71,7 +71,7 @@ incorrect zip code (48810 instead of 48910).
 
 ## What's Already Prepared
 
-A complete documentation binder is available, including:
+A complete digital documentation binder is available, including:
 
 - Relationship timeline (2017-2026) with witness accounts
 - Parenting journal with timestamped photo evidence
