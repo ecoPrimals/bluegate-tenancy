@@ -555,6 +555,63 @@ has DaSean's phone number. DaSean is making snacks for his daughters and
 their friend. The girls are riding bikes. This isn't manufactured — this
 is a father settling into a community with his children. Three days in.
 
+#### Tuesday Evening — Second Outreach to Shayla
+
+| Time | Event |
+|------|-------|
+| 5:21 PM | **Kevin sent SMS text to Shayla** at (313) 224-5261 (number from court filing). Message attached farm store selfie (IMG_5413) with both girls smiling. Text references trying Messenger previously, Fourth of July plans, nephew's christening July 12 near Shayla's area, and asks what days work for her schedule. Tone: warm, logistical, neutral. No mention of custody papers. |
+
+**Full text**: "Hey Shayla, tried reaching you on Messenger yesterday but
+figured I'd text too. Girls are doing great — took them to the farm
+store today and they made me take selfies with them by the giant chicken
+lol Just trying to get a sense of the schedule for the next few weeks.
+We've got some things coming up-Fourth of July stuff and my nephew's
+christening on the 12th (my sister's place is near your area so we'll
+be out that way). Want to make sure we're not stepping on each other's
+plans and the girls get to see everyone. What days work best for you?
+Happy to work around your schedule."
+
+**Screenshot**: `../07-evidence/photos/tuesday_623/screenshot_text_to_shayla_5261.png`
+
+#### Tuesday Evening — Playground and Campfire
+
+| Time (approx.) | Event |
+|-----------------|-------|
+| (After text sent) | Kevin went to brief DaSean on communication protocol (text only with Shayla, no phone calls, let Kevin route most of it). |
+| (Evening) | DaSean wasn't at 641 Samantha. Kevin rode a power scooter through the neighborhood and **found DaSean at the playground at Kendon Elementary** with his daughters and Leilani. Being a dad. |
+| | **Leilani** (neighbor girl) is now a regular friend by Day 2. DaSean has fed her multiple times. She's inside 641 Samantha with the girls whenever they're there. Her mother (Taylor) trusted DaSean after a 10-minute conversation the day before. |
+| (Evening) | Kevin lit a campfire for the girls. Hot dogs again (second night in a row — campfire dinners becoming routine). |
+| | Kevin offered DaSean "adult food" (Kevin eating with Heather). DaSean: "You're good, I'm all set." Self-sufficient. Not dependent. Providing for his kids and their friend. |
+
+**Photos**: Kendon Elementary playground — `../07-evidence/photos/tuesday_623_evening/`
+- IMG_5422: Kendon playground approach — fenced school grounds, large field, equipment visible
+- IMG_5423: **Lansing School District "Welcome Community Members" sign** on the fence — community playground open to residents
+- IMG_5424: Playground equipment — full set, slides, climbing structures, kids playing in distance
+- IMG_5425: **Three bikes tossed in the grass** near exercise equipment — kids dropped them and ran to play. Two girls' bikes + one additional (Leilani's?)
+
+**Kevin's observation — for the record**:
+
+DaSean at every turn treats ALL children as his own. Leilani is fed,
+included, and supervised as if she were his daughter. Her mother trusted
+him on sight after a 10-minute conversation. This is not performed for
+the case — this is who DaSean is as a man. Kevin states willingness to
+testify to this pattern under oath.
+
+**Self-stabilization**: This man was served custody papers on Father's
+Day less than 72 hours ago. Tonight he is at a neighborhood playground
+with his daughters and their new friend, making hot dogs over a
+campfire, declining offers of help because he has it handled. He
+self-stabilized in less than a week — including the worst day of his
+year. That is not instability. That is resilience in action.
+
+**Communication log running total**:
+
+| # | Date | Channel | To | Response |
+|---|------|---------|----|----------|
+| 1 | Jun 22, 7:46 PM | Facebook Messenger | Shayla | No response |
+| 2 | Jun 23, 5:21 PM | SMS text to (313) 224-5261 | Shayla | Pending |
+| 3 | (If no response by ~Jun 25) | SMS text | Simone | Planned |
+
 ---
 
 ### Sunday–Monday, June 21–22, 2026 — Property Photo Documentation

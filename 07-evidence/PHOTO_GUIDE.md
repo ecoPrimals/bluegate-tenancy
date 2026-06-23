@@ -180,6 +180,22 @@ DaSean's phone call check-in.
 - **IMG_5408** (bikes): Same neighborhood, same street, kids riding.
   Day 3 and they're already outdoor kids with friends.
 
+| **screenshot_text_to_shayla_5261.png** | **SMS screenshot — Kevin's text to Shayla** | Kevin's outreach text to Shayla at (313) 224-5261 (number from court filing). Sent 5:21 PM June 23. Contains farm store selfie with girls. References July 4th plans and nephew's christening July 12. Warm, logistical tone. No mention of custody papers. | Second documented communication attempt. First was Facebook Messenger June 22. Establishes repeated good-faith outreach via the contact method on her own court filing. |
+
+---
+
+## Tuesday June 23, 2026 Evening — `photos/tuesday_623_evening/`
+
+4 photos from Kendon Elementary playground — where Kevin found DaSean
+being a dad with the girls and neighbor friend Leilani.
+
+| File | Subject | What It Shows | Custody Relevance |
+|------|---------|---------------|-------------------|
+| **IMG_5422** | Kendon playground approach | Fenced school grounds, large green field, blue playground equipment in background, building with red trim | Community recreational facility near 641 Samantha. Clean, maintained, accessible. |
+| **IMG_5423** | **Lansing School District community sign** | "Welcome Community Members!" sign on fence. Lansing School District logo. Rules posted (no pets, weapons, tobacco, etc.) | Documents that this is an official Lansing School District community playground — open to neighborhood families. DaSean is using local public resources for his children. |
+| **IMG_5424** | Playground equipment | Full playground set — climbing structures, slides, blue/yellow equipment. Kids visible in the distance playing. Large trees, green grass. | Active playground with children present. DaSean brought his daughters here — normal, healthy, community-engaged parenting. |
+| **IMG_5425** | **Three bikes in the grass** | Two kids' bikes + one additional bike dropped in the grass near blue exercise/climbing equipment. | The kids dropped their bikes and ran to play — that's the most natural image possible. Three bikes = the girls + Leilani (neighbor friend). Community integration, outdoor activity, friendship. |
+
 ### Suggested Renames (if desired)
 ```
 IMG_5407.jpeg → 28_bunkbed_dasean_daughter.jpeg
