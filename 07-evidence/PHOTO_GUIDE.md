@@ -217,6 +217,17 @@ but always keep the originals untouched in a separate backup.
 
 ---
 
+---
+
+## Wednesday June 25, 2026 — Late Afternoon
+
+**Location**: `../photos/wednesday625/`
+
+| File | Subject | Description | Custody Relevance |
+|------|---------|-------------|-------------------|
+| **IMG_5431.jpeg** | **Three bikes in driveway — view from Kevin's window** | View through window screen: three children's bikes (pink, blue, pink/white) parked in driveway. Red SUV on street. Green yard, mature trees, residential neighborhood. Art supplies (paintbrushes, panda figurine) visible on windowsill. Cat sun-catcher hanging. | **Neighborhood snapshot**: Three bikes = Sahana, Alana, and Leilani (neighbor). Children are outside playing while DaSean steps to the store. This is a normal summer day — kids riding bikes, parked in the driveway, playing in the neighborhood. The windowsill art supplies reinforce the enrichment environment. |
+| **IMG_5432.PNG** | **Messenger thread — Kevin ↔ Shayla Mitchell** | Full screenshot of Facebook Messenger conversation. Shayla (Tue 20:01): "Hey Kevin, the girls said you guys wanted to take them to the lake Saturday or Sunday so I can pick them up Monday afternoon or sooner if plans have changed." Kevin (Wed 07:20): Confirms Monday, introduces July 4th and christening scheduling, asks for next-couple-weeks schedule. Status: **Seen** — no reply. | **Critical evidence**: (1) Shayla is intelligence-gathering through the children ("the girls said you guys wanted..."). (2) She acknowledges Kevin as the primary contact and logistics coordinator. (3) She's coming to Ingham County for pickup — reinforces established custodial environment. (4) Kevin's reply is cooperative, forward-looking, and scheduling-focused. (5) "Seen" with no response to scheduling questions — pattern of avoidance when asked to commit to a plan. |
+
 *Created: June 23, 2026*
-*Updated: June 23, 2026 — added Tuesday photos (farm store, bunk bed,
-bikes, DaSean call log)*
+*Updated: June 25, 2026 — added Wednesday photos (bikes in driveway,
+Messenger thread screenshot)*

@@ -867,4 +867,162 @@ Documentation). Photos from parenting time go in `../07-evidence/photos/` with d
 
 ---
 
-*Last updated: June 22, 2026*
+---
+
+### Wednesday June 25, 2026 — Afternoon
+
+**DaSean**: On Zoom for school orientation/class meeting. Making
+progress on his own education while parenting. Girls in basement
+playing ukuleles that Kevin purchased from Music Manor ($30-range
+sopranos — three total, one each for Sahana, Alana, and neighbor
+Leilani). Kevin plays ukulele and brought one to Detroit pickup —
+this is a natural extension of enrichment already happening in
+the household.
+
+**Sahana feeling ill**: DaSean reported to Kevin before going out.
+DaSean managing it — aware, attentive, and communicating her status
+to support network. Standard parenting.
+
+**Hard decisions**: DaSean fully greenlighted Kevin to canvass law
+firms on his behalf. DaSean's articulation of the division of labor:
+he makes the hard decisions and is a father. Kevin carries everything
+else. This is informed consent — DaSean has read the binder, understands
+the strategy, and is delegating logistics while maintaining decisional
+authority over his daughters' lives.
+
+#### Attorney Canvass — Wednesday June 25, 2026
+
+Kevin dropped off the one-page case summary handout and/or called
+the following firms. DaSean remained home with the girls.
+
+| # | Firm | Location | Contact | Action Taken | Result |
+|---|------|----------|---------|--------------|--------|
+| 1 | **Nichols Law Firm** | 3452 E Lake Lansing Rd, East Lansing | (517) 432-9000 | Dropped off one-sheet; called, left message | Awaiting callback |
+| 2 | **Heisler Law Office** | Lansing area | Daniel A. Shaw (veteran law) | Called, left message re: OTH consult | On medical leave — follow up when convalescing. **Separate from custody**: potential OTH discharge upgrade consultation |
+| 3 | **Jenniphe R. Martinez Law** | Lansing area | — | Dropped off / called | Awaiting callback |
+| 4 | **Speaker Law Firm** | 819 N Washington Ave, Lansing | New Client Coordinator | Dropped off — redirected (appellate only) | Most helpful: **provided Wayne County referral list**. Good option for any future appeal issues |
+| 5 | **Kelly Kelly Law** | 422 E Main St, Northville, MI 48167 | Ryan M. Kelly (female), John P. Kelly, Michele D. Kelly, Michael B. Kelly, Rachael Lewandusky | Called after-hours line (248) 733-5021 per Speaker Law referral; emailed all five attorneys | **Ryan Kelly out of office until June 29** (auto-reply). Email sent to: ryan@, john@, michele@, mike@, rachael@ kellykellylaw.com. Main: (248) 348-0496. **Priority Wayne County contact** — first round |
+
+**Key observations from canvass**:
+- Speaker Law, though appellate-only, was the most engaged and
+  provided actionable referrals. Professional staff. Worth remembering
+  for appeal-stage work if needed.
+- Heisler Law's Daniel A. Shaw handles veteran law — separate track
+  for DaSean's OTH discharge upgrade. Not custody, but the
+  documentation being built for custody overlaps heavily with the
+  discharge upgrade application.
+- Kelly Kelly Law is a family firm (5 attorneys) in Northville —
+  Wayne/Oakland County border. Ideal jurisdiction for the Wayne
+  County filing. Ryan Kelly is the Speaker Law referral but the
+  entire firm received the email. Ryan returns June 29 — four days
+  before July 4th, 13 days before response deadline.
+- This is round one. Round two (Speaker Law referral list) below.
+
+**Emails sent (Round 1)**: All Lansing-area firms (Nichols, Martinez)
+and all five Kelly Kelly Law attorneys received the one-page case
+summary PDF and introductory email. Kelly email referenced Speaker
+Law referral and prior after-hours voicemail.
+
+#### Round 2 — Speaker Law Firm Referral List (Wayne County / SE Michigan)
+
+All referred by Speaker Law Firm staff. To be contacted with the
+same one-sheet and email template used for Round 1.
+
+| # | Attorney | Phone | Area Code Region | Status |
+|---|----------|-------|------------------|--------|
+| 6 | **Carol Breitmeyer** | (313) 962-4600 | Wayne County (Detroit) | To contact |
+| 7 | **Susan Lichterman** | (248) 351-3000 | Oakland County | To contact |
+| 8 | **Peter Bisset** | (734) 254-1140 | Washtenaw/Wayne | To contact |
+| 9 | **Sarah Creem** | (734) 748-7536 | Washtenaw/Wayne | To contact |
+| 10 | **Ryan Kelly** | (248) 733-5021 | Wayne/Oakland (Northville) | **DONE — Round 1** |
+| 11 | **Carlo Mertha** | (734) 254-1140 | Washtenaw/Wayne | To contact (same number as Bisset — same firm?) |
+| 12 | **Taneisha Davis** | (248) 996-8701 | Oakland County | To contact |
+
+**Note**: Bisset and Mertha share (734) 254-1140 — likely same firm.
+Contact as one outreach, address both by name.
+
+**Strategy**: Six new contacts across Wayne, Oakland, and Washtenaw
+counties. All SE Michigan — all practice in Wayne County circuit
+court where the case is currently filed. Carol Breitmeyer's 313
+number puts her in Detroit proper — she may know Judge Triplett's
+courtroom directly.
+
+---
+
+#### Wednesday June 25, ~5:00 PM — Parenting Moment
+
+**Sahana recovering**: Looked significantly better by late afternoon.
+Now playing with Alana and neighbor Leilani — all three outside.
+
+**Girls asked Kevin to go to the park** (Kendon Elementary area).
+Kevin said no — busy with attorney outreach. Girls accepted it
+without issue and found something else to do in the backyard.
+
+**DaSean knocked on Kevin's door** a few minutes later to let him
+know he was stepping to the store. Laughed when Kevin mentioned the
+girls took "no" for an answer: **"Yep, just tell 'em no and they
+find something else to do."**
+
+Three bikes in Kevin's driveway. [Photo to be added]
+
+**Why this matters**: This is a five-minute window that shows
+everything a judge needs to see:
+- DaSean communicates his whereabouts, even for a quick store run
+- The girls are resilient and self-directed — they hear "no" and
+  adapt, which reflects consistent boundary-setting by their father
+- DaSean is present, gentle, and aware — he knows how his daughters
+  respond to boundaries because he sets them regularly
+- The neighborhood is integrated — Leilani is a fixture, bikes are
+  in the driveway, the backyard is the default play space
+- Kevin is the support network, not the parent — he said no to the
+  park, DaSean didn't override it, the system works
+
+---
+
+#### Wednesday June 25, ~6:00 PM — Evening
+
+Kevin went to grab a used mini-fridge to replace the porch cooler
+full of kids' drinks. Before leaving, went to confirm DaSean was
+back from the store. **Heard guitar being practiced in the basement.**
+Three girls (Sahana, Alana, Leilani) playing together in the bedroom.
+Kevin left him be and went for the fridge.
+
+Returned approximately one hour later. Kids back outside on bikes.
+DaSean outside with them. Kevin briefed him on the attorney canvass
+results.
+
+**Shayla's Messenger status**: Kevin's Wednesday 07:20 AM reply
+(confirming Monday, introducing July 4th and christening scheduling)
+is now marked **"Seen"** by Shayla. No response yet.
+
+**Photo evidence**:
+- `IMG_5431.jpeg` — Three kids' bikes in Kevin's driveway, shot
+  through window. Residential neighborhood, green yard, art supplies
+  on windowsill.
+- `IMG_5432.PNG` — Full Messenger thread screenshot showing Shayla's
+  Tuesday 8:01 PM message, Kevin's Wednesday 7:20 AM reply, and
+  "Seen" status with no response.
+
+**Shayla's message analysis** (from screenshot):
+> "Hey Kevin, the girls said you guys wanted to take them to the
+> lake Saturday or Sunday so I can pick them up Monday afternoon
+> or sooner if plans have changed"
+
+Key observations:
+1. **Intelligence via children**: "the girls said you guys wanted..."
+   — she is sourcing scheduling information from the children rather
+   than communicating directly with the adults.
+2. **Acknowledges Kevin as coordinator**: She's messaging Kevin, not
+   DaSean. She accepts the support network as the interface.
+3. **Coming to Ingham County**: "I can pick them up" — she drives to
+   Lansing. She's the visiting parent. Every trip reinforces the
+   established custodial environment and venue accessibility.
+4. **"Or sooner if plans have changed"**: Leaves herself flexibility
+   to change the pickup. This is a hedge, not a commitment.
+5. **"Seen" / no reply to scheduling questions**: Kevin asked about
+   July 4th, christening July 12, and her schedule for the next
+   couple weeks. She read it and went silent. Pattern: cooperative
+   on surface, avoidant when asked to commit to a plan or reveal
+   her schedule/availability.
+
+*Last updated: June 25, 2026*
