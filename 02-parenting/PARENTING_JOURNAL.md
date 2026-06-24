@@ -654,6 +654,58 @@ active ~8 PM Tuesday — consistent with when she sent the message).
    questions were in the SMS that didn't reach her). This is now an
    opportunity — Kevin introduces the broader schedule in his reply.
 
+#### Wednesday June 25 — Morning
+
+| Time | Event |
+|------|-------|
+| ~6:30 AM | Kevin up. Hooked up printer to prepare attorney handout summaries for law office canvassing. |
+| ~7:16 AM | Kevin opened and screenshotted Shayla's Messenger response. |
+| ~7:20 AM | Kevin sent reply via Messenger (see below). |
+| ~8:30 AM | **DaSean knocked on Kevin's door.** He was already outside, headed to the store on the scooter. Back in 15 minutes. This is becoming ritual — even stepping away for a few minutes, he tells Kevin. He is a father. |
+| ~8:45 AM | Kevin and DaSean discuss the day's plan. Kevin reiterates: "You are on vacation. You have two jobs — be a father, and make the hard decisions. I carry everything else." |
+| (Morning) | Girls woke up, had breakfast. Didn't see Leilani outside yet — went back for a nap (~11 AM). |
+| (Morning, adult-only) | Kevin walked DaSean through the next few weeks of the plan and the custody agreement structure. Discussed sole legal custody — Kevin illustrated why: it prevents Shayla from disrupting him; the girls will ALWAYS have access to their mother BECAUSE it's DaSean's decision, not compelled. DaSean understands the gravity. |
+| | **Police calls discussed (adult-only, kids asleep)**: When referenced, DaSean's words: *"I felt like my life was in danger"* and *"I thought she wanted me dead."* Said calmly. The read-through of the binder yesterday gave him clarity. **He no longer feels insane.** |
+| ~11 AM+ | Plan: canvass 4-5 family law firms today. Primarily women-led and women-group firms. Print attorney handouts, drive to offices, drop and go. |
+
+**Kevin's observations — Wednesday morning**:
+
+DaSean is visibly recovering. Posture is different. Attitude is
+different. When they discuss Shayla or custody issues, they validate
+they're on the same page — adult-only conversations, never in front
+of the girls.
+
+The binder read-through on Tuesday was a turning point. Before reading
+it, DaSean was carrying the weight of everything Shayla had done to him
+without a framework to understand it. After reading it, the patterns
+became visible: the financial abuse, the gatekeeping, the exclusion,
+the escalation, the filing. He can see it now — documented, organized,
+factual. **He no longer feels insane.** That sentence matters. A man
+who was gaslit for years just got his clarity back.
+
+**Police calls — critical note for attorney**:
+
+DaSean referenced the police calls calmly. His framing: "I felt like
+my life was in danger" and "I thought she wanted me dead." This
+suggests **Shayla was the aggressor or the threatening party**, not
+DaSean. The attorney MUST get the full details:
+- Who called the police — DaSean or Shayla?
+- What was the reported incident?
+- Was anyone arrested or charged?
+- Are there police reports?
+- Were the children present?
+- Were there injuries?
+
+If Shayla called the police on DaSean as a control tactic (which is
+consistent with her pattern), and DaSean is the one who "felt his life
+was in danger," the police calls may actually support DaSean's case
+rather than undermine it. But the attorney needs the full picture
+before any strategy is built around this.
+
+`[CONFIRM WITH DASEAN — PRIORITY]`: Full details of police calls.
+Dates, circumstances, who called, who was named, outcome. This cannot
+be a surprise in court.
+
 #### Wednesday June 25, ~7:20 AM — Kevin's Reply
 
 **Kevin responded via Messenger**: "Hey! Monday afternoon works. What
