@@ -4,6 +4,20 @@
 relevant events. Entries are contemporaneous (written same day or next day).
 This journal supports documentation of stability, caregiving, and continuity.
 
+**Author**: Kevin Mok — third-party witness and neutral intercessor. This
+journal is maintained by Kevin with AI-assisted summarization and
+documentation. Kevin provides photos, descriptions of events, and
+firsthand observations. The AI organizes, catalogs, and structures
+the record. This produces a cleaner evidentiary document than either
+DaSean or Kevin writing a traditional journal, because:
+1. Kevin is a third-party witness with no legal stake — not the parent.
+2. Events are recorded contemporaneously with timestamped commits.
+3. Photos are cataloged with AI-generated descriptions that can be
+   independently verified against the images.
+4. The journaling is not a decision DaSean makes — Kevin takes ownership
+   of it so that DaSean's only responsibilities are: be a father, and
+   make the hard decisions. Everything else is carried for him.
+
 **Guiding Principle**: Record facts — times, locations, activities, who was
 present. No editorializing, no accusations, no emotional language. Let the
 facts speak.
@@ -705,6 +719,62 @@ before any strategy is built around this.
 `[CONFIRM WITH DASEAN — PRIORITY]`: Full details of police calls.
 Dates, circumstances, who called, who was named, outcome. This cannot
 be a surprise in court.
+
+---
+
+### Note on the Lease — Kevin Mok, June 25, 2026
+
+The lease at 641 Samantha was emailed to Heather a few days before it
+was sent to DaSean. The concepts had been discussed verbally before
+that. When I drafted it and sent it to Heather, I considered it signed
+on my end. Heather agrees. DaSean read it through via text, and his
+confirmation text was a delayed formality — the verbal agreement was
+already in place. I consider this a verbal contract, and so does
+Heather.
+
+For the record: 641 Samantha is entirely available. I want him there
+free. If Heather had her way, he'd be free for the whole year. But
+this is my brother, and I'd rather offer him dignity — a structured
+path from free to utilities to full rent — than charity. The phased
+rent is for him, not for us.
+
+---
+
+### Kevin Mok — Personal Note, June 25, 2026
+
+I include this because this journal is mine now, and from time to time
+I will note my own state. If this document is ever read in a legal
+context, the person reading it should know what carrying this costs —
+not as a complaint, but as context for credibility. The weight of this
+work is real.
+
+Heather and I slept in separate beds last night. We are both veterans
+and we have our own history. She is 80% VA-rated. Seeing me this
+intent — the drive, the focus, the hours at the screen building this
+binder — can scare her. Not because I am unsafe, but because the
+energy I carry when I lock onto a mission can feel directed even when
+it isn't. There are race and gender and power dynamics in our
+relationship, and in this case, and she needs space to feel safe. I
+need her to always be allowed to take that space.
+
+I went to bed feeling alone. She slept upstairs. I was hurting and
+angry — not at her, at the situation. At what was done to my brother.
+At what Shayla's actions have set in motion. At the weight of carrying
+this for someone else while my own household feels the strain.
+
+This morning we talked. I had printed the relationship timeline and
+the case summary — she read through them. We discussed it. It's hard.
+It can be scary. I apologized for how my drive can make her feel
+unsafe. I reminded her — and reassured her — that it's the same drive
+I bring to everything. The fear she feels comes from our own
+backgrounds, not from me. And I'm sorry the energy I carried last
+night felt directed. It was just too much for me to hold alone.
+
+We are back on the same page. This is what carrying someone else's
+fight looks like from the inside. It costs something. I pay it
+willingly, but I will not pretend it is free.
+
+---
 
 #### Wednesday June 25, ~7:20 AM — Kevin's Reply
 
