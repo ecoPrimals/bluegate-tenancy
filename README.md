@@ -163,6 +163,7 @@ bluegate-tenancy/
 | 17 | Evidence | [photos/tuesday_623/](07-evidence/photos/tuesday_623/) | 8 photos (farm store, bikes, bunk bed, call log) |
 | 18 | Evidence | [PHOTO_GUIDE.md](07-evidence/PHOTO_GUIDE.md) | **Complete — maps all IMG files to descriptions** |
 | 19 | Case | [ATTORNEY_HANDOUT.md](01-case/ATTORNEY_HANDOUT.md) | **Print-ready — cold drop for law offices** |
+| 20 | Parenting | [CUSTODY_CALENDAR.md](02-parenting/CUSTODY_CALENDAR.md) | **Day-by-day custody map — June 2026** |
 | 15 | Long-Term | [SPOKANE_ASSESSMENT.md](08-long-term/SPOKANE_ASSESSMENT.md) | Drafted (P3) |
 
 ---
