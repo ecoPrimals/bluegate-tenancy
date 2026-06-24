@@ -559,7 +559,7 @@ is a father settling into a community with his children. Three days in.
 
 | Time | Event |
 |------|-------|
-| 5:21 PM | **Kevin sent SMS text to Shayla** at (313) 224-5261 (number from court filing). Message attached farm store selfie (IMG_5413) with both girls smiling. Text references trying Messenger previously, Fourth of July plans, nephew's christening July 12 near Shayla's area, and asks what days work for her schedule. Tone: warm, logistical, neutral. No mention of custody papers. |
+| 5:21 PM | **Kevin sent SMS text** — intended for Shayla but sent to (313) 224-5261, which is the **Wayne County Circuit Court number**, not Shayla's personal number. Error identified same evening. Message attached farm store selfie (IMG_5413) with both girls smiling. Text referenced trying Messenger previously, Fourth of July plans, nephew's christening July 12 near Shayla's area, and asked what days work for her schedule. **Message did not reach Shayla via SMS.** Shayla's actual phone number still needs to be sourced. |
 
 **Full text**: "Hey Shayla, tried reaching you on Messenger yesterday but
 figured I'd text too. Girls are doing great — took them to the farm
@@ -609,13 +609,14 @@ year. That is not instability. That is resilience in action.
 | # | Date | Channel | To | Response |
 |---|------|---------|----|----------|
 | 1 | Jun 22, 7:46 PM | Facebook Messenger | Shayla | **Shayla responded Jun 23, 8:01 PM (see below)** |
-| 2 | Jun 23, 5:21 PM | SMS text to (313) 224-5261 | Shayla | No response to this channel — responded via Messenger instead |
+| 2 | Jun 23, 5:21 PM | SMS — **sent to wrong number** (court, not Shayla) | Did not reach Shayla | Error — need to source Shayla's actual number |
 | 3 | (If no response by ~Jun 25) | SMS text | Simone | Likely unnecessary — Shayla has responded |
 
 #### Shayla's Response — Tuesday June 23, 8:01 PM
 
-**Channel**: Facebook Messenger (responding to Kevin's June 22 message —
-NOT to the SMS sent to her filed phone number at 5:21 PM today).
+**Channel**: Facebook Messenger (responding to Kevin's June 22 message).
+Note: the SMS sent at 5:21 PM went to the wrong number (court, not
+Shayla), so she was only responding to the Messenger outreach.
 
 **Gist of message**: The girls said they wanted to go to the park this
 weekend, so Monday unless plans change.
@@ -627,11 +628,10 @@ coffee, not someone monitoring for responses. Respond after screenshot.
 
 **Observations (noted before reading)**:
 
-1. **She responded on Messenger, not SMS.** Kevin sent an SMS to the
-   number on her court filing at 5:21 PM. She ignored that channel and
-   responded on Messenger — a platform where she can unsend messages
-   and where there's no permanent phone record. This is a choice about
-   control over the communication channel.
+1. **She responded on Messenger only.** The SMS never reached her (wrong
+   number), so Messenger is the only active communication channel.
+   Kevin still needs to source Shayla's actual phone number for future
+   SMS contact and to establish a second communication channel.
 
 2. **"The girls said they wanted to go to the park"** — Kevin spoke to
    the girls multiple times today. They asked about the park/lake

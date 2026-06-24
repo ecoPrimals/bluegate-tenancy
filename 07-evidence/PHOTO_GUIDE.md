@@ -180,7 +180,7 @@ DaSean's phone call check-in.
 - **IMG_5408** (bikes): Same neighborhood, same street, kids riding.
   Day 3 and they're already outdoor kids with friends.
 
-| **screenshot_text_to_shayla_5261.png** | **SMS screenshot — Kevin's text to Shayla** | Kevin's outreach text to Shayla at (313) 224-5261 (number from court filing). Sent 5:21 PM June 23. Contains farm store selfie with girls. References July 4th plans and nephew's christening July 12. Warm, logistical tone. No mention of custody papers. | Second documented communication attempt. First was Facebook Messenger June 22. Establishes repeated good-faith outreach via the contact method on her own court filing. |
+| **screenshot_text_to_shayla_5261.png** | **SMS screenshot — sent to wrong number** | Kevin's outreach text intended for Shayla, but (313) 224-5261 is the Wayne County Circuit Court number, not Shayla's personal number. Error identified same evening. Message did not reach Shayla. Shayla's actual phone number needs to be sourced. Screenshot retained for record of the error and the message content/intent. |
 
 ---
 
