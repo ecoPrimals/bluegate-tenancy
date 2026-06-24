@@ -608,9 +608,53 @@ year. That is not instability. That is resilience in action.
 
 | # | Date | Channel | To | Response |
 |---|------|---------|----|----------|
-| 1 | Jun 22, 7:46 PM | Facebook Messenger | Shayla | No response |
-| 2 | Jun 23, 5:21 PM | SMS text to (313) 224-5261 | Shayla | Pending |
-| 3 | (If no response by ~Jun 25) | SMS text | Simone | Planned |
+| 1 | Jun 22, 7:46 PM | Facebook Messenger | Shayla | **Shayla responded Jun 23, 8:01 PM (see below)** |
+| 2 | Jun 23, 5:21 PM | SMS text to (313) 224-5261 | Shayla | No response to this channel — responded via Messenger instead |
+| 3 | (If no response by ~Jun 25) | SMS text | Simone | Likely unnecessary — Shayla has responded |
+
+#### Shayla's Response — Tuesday June 23, 8:01 PM
+
+**Channel**: Facebook Messenger (responding to Kevin's June 22 message —
+NOT to the SMS sent to her filed phone number at 5:21 PM today).
+
+**Gist of message**: The girls said they wanted to go to the park this
+weekend, so Monday unless plans change.
+
+**Not yet read by Kevin.** Plan: open and screenshot Wednesday morning
+(~8-9 AM). The Messenger "read" timestamp is visible to Shayla —
+reading at 8 AM looks like a normal person checking messages over
+coffee, not someone monitoring for responses. Respond after screenshot.
+
+**Observations (noted before reading)**:
+
+1. **She responded on Messenger, not SMS.** Kevin sent an SMS to the
+   number on her court filing at 5:21 PM. She ignored that channel and
+   responded on Messenger — a platform where she can unsend messages
+   and where there's no permanent phone record. This is a choice about
+   control over the communication channel.
+
+2. **"The girls said they wanted to go to the park"** — Kevin spoke to
+   the girls multiple times today. They asked about the park/lake
+   repeatedly, every day, because kids want to go to parks. There is
+   reason to believe Shayla is debriefing the children about their
+   daily activities and reframing their answers to construct a
+   narrative (i.e., "they want to come home to go to a park" when they
+   were asking Kevin to take them to a park TODAY).
+
+3. **Proposed Monday pickup.** Vague — no specific time. "Unless plans
+   change" is an escape clause. She answered for one day only and did
+   not address Kevin's questions about July 4th or the christening on
+   the 12th.
+
+4. **Does not address the schedule question.** Kevin asked "what days
+   work best for you" for the next few weeks. She gave one date, not
+   a schedule. Information flows one direction.
+
+**Plan for Wednesday morning**:
+- Open Messenger, screenshot immediately (full thread)
+- Respond: confirm Monday, ask for specific time, offer flexibility
+- Log response and screenshot in journal
+- Note the read timestamp for the record
 
 ---
 
