@@ -618,13 +618,15 @@ year. That is not instability. That is resilience in action.
 Note: the SMS sent at 5:21 PM went to the wrong number (court, not
 Shayla), so she was only responding to the Messenger outreach.
 
-**Gist of message**: The girls said they wanted to go to the park this
-weekend, so Monday unless plans change.
+**Exact message**: "Hey Kevin, the girls said you guys wanted to take
+them to the lake Saturday or Sunday so I can pick them up Monday
+afternoon or sooner if plans have changed"
 
-**Not yet read by Kevin.** Plan: open and screenshot Wednesday morning
-(~8-9 AM). The Messenger "read" timestamp is visible to Shayla —
-reading at 8 AM looks like a normal person checking messages over
-coffee, not someone monitoring for responses. Respond after screenshot.
+**Read by Kevin**: Wednesday June 25, ~7:16 AM. Screenshot captured
+immediately. Messenger shows "Active 11h ago" for Shayla (she was last
+active ~8 PM Tuesday — consistent with when she sent the message).
+
+**Screenshot**: `../07-evidence/photos/tuesday_623_evening/screenshot_shayla_messenger_response.png`
 
 **Observations (noted before reading)**:
 
@@ -633,28 +635,47 @@ coffee, not someone monitoring for responses. Respond after screenshot.
    Kevin still needs to source Shayla's actual phone number for future
    SMS contact and to establish a second communication channel.
 
-2. **"The girls said they wanted to go to the park"** — Kevin spoke to
-   the girls multiple times today. They asked about the park/lake
-   repeatedly, every day, because kids want to go to parks. There is
-   reason to believe Shayla is debriefing the children about their
-   daily activities and reframing their answers to construct a
-   narrative (i.e., "they want to come home to go to a park" when they
-   were asking Kevin to take them to a park TODAY).
+2. **"The girls said you guys wanted to take them to the lake"** —
+   Kevin spoke to the girls multiple times Tuesday. They asked about
+   the park/lake repeatedly — because kids want to go to lakes. Shayla
+   is debriefing the children about daily activities and reframing
+   their words: the girls asked Kevin about the lake as an activity
+   they wanted to do HERE. Shayla presents it as if Kevin has weekend
+   plans that determine when SHE can pick them up — positioning herself
+   as accommodating Kevin's schedule rather than requesting time.
 
-3. **Proposed Monday pickup.** Vague — no specific time. "Unless plans
-   change" is an escape clause. She answered for one day only and did
-   not address Kevin's questions about July 4th or the christening on
-   the 12th.
+3. **"Monday afternoon or sooner if plans have changed"** — she
+   proposed Monday PM as pickup. "Or sooner" = she's available earlier
+   but is deferring to the lake plan she heard about from the kids.
+   Still no specific time.
 
-4. **Does not address the schedule question.** Kevin asked "what days
-   work best for you" for the next few weeks. She gave one date, not
-   a schedule. Information flows one direction.
+4. **Did not address longer-term scheduling.** Kevin only asked about
+   pickup timing in the Messenger message (July 4th / christening
+   questions were in the SMS that didn't reach her). This is now an
+   opportunity — Kevin introduces the broader schedule in his reply.
 
-**Plan for Wednesday morning**:
-- Open Messenger, screenshot immediately (full thread)
-- Respond: confirm Monday, ask for specific time, offer flexibility
-- Log response and screenshot in journal
-- Note the read timestamp for the record
+#### Wednesday June 25, ~7:20 AM — Kevin's Reply
+
+**Kevin responded via Messenger**: "Hey! Monday afternoon works. What
+time are you thinking? We can meet somewhere or have them ready here —
+whatever's easiest for you. Also just thinking ahead — Fourth of July
+is next week and my nephew's christening is on the 12th (my sister
+lives near your area so we'll be out that way). Want to figure out who
+has the girls when so we're not crossing wires. What does your schedule
+look like for the next couple weeks?"
+
+**Timing note**: Kevin is establishing early-morning communication as
+the pattern — up before Shayla goes to work, responding on his
+timeline. This is now the controlled communication rhythm.
+
+**What the message accomplishes**:
+- Confirms Monday afternoon (cooperative, on the record)
+- Asks for specific time (pins her down)
+- Introduces July 4th and christening July 12 — scheduling hooks she
+  hasn't seen before (the SMS with these never reached her)
+- "Who has the girls when" = co-parenting framing
+- "Next couple weeks" = requests her work/availability schedule, which
+  indirectly surfaces employment patterns
 
 ---
 
