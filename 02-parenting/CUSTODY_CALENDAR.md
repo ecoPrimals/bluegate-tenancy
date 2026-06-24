@@ -23,6 +23,36 @@ in the selection? This establishes paternal bond from before birth.
 primary physical caregiver. She has always been the one who goes to
 work. DaSean has always been the one who stays with the children.
 
+### Early 2026 — The Access Deprivation Period
+
+After the separation/leapfrogging period and before the Lansing move,
+**DaSean's access to his daughters was controlled by Shayla.** She had
+the car. She had transportation. DaSean saw his daughters when Shayla
+chose to drop them off — on her schedule, at her discretion.
+
+| Pattern | Detail | Source |
+|---------|--------|--------|
+| **Transportation control** | Shayla had the car. DaSean had no independent transport. He saw his kids when she brought them or allowed access. | DaSean → Kevin |
+| **Phone/location blocked** | No location sharing enabled on iPhones. DaSean could not see where his daughters were at any time. | DaSean → Kevin |
+| **Calls denied** | DaSean would not get calls from his daughters some nights. Whether Shayla was blocking or the kids were unavailable — he was cut off. | DaSean → Kevin |
+| **Plans at her mercy** | When Kevin made plans with DaSean (including pre-Memorial Day), scheduling was always contingent on Shayla's willingness to bring or release the girls. Kevin describes this as "the game I was done with." | Kevin — firsthand |
+| **Caregiver deprived of access** | DaSean was not a parent who abandoned his children. He was a caregiver who was **deprived of access** by the parent who controlled transportation and communication. | Pattern — witnesses, texts |
+
+`[CONFIRM WITH DASEAN]`: Dates, frequency, any texts showing him
+requesting to see the girls and being delayed/denied. Any nights he
+tried to call and couldn't reach them. Phone records showing call
+attempts. This period needs to be filled in with DaSean's specific
+recollections — it's the gap between the leapfrogging and the Lansing
+move, and it shows Shayla controlling access while she later claims
+DaSean "hasn't taken the girls."
+
+**For attorney — this reframes Shayla's entire narrative**: She told
+Kevin at the June pickup that "he hasn't taken the girls." The truth:
+she controlled all access. He couldn't take them because she controlled
+the car, the phone plan, and the schedule. Blaming the caregiver for
+not having access while you're the one restricting it is textbook
+gatekeeping — and it maps directly to Factor (j).
+
 ---
 
 ## June 2026 — Day-by-Day Calendar
