@@ -1105,4 +1105,314 @@ while the girls are with Shayla.
 - Cell phone plan (independent line — critical for autonomy and
   communication with daughters)
 
-*Last updated: June 25, 2026*
+---
+
+### Thursday June 26, 2026 — 7:13 AM
+
+**Kevin sent second Messenger follow-up to Shayla.** Message
+includes:
+- Farm store selfie photos (Kevin with the girls at chicken
+  sculpture)
+- Two options for Monday pickup:
+  1. Kevin drops girls at DaSean's mom's (Cornerstone) Monday
+     morning — Shayla grabs them at her leisure
+  2. Shayla drives to Lansing Monday evening to pick them up
+- Third request for July 4th and next-couple-weeks scheduling
+
+**Status at send**: Delivered. Shayla showing "Active now."
+
+**Strategic notes**:
+- Shayla's choice of option is data: Cornerstone = avoiding
+  Lansing; Lansing = another documented trip to Ingham County
+- If she picks Option 1, DaSean's bio mom provides transition
+  childcare — his support network facilitating her parenting time
+- If she picks Option 2, Kevin plans to have all kids (Sahana,
+  Alana, Leilani) playing outside when she arrives — she sees the
+  integrated neighborhood
+- July 4th scheduling hook is now in its third repetition. If she
+  continues to avoid answering, the documented pattern of avoidance
+  is undeniable.
+
+**Seen within minutes.** Shayla was active and read the message
+almost immediately after delivery. No response yet. Screenshot
+captured on Kevin's phone with timestamp.
+
+**Pattern update**: This is now three messages from Kevin:
+1. Wednesday 7:20 AM — scheduling questions (Seen, no reply to
+   scheduling)
+2. Shayla's one response: Tuesday 8:01 PM — "Monday afternoon"
+   (responded to logistics, ignored July 4th/schedule questions)
+3. Thursday 7:13 AM — two pickup options + photos (Seen in minutes,
+   awaiting response)
+
+She reads immediately. She responds to simple logistics. She goes
+silent when asked to commit to a schedule or reveal her plans.
+This is documented avoidance of co-parenting communication.
+
+---
+
+### Thursday June 26, 2026 — Morning: Attorney Canvass Round 2
+
+#### Kevin Mok — Support Network Actions Log
+
+**Why this section exists**: If DaSean goes to court fully prepared,
+it will be because his support network carried the logistical,
+financial, and strategic load so he could focus on being a father.
+That is the support network in action — not words on a page, but
+money spent, calls made, hours burned. Every action below is
+evidence of the depth, capability, and commitment of the people
+around DaSean. A judge evaluating Factor (i) — the established
+custodial environment — should understand that this environment
+includes a network that shows up, pays out of pocket, and asks
+nothing in return.
+
+DaSean entrusted Kevin to work on his behalf. That trust is sacred.
+Kevin told DaSean: "Be a father. Make the hard decisions. I will
+carry everything else." DaSean agreed. This is how that looks.
+
+#### Financial Investment by Kevin Mok (on DaSean's behalf)
+
+| Date | Item | Cost | Purpose |
+|------|------|------|---------|
+| June 25 | 3x ukuleles from Music Manor | ~$90-120 | Musical enrichment for Sahana, Alana, and neighbor Leilani |
+| June 25 | Used mini-fridge | ~$30-50 | Replace porch cooler — kids' drinks |
+| June 25 | Dog meds (Jolly, Mason Vet) | ~$30+ | Household pet care |
+| June 25 | Groceries (Aldi) | ~$50+ | Family food |
+| June 25 | Yard sprinkler + hose (Menards) | ~$30+ | Outdoor play for kids |
+| June 26 | **Attorney consultation fee (Tanisha Davis)** | **$350** | 1-hour Zoom consultation — Kevin chose the full hour ($350) over the half hour ($250) to give the attorney the complete picture |
+| Ongoing | Gas, driving, printing, supplies | Uncounted | Daily logistics |
+
+**Kevin's choice of the $350 full hour over the $250 half hour**
+is deliberate. The case is too important and too complex for 30
+minutes. Kevin is investing his own money to ensure DaSean's
+attorney gets the full briefing. This is not Kevin's custody case.
+These are not Kevin's children. He is doing this because DaSean is
+his brother, and because those girls deserve a father who walks
+into court prepared.
+
+#### Attorney Outreach — Thursday June 26, 2026
+
+| Time | Action | Result |
+|------|--------|--------|
+| ~7:00 AM | Emails sent to Round 2 attorneys: Breitmeyer, Lichterman, Creem (PCD), Davis, Bissett | All with one-page PDF, Judge Triplett info, temporary order urgency |
+| ~8:00 AM | Calls to all Round 2 attorneys | Messages left / intake confirmed |
+| ~8:16 AM | **DeBruin called back** (Round 1) | $15K retainer quoted — benchmarked |
+| ~8:30 AM | **Tanisha Davis reception called back** | Marked urgent, forwarded. $350/hr Zoom today or tomorrow. **Kevin paid immediately.** |
+| ~8:45 AM | CALL Legal Aid (Counsel & Advocacy Law Line) | Online intake submitted. Urgent line: 1-888-783-8190 |
+| ~9:00 AM | **MSU Law — Chance at Childhood clinic** | Voicemail left + email to chanceat@law.msu.edu with one-page handout, relationship timeline, parenting journal attached |
+| ~9:00 AM | Cooley Law School | Confirmed: no family law clinic. Struck. |
+| ~9:10 AM | Called all remaining contacts | Messages left across board |
+
+**Total attorney contacts to date**: 15+ across Lansing, Wayne,
+Oakland, and Washtenaw counties, plus MSU Law clinic and legal aid.
+
+#### DaSean's Morning — While Kevin Canvassed
+
+DaSean is with his daughters. Kevin is on the phone and computer.
+This is the division of labor in action: DaSean is a father. Kevin
+carries everything else.
+
+---
+
+### Thursday June 26, ~11:00 AM — Shayla Responds + Crisis Assessment
+
+#### Shayla's Text Response
+
+Shayla responded to Kevin's Thursday AM message. Content implies
+DaSean's bio mom has moved or is moving (she is Section 8, currently
+in a handicap-accessible unit at Cornerstone that she occupied while
+caring for DaSean's grandmother; she will eventually need to move
+to another unit — **timeline is approximately a year out, not
+imminent**). Screenshot captured on Kevin's phone.
+
+**Kevin's assessment**: Shayla is making plays. She is not
+cooperating with scheduling — she is maneuvering. Her response
+does not address:
+- Which Monday pickup option she prefers
+- July 4th plans (fourth time this has been raised, zero response)
+- Her schedule for the next couple weeks
+
+Instead, she redirects to information about DaSean's family
+support. This is intelligence-gathering, not co-parenting.
+
+**Kevin's decision**: He will not allow the children to go to
+Shayla on Monday without a temporary custody order in place. The
+combination of undisclosed Senegal travel, passport authority
+demand, income misrepresentation, and now active maneuvering in
+communications establishes her as a flight/retention risk.
+
+#### Critical Discovery: Document Control
+
+Kevin walked the blocks with DaSean (2-3 loops, private
+conversation outside, kids not present). Key intel:
+
+**The safe**: When DaSean and Shayla moved from Warren to the
+apartment (leapfrogging era), all vital documents went into a
+safe. DaSean says they "shared" a key — it was behind a frame
+or similar location. Shayla had her own key.
+
+**Kevin's observation**: Since when does a safe come with one
+key? Safes come with two keys minimum. The "shared key behind the
+frame" was a prop. Shayla had her own key for real access. DaSean
+had the illusion of access.
+
+**What Shayla controls**:
+- Both daughters' Social Security numbers (DaSean does not know them)
+- Both daughters' birth certificates
+- Likely DaSean's own military records and personal documents
+- Possibly tax returns and financial records
+
+**For attorney (Davis consultation — PRIORITY)**:
+This is document control as a form of financial/personal abuse. A
+bank employee who understands identity documents put all vital
+records in a safe she controlled, gave her partner a performative
+"shared" key, and now holds the children's SSNs, birth
+certificates, and the father's own records. DaSean cannot fill out
+FOC 23 (Verified Statement) without the girls' SSNs. He cannot
+open bank accounts for them. He cannot prove parentage without
+birth certificates. She controls the keys to his legal identity
+and his children's.
+
+**How to recover the documents**:
+1. Court order compelling production (include in temp custody motion)
+2. School records from prior Detroit school (DaSean can request as
+   legal parent)
+3. Pediatrician/medical records (SSNs may be on file)
+4. IRS tax transcripts (if DaSean ever filed or was claimed)
+5. Social Security Administration — replacement cards (needs proof
+   of parentage)
+
+#### Historical Evidence: Kevin Met Sahana at ~6 Months Old
+
+DaSean confirmed that Shayla has photos on her phone from Kevin
+meeting Sahana at approximately 6 months old (~late 2017). DaSean
+was the primary caretaker even then. This predates any claim that
+DaSean is a recent or part-time father. He has been the caregiver
+since birth — and Kevin is a witness to it going back to infancy.
+
+#### Heather — Strain and Support
+
+Kevin and Heather had another disagreement this morning. Kevin
+asked Heather to have the Tenant Resource Center review the
+situation today, framing it as a crisis requiring professional
+support. This is a closer boundary violation than Kevin would like
+given their prior agreements about space.
+
+**Context**: Kevin and Heather are both veterans. Both carry their
+own histories. Kevin's intensity when locked onto a mission can
+feel directed even when it isn't (see Kevin's personal note, June
+25). Heather is 80% VA-rated. The strain of this case on their
+relationship is real and documented.
+
+**Kevin's need is legitimate**: He needs his support system. Heather
+is both his partner and a professional in housing stability. The
+TRC review could provide professional documentation of the housing
+environment that strengthens the case. But the ask must come as a
+request, not a directive.
+
+---
+
+### Thursday June 26, ~10:01 AM — SHAYLA'S RESPONSE (CRISIS)
+
+**Shayla responded via Messenger at 10:01 AM** (screenshot:
+`shayla_response_thursday_crisis.png`).
+
+Full text:
+> "Hey Kevin, The kids would probably notice to see their
+> grandmother but I have not spoken to her and I don't know her
+> new address Dasean would have to coordinate that with her and I
+> will pick them up Monday evening like 5pm
+>
+> Fourth of July they kids will stay with me, they have a birthday
+> party July 5th so they can be picked up late on the 5th or on
+> July 6th or they can stay until the 12th with me"
+
+#### Line-by-Line Analysis
+
+**1. "I have not spoken to her and I don't know her new address"**
+
+FALSE. DaSean's bio mom has NOT moved. She is still at 3409
+Cornerstone Blvd. She is Section 8 and will eventually need to
+move to a non-handicap-accessible unit, but that is approximately
+a year out. Shayla was physically AT Cornerstone two weeks ago
+during the pickup. She interacted with everyone there. She is
+constructing a false narrative of distance from DaSean's family to
+reject the Cornerstone option.
+
+**2. "Dasean would have to coordinate that with her"**
+
+Shayla puts logistics burden on DaSean while simultaneously not
+communicating with DaSean at all. She is communicating exclusively
+through Kevin but directing Kevin to have DaSean do the work. This
+is the same delegation/control pattern.
+
+**3. "I will pick them up Monday evening like 5pm"**
+
+Dictating, not coordinating. Kevin offered two options; she
+selected Lansing evening but framed it as her decision, not a
+response to his offer.
+
+**4. "Fourth of July they kids will stay with me"**
+
+Not asking. Telling. No discussion, no request, no scheduling
+conversation. She is declaring custody of the children for the
+holiday.
+
+**5. "they have a birthday party July 5th"**
+
+Confirmed by DaSean: this is **Journey's birthday** (Simone's
+daughter, July 5). Shayla's grandmother celebrates her birthday
+on July 4th. These are Shayla's family events — she is scheduling
+the children into her family calendar without consulting DaSean.
+
+**6. "they can be picked up late on the 5th or on July 6th or
+they can stay until the 12th with me"**
+
+**THIS IS THE CRISIS LINE.** She is proposing three return dates:
+- July 5 (late) — 5 days with her
+- July 6 — 6 days with her
+- **July 12 — 12 days with her, through the response deadline**
+
+July 12 is the deadline for DaSean's Answer and Counterclaim. If
+the children are with Shayla through July 12:
+- DaSean is separated from his children during filing
+- Shayla has physical possession when served
+- No court order compels their return
+- Children are in Wayne County, undermining venue argument
+- DaSean appears to be the non-custodial parent
+- Shayla can refuse to return them
+
+**She is not co-parenting. She is repositioning.**
+
+#### Kevin's Response and Decision
+
+Kevin spoke with DaSean (walked the blocks, private conversation).
+
+**Kevin to DaSean**: The girls will be there for Journey's birthday
+— with DaSean. Kevin offered to bring them personally. From here
+on out, DaSean stays custodial. The children do not leave Lansing
+without a temporary custody order in place.
+
+**Kevin's assessment**: This is now a crisis. Shayla is attempting
+to take the children for the entire response window. Her message
+contains a provable falsehood (bio mom's address), dictates rather
+than coordinates, and proposes keeping the children through the
+filing deadline. Combined with Senegal travel, passport demand,
+income misrepresentation, and document control — Kevin will not
+allow the exchange Monday without legal protection.
+
+**DaSean's position**: He wants his daughters at Journey's birthday.
+He wants to be a good father and a good member of the extended
+family. But he will not surrender custody for 12 days during the
+most critical window of the case.
+
+**Immediate priorities**:
+1. Davis Zoom consultation — TODAY if possible. This message IS
+   the evidence for the temporary custody motion.
+2. Do not respond to Shayla yet — let the attorney advise on the
+   reply
+3. Screenshot preserved with timestamp
+4. If no temp order before Monday — DaSean keeps the children in
+   Lansing. Kevin's home turf.
+
+*Last updated: June 26, 2026*

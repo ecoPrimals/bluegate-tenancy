@@ -228,6 +228,17 @@ but always keep the originals untouched in a separate backup.
 | **IMG_5431.jpeg** | **Three bikes in driveway — view from Kevin's window** | View through window screen: three children's bikes (pink, blue, pink/white) parked in driveway. Red SUV on street. Green yard, mature trees, residential neighborhood. Art supplies (paintbrushes, panda figurine) visible on windowsill. Cat sun-catcher hanging. | **Neighborhood snapshot**: Three bikes = Sahana, Alana, and Leilani (neighbor). Children are outside playing while DaSean steps to the store. This is a normal summer day — kids riding bikes, parked in the driveway, playing in the neighborhood. The windowsill art supplies reinforce the enrichment environment. |
 | **IMG_5432.PNG** | **Messenger thread — Kevin ↔ Shayla Mitchell** | Full screenshot of Facebook Messenger conversation. Shayla (Tue 20:01): "Hey Kevin, the girls said you guys wanted to take them to the lake Saturday or Sunday so I can pick them up Monday afternoon or sooner if plans have changed." Kevin (Wed 07:20): Confirms Monday, introduces July 4th and christening scheduling, asks for next-couple-weeks schedule. Status: **Seen** — no reply. | **Critical evidence**: (1) Shayla is intelligence-gathering through the children ("the girls said you guys wanted..."). (2) She acknowledges Kevin as the primary contact and logistics coordinator. (3) She's coming to Ingham County for pickup — reinforces established custodial environment. (4) Kevin's reply is cooperative, forward-looking, and scheduling-focused. (5) "Seen" with no response to scheduling questions — pattern of avoidance when asked to commit to a plan. |
 
+---
+
+## Thursday June 26, 2026 — Morning
+
+**Location**: `../photos/wednesday625/`
+
+| File | Subject | Description | Custody Relevance |
+|------|---------|-------------|-------------------|
+| **thursday_followup_message.png** | **Messenger follow-up — Kevin → Shayla, 7:13 AM** | Kevin's second follow-up message with farm store selfie photos attached. Presents two Monday pickup options: (1) drop off at DaSean's mom's Monday morning, or (2) Shayla drives to Lansing Monday evening. Repeats July 4th and next-couple-weeks scheduling request. Status: **Delivered**. Shayla showing **Active now**. | (1) Kevin controlling the communication rhythm — early AM, his timeline. (2) Both pickup options benefit DaSean's case. (3) Third attempt to get Shayla to commit to a schedule for July 4th and beyond — documented pattern of her avoidance if she doesn't respond. (4) Farm store selfie shows happy, engaged children doing activities with Kevin. (5) Shayla "Active now" = she will see this promptly. |
+
+| **shayla_response_thursday_crisis.png** | **Shayla's Messenger response — Thursday 10:01 AM — CRISIS** | Shayla's full response: rejects Cornerstone (claims bio mom moved — false), dictates Monday 5 PM pickup, declares children "will stay with me" for July 4th, proposes keeping them "until the 12th" — the response deadline. Contains provable falsehood and attempts to take children for entire filing window. | **Critical evidence for temporary custody motion.** Demonstrates: (1) provable false statement about bio mom's address, (2) unilateral dictation rather than co-parenting, (3) attempt to retain children through the response deadline, (4) continued avoidance of scheduling questions (still no response to "what does your schedule look like for the next couple weeks"). |
+
 *Created: June 23, 2026*
-*Updated: June 25, 2026 — added Wednesday photos (bikes in driveway,
-Messenger thread screenshot)*
+*Updated: June 26, 2026 — added Thursday crisis response screenshot*

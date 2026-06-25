@@ -569,8 +569,12 @@ While waiting for Shayla, Kevin interacted with Simone and her children
   apart himself. Kevin offered to show him how to build computers.
 - **Journey (Amir's sister)**: Was constantly playing with DaSean and
   Kevin during the wait. Engaged and happy around both men.
-- **Kevin brought a ukulele** anticipating the delays, was strumming
-  and hanging out with the kids while waiting.
+- **Kevin brought a ukulele** (Fender, teal blue) anticipating the
+  delays, was strumming and hanging out with the kids — particularly
+  Journey — while waiting. This is the same instrument practice he
+  later extended to Sahana and Alana by purchasing three ukuleles
+  from Music Manor on June 25. The enrichment is consistent and
+  predates the custody filing.
 - **Kevin told Simone directly** that 641 Samantha is a safe spot for
   any of the kids. He offered to **put it on paper that the space is
   for the girls over the summer** — Shayla and Simone could visit
@@ -584,7 +588,7 @@ While waiting for Shayla, Kevin interacted with Simone and her children
 | Time | Event |
 |------|-------|
 | ~5–6 PM | Shayla arrives at Cornerstone (2–3 hours after her reported 3 PM flight arrival). |
-| | Asks the KIDS if they're hungry (not DaSean, not Kevin). Orders pizza — further delays departure. Kevin had food at 641 Samantha but they'd been delayed for hours. |
+| | Asks the KIDS if they're hungry (not DaSean, not Kevin). Orders Domino's pizza — further delays departure. Kevin had food at 641 Samantha but they'd been delayed for hours. **The pizza was served to the children on a towel on the kitchen floor at Cornerstone.** Sahana did not eat pizza — she had noodles instead. No table, no place settings. This is the standard of care Shayla provided at the handoff. |
 | | **At no point does Shayla discuss future plans with Kevin** — while Kevin has been sharing his and DaSean's plans openly. Information flows one direction: out from Kevin, in to Shayla. |
 | | **Talks negatively about DaSean to Kevin's face, in front of her daughter**: "He hasn't been sending me money." "He hasn't taken the girls." |
 | | Kevin's observation: DaSean lives at his mother's house. DaSean's mother IS the caregiver. The claims don't match reality. |

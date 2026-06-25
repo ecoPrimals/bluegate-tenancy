@@ -98,7 +98,9 @@ bluegate-tenancy/
 │   ├── LONG_TERM_LEGAL.md ....... Post-custody: unjust enrichment, OTH, leverage
 │   ├── PRO_SE_FILING_GUIDE.md ... Contingency: full pro se forms, venue motion, procedure
 │   ├── RECONCILIATION_PLAN.md .. Post-custody: how to include Shayla, Lake Trust transfer, therapy
-│   └── MOTION_TEMPORARY_CUSTODY.md  DRAFT: temporary custody + passport restriction + support
+│   ├── MOTION_TEMPORARY_CUSTODY.md  DRAFT: temporary custody + passport restriction + support
+│   ├── WORST_CASE_OPS.md ......... No-attorney ops plan: maintain custody, file pro se, Monday scenarios
+│   └── PRO_SE_FILINGS_DRAFT.md ... FILING-READY: Answer + Counterclaim + Venue + Temp Order + UCCJEA + FOC23
 │
 ├── 02-parenting/ ............... PARENTING — Journal & History
 │   ├── PARENTING_JOURNAL.md .... Active daily log (Jun 20 → ongoing)
