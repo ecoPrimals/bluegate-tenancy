@@ -89,7 +89,29 @@ custody, parenting time, or child support. This means:
 
 A temporary order eliminates this gap and protects the children.
 
-### 4. Income Misrepresentation Raises Credibility Concerns
+### 4. Deliberate Service Timing — Father's Day
+
+The mother signed the Complaint on **June 13, 2026**. The Summons
+was issued **June 17, 2026**. The mother held the signed papers for
+**8 days** before serving them on **June 21, 2026 — Father's Day.**
+
+During the intervening period, the mother traveled to the Defendant's
+location in the Detroit area for a custody exchange. While there,
+she asked Defendant's support network (Kevin Mok) about Defendant's
+summer plans in Lansing — gathering information about his living
+situation while carrying the unsigned summons. She served him the
+following day at her parents' residence (17370 Dresden, Detroit) —
+on Father's Day.
+
+The deliberate choice to serve a custody complaint on Father's Day,
+after intelligence-gathering the day before, demonstrates a pattern
+of calculated conduct rather than good-faith concern for the
+children's welfare. This pattern — combined with the undisclosed
+international travel, the income misrepresentation, and the
+passport demand — supports the need for immediate judicial
+oversight through a temporary order.
+
+### 5. Income Misrepresentation Raises Credibility Concerns
 
 The mother's Verified Statement, signed under penalty of perjury,
 lists her income as **"N/A"** despite current employment at Lake
