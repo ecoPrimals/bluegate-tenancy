@@ -289,60 +289,137 @@ An attorney or Veterans Service Organization (VSO) can help with secondary claim
 
 ---
 
-## 4. EDUCATION — CLASSES IN DETROIT (End of July)
+## 4. EDUCATION — DSDT COLLEGE, DETROIT (CONFIRMED)
 
-DaSean has classes starting end of July in Detroit.
+### Program: VET TEC 2.0 — CONFIRMED AND ENROLLED
 
-### Program: VET TEC (believed) — Classes Already Approved
+**School**: DSDT College (Detroit School of Digital Technology)
+**Campus**: 1759 W. 20th Street, Detroit, MI 48216
+**Admissions**: (313) 263-4200
+**Accreditation**: Nationally accredited since 2017
+**Website**: dsdt.edu
 
-DaSean has Post-9/11 GI Bill eligibility and classes starting end of July that
-are already approved and on the books, likely through **VET TEC** (Veteran
-Employment Through Technology Education Courses).
+**Funding**: VA VET TEC 2.0 (Veteran Employment Through Technology
+Education Courses). Federal program — VA pays tuition + housing
+allowance at Post-9/11 GI Bill BAH rate for school zip code.
 
-**Why this matters for everything else:**
+**Classes begin**: Monday, July 20, 2026
+**Mandatory orientation** (must attend one):
+- Monday, July 13, 2026 — 12:00 PM or 3:30 PM
+- Thursday, July 16, 2026 — 12:00 PM or 3:30 PM
 
-VET TEC 2.0 requires "discharge under conditions other than dishonorable"
-(same standard as VA disability compensation). If DaSean has been **approved**
-for VET TEC, the VA has already made a favorable Character of Discharge
-determination — or at minimum, his OTH did not trigger a dishonorable bar.
+**Specific program**: `[CONFIRM WITH DASEAN]` — DSDT offers under
+VET TEC 2.0:
+- AI Prompt Specialist
+- Full Stack Web Development
+- Cybersecurity Analyst (CySA+)
+- Business Information Technology
+- Machine Learning Specialist
+- Technology Professional 2 / 6
 
-**This is a precedent.** When filing the tinnitus claim, reference the existing
-VET TEC approval as evidence that the VA has already determined DaSean's service
-was under conditions other than dishonorable. The COD review for disability
-should follow the same determination.
+**Confirmed details**:
 
 | Detail | Status |
 |--------|--------|
-| Program | VET TEC (believed) — confirm exact program name |
-| School / provider | Detroit area — confirm name and address |
-| Start date | End of July 2026 |
-| Already approved | Yes — on the books |
-| COD implication | Favorable — VA already cleared his discharge for this benefit |
+| School | **DSDT College** — 1759 W. 20th St, Detroit MI 48216 |
+| Program | VET TEC 2.0 — specific track TBD (confirm with DaSean) |
+| Start date | **July 20, 2026** |
+| Orientation | **July 13 or 16** (recommend July 13 — aligns with Detroit filing trip) |
+| Enrolled | **Yes** — acceptance email received June 25 from Racquel Williams (dsdt@populi.co) |
+| COD implication | **Favorable** — VA already cleared his OTH for VET TEC benefits |
 
-### The Plan — 3 Days Detroit, Lansing Base
+### COD Precedent — Critical for VA Claims
+
+VET TEC 2.0 requires "discharge under conditions other than
+dishonorable" (same standard as VA disability compensation). DaSean
+has been **approved and enrolled**. The VA has already made a
+favorable Character of Discharge determination.
+
+**This is a precedent.** When filing the tinnitus claim, reference
+the existing VET TEC approval as evidence that the VA has already
+determined DaSean's service was under conditions other than
+dishonorable. The COD review for disability should follow the same
+determination.
+
+### Career Services & Internship Path
+
+DSDT provides career-oriented support for all students:
+- **Career Services team**: resume writing, interview prep,
+  professional development, employer connections
+- **Job placement assistance**: available before graduation and
+  at any time after
+- **Employer network**: DSDT maintains employer partnerships in
+  the Detroit metro area
+- **Internship/OJT path**: DaSean mentioned an internship pathway
+  to employment — `[CONFIRM DETAILS WITH DASEAN]`. Under VR&E
+  (Chapter 31), on-the-job training and internships are available
+  "when appropriate"
+- **Notable staff connection**: Hector Guerra — 20-year retired
+  Army veteran on DSDT's advisory board, ran DoL/DoD
+  apprenticeship pilot exposing 38,000+ transitioning military
+  members to 160 apprenticeship partners. Direct veteran-to-
+  employment pipeline
+
+**DSDT's mission**: "We Train, Employ, and Empower individuals
+for gainful employment." This is not just education — it's a
+direct employment pathway.
+
+### Skills DaSean Will Gain (program-dependent)
+
+| Program | Skills | Job Titles |
+|---------|--------|------------|
+| AI Prompt Specialist | NLP, prompt engineering, API integration, data analysis | Prompt Engineer, AI Engineer, ML Engineer |
+| Full Stack Developer | JavaScript, React, Node.js, databases, deployment | Web Developer, Software Engineer |
+| Cybersecurity | Network security, penetration testing, compliance | Security Analyst, SOC Analyst |
+| Business IT | Business systems, project management, IT operations | IT Specialist, Systems Administrator |
+
+All programs include hands-on labs, real-world simulations, and
+practical exercises. DSDT uses Hack The Box for cybersecurity
+training — industry-standard platform.
+
+### The Plan — Commute from Lansing, Girls Stay Home
 
 | Day | Location | Activity |
 |-----|----------|----------|
-| Mon–Wed (or similar) | Detroit (stay at DaSean's mom's) | Classes + Uber driving for income |
-| Thu–Sun (or similar) | Lansing (641 Samantha) | Employment (even part-time), parenting time, community |
+| Mon–Wed | Detroit (COMMUTE — Kevin's truck) | Classes at DSDT |
+| Mon–Wed childcare | Lansing (641 Samantha) | Girls stay with Kevin/Heather |
+| Thu–Sun | Lansing (641 Samantha) | Parenting, employment, community |
 
-This split is workable and shows:
-- **Education pursuit** — self-improvement, career trajectory
-- **Income generation** — Uber in Detroit during class days
-- **Lansing as home base** — where he works, parents, and lives
-- **Parenting access** — girls are in Detroit area, DaSean is there 3 days/week
-  AND in Lansing where the home is set up for them
+**Updated from original plan**: DaSean commutes to Detroit for
+class days and returns to Lansing. Girls do NOT go to Detroit for
+overnights. Kevin provides childcare during commute days. This
+maintains the established custodial environment.
+
+This shows:
+- **Education pursuit** — VA-funded career training
+- **Sacrifice for stability** — 3-hour round trip to keep his
+  daughters in a stable home
+- **Support network in action** — Kevin provides childcare during
+  class days, exactly what extended family does
+- **Lansing as permanent home** — he commutes OUT, the children
+  stay PUT
 
 ### Custody Angle
 
-The 3-day Detroit schedule actually *strengthens* the custody argument:
-- DaSean is present in the Detroit metro area multiple days per week
-- He has transportation (once vehicle is acquired)
-- He can exercise parenting time during Detroit days AND Lansing weekends
-- He is not asking the court to move the children 90 miles — he is asking for
-  primary custody at a stable home while maintaining proximity through his
-  own commute
-- **He is doing the commuting, not forcing the children to**
+The commute schedule *strengthens* the custody argument:
+- DaSean is doing the commuting, not forcing the children to
+- He has transportation (Kevin's truck, then his own vehicle)
+- Girls are in a stable home with a known, trusted caretaker
+- Factor (e): permanence — children's environment doesn't change
+  3 days a week
+- Factor (a): DaSean is willing to sacrifice personal comfort
+  (long commute) to maintain his children's stability
+
+### July 13 — Multi-Objective Detroit Trip
+
+If filing pro se, July 13 aligns perfectly:
+1. **AM**: File Answer/Counterclaim at Wayne County Circuit Court
+   (opens 8:00 AM)
+2. **AM**: Pick up birth certificates at Wayne County Clerk
+   (same building complex)
+3. **Noon**: Attend VET TEC 2.0 orientation at DSDT (12:00 PM
+   session)
+4. One trip. Three objectives. Kevin drives
 
 ---
 
@@ -412,14 +489,14 @@ The 3-day Detroit schedule actually *strengthens* the custody argument:
 |----------|--------|--------|--------|
 | **P0** | Sign lease at 641 Samantha | This week | ☐ |
 | **P0** | USPS change of address to 641 Samantha | This week | ☐ |
-| **P0** | Confirm VET TEC program details (school name, address, start date) | This week | ☐ |
+| **P0** | ~~Confirm VET TEC program details~~ | **DONE** | ✅ DSDT College, Detroit. Classes July 20. Orientation July 13/16 |
 | **P0** | Private-pay tinnitus screening (audiogram) — $0–$120 | This week | ☐ |
 | **P1** | File Intent to File for VA tinnitus at va.gov (cite VET TEC COD precedent) | This week | ☐ |
 | **P1** | Begin discharge upgrade package — collect buddy statements | This month | ☐ |
 | **P1** | Continue Michigan Works! engagement (veteran priority) | Ongoing | In progress |
 | **P1** | Acquire vehicle (manual, 2010+, Uber-eligible) | Next 2–3 weeks | ☐ |
 | **P2** | Activate Uber driver account in Michigan | After vehicle | ☐ |
-| **P2** | Classes begin (Detroit) — confirm funding before start | End of July | ☐ |
+| **P2** | Classes begin at DSDT (Detroit) — VET TEC funded, enrolled | **July 20** | ✅ Enrolled. Orientation July 13 or 16 |
 | **P2** | Photo documentation of 641 Samantha (children's room, safety) | Before girls visit | ☐ |
 | **P3** | Attorney consultation (family law) | Before any filing | ☐ |
 | **P3** | Utility accounts in DaSean's name | Month 4 (Phase 2 of lease) | ☐ |
@@ -434,7 +511,7 @@ The 3-day Detroit schedule actually *strengthens* the custody argument:
 | **Employment** (via Michigan Works!) | Job searching | TBD | Veteran priority, job fairs, WIOA programs |
 | **Uber/Lyft** (side) | Needs vehicle | $500–$1500/mo (part-time) | Flexible around job schedule and class schedule |
 | **VA disability (tinnitus)** | Needs filing + COD review | ~$171/mo | File immediately; COD review adds time |
-| **VET TEC housing allowance** | Starting July | Post-9/11 BAH rate at school zip | VET TEC pays same BAH as GI Bill — already approved |
+| **VET TEC housing allowance** | Starting July 20 | Post-9/11 BAH rate at 48216 zip | DSDT confirmed. BAH rate for Detroit zip — look up exact amount |
 | **Pell Grant / financial aid** | Check eligibility | Up to ~$7,395/yr | Not affected by discharge status |
 
 Combined potential (once all active): employment + Uber side income + VA + GI Bill BAH

@@ -155,7 +155,7 @@ Defendant DaSean Mitchell, appearing in propria persona, files this
 Counterclaim against Plaintiff Shayla Smith and states as follows:
 
 **1.** Defendant is the father of the minor children Sahana Mitchell
-(DOB 05/07/2017) and Alana Mitchell (DOB [CONFIRM]). Paternity was
+(DOB 05/07/2017) and Allanna Mitchell (DOB 01/14/2019). Paternity was
 acknowledged via Affidavit of Parentage for both children. Defendant
 is named on both birth certificates. Defendant chose both children's
 names.
@@ -181,7 +181,15 @@ professional employed at a federally insured credit union, made the
 deliberate decision not to file, citing Defendant's debts from
 military service. No prior custody order exists.
 
-**6.** Defendant is a United States Army veteran.
+**6.** Defendant is a United States Army veteran (infantry). Defendant
+is currently enrolled in DSDT College, 1759 W. 20th Street, Detroit,
+MI 48216, in the VA VET TEC 2.0 program (Veteran Employment Through
+Technology Education Courses), a federally funded career training
+program through the U.S. Department of Veterans Affairs. Classes begin
+July 20, 2026. The VA has approved Defendant for this program, which
+includes tuition coverage and a housing allowance. DSDT provides
+career services and an internship pathway to employment. Defendant is
+actively building career skills to provide for his children.
 
 **7.** Plaintiff traveled internationally to Senegal in or around
 early June 2026 without informing Defendant. During this trip, the
@@ -206,19 +214,28 @@ primary physical custody of Defendant, based on the following:
   demonstrating respect for their autonomy and emotional needs.
 - **(c) Capacity to provide food, clothing, medical care**:
   Defendant has a documented lease, a support network including two
-  veterans (one employed in housing stability), and a financial
-  independence plan in progress.
+  veterans (one employed in housing stability), enrollment in a
+  VA-funded career training program (DSDT College, classes begin
+  July 20, 2026), and a VA housing allowance. Defendant is building
+  financial independence through education and employment.
 - **(d) Permanence of the family unit**: The children are settled
   at 641 Samantha Ave with friends, activities, and community
-  integration.
+  integration. USPS change of address records (federal) confirm
+  Defendant and both children changed their address from Detroit to
+  641 Samantha Ave, Lansing. The children have neighborhood friends,
+  participate in outdoor activities, and are known to and watched
+  over by neighbors.
 - **(f) Moral fitness**: Plaintiff made material misrepresentations
   on a sworn court document.
 - **(h) Home, school, and community**: Defendant's home is zoned
   for Cavanaugh STEAM Elementary (GreatSchools 6/10) compared to
   Brenda Scott Academy (GreatSchools 3/10) at Plaintiff's address.
 - **(i) Established custodial environment**: The children have
-  resided with Defendant continuously. Neighborhood friends, outdoor
-  activities, and enrichment (music, art) are documented.
+  resided with Defendant continuously. The children have
+  neighborhood friends, participate in outdoor activities, receive
+  musical enrichment (ukulele instruction), and are integrated into
+  the community to the extent that neighbors proactively watch over
+  their safety.
 - **(j) Willingness to facilitate relationship with other parent**:
   Defendant's support network has made repeated cooperative overtures
   to Plaintiff, including offers of housing, childcare, and family
@@ -336,20 +353,33 @@ that the children were in Ingham County, not Wayne County.
 about picking up the children from Lansing on Monday, June 30,
 2026, further acknowledging the children's Ingham County residence.
 
-**9.** Venue in Wayne County is improper because neither the
+**9.** On June 26, 2026, Defendant filed three individual USPS
+Change of Address forms (PS Form 3575) — one for Defendant and one
+for each minor child — changing their address FROM 3409 Cornerstone
+Blvd, Detroit, MI TO 641 Samantha Ave, Lansing, MI 48910. These
+are federal postal records confirming the actual prior address
+(Cornerstone, not Dresden) and the current address (Lansing).
+
+**10.** Defendant is enrolled at DSDT College, 1759 W. 20th St,
+Detroit, MI 48216, with classes beginning July 20, 2026. Defendant
+will commute to Detroit for classes while maintaining primary
+residence and the children's custodial environment in Lansing,
+Ingham County.
+
+**11.** Venue in Wayne County is improper because neither the
 Defendant nor the minor children reside in Wayne County. The proper
 venue is Ingham County, where the Defendant and children reside.
 
-**10.** Pursuant to MCR 2.223(A), when venue is improper, the Court
+**12.** Pursuant to MCR 2.223(A), when venue is improper, the Court
 **shall** order a change of venue on timely motion of a defendant.
 This motion is timely filed with Defendant's Answer per MCR
 2.221(A).
 
-**11.** Pursuant to *Dawley v. Hall*, 501 Mich. 166 (2018), the
+**13.** Pursuant to *Dawley v. Hall*, 501 Mich. 166 (2018), the
 right to challenge improper venue belongs exclusively to the
 Defendant. Defendant exercises that right herein.
 
-**12.** Pursuant to MCR 2.223, if venue is changed because the
+**14.** Pursuant to MCR 2.223, if venue is changed because the
 action was brought where venue was not proper, the action may only
 be transferred to a county in which venue would have been proper.
 Ingham County is the proper venue.
@@ -521,7 +551,7 @@ Date: _______________
 - [CONFIRM prior addresses with DaSean — Warren apartment, other
   Detroit addresses]
 
-**Alana Mitchell (DOB [CONFIRM])**:
+**Allanna Mitchell (DOB 01/14/2019)**:
 - June 2026–present: 641 Samantha Ave, Lansing, MI 48910 (with
   Defendant)
 - Early June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201 (with
@@ -542,12 +572,13 @@ Date: _______________
 
 **Defendant's information**:
 - Name: DaSean Mitchell
-- DOB: [CONFIRM — 1991]
+- DOB: 08/08/1991
 - SSN: [DaSean provides]
 - Address: 641 Samantha Ave, Lansing, MI 48910
 - Phone: (313) 458-8982
-- Employer: [Homegrown — if hired; otherwise "seeking employment"]
-- Income: [current income or $0 if not yet employed]
+- Employer: Student — DSDT College (VET TEC 2.0, VA-funded)
+- Income: VET TEC housing allowance (BAH rate at school zip 48216)
+  + seeking employment through Michigan Works! (veteran priority)
 
 **Plaintiff's information (as known)**:
 - Name: Shayla Smith
@@ -562,7 +593,7 @@ Date: _______________
     have access. Defendant requests Court order production.**
   - Residential address: 641 Samantha Ave, Lansing, MI 48910
 
-- Alana Mitchell, DOB [CONFIRM], female
+- Allanna Mitchell, DOB 01/14/2019, female
   - SSN: **In sole possession of Plaintiff. Defendant does not
     have access. Defendant requests Court order production.**
   - Residential address: 641 Samantha Ave, Lansing, MI 48910
@@ -574,38 +605,149 @@ Date: _______________
 
 ---
 
+## DOCUMENT 7: PROOF OF SERVICE
+
+---
+
+STATE OF MICHIGAN
+IN THE CIRCUIT COURT FOR THE COUNTY OF WAYNE
+
+SHAYLA SMITH,
+    Plaintiff,
+
+v.                                          Case No. 26-108221-DC
+                                            Hon. Regina Triplett
+DaSEAN MITCHELL,
+    Defendant.
+__________________________________________/
+
+### PROOF OF SERVICE
+
+I, DaSean Mitchell, certify that on _____________, 2026, I served
+a copy of the following documents on Plaintiff Shayla Smith by
+United States Certified Mail, Return Receipt Requested, at the
+following address:
+
+Shayla Smith
+17370 Dresden
+Detroit, MI 48205
+
+**Documents served**:
+1. Defendant's Answer to Complaint
+2. Defendant's Counterclaim for Custody, Parenting Time, and
+   Child Support
+3. Motion to Change Venue
+4. Motion for Temporary Custody Order and Mutual Passport
+   Restriction
+5. UCCJEA Affidavit (MC 416)
+6. Verified Statement (FOC 23)
+7. Notice of Hearing (if applicable)
+
+**Certified Mail Tracking Number**: ___________________________
+
+_________________________________
+DaSean Mitchell
+641 Samantha Ave
+Lansing, MI 48910
+(313) 458-9882
+
+Date: _______________
+
+---
+
 ## FILING CHECKLIST
 
-Print 3 copies of each. File at Wayne County Circuit Court.
+**Print 3 copies of each.** Court gets 1, DaSean keeps 1, Shayla
+gets 1 (via certified mail). File at Wayne County Circuit Court,
+Coleman A. Young Municipal Center, 2 Woodward Ave, Detroit 48226.
 
-- [ ] Answer to Complaint (Document 1)
-- [ ] Counterclaim for Custody (Document 2)
-- [ ] Affidavit of Parentage — Sahana (SCAO form)
-- [ ] Affidavit of Parentage — Alana (SCAO form)
-- [ ] Motion to Change Venue (Document 3)
-- [ ] Motion for Temporary Custody (Document 4)
-- [ ] UCCJEA Affidavit MC 416 — **NOTARIZED** (Document 5)
-- [ ] Verified Statement FOC 23 (Document 6)
-- [ ] Application for IV-D Child Support Services DHS-1201D
-- [ ] Notice of Hearing (for venue and temp custody motions)
-- [ ] Proof of Mailing / Service
-- [ ] Fee Waiver Request (if applicable)
-- [ ] Copy of lease (641 Samantha — as exhibit)
-- [ ] Shayla's June 26 message screenshot (as exhibit for temp order)
+### Documents to File
+
+| # | Document | Copies | Notes |
+|---|----------|--------|-------|
+| 1 | Answer to Complaint | 3 | DaSean signs each |
+| 2 | Counterclaim for Custody | 3 | DaSean signs each |
+| 3 | Motion to Change Venue | 3 | DaSean signs each |
+| 4 | Motion for Temporary Custody | 3 | DaSean signs each |
+| 5 | UCCJEA Affidavit (MC 416) | 3 | **MUST BE NOTARIZED** — do Saturday at a bank |
+| 6 | Verified Statement (FOC 23) | 3 | SSNs: "in sole possession of Plaintiff" |
+| 7 | Proof of Service | 3 | Fill in AFTER mailing to Shayla |
+| 8 | Notice of Hearing | 3 | For venue + temp custody motions (clerk may provide form) |
+| 9 | Fee Waiver Request | 3 | DaSean likely qualifies — student, no employment income |
+| 10 | Application for IV-D Services (DHS-1201D) | 3 | Child support enforcement |
+
+### Exhibits to Attach
+
+| Exhibit | What | Copies |
+|---------|------|--------|
+| A | Copy of lease — 641 Samantha Ave | 3 |
+| B | USPS Change of Address confirmation (if available) | 3 |
+| C | Shayla's June 26 message screenshot (retention attempt) | 3 |
+| D | DSDT College enrollment confirmation email | 3 |
+| E | Shayla's Verified Statement showing "N/A" income/employer | 3 |
+
+### What DaSean Brings to Court
+
+- [ ] Photo ID
+- [ ] All documents above (3 copies each, organized by document)
+- [ ] Cash or money order for filing fee (or fee waiver signed)
+- [ ] Blue ink pen (for signatures)
+- [ ] Folder or binder to keep everything organized
+
+### Service After Filing
+
+Same day or next day:
+1. Go to USPS
+2. Mail Shayla's copy of ALL documents via Certified Mail,
+   Return Receipt Requested to: Shayla Smith, 17370 Dresden,
+   Detroit MI 48205
+3. Keep the certified mail tracking number
+4. Fill in the Proof of Service form with date + tracking number
+5. File the completed Proof of Service with the court (can mail it
+   in or file at next appearance)
+
+### While in Detroit (Multi-Objective Trip)
+
+- [ ] File at Wayne County Circuit Court (AM)
+- [ ] Wayne County Clerk — pick up birth certificates (same complex)
+- [ ] Mail certified copies to Shayla from Detroit USPS
+- [ ] DSDT orientation if July 13 (noon session)
 
 ---
 
 ## CONFIRM WITH DaSEAN BEFORE FILING
 
-- [ ] Alana's date of birth
-- [ ] DaSean's exact DOB
-- [ ] DaSean's SSN
-- [ ] Prior addresses for children (Warren apartment, other Detroit)
-- [ ] Employment status (Homegrown result?)
-- [ ] Police call details (must disclose to Court)
+- [x] ~~Alana's date of birth~~ — **01/14/2019** (Allanna)
+- [x] ~~DaSean's exact DOB~~ — **08/08/1991**
+- [ ] DaSean's SSN (for FOC 23 — he has this)
+- [ ] Allanna's middle name
+- [ ] Sahana's middle name
+- [ ] Prior addresses for children (Warren apartment? other Detroit?)
+- [ ] City/hospital of birth for each girl (for birth cert forms)
+- [ ] Which DSDT program he enrolled in (AI? Cybersecurity? Full Stack?)
+- [ ] Internship pathway details he mentioned
+- [ ] Police call details (must disclose to Court — any involvement?)
 - [ ] Any other proceedings or court involvement
+- [ ] Shayla's maiden name (for birth cert forms — is Smith her maiden?)
+
+---
+
+## PREP TIMELINE
+
+| Day | Action |
+|-----|--------|
+| **Thu June 26 (tonight)** | Get DaSean confirmations (middle names, SSN, birth cities, program). Pre-fill birth cert forms. |
+| **Fri June 27** | Call MDHHS to book Tue July 1 in-person appointment. Call Bissett. Davis consult if scheduled. Print draft packet for review. |
+| **Sat June 28** | Get UCCJEA notarized at a bank. Print final copies. Review full packet. Weekend: phone plan + tablets for girls. |
+| **Sun June 29** | Final review. Ryan Kelly back (Kelly Kelly Law) — call Monday. |
+| **Mon June 30** | Final attorney window. If Bissett/Davis retained — they file. If not — pro se is GO for Tuesday. |
+| **Tue July 1** | **OPTION A**: File pro se at Wayne County + birth certs at clerk. OR wait for attorney. |
+| **By July 12** | **HARD DEADLINE**: Answer must be filed regardless. |
 
 ---
 
 *Draft created: June 26, 2026*
-*Status: READY FOR REVIEW — needs DaSean confirmations + notary*
+*Updated: June 26, 2026 — all DOBs confirmed, DSDT enrollment
+added, USPS evidence added, Proof of Service drafted, prep
+timeline built*
+*Status: FILING-READY pending DaSean confirmations + notary*

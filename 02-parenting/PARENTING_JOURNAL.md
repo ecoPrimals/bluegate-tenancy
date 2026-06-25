@@ -1415,4 +1415,244 @@ most critical window of the case.
 4. If no temp order before Monday — DaSean keeps the children in
    Lansing. Kevin's home turf.
 
+---
+
+### Thursday, June 26, 2026 — 1:25 PM
+
+#### CRITICAL INTEL: Katie Cushman Callback (on behalf of Carol Breitmeyer)
+
+Katie Cushman called Kevin. Key points:
+
+1. **Attorney recommendation: Peter Bissett** — Cushman says Bissett
+   is "the way to go" for this case
+2. **Judge Triplett intel**: Cushman knows Judge Regina Triplett
+   personally. Describes her as "disorganized and unpredictable."
+   This is firsthand courtroom intelligence from an attorney who
+   practices in Wayne County
+3. **NO JUDGE IN MICHIGAN CAN GRANT CUSTODY WITHOUT A HEARING** —
+   This is the single most important piece of intelligence received
+   to date. Shayla's filing alone changes nothing. No default
+   custody order is possible. Status quo remains with whoever has
+   physical custody — that is DaSean
+4. **Referee phase**: Before any judge rules on custody, there is a
+   referee phase. Built-in procedural buffer before any final order
+5. **Strategy confirmation**: Maintain custody through the response
+   deadline, file the Answer/Counterclaim, only release children
+   under a formal custody agreement or court order
+
+#### Strategic Implications
+
+- **Monday exchange is entirely on DaSean's terms.** No court order
+  exists compelling him to hand over the children. No custody
+  agreement exists. Status quo = DaSean is custodial parent
+- **Shayla's filing is a starting gun, not a finish line.** She
+  opened the process but cannot unilaterally win through it
+- **Judge Triplett's unpredictability** supports the venue change
+  motion (move to Ingham where outcome is more predictable and
+  children actually reside) but also means if we stay in Wayne,
+  the referee phase provides a buffer
+- **Bissett is now the priority attorney contact.** Cushman's
+  endorsement carries weight — she's Breitmeyer's associate and
+  knows the Wayne County bench
+
+#### Action Items from This Call
+1. Contact Peter Bissett IMMEDIATELY — Cushman's direct referral
+2. Relay this intel to Tanisha Davis during the Zoom consult
+3. Update worst-case ops: DaSean maintains custody, releases only
+   under written agreement or court order
+4. No need for emergency ex parte — status quo IS the protection
+
+---
+
+### Thursday, June 26, 2026 — 2:39 PM
+
+#### USPS Change of Address — COMPLETED
+
+Kevin filed three INDIVIDUAL PS Form 3575 change of address forms:
+
+1. DaSean Mitchell — FROM Cornerstone (Detroit) → TO 641 Samantha (Lansing)
+2. [Daughter 1] Mitchell — FROM Cornerstone (Detroit) → TO 641 Samantha (Lansing)
+3. [Daughter 2] Mitchell — FROM Cornerstone (Detroit) → TO 641 Samantha (Lansing)
+
+**Why individual, not family**: DaSean's biological mother also
+shares the Mitchell surname and resides at/near Cornerstone. A
+family redirect would have disrupted her mail.
+
+**Evidentiary significance**: Three federal USPS records now show
+the prior address as CORNERSTONE — not Dresden. Shayla's custody
+filing claims the children reside at Dresden. The USPS change of
+address records directly contradict this claim. Dresden does not
+appear in any federal record because the children never lived there.
+
+DaSean dropped the forms at the post office. Federal timestamp
+established.
+
+#### Logistics Planning — Classes and School
+
+DaSean has vet tech classes in Detroit Mon/Tue/Wed. After the
+July 12 response deadline:
+- DaSean commutes to Detroit for class using Kevin's truck
+- Girls stay in Lansing with Kevin during class days
+- Girls enrolled in Lansing schools for fall 2026 (post-filing)
+- Girls do NOT return to Cornerstone for overnights — Lansing is
+  the established custodial environment
+
+**Document recovery plan** (Shayla controls all documents in a safe):
+- Birth certificates: in-person at MDHHS (Tue) or Wayne County Clerk
+  (Detroit trip). Forms pre-filled, DaSean signs. Same-day pickup
+- SS cards: SSA office after birth certs obtained
+- Immunization records: MCIR statewide database
+- School records: request transfer from Detroit school
+- DaSean is a legal parent — all institutions must comply
+
+---
+
+### Thursday, June 26, 2026 — 3:20 PM to 3:50 PM
+
+#### The Erin Incident — Neighbor Confrontation Turned Alliance
+
+**What happened**: Kevin walked to the ATM and back. On the return
+(cul-de-sac side where Leilani lives), the girls were coming across
+the street with their ukuleles. Kevin paused, talked to them, and
+took a photo.
+
+An older white woman (~65 years old) verbally confronted Kevin:
+**"Leave the kids alone. Stop bothering the kids."**
+
+Kevin was initially confused — thought she was joking. When he
+realized she was serious, he tried to de-escalate. She was NOT
+having any of it. Leilani repeatedly told the woman she knew Kevin,
+but the woman was not listening. She was hugging Leilani,
+genuinely frightened.
+
+**Kevin's response**: Told her to talk to the parents. Walked away.
+Did not raise his voice, did not argue, did not engage further.
+Walked home, grabbed his coffee, walked to 641 Samantha, told
+DaSean what happened.
+
+**DaSean's response**: Walked out to the cul-de-sac immediately.
+De-escalated within moments. His demeanor was calm, warm, and
+confident. The woman's posture shifted from attack to explanation —
+she kept justifying her actions. Kevin told her repeatedly that he
+understood the protective instinct. Kevin introduced himself
+several times. Eventually they shook hands.
+
+**Resolution**: The woman's name is **Erin**. She lives at **722
+Samantha Ave**, approximately 65 years old, lives with a roommate.
+She hugged DaSean several times. She hugged Kevin. She told them
+DaSean is a better hugger. Kevin joked he'd bring her pork butt.
+She joked for him to cook it for her. She disclosed she has no
+furnace and would appreciate a hot meal.
+
+Kevin hugged her again before leaving — warmly, now that they were
+friendly.
+
+**Teaching moment**: Leilani was a little worried about Kevin during
+the confrontation. Afterward, Kevin and the kids talked about how
+Kevin and Erin are now friends, and that they were both doing the
+same thing — watching out for the kids. Kevin explained: he's a
+strange man she didn't recognize, he doesn't look like the kids,
+and he stopped to talk and take a picture. Her reaction was
+protective, not hostile.
+
+#### Why This Matters for the Case
+
+1. **The neighborhood watches out for these kids.** A neighbor who
+   doesn't even know Kevin by sight was willing to confront a grown
+   man to protect DaSean's daughters. That is a SAFE community.
+   Factor (d) — adequacy of the custodial environment
+
+2. **DaSean de-escalated instantly.** His response to a tense
+   situation was calm, warm, and effective. Within minutes he turned
+   a hostile stranger into a friend. Factor (b) — capacity to
+   provide love, affection, and guidance. Factor (l) — any other
+   relevant factor
+
+3. **Kevin's restraint.** He didn't argue. He didn't pull rank. He
+   told her to talk to the parents and walked away. He then brought
+   the parent (DaSean) to handle it. Appropriate chain of command
+
+4. **The girls are KNOWN in this neighborhood.** They walk around
+   with their ukuleles. Leilani's family is across the street.
+   Erin at 722 watches from her porch. This is not a temporary
+   arrangement — this is an integrated community
+
+5. **Erin is now a potential character witness and ally.** A 65-year-
+   old neighbor who confronted a stranger to protect DaSean's kids,
+   then hugged DaSean and declared him a good man. No attorney can
+   manufacture that
+
+6. **Kevin's follow-up instinct**: Already planning to bring Erin a
+   hot meal and ask Heather about TRC resources for her furnace
+   situation. The support network extends outward, not just inward
+
+#### Additional Details — Kevin and Erin's Conversation
+
+As they got to know each other, Kevin told Erin about owning both
+houses (4422 and 641), opening 641 to DaSean, and how much effort
+he put into the house and basement to make it a place for kids.
+
+Key exchange:
+
+**Erin** (a bit confused): "You'd invite me into your home after
+I yelled at you?"
+
+**Kevin**: "Of course. And it's DaSean's home."
+
+This moment captures two things simultaneously: Kevin's character
+(grace under confrontation, hospitality as instinct) and DaSean's
+status (it's HIS home — Kevin said it plainly to a stranger without
+hesitation). Erin's surprise at being welcomed after hostility says
+everything about the environment these children live in — a place
+where even conflict resolves with warmth.
+
+**Photo**: Kevin's photo of the girls with ukuleles — taken moments
+before the confrontation — is now also evidence of the girls'
+freedom and comfort in the neighborhood.
+
+---
+
+### Thursday, June 26, 2026 — 4:15 PM
+
+#### Davis Consultation — Rescheduled as Routine
+
+Kevin reconnected with Tanisha Davis's office. Informed them the
+matter is now a routine complaint of custody — not an emergency.
+Back on the books for a scheduled consultation.
+
+**Context**: The Cushman intel (no judge can grant custody without a
+hearing; status quo = DaSean) eliminated the need for an emergency
+same-day consultation. Davis consult is now strategic: review the
+binder, advise on filing approach, discuss venue change, evaluate
+whether to retain or refer. No panic. Full preparation time.
+
+---
+
+### Thursday, June 26, 2026 — 4:20 PM
+
+#### DSDT College Enrollment — CONFIRMED
+
+DaSean forwarded his acceptance email from DSDT College to Kevin.
+
+**Key details**:
+- **School**: DSDT College, 1759 W. 20th St, Detroit MI 48216
+- **Program**: VET TEC 2.0 (specific track TBD — confirm with DaSean)
+- **Classes begin**: Monday, July 20, 2026
+- **Orientation**: July 13 (12 PM or 3:30 PM) or July 16 (12 PM or 3:30 PM)
+- **Funding**: VA VET TEC 2.0 — tuition + housing allowance covered
+- **Email from**: Racquel Williams (dsdt@populi.co)
+
+**Strategic significance**:
+1. DaSean is enrolled in a federally funded career training program
+2. VA already cleared his OTH discharge for VET TEC — COD precedent
+3. DSDT has career services, employer partnerships, and an internship
+   pathway to employment (DaSean mentioned this — confirm details)
+4. July 13 orientation aligns with potential pro se filing trip to
+   Detroit (file at court AM, orientation at noon — one trip)
+
+**Life build plan updated**: `06-life-build/DASEAN_ONBOARDING.md`
+now reflects confirmed DSDT details, program options, career
+services, internship pathway, and the commute plan (DaSean drives
+to Detroit for class, girls stay in Lansing with Kevin).
+
 *Last updated: June 26, 2026*

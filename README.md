@@ -100,7 +100,8 @@ bluegate-tenancy/
 │   ├── RECONCILIATION_PLAN.md .. Post-custody: how to include Shayla, Lake Trust transfer, therapy
 │   ├── MOTION_TEMPORARY_CUSTODY.md  DRAFT: temporary custody + passport restriction + support
 │   ├── WORST_CASE_OPS.md ......... No-attorney ops plan: maintain custody, file pro se, Monday scenarios
-│   └── PRO_SE_FILINGS_DRAFT.md ... FILING-READY: Answer + Counterclaim + Venue + Temp Order + UCCJEA + FOC23
+│   ├── PRO_SE_FILINGS_DRAFT.md ... FILING-READY: Answer + Counterclaim + Venue + Temp Order + UCCJEA + FOC23
+│   └── FILING_READY_CHECKLIST.md . MASTER CHECKLIST: every step from kitchen table to courthouse door
 │
 ├── 02-parenting/ ............... PARENTING — Journal & History
 │   ├── PARENTING_JOURNAL.md .... Active daily log (Jun 20 → ongoing)
