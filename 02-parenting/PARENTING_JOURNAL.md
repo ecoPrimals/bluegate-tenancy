@@ -928,18 +928,36 @@ Law referral and prior after-hours voicemail.
 All referred by Speaker Law Firm staff. To be contacted with the
 same one-sheet and email template used for Round 1.
 
-| # | Attorney | Phone | Area Code Region | Status |
-|---|----------|-------|------------------|--------|
-| 6 | **Carol Breitmeyer** | (313) 962-4600 | Wayne County (Detroit) | To contact |
-| 7 | **Susan Lichterman** | (248) 351-3000 | Oakland County | To contact |
-| 8 | **Peter Bisset** | (734) 254-1140 | Washtenaw/Wayne | To contact |
-| 9 | **Sarah Creem** | (734) 748-7536 | Washtenaw/Wayne | To contact |
-| 10 | **Ryan Kelly** | (248) 733-5021 | Wayne/Oakland (Northville) | **DONE — Round 1** |
-| 11 | **Carlo Mertha** | (734) 254-1140 | Washtenaw/Wayne | To contact (same number as Bisset — same firm?) |
-| 12 | **Taneisha Davis** | (248) 996-8701 | Oakland County | To contact |
+| # | Attorney | Firm | Address | Phone | Email / Website | Status |
+|---|----------|------|---------|-------|-----------------|--------|
+| 6 | **Carol F. Breitmeyer** | Breitmeyer Cushman PLLC | 333 W 7th St, Ste 110, Royal Oak, MI 48067 (also Bloomfield Hills) | (313) 962-4600 / (248) 723-3975 | breitmeyer@bcfamlaw.com / bcfamlaw.com | To contact |
+| 7 | **Susan S. Lichterman** | Taft Stettinius & Hollister LLP | 27777 Franklin Rd, Ste 2500, Southfield, MI 48034 | (248) 351-3000 / direct (248) 727-1423 | slichterman@taftlaw.com / taftlaw.com | To contact |
+| 8 | **Peter G. Bissett** | Peter G. Bissett, PLC | 200 E Big Beaver Rd, Troy, MI 48083 | **(248) 457-4566** (own firm — no longer at Martina) | pgbplc.com | To contact |
+| 9 | **Sarah Creem** | Creem Law, PLC | 2450 Old Novi Rd, Novi, MI 48377 (adjunct: Plymouth) | (734) 748-7536 / (248) 633-8704 | creemlaw.com | To contact |
+| 10 | **Ryan M. Kelly** | Kelly Kelly Law | 422 E Main St, Northville, MI 48167 | (248) 348-0496 / after-hrs (248) 733-5021 | ryan@kellykellylaw.com | **DONE — Round 1** |
+| 11 | **Carlo J. Martina** | Carlo J. Martina, P.C. | Plymouth, MI | (734) 254-1140 | martinalaw.com | To contact — Bissett's former firm, separate practice |
+| 12 | **Tanisha M. Davis** | Tanisha M. Davis, Attorney at Law, PLLC | 24901 Northwestern Hwy, Ste 603, Southfield, MI 48075 | (248) 996-8701 / direct (248) 996-8218 | tanishadavislaw.com / tanishadavislawgroup@gmail.com | To contact |
 
-**Note**: Bisset and Mertha share (734) 254-1140 — likely same firm.
-Contact as one outreach, address both by name.
+**Research corrections**:
+- "Carlo Mertha" = **Carlo J. Martina** (Speaker staff phonetic).
+  Martina firm is in Plymouth. Bissett used to work there but now has
+  his own firm in Troy. Contact both separately.
+- "Taneisha" = **Tanisha M. Davis** (slight spelling).
+- Bissett's (734) 254-1140 is his OLD firm (Martina). His current
+  number is **(248) 457-4566**.
+
+**Standout matches for DaSean's case**:
+- **Sarah Creem** — explicitly lists "Non-Married Parents" as a
+  specialty. That is DaSean's exact legal situation.
+- **Tanisha Davis** — Wayne County Family Law Bar Association member,
+  SBM Family Law Council member. Website says: "Whether you are a
+  father being denied parenting time." Deep Wayne County connections.
+- **Carol Breitmeyer** — Wayne County Family Law Assn chair/treasurer,
+  court-appointed Guardian ad Litem. Best Lawyers in America since
+  2012. Knows Wayne County judges.
+- **Peter Bissett** — Former Lakeshore Legal Aid (sole family law
+  attorney for low-income clients, DV victims). Understands
+  resource-denied clients. Super Lawyer since 2019.
 
 **Strategy**: Six new contacts across Wayne, Oakland, and Washtenaw
 counties. All SE Michigan — all practice in Wayne County circuit
@@ -1024,5 +1042,46 @@ Key observations:
    couple weeks. She read it and went silent. Pattern: cooperative
    on surface, avoidant when asked to commit to a plan or reveal
    her schedule/availability.
+
+---
+
+#### Wednesday June 25, ~7:00 PM — Evening Conversation with DaSean
+
+**July 4th**: DaSean expects Shayla will try to get the girls for
+the 4th. Kevin asked: "Are you OK with them being with her for the
+4th?" DaSean: "Of course." Kevin's framing to DaSean: this is the
+last holiday she gets to dictate. Even then — we are *letting* her
+have it, regardless of what she asks or tries. We can light
+fireworks whenever. DaSean agrees.
+
+**Christening July 12**: Kevin floated that his nephew's christening
+is the 12th (same day as the response deadline). Expectation is
+that the girls will be with DaSean for this — family event on Kevin's
+side, near Shayla's area. **Must ensure DaSean has physical custody
+when Shayla is served with the response that Wednesday.**
+
+**DaSean's strategic observation**: He noted unprompted that Shayla
+having the girls next week is an advantage — he can go in person to
+attorney consultations with Kevin more easily. This is the first
+time Kevin has observed DaSean thinking strategically ahead rather
+than reactively. **Kevin's assessment**: this was always the plan,
+but DaSean arriving at the same conclusion independently signals
+his mind is clearing. The previous indecision was paralysis from
+resource denial and access restriction. When those constraints are
+removed, he can think. His sleep schedule is normalizing — waking
+earlier, regular rhythm. He noted the same thing happened last
+time he visited 641 Samantha. The environment is stabilizing him.
+
+**College accounts**: Kevin asked if the girls have college savings
+accounts. DaSean: "No." Kevin: "$10 a month, we can get them
+rolling." DaSean: "Fuck yeah." — This follows Kevin's established
+pattern: pathfind, resource find, discuss with DaSean, execute if
+it matches his will. The college accounts will be set up next week
+while the girls are with Shayla.
+
+**Pending for DaSean**:
+- USPS change of address to 641 Samantha (establishes residency)
+- Cell phone plan (independent line — critical for autonomy and
+  communication with daughters)
 
 *Last updated: June 25, 2026*

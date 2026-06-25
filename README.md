@@ -50,6 +50,7 @@ filing deficiencies, and a proposed response strategy. Start with:
 | **Facebook defamation** | Shayla posted publicly about DaSean. Third parties sent threats. She went private. Content subpoena-accessible from Meta. | [Relationship Timeline](02-parenting/RELATIONSHIP_TIMELINE.md) |
 | **Police calls** | 1-2 calls during breakdown. Details unclear. **DaSean must disclose fully.** | [Relationship Timeline](02-parenting/RELATIONSHIP_TIMELINE.md) |
 | **Service timing** | Complaint signed June 13. Summons issued June 17. Served June 21 (Father's Day). 4-day deliberate delay. | [Court papers](07-evidence/photos/custody_papers/) |
+| **Not legally married** | Two ceremonies (local + Hawaii), witness statements signed, but paperwork never filed. Shayla's choice — cited his OTH debt. Bank employee deliberately maintained financial separation while receiving free childcare. | [Relationship Timeline — Non-Marriage](02-parenting/RELATIONSHIP_TIMELINE.md), [Long-Term Legal](01-case/LONG_TERM_LEGAL.md) |
 
 ---
 
@@ -92,7 +93,11 @@ bluegate-tenancy/
 ├── 01-case/ .................... CUSTODY CASE — Strategy & Legal
 │   ├── RESPONSE_TIMELINE.md .... 21-day battle plan (Jun 22 → Jul 14)
 │   ├── STABILITY_COMPARISON.md . Household comparison (Lansing vs. Detroit)
-│   └── CUSTODY_PREP_CHECKLIST.md Documentation framework + timeline template
+│   ├── CUSTODY_PREP_CHECKLIST.md Documentation framework + timeline template
+│   ├── ATTORNEY_HANDOUT.md ...... Print-ready one-sheet for cold drops
+│   ├── LONG_TERM_LEGAL.md ....... Post-custody: unjust enrichment, OTH, leverage
+│   ├── PRO_SE_FILING_GUIDE.md ... Contingency: full pro se forms, venue motion, procedure
+│   └── RECONCILIATION_PLAN.md .. Post-custody: how to include Shayla, Lake Trust transfer, therapy
 │
 ├── 02-parenting/ ............... PARENTING — Journal & History
 │   ├── PARENTING_JOURNAL.md .... Active daily log (Jun 20 → ongoing)
@@ -164,6 +169,10 @@ bluegate-tenancy/
 | 18 | Evidence | [PHOTO_GUIDE.md](07-evidence/PHOTO_GUIDE.md) | **Complete — maps all IMG files to descriptions** |
 | 19 | Case | [ATTORNEY_HANDOUT.md](01-case/ATTORNEY_HANDOUT.md) | **Print-ready — cold drop for law offices** |
 | 20 | Parenting | [CUSTODY_CALENDAR.md](02-parenting/CUSTODY_CALENDAR.md) | **Day-by-day custody map — June 2026** |
+| 21 | Case | [LONG_TERM_LEGAL.md](01-case/LONG_TERM_LEGAL.md) | **Post-custody strategy: unjust enrichment, OTH upgrade, escalation framework** |
+| 23 | Case | [PRO_SE_FILING_GUIDE.md](01-case/PRO_SE_FILING_GUIDE.md) | **Contingency: pro se Answer + Counterclaim + venue motion — all forms, procedure, deadlines** |
+| 24 | Case | [RECONCILIATION_PLAN.md](01-case/RECONCILIATION_PLAN.md) | **Post-custody: include Shayla, Lake Trust transfer, therapy, co-parenting structure** |
+| 22 | Evidence | [photos/wednesday625/](07-evidence/photos/wednesday625/) | 2 items (bikes in driveway, Messenger thread screenshot) |
 | 15 | Long-Term | [SPOKANE_ASSESSMENT.md](08-long-term/SPOKANE_ASSESSMENT.md) | Drafted (P3) |
 
 ---
@@ -203,7 +212,10 @@ international without written consent).
 travel (Senegal). Public defamation campaign on Facebook. Financial abuse
 pattern (food, car, phone control). Police calls during separation (details
 pending — DaSean must disclose to attorney). Pro se filing with multiple
-errors (stale address, wrong zip code).
+errors (stale address, wrong zip code). **Not legally married** despite two
+ceremonies — Shayla (bank employee) deliberately chose not to file paperwork,
+citing DaSean's OTH-related debt. Unjust enrichment claim available
+post-custody (~$210K–$312K in uncompensated caregiving services).
 
 ---
 

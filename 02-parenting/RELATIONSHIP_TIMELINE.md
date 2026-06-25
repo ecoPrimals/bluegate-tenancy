@@ -57,6 +57,62 @@ stand beside her. This is relevant context for why Kevin and Heather
 are now DaSean's support network: they were the couple's shared
 community, not just his friends.
 
+### CRITICAL: They Are NOT Legally Married
+
+Despite **two wedding ceremonies** (local and Hawaii), DaSean and
+Shayla **never filed the legal marriage paperwork.** Kevin and Heather
+signed a witness statement in Hawaii, believing the marriage was
+being formalized. It was not.
+
+**Heather learned this after the fact** — likely during or around
+her ~October 2025 stay at Shayla's apartment after DaSean was kicked
+out, when Heather was there supporting Shayla and the girls.
+`[CONFIRM WITH DASEAN AND HEATHER: exact timing of discovery]`
+
+Heather to Kevin (sometime after discovering): **"Did you know they
+had two weddings and aren't legally married?"**
+
+**Shayla's stated reason for not filing**: DaSean carried debt from
+his OTH military discharge. She did not want to assume legal
+liability for his debts.
+
+**DaSean's understanding**: They planned to get legally married
+"this year" (2026). Shayla filed for custody instead.
+
+**For attorney — why this matters enormously**:
+
+1. **Shayla is a bank employee.** She understands debt, credit, and
+   legal financial exposure at a professional level. Her decision
+   not to file was informed and deliberate — not an oversight.
+2. **Financial firewall**: By refusing to legally marry, she
+   maintained complete financial separation. Her income, her credit,
+   her assets — none were legally joinable with DaSean's. She
+   protected herself while he had nothing.
+3. **Meanwhile, she used him as free childcare.** DaSean was the
+   stay-at-home parent, the primary caregiver, the domestic
+   laborer — in an arrangement where he accrued zero financial
+   benefit, zero credit history, zero legal protections.
+4. **No spousal support obligation**: Because they were never
+   married, she owes him nothing for the years he sacrificed his
+   earning capacity to raise her children. A married stay-at-home
+   parent would have claims to marital assets, spousal support, and
+   equitable division. DaSean gets none of that.
+5. **The "planned to marry this year" detail**: If true, it kept
+   DaSean compliant — believing formalization was coming. She filed
+   for custody instead. The promise of marriage may have been
+   another control mechanism.
+6. **This is a pure custody case, not divorce.** No marital property
+   division. No spousal support. The only question is the children —
+   and the only financial question is child support per MCSF.
+7. **Paternity is not in dispute.** DaSean is on the birth
+   certificates, he named both children, he raised them since birth,
+   both families acknowledge him as father. Nine years of
+   established paternity cannot be challenged.
+
+`[CONFIRM WITH DASEAN]`: Was the decision not to file mutual or
+Shayla's alone? Did he ever push to file? Did she give other reasons
+beyond his debt? Was there a specific timeline discussed for filing?
+
 ---
 
 ## April 28, 2024 — Kevin & Heather's Wedding at Hawk Island
