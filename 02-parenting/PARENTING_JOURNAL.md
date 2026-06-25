@@ -125,7 +125,28 @@ Lansing. These are documented retroactively with supporting evidence
 | June 20 | Confirmed "morning" pickup for Father's Day. | Texts |
 | **June 21** | **Served DaSean via her sister at maternal grandmother's residence at ~2:38 PM. Father's Day.** | Physical papers (photographed: `../07-evidence/photos/custody_papers/`) |
 
-**4-day gap**: She had the summons in hand on June 17, picked up the kids face-to-face that day, and chose to wait until Father's Day to serve. The timing was deliberate.
+**4-day gap**: She had the summons in hand on June 17, picked up the kids face-to-face that day **in Lansing**, and chose to wait until Father's Day to serve. The timing was deliberate.
+
+**Critical pre-filing context**: For approximately one week before
+Shayla signed the Complaint (June 13), she was in Senegal. During
+that time, the children were in DaSean's physical custody at 3409
+Cornerstone Blvd (his bio mom's residence) — NOT at 17370 Dresden
+(Shayla's parents', which she listed as the children's residence on
+the filing). Shayla did not have physical custody of the children
+in the week leading up to the filing. Her flight delays and her
+family's delay tactics kept the children at Cornerstone for
+additional days. Kevin picked up DaSean and the girls from
+Cornerstone — never from Dresden. The day before she signed the
+Complaint, Shayla returned from Senegal to Cornerstone, gathered
+intelligence from Kevin about DaSean's Lansing plans, and signed
+the next day.
+
+`[CONFIRM WITH DASEAN]`: Exact date Kevin drove DaSean and girls
+from Cornerstone to Lansing — was it the evening of June 12 (the
+same day as Shayla's return/intelligence gathering)? Or the
+following day (June 13, same day she signed)? If the children were
+en route to or already in Lansing on June 13, Shayla filed claiming
+they lived at Dresden while knowing they were in Ingham County.
 
 ---
 

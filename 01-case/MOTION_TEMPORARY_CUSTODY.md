@@ -92,21 +92,45 @@ A temporary order eliminates this gap and protects the children.
 ### 4. Deliberate Service Timing — Father's Day
 
 The mother signed the Complaint on **June 13, 2026**. The Summons
-was issued **June 17, 2026**. The mother held the signed papers for
-**8 days** before serving them on **June 21, 2026 — Father's Day.**
+was issued **June 17, 2026**. The mother served Defendant on
+**June 21, 2026 — Father's Day** — 8 days after signing.
 
-During the intervening period, the mother traveled to the Defendant's
-location in the Detroit area for a custody exchange. While there,
-she asked Defendant's support network (Kevin Mok) about Defendant's
-summer plans in Lansing — gathering information about his living
-situation while carrying the unsigned summons. She served him the
-following day at her parents' residence (17370 Dresden, Detroit) —
-on Father's Day.
+**The day before signing (on or about June 12, 2026)**: The mother
+returned from **international travel to Senegal**. During the
+days she was abroad, the children were in the physical custody of
+their father, DaSean Mitchell, at his mother's residence (3409
+Cornerstone Blvd, Detroit). They were **not** at the mother's
+parents' residence (17370 Dresden) — the address she listed as
+the children's residence on the Complaint. The mother did not
+have physical custody of the children for approximately one week
+prior to signing the Complaint.
 
-The deliberate choice to serve a custody complaint on Father's Day,
-after intelligence-gathering the day before, demonstrates a pattern
-of calculated conduct rather than good-faith concern for the
-children's welfare. This pattern — combined with the undisclosed
+Upon her return from Senegal, the mother came to Cornerstone —
+where the children were with their father — and asked Defendant's
+support network (Kevin Mok) about Defendant's summer plans for
+Lansing. She disclosed nothing about her intent to file. She
+gathered intelligence about the father's plans while Kevin was
+simultaneously offering her family **housing, free childcare, and
+camping trips** for the summer. **She signed the Complaint the
+next day.**
+
+The children then moved to Lansing (Ingham County) with their
+father. On **June 17**, the mother picked up the daughters from
+**Lansing** — demonstrating she knew they were in Ingham County.
+She had the issued Summons in hand that day. She did not serve it.
+She waited until **June 21 — Father's Day** — and served Defendant
+at her parents' residence (17370 Dresden, Detroit) via her sister.
+
+**Summary of deliberate conduct**:
+1. Filed claiming children reside at Dresden — they were at
+   Cornerstone with their father, and she knew it
+2. Intelligence-gathered the day before signing
+3. Had the summons June 17, picked up children from Lansing that
+   day, chose not to serve
+4. Waited for Father's Day to serve — weaponizing the holiday
+5. Served at her family's home (her turf), not at neutral ground
+
+This pattern of calculated conduct — combined with the undisclosed
 international travel, the income misrepresentation, and the
 passport demand — supports the need for immediate judicial
 oversight through a temporary order.
