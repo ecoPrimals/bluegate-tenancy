@@ -408,13 +408,24 @@ Shayla chose to burn the bridge.
 - **Address confirmed**: 37055 Bradford Rd Apt 214, Sterling Heights,
   MI. Family lived there 2020 to February 2026. Shayla paid the last
   month. DaSean has evidence of VA funds being used for housing
-  throughout. DaSean sold his car to keep paying rent. He had to Uber
-  to work because Shayla charged him to use her car. He lost a position
-  when his grandmother died of an OD — he was Ubering with the car
-  at the time.
-- `[STILL NEEDED]`: Exact lease dates, eviction vs. non-renewal, car
-  sale documentation, VA payment records.
-- *Address and car sale confirmed by DaSean via Kevin, June 26, 2026*
+  throughout.
+- **Employment/car timeline (COMPLEX — dig through tomorrow)**:
+  - DaSean had a **supervisor position** — lost it when his grandmother
+    died of an OD. This was a real job, not gig work.
+  - DaSean also Ubered as a side hustle (had his own car for both).
+  - He **sold his car** to keep paying rent at Bradford — a sacrifice
+    for the family's housing.
+  - After selling his car, Shayla **charged him to use her car** for
+    commuting — financial control over basic transportation.
+  - **Separate period** (between Memorial Day and a rented Kia being
+    stolen): DaSean was doing Uber with a rented Kia. The Kia was
+    stolen.
+  - Shayla has always had a car (possibly repossessed at some point).
+- `[TOMORROW]`: Full dig-through of employment/car timeline with
+  DaSean. Exact dates, supervisor job details, Kia rental/theft,
+  car sale documentation, VA payment records, Shayla's repo history.
+- *Address confirmed by DaSean via Kevin, June 26, 2026. Car/employment
+  details flagged for detailed review June 27.*
 
 ### Phone Control
 

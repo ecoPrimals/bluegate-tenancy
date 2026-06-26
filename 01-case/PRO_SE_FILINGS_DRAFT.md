@@ -266,10 +266,11 @@ but was enrolled in or accepted to DSDT College's VA VET TEC 2.0
 program — a federally funded career training program with a
 housing allowance — and Plaintiff was aware of this enrollment.
 Plaintiff wrote "N/A" for Defendant's occupation rather than
-"Student." Defendant's gaps in employment resulted from selling
-his car to maintain the family's rent, Plaintiff charging
-Defendant to use her vehicle to commute to work (a form of
-financial control), and a family loss. Plaintiff, meanwhile, is
+"Student." Defendant's gaps in employment resulted from the loss of a
+supervisor position following a family death, selling his car to
+maintain the family's rent, and Plaintiff charging Defendant to
+use her vehicle for basic transportation (a form of financial
+control). Plaintiff, meanwhile, is
 verifiably employed at Lake Trust Credit Union and chose to
 conceal this from the Court.
 
