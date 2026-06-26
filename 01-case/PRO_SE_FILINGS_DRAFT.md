@@ -40,9 +40,9 @@ address. Venue in Wayne County is improper. A Motion to Change
 Venue is filed simultaneously herewith.
 
 **2.** As to allegations regarding the children's residence:
-**DENIED.** The minor children, Sahana Mitchell and Alana Mitchell,
-reside with Defendant at 641 Samantha Ave, Lansing, MI 48910,
-Ingham County. They do NOT reside at 17370 Dresden, Detroit, MI
+**DENIED.** The minor children, Sahana Sage Mitchell and Allanna
+Star Mitchell, reside with Defendant at 641 Samantha Ave, Lansing,
+MI 48910, Ingham County. They do NOT reside at 17370 Dresden, Detroit, MI
 48205, which is Plaintiff's parents' residence. The children have
 resided with Defendant continuously since on or about June 13,
 2026. Prior to that, the children were in Defendant's physical
@@ -90,7 +90,9 @@ Plaintiff's financial position remains invisible to the Court.
 Strategically leaving income and employer blank on a statement
 signed under penalty of perjury — while knowing the answers — is
 a material omission designed to avoid financial disclosure and
-child support obligations. Defendant was enrolled in DSDT College's VA VET TEC 2.0 program —
+child support obligations.
+
+Defendant was enrolled in DSDT College's VA VET TEC 2.0 program —
 a federally funded career training program with a housing
 allowance — prior to Plaintiff's filing. On June 12, 2026 — the
 day before Plaintiff signed the Complaint — a member of
@@ -253,7 +255,9 @@ the minor children in her Complaint.
 perjury, contains a pattern of selective disclosure and deliberate
 financial concealment. Plaintiff wrote "N/A" for Defendant's
 employer and income while leaving her OWN employer and income
-fields entirely BLANK. Defendant was between traditional employment at the time of filing,
+fields entirely BLANK.
+
+Defendant was between traditional employment at the time of filing,
 but was enrolled in or accepted to DSDT College's VA VET TEC 2.0
 program — a federally funded career training program with a
 housing allowance — and Plaintiff was aware of this enrollment.
@@ -450,8 +454,8 @@ or about June 13, 2026.
 at 641 Samantha Ave, Lansing, MI 48910, Ingham County, Michigan.
 Defendant has a documented residential lease at this address.
 
-**3.** The minor children, Sahana Mitchell and Alana Mitchell, do
-NOT reside in Wayne County. They reside with Defendant at 641
+**3.** The minor children, Sahana Sage Mitchell and Allanna Star
+Mitchell, do NOT reside in Wayne County. They reside with Defendant at 641
 Samantha Ave, Lansing, MI 48910, Ingham County. They have resided
 there continuously since on or about June 13, 2026.
 
@@ -598,10 +602,13 @@ children from Lansing on June 17 while holding the issued Summons
 and chose not to serve it. This pattern of calculated timing
 supports the need for judicial oversight.
 
-**6. INCOME MISREPRESENTATION.** Plaintiff's Verified Statement
-lists income as "N/A" despite current employment at Lake Trust
-Credit Union. This misrepresentation on a sworn document raises
-concerns about Plaintiff's compliance with court processes.
+**6. FINANCIAL CONCEALMENT.** Plaintiff left her own employer and
+income fields entirely BLANK on the Verified Statement while
+writing "N/A" for Defendant's — despite Plaintiff's current and
+verifiable employment at Lake Trust Credit Union. Plaintiff also
+concealed the minor children's SNAP benefits from the Court. This
+pattern of selective disclosure and deliberate omission on a sworn
+document raises concerns about Plaintiff's candor with the Court.
 
 **7. DOCUMENT CONTROL.** Plaintiff is in sole possession of the
 minor children's birth certificates, Social Security cards, and
@@ -668,20 +675,24 @@ Date: _______________
 
 **Children's address history (past 5 years)**:
 
-**Sahana Mitchell (DOB 05/07/2017)**:
-- June 2026–present: 641 Samantha Ave, Lansing, MI 48910 (with
-  Defendant)
-- Early June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201 (with
-  Defendant, at his mother's residence)
-- [CONFIRM prior addresses with DaSean — Warren apartment, other
-  Detroit addresses]
+**Sahana Sage Mitchell (DOB 05/07/2017)**:
+- June 13, 2026–present: 641 Samantha Ave, Lansing, MI 48910
+  (with Defendant)
+- Feb 2026–June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201
+  (with Defendant, at paternal grandmother's residence)
+- 2020–Feb 2026: 37055 Bradford Rd Apt 214, Sterling Heights, MI
+  (with both parents — family residence)
+- Pre-2017–2020: 8102 Maxwell, Warren, MI (with both parents)
+- Born at Henry Ford West Bloomfield Hospital
 
-**Allanna Mitchell (DOB 01/14/2019)**:
-- June 2026–present: 641 Samantha Ave, Lansing, MI 48910 (with
-  Defendant)
-- Early June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201 (with
-  Defendant, at his mother's residence)
-- [CONFIRM prior addresses with DaSean]
+**Allanna Star Mitchell (DOB 01/14/2019)**:
+- June 13, 2026–present: 641 Samantha Ave, Lansing, MI 48910
+  (with Defendant)
+- Feb 2026–June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201
+  (with Defendant, at paternal grandmother's residence)
+- 2020–Feb 2026: 37055 Bradford Rd Apt 214, Sterling Heights, MI
+  (with both parents — family residence)
+- Born at Henry Ford West Bloomfield Hospital
 
 **Other proceedings**: None. No prior custody orders exist.
 
@@ -696,33 +707,48 @@ Date: _______________
 *Use SCAO Form FOC 23. Content below.*
 
 **Defendant's information**:
-- Name: DaSean Mitchell
+- Name: DaSean Eddie Mitchell (alias: "Leo")
 - DOB: 08/08/1991
-- SSN: [DaSean provides]
+- SSN: **ON FILE — fill by hand at printing, do NOT commit to repo**
 - Address: 641 Samantha Ave, Lansing, MI 48910
 - Phone: (313) 458-8982
-- Employer: Homegrown, Lansing, MI (employed June 30, 2026) +
-  Student at DSDT College (VET TEC 2.0, VA-funded, starts July 20)
-- Income: Homegrown wages + VET TEC housing allowance (BAH rate at
-  school zip 48216, starting July 20)
+- Email: daseanmitchell1991@gmail.com
+- Employer: Homegrown, Lansing, MI (starting June 30, 2026) +
+  Student at DSDT College (VET TEC 2.0, VA-funded, classes start
+  July 20, 2026)
+- Income: Homegrown wages (starting June 30) + VET TEC housing
+  allowance (BAH rate at school zip 48216, starting July 20)
+- Public assistance: **No.** VA benefits only (VET TEC 2.0).
+- Race: Black/African American | Gender: Male
+- Height/Weight/Eyes/Hair/Tattoos: [DaSean fills at printing]
 
 **Plaintiff's information (as known)**:
-- Name: Shayla Smith
-- Employer: Lake Trust Credit Union
-- Income: Reported as "N/A" on Plaintiff's Verified Statement —
-  Defendant believes this is false and requests the Court order
+- Name: Shayla Smith (maiden name: Smith)
+- DOB: 08/17/1995
+- Address: 17370 Dresden, Detroit, MI 48205
+- Phone: (313) 957-1802
+- Email: smith.shayla2013@yahoo.com
+- Employer: Lake Trust Credit Union (left BLANK on her filing)
+- Income: Left BLANK on her filing — Defendant believes Plaintiff
+  is employed with verifiable income and requests the Court order
   verified income disclosure
+- Public assistance: Left UNCHECKED on her filing. The minor
+  children receive SNAP benefits which Plaintiff concealed.
+- Physical description: ~5'2", ~180 lbs, brown eyes, black hair,
+  Black/African American, female
 
 **Minor children**:
-- Sahana Mitchell, DOB 05/07/2017, female
+- Sahana Sage Mitchell, DOB 05/07/2017, female
   - SSN: **In sole possession of Plaintiff. Defendant does not
     have access. Defendant requests Court order production.**
   - Residential address: 641 Samantha Ave, Lansing, MI 48910
+  - Born at Henry Ford West Bloomfield Hospital
 
-- Allanna Mitchell, DOB 01/14/2019, female
+- Allanna Star Mitchell, DOB 01/14/2019, female
   - SSN: **In sole possession of Plaintiff. Defendant does not
     have access. Defendant requests Court order production.**
   - Residential address: 641 Samantha Ave, Lansing, MI 48910
+  - Born at Henry Ford West Bloomfield Hospital
 
 **Health care coverage**:
 - Plaintiff listed as policy holder on Complaint. Insurance company
@@ -775,7 +801,7 @@ _________________________________
 DaSean Mitchell
 641 Samantha Ave
 Lansing, MI 48910
-(313) 458-9882
+(313) 458-8982
 
 Date: _______________
 
@@ -799,7 +825,7 @@ Coleman A. Young Municipal Center, 2 Woodward Ave, Detroit 48226.
 | 6 | Verified Statement (FOC 23) | 3 | SSNs: "in sole possession of Plaintiff" |
 | 7 | Proof of Service | 3 | Fill in AFTER mailing to Shayla |
 | 8 | Notice of Hearing | 3 | For venue + temp custody motions (clerk may provide form) |
-| 9 | Fee Waiver Request | 3 | DaSean likely qualifies — student, no employment income |
+| 9 | Fee Waiver Request | 3 | DaSean may qualify — new employment (Homegrown, starting 6/30), student, limited income history |
 | 10 | Application for IV-D Services (DHS-1201D) | 3 | Child support enforcement |
 
 ### Exhibits to Attach
@@ -835,6 +861,7 @@ Same day or next day:
 ### While in Detroit (Multi-Objective Trip)
 
 - [ ] File at Wayne County Circuit Court (AM)
+- [ ] Pull complete case file 26-108221-DC from Clerk — compare filed original to served copy
 - [ ] Wayne County Clerk — pick up birth certificates (same complex)
 - [ ] Mail certified copies to Shayla from Detroit USPS
 - [ ] DSDT orientation if July 13 (noon session)
@@ -845,16 +872,22 @@ Same day or next day:
 
 - [x] ~~Alana's date of birth~~ — **01/14/2019** (Allanna)
 - [x] ~~DaSean's exact DOB~~ — **08/08/1991**
-- [ ] DaSean's SSN (for FOC 23 — he has this)
-- [ ] Allanna's middle name
-- [ ] Sahana's middle name
-- [ ] Prior addresses for children (Warren apartment? other Detroit?)
-- [ ] City/hospital of birth for each girl (for birth cert forms)
+- [x] ~~DaSean's SSN~~ — **ON FILE (do not commit)**
+- [x] ~~DaSean's middle name~~ — **Eddie** (alias: "Leo")
+- [x] ~~Allanna's middle name~~ — **Star**
+- [x] ~~Sahana's middle name~~ — **Sage**
+- [x] ~~Prior addresses~~ — **8102 Maxwell, Warren (pre-2017–2020) → 37055 Bradford Apt 214, Sterling Heights (2020–Feb 2026) → 3409 Cornerstone, Detroit (Feb–June 2026) → 641 Samantha, Lansing (June 2026–present)**
+- [x] ~~City/hospital of birth~~ — **Henry Ford West Bloomfield Hospital for both**
+- [x] ~~Police call details~~ — **Two incidents at Bradford, Sterling Heights. Incident 1: text threat → Shayla ambush with police. Incident 2: Shayla poking → called cops → detective call. No charges filed.**
+- [x] ~~Shayla's maiden name~~ — **Smith IS her maiden name**
+- [x] ~~Shayla's DOB~~ — **08/17/1995**
+- [x] ~~Public assistance~~ — **DaSean: NO. Children receive SNAP (concealed by Shayla)**
+- [x] ~~Shayla's physical description~~ — **~5'2", ~180 lbs, brown eyes**
 - [ ] Which DSDT program he enrolled in (AI? Cybersecurity? Full Stack?)
 - [ ] Internship pathway details he mentioned
-- [ ] Police call details (must disclose to Court — any involvement?)
-- [ ] Any other proceedings or court involvement
-- [ ] Shayla's maiden name (for birth cert forms — is Smith her maiden?)
+- [ ] Any other proceedings or court involvement (DaSean says none — confirm)
+- [ ] DaSean's physical description for FOC 23 (height, weight, eye color, hair, scars/tattoos beyond addendum)
+- [ ] DaSean's driver's license number
 
 ---
 
@@ -873,7 +906,12 @@ Same day or next day:
 ---
 
 *Draft created: June 26, 2026*
-*Updated: June 26, 2026 — all DOBs confirmed, DSDT enrollment
-added, USPS evidence added, Proof of Service drafted, prep
-timeline built*
-*Status: FILING-READY pending DaSean confirmations + notary*
+*Updated: June 26, 2026 (8:45 PM) — full names confirmed (Sahana
+Sage, Allanna Star), address history complete (Maxwell → Bradford
+→ Cornerstone → Lansing), police incidents documented, SNAP
+concealment added, Trojan horse parenting time analysis added,
+June 12-13 reactive filing timeline added, Verified Statement
+blank vs. N/A distinction corrected, employment/car history
+added, Proof of Service phone typo fixed*
+*Status: FILING-READY — remaining items: DSDT program track,
+DaSean physical description, driver's license, notary*
