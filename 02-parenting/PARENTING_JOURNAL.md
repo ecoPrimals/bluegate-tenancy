@@ -896,6 +896,31 @@ beds, transportation, Right of First Refusal, or work schedule.
 - Shayla told Heather her family is "not supportive" — but her
   filing puts the children in that same family's house.
 
+#### Holiday Weaponization Pattern (Kevin, 7:24 AM)
+
+Kevin clarifies: Shayla didn't just "have" the children on Memorial
+Day and Father's Day. She **used those holidays to compel DaSean
+back to Detroit.** The holidays were leverage — come back to my
+turf, my terms, or you don't see your kids.
+
+- **Memorial Day**: Used to pull DaSean back to Detroit
+- **Father's Day**: Used to pull DaSean back to Detroit — AND
+  she served him custody papers that day
+- **July 4th**: Now demanding "Monday to Monday" — same pattern,
+  attempting to compel the children back to Detroit
+
+Each holiday is a control mechanism: create a family obligation,
+use it to extract DaSean from Lansing and back to her territory,
+then dictate terms. Father's Day was the most calculated — she
+used the holiday to deliver a legal ambush.
+
+**For the 4th**: The girls stay in Lansing. Shayla is welcome to
+come here. She's had Memorial Day and Father's Day. DaSean and
+the girls have the 4th. If her own parenting time proposal says
+"holidays shall alternate" — she's had two, he gets the next one.
+
+*This is a court argument, NOT for the Messenger thread.*
+
 *Waiting for Shayla's response. Every outcome documented.*
 
 ---
