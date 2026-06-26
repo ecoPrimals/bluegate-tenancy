@@ -940,9 +940,16 @@ would actually benefit him and the children. She left her income
 BLANK on the Verified Statement to prevent this reality from
 materializing.
 
-`[CONFIRM WITH DASEAN]`: Approximate date/context of the "lucky
-I don't take you for child support" threat? Was it in person or
-by text? Any witnesses? If by text, is it preserved?
+*Source: DaSean recounting to Kevin, Thursday June 26 kitchen
+table conversation, while discussing being served and other
+historic incidents.*
+
+**Dresden household confirmed overcrowded**: Simone LIVES at
+17370 Dresden with her kids (Journey and Amir). So the household
+includes at minimum: Shayla's mom, Simone, Journey, Amir, and
+Shayla when she's there. That's 5+ people before adding Sahana
+and Allanna. The girls would not have their own beds or dedicated
+space. Compare to 641 Samantha where they have their own room.
 
 *This is a court argument, NOT for the Messenger thread.*
 
