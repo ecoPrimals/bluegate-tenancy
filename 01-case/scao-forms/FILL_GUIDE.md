@@ -28,24 +28,41 @@ Print this guide. Open each PDF. Type in the fields. Save. Print 3.
 **Section 1 — Children's names and present addresses:**
 
 Child 1:
-- Name: Sahana [MIDDLE] Mitchell
+- Name: Sahana Sage Mitchell
 - Address: 641 Samantha Ave, Lansing, MI 48910
 
 Child 2:
-- Name: Allanna [MIDDLE] Mitchell
+- Name: Allanna Star Mitchell
 - Address: 641 Samantha Ave, Lansing, MI 48910
 
 **Section 2 — Where children lived last 5 years:**
 
-Sahana Mitchell (DOB 05/07/2017):
-- June 2026–present: 641 Samantha Ave, Lansing, MI 48910
-- [DATE]–June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201
-- [ASK DASEAN: prior addresses — Warren? Other Detroit?]
+Sahana Sage Mitchell (DOB 05/07/2017):
+- June 13, 2026–present: 641 Samantha Ave, Lansing, MI 48910
+  (with Defendant)
+- Feb 2026–June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201
+  (with Defendant, at paternal grandmother's residence)
+- 2020–Feb 2026: 37055 Bradford Rd Apt 214, Sterling Heights, MI
+  (with both parents — family residence)
+- Pre-2017–2020: 8102 Maxwell, Warren, MI (with both parents)
+- Born at Henry Ford West Bloomfield Hospital
 
-Allanna Mitchell (DOB 01/14/2019):
-- June 2026–present: 641 Samantha Ave, Lansing, MI 48910
-- [DATE]–June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201
-- [ASK DASEAN: prior addresses]
+Allanna Star Mitchell (DOB 01/14/2019):
+- June 13, 2026–present: 641 Samantha Ave, Lansing, MI 48910
+  (with Defendant)
+- Feb 2026–June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201
+  (with Defendant, at paternal grandmother's residence)
+- 2020–Feb 2026: 37055 Bradford Rd Apt 214, Sterling Heights, MI
+  (with both parents — family residence)
+- Born at Henry Ford West Bloomfield Hospital
+
+NOTE: After Bradford apartment loss (Feb 2026), family split:
+- DaSean → Cornerstone (bio mom's) with children
+- Shayla → 17370 Dresden (her parents') — displaced Amir from
+  his room
+- Shayla paid last month of Bradford lease, but DaSean has evidence
+  of VA funds being used for housing throughout
+- [CONFIRM WITH DASEAN: how was kids' time divided Feb–June?]
 
 **Section 3 — Custodians last 5 years:**
 
@@ -85,27 +102,27 @@ Allanna Mitchell (DOB 01/14/2019):
 
 | # | Field | Enter |
 |---|-------|-------|
-| 1 | Last/First/Middle | Mitchell, DaSean, [MIDDLE] |
-| 2 | Other names known by | [ASK — any nicknames or aliases?] |
+| 1 | Last/First/Middle | Mitchell, DaSean, Eddie |
+| 2 | Other names known by | "Leo" |
 | 3 | Date of birth | 08/08/1991 |
-| 4 | Social security number | [ASK DASEAN] |
+| 4 | Social security number | **ON FILE — fill by hand, do NOT commit to repo** |
 | 5 | Driver's license | [ASK DASEAN — MI license #] |
 | 6 | Mailing/residence address | 641 Samantha Ave, Lansing, MI 48910 |
 | 7 | Email | daseanmitchell1991@gmail.com |
-| 8 | Eye color | [ASK] |
-| 9 | Hair color | [ASK] |
-| 10 | Height | [ASK] |
-| 11 | Weight | [ASK] |
-| 12 | Race | [ASK] |
+| 8 | Eye color | [ASK DASEAN] |
+| 9 | Hair color | [ASK DASEAN] |
+| 10 | Height | [ASK DASEAN] |
+| 11 | Weight | [ASK DASEAN] |
+| 12 | Race | Black/African American |
 | 13 | Gender | Male |
-| 14 | Scars, tattoos | [ASK] |
+| 14 | Scars, tattoos | [ASK DASEAN] |
 | 15 | Mobile phone | (313) 458-9882 |
 | 16 | Home phone | N/A |
 | 17 | Work phone | N/A |
-| 18 | Occupation | Student |
-| 19 | Employer | DSDT College, 1759 W. 20th St, Detroit, MI 48216 (VET TEC 2.0 — VA funded) |
-| 20 | Gross weekly income | [VET TEC BAH rate — look up for zip 48216. Or $0 if not yet receiving] |
-| 21 | Public assistance | [ASK — does he receive any? SNAP? Medicaid?] |
+| 18 | Occupation | Food service / Student |
+| 19 | Employer | Homegrown, Lansing, MI (starting June 30, 2026). Also enrolled: DSDT College, Detroit (VET TEC 2.0, classes begin July 20) |
+| 20 | Gross weekly income | [ASK DASEAN: hourly rate x hours at Homegrown. VET TEC BAH starting July 20] |
+| 21 | Public assistance | **No** — DaSean does NOT receive public assistance. Has VA benefits only. NOTE: Shayla or the girls receive SNAP — verify who is listed as recipient. If Shayla claimed DaSean receives assistance on her filing, that is a misrepresentation |
 | 22 | Other citizenship | USA only |
 | 23 | Foreign IDs | None |
 
@@ -113,21 +130,27 @@ Allanna Mitchell (DOB 01/14/2019):
 
 | # | Field | Enter |
 |---|-------|-------|
-| 24 | Last/First/Middle | Smith, Shayla, [UNKNOWN — leave blank if unsure] |
+| 24 | Last/First/Middle | Smith, Shayla, [UNKNOWN] |
 | 25 | Other names | [If she uses Mitchell socially, note it] |
 | 26 | DOB | 08/17/1995 |
 | 27 | SSN | Unknown |
 | 28 | Driver's license | Unknown |
 | 29 | Address | 17370 Dresden, Detroit, MI 48205 |
 | 30 | Email | smith.shayla2013@yahoo.com |
-| 31-37 | Physical description | [Fill what DaSean knows, "unknown" for rest] |
+| 31 | Eye color | Brown |
+| 32 | Hair color | Black |
+| 33 | Height | ~5'2" |
+| 34 | Weight | ~180 lbs (estimate) |
+| 35 | Race | Black/African American |
+| 36 | Gender | Female |
+| 37 | Scars, tattoos | Unknown |
 | 38 | Mobile phone | (313) 957-1802 |
 | 39 | Home phone | Unknown |
 | 40 | Work phone | Unknown |
 | 41 | Occupation | Financial services / Credit union |
 | 42 | Employer | Lake Trust Credit Union |
 | 43 | Gross weekly income | Unknown — Plaintiff reported "N/A" on her Verified Statement |
-| 44 | Public assistance | Unsure (check "Unsure") |
+| 44 | Public assistance | **Yes — SNAP.** DaSean confirms Shayla or the girls receive SNAP benefits. Plaintiff reported "N/A" income on Verified Statement while receiving means-tested public assistance and maintaining employment at Lake Trust Credit Union. Check "Yes" and note "SNAP — recipient unknown (Plaintiff or children)" |
 | 45 | Other citizenship | Unknown |
 | 46 | Foreign IDs | Unknown |
 
@@ -135,7 +158,7 @@ Allanna Mitchell (DOB 01/14/2019):
 
 | Field | Child 1 | Child 2 |
 |-------|---------|---------|
-| 47a Name | Sahana [MIDDLE] Mitchell | Allanna [MIDDLE] Mitchell |
+| 47a Name | Sahana Sage Mitchell | Allanna Star Mitchell |
 | 47a Sex | F | F |
 | 47b DOB | 05/07/2017 | 01/14/2019 |
 | 47c Age | 9 | 7 |
@@ -249,6 +272,15 @@ Hand DaSean this list. Fill in the blanks:
 19. Does he have DD-214 accessible? _______________
 20. Mom's full legal name (for UCCJEA): _______________
 21. How long did kids live at Cornerstone with grandma? _______________
+22. Homegrown hourly rate / weekly hours: _______________
+23. When did you move into Bradford? _______________
+24. When did you lose Bradford? _______________
+25. Were police called at Bradford? How many times? _______________
+26. Who called? What happened? _______________
+27. Were you arrested or charged? _______________
+28. After Bradford split — how was kids' time divided? _______________
+29. Did Shayla disable your location access on kids' phones? _______________
+30. Was your location live on kids' phones for Shayla? _______________
 ```
 
 *Created: June 26, 2026*

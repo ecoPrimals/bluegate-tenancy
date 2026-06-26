@@ -576,9 +576,10 @@ Date: _______________
 - SSN: [DaSean provides]
 - Address: 641 Samantha Ave, Lansing, MI 48910
 - Phone: (313) 458-8982
-- Employer: Student — DSDT College (VET TEC 2.0, VA-funded)
-- Income: VET TEC housing allowance (BAH rate at school zip 48216)
-  + seeking employment through Michigan Works! (veteran priority)
+- Employer: Homegrown, Lansing, MI (employed June 30, 2026) +
+  Student at DSDT College (VET TEC 2.0, VA-funded, starts July 20)
+- Income: Homegrown wages + VET TEC housing allowance (BAH rate at
+  school zip 48216, starting July 20)
 
 **Plaintiff's information (as known)**:
 - Name: Shayla Smith
@@ -737,7 +738,7 @@ Same day or next day:
 | Day | Action |
 |-----|--------|
 | **Thu June 26 (tonight)** | Get DaSean confirmations (middle names, SSN, birth cities, program). Pre-fill birth cert forms. |
-| **Fri June 27** | Call MDHHS to book Tue July 1 in-person appointment. Call Bissett. Davis consult if scheduled. Print draft packet for review. |
+| **Fri June 27** | Call MDHHS to book Tue July 1 in-person appointment. Call Bissett. Davis consult if scheduled. Print draft packet for review. **DaSean: open bank account at Lansing CU — direct deposit for Homegrown + child savings fund setup.** |
 | **Sat June 28** | Get UCCJEA notarized at a bank. Print final copies. Review full packet. Weekend: phone plan + tablets for girls. |
 | **Sun June 29** | Final review. Ryan Kelly back (Kelly Kelly Law) — call Monday. |
 | **Mon June 30** | Final attorney window. If Bissett/Davis retained — they file. If not — pro se is GO for Tuesday. |

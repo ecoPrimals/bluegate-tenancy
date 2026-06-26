@@ -1655,4 +1655,244 @@ now reflects confirmed DSDT details, program options, career
 services, internship pathway, and the commute plan (DaSean drives
 to Detroit for class, girls stay in Lansing with Kevin).
 
+---
+
+### Thursday, June 26, 2026 — 5:46 PM
+
+#### DaSean EMPLOYED — Homegrown, Lansing
+
+DaSean texted Kevin: first shift at Homegrown is Monday, June 30,
+3:00 PM to 10:00 PM.
+
+**Significance**:
+- Employment in LANSING — not Detroit. Another Ingham County tie
+- Factor (c): capacity to provide food, clothing, medical care —
+  DaSean is now employed
+- Fast turnaround from job search to employment — demonstrates
+  motivation and employability
+- Combined income trajectory: Homegrown wages + VET TEC BAH
+  (starting July 20) + future Uber income (after vehicle)
+- Update FOC 23 employer field: Homegrown, Lansing MI
+- Update fee waiver: DaSean will now have income starting this week
+
+**Childcare logistics**: Kevin provides childcare at 641 Samantha
+during DaSean's Monday 3-10 PM shift. This is the support network
+operating exactly as documented.
+
+**Tactical note**: If Shayla arrives Monday evening to pick up the
+girls, DaSean will be at work. Kevin is the homeowner caring for
+the children at their father's request. Kevin is not a party to
+the custody case and cannot be compelled to release the children
+without a court order (which does not exist). Script prepared in
+WORST_CASE_OPS.md.
+
+---
+
+### Thursday, June 26, 2026 — ~6:15 PM
+
+#### Erin Meal Delivery + Alana Food Conversation
+
+Kevin walked to 722 Samantha with tinfoil-wrapped food for Erin:
+smoked pork butt, smoked sweet potatoes, and pita bread.
+
+On the walk, Alana and Leilani spotted Kevin and asked about the
+tinfoil. Asked to come along. Kevin talked with Alana about the
+sweet potatoes — she doesn't really like them (but Leilani does).
+Alana said she doesn't like how some food smells. Kevin made a
+joke about "pork butt" and had both girls smell the sweet potatoes
+and smoked pork. All three agreed it smelled great.
+
+Erin saw Kevin approaching. Kevin explained he was telling Leilani
+that he and Erin are friends now, and that all the yelling earlier
+was because they were both doing the same thing — watching out for
+the kids. Handed her the food. Her response: **"God bless."**
+
+Leilani and Alana stuck around afterward. Leilani said she has a
+special candy at her house (Hi-Chews) that they don't have at
+Southgate. Kevin noted this — good candy to buy for Leilani to
+share with the girls from time to time. Kevin specifically does
+not want to step on Leilani's kindness by stocking them himself.
+
+**Why this matters**:
+- Kevin cooked extra and delivered a meal to a 65-year-old neighbor
+  with no furnace, the same day she confronted him. The support
+  network extends outward
+- Alana walked with Kevin voluntarily — she feels safe with him
+  and initiates interactions
+- The food conversation with Alana is a small parenting moment:
+  Kevin engaged her about her food preferences, didn't force
+  anything, made it fun. That's Factor (a) in miniature
+- Erin's "God bless" after "leave the kids alone" is a complete
+  arc in one afternoon
+- The Hi-Chew detail: Kevin notices what matters to the children
+  and respects the neighbor child's role in the friendship.
+  Community isn't manufactured — it's cultivated
+
+#### Address History — Confirmed with Kevin
+
+Addresses where DaSean and children lived (for UCCJEA):
+
+1. **8102 Maxwell, Warren, MI** — where DaSean lived when he and
+   Kevin reconnected after Army service
+2. **37055 Bradford Rd Apt 214, Sterling Heights, MI** — family
+   residence where DaSean, Shayla, and children lived for majority
+   of relationship. This is where police calls occurred. This is
+   the apartment that was eventually lost (lease/eviction)
+3. **3409 Cornerstone Blvd, Detroit, MI 48201** — DaSean's bio
+   mom's residence. DaSean moved here after Bradford apartment loss
+4. **17370 Dresden, Detroit, MI 48205** — Shayla's parents'
+   residence. Shayla moved here after Bradford. Displaced Amir from
+   his room. Listed as children's address on custody filing
+5. **641 Samantha Ave, Lansing, MI 48910** — current, since
+   June 12, 2026
+
+**CRITICAL: Location Tracking Surveillance**
+
+After the Bradford apartment loss and family split, Shayla:
+- **Disabled location sharing** on the children's phones so DaSean
+  could NOT see where his kids were
+- **Left DaSean's location LIVE** on the children's phones — so
+  Shayla could track HIM through devices she controlled
+- One-way surveillance: she watches him, he can't find his
+  children
+- DaSean did not know where his kids were physically located
+- This is a documented pattern of control and information
+  asymmetry — same pattern as the income misrepresentation, the
+  Senegal trip without disclosure, and the document control (safe
+  with one key)
+
+**FOIA target for police records**: Sterling Heights Police
+Department, 40333 Dodge Park Rd, Sterling Heights, MI 48313.
+Phone: (586) 446-2800. Records: (586) 446-2835. Request all
+reports at 37055 Bradford Rd Apt 214 involving DaSean Mitchell.
+Online portal redirects to Macomb County — call PD records
+division Friday morning for correct process.
+
+---
+
+### Thursday, June 26, 2026 — 8:05 PM
+
+#### DaSean's Kitchen Table Answers
+
+**Children's full names and birth details**:
+- Sahana Sage Mitchell, DOB 05/07/2017, born at Henry Ford West
+  Bloomfield Hospital
+- Allanna Star Mitchell, DOB 01/14/2019, born at Henry Ford West
+  Bloomfield Hospital
+
+**DaSean's details**:
+- Middle name: Eddie
+- Alias: "Leo"
+- SSN: ON FILE (not committed to repository)
+- DOB: 08/08/1991
+
+**Shayla's physical description** (from DaSean):
+- ~5'2", ~180 lbs, brown eyes, black hair
+
+**Address timeline confirmed**:
+- Pre-2017 to 2020: 8102 Maxwell, Warren, MI (before Sahana's
+  birth through ~2020)
+- 2020 to Feb 2026: 37055 Bradford Rd Apt 214, Sterling Heights,
+  MI (family residence — police calls occurred here)
+- Feb 2026 to June 2026: DaSean → 3409 Cornerstone Blvd, Detroit;
+  Shayla → 17370 Dresden, Detroit
+- June 13, 2026 to present: 641 Samantha Ave, Lansing, MI 48910
+
+**Bradford apartment loss**: Shayla paid the last month. DaSean has
+evidence that VA funds were used for housing throughout the
+tenancy. This supports the unjust enrichment / financial abuse
+pattern — his money went to the household, her income was "hers."
+
+#### Police Calls — Bradford (Sterling Heights) — TWO INCIDENTS
+
+**Incident 1**:
+DaSean and Shayla were fighting over text. DaSean texted words to
+the effect of "if you send someone over here I'll put they ass in
+the ground." Shayla had already posted the text conversation to
+her Instagram stories publicly — airing the conflict to shame him.
+Shayla's sister (Simone) told Shayla that was "dirty laundry
+airing" — this is when the falling out between DaSean and
+Simone occurred (the "fuck you" exchange).
+
+Shayla then used the text to call police, claiming she felt unsafe.
+DaSean was at the apartment talking to his cousin Eric when police
+knocked. He opened the door to find Shayla AND police together —
+an ambush. She had staged the call to arrive with officers.
+
+**Incident 2**:
+Shayla felt "threatened" when DaSean was "too close" — after she
+had been poking him. DaSean reports Shayla hit him "sometimes, not
+often" during the relationship. Kevin told DaSean: "Any is abuse."
+Shayla called the cops. DaSean left the house. A couple days later
+he received a call from a private number — a detective. DaSean
+does not remember the detective's name or badge number.
+
+**Kevin's analysis**: Both incidents show the same pattern — Shayla
+escalates (posts to Instagram, pokes/hits DaSean), then uses
+DaSean's reaction to call police and position herself as the
+victim. This is documented abuse with DARVO characteristics
+(Deny, Attack, Reverse Victim and Offender). The police records
+will show the calls were made but no charges were filed.
+
+#### SNAP DISCOVERY — CRITICAL
+
+DaSean confirms he does NOT receive any public assistance. He has
+VA benefits only (VET TEC).
+
+However, DaSean says Shayla — or the girls through Shayla —
+receive **SNAP benefits**.
+
+**On Shayla's filing, she reported DaSean receives public
+assistance** (or implied he does). This is a misrepresentation.
+
+**The SNAP paradox**:
+- To receive SNAP, Shayla had to report household income and
+  composition to the state
+- Her Verified Statement to the court reports income as "N/A"
+- If she told SNAP she has income (to qualify), she lied to the
+  court
+- If she told SNAP she has no income (to qualify), she lied to
+  SNAP — benefits fraud
+- If the girls are listed on HER SNAP case, she's claiming them
+  as her household members — while they live with DaSean
+- Her SNAP case number should be on file with Michigan DHHS and
+  is discoverable
+
+**This is the third sworn misrepresentation identified**:
+1. Income: "N/A" (false — employed at Lake Trust CU)
+2. Employer: "N/A" (false — Lake Trust CU)
+3. Public assistance: attributed to DaSean (false — he doesn't
+   receive any; SHE does)
+
+*Last updated: June 26, 2026*
+
+---
+
+#### Financial Plan — Bank Account + Child Savings
+
+DaSean needs a bank account open before first paycheck (Homegrown,
+starting Monday June 30). Direct deposit required.
+
+**Kevin's commitment**: Kevin will keep everyone fed as long as
+this takes. All of DaSean's income goes to two things: his kids
+and his rebuild. Kevin covers household food and daily expenses.
+
+**Bank account plan (FRIDAY)**:
+- Open checking account at a Lansing credit union (MSUFCU, LAFCU,
+  or similar). Lansing address on the account = another
+  institutional residency record
+- Set up direct deposit for Homegrown paycheck
+- Set up automatic disbursement from first paycheck into child
+  savings fund (529 or dedicated savings sub-account)
+- DaSean gets a debit card — solves the no-credit-card problem
+  for online transactions (USPS, etc.)
+
+**Why this matters for the case**:
+- Factor (c): DaSean is employed, banking locally, and directing
+  income toward his children's future from paycheck one
+- Financial footprint in Ingham County: lease + USPS + bank
+  account + employer = institutional residency wall
+- Child savings from day one: no judge ignores a father who sets
+  up savings for his kids before he buys anything for himself
+
 *Last updated: June 26, 2026*

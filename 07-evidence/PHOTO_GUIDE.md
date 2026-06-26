@@ -240,5 +240,41 @@ but always keep the originals untouched in a separate backup.
 
 | **shayla_response_thursday_crisis.png** | **Shayla's Messenger response — Thursday 10:01 AM — CRISIS** | Shayla's full response: rejects Cornerstone (claims bio mom moved — false), dictates Monday 5 PM pickup, declares children "will stay with me" for July 4th, proposes keeping them "until the 12th" — the response deadline. Contains provable falsehood and attempts to take children for entire filing window. | **Critical evidence for temporary custody motion.** Demonstrates: (1) provable false statement about bio mom's address, (2) unilateral dictation rather than co-parenting, (3) attempt to retain children through the response deadline, (4) continued avoidance of scheduling questions (still no response to "what does your schedule look like for the next couple weeks"). |
 
+---
+
+## Thursday June 26, 2026 — Afternoon
+
+**Location**: `../photos/thursday_june26/`
+
+| File | Subject | Description | Custody Relevance |
+|------|---------|-------------|-------------------|
+| **IMG_5442.jpeg** | **Leilani showing painted horse to Kevin** | Leilani (neighbor, same age) proudly showing Kevin the horse she painted from an art kit Kevin bought for Alana. Living room table with crafts, Rubik's cube, headphones. Alana visible peeking from ground level. | Community integration: neighbor child uses art supplies Kevin provided, shows her work to Kevin with pride. Children share resources across households. Enrichment environment documented. |
+| **IMG_5443.jpeg** | **DaSean with all kids at lunch** | DaSean seated on couch at 641 Samantha with Sahana, Alana, and Leilani. All eating lunch together. Casual, comfortable, daily life. Banana chips visible. | **Factor (a)**: DaSean feeding all the children, including the neighbor's daughter. This is not a visitation — this is a father in his home providing meals and care. Natural, unstaged. |
+| **IMG_5444.jpeg** | **Leilani and Allanna with ukuleles — front of Leilani's house** | Leilani (neighbor) and Allanna standing on sidewalk in front of 710 Samantha (Leilani's house) holding their ukuleles. Bikes in foreground. Sunny day, green lawn, residential neighborhood. House number 720 visible. | **KEY PHOTO for Shayla message.** Allanna freely walking the neighborhood with her neighbor friend, both holding instruments Kevin purchased. Enrichment + community + friendship. This is the photo taken moments before the Erin confrontation — proving the children are known, visible, and watched over by neighbors. |
+| **IMG_5445.jpeg** | **Girls running to DaSean at playground** | One girl running across park grass toward DaSean while the other hugs him. Park equipment and fencing visible. Street sign partially visible. Candid, taken from distance. | **Factor (a) — love, affection, emotional ties.** The girls knocked on Kevin's door to go to the park while DaSean was on a call. When DaSean came to check on them, they RAN to him. Spontaneous attachment behavior. Cannot be staged or manufactured. |
+
+**Context for IMG_5445**: The girls initiated going to the park by
+knocking on Kevin's door at 4422. Kevin walked them to the park.
+DaSean came to check on them and the girls ran to greet him. This
+sequence demonstrates: (1) the girls feel safe and autonomous in
+the neighborhood, (2) Kevin is a trusted caretaker, (3) DaSean is
+an attentive parent who checks on his children, (4) the children's
+attachment to DaSean is genuine and unprompted.
+
+---
+
+## Thursday June 26, 2026 — Evening
+
+**Location**: `../photos/thursday_june26/lease_and_smoking/`
+
+| File | Subject | Description | Custody Relevance |
+|------|---------|-------------|-------------------|
+| **image0.jpeg** | **Signed lease — 641 Samantha Ave** | Printed Residential Lease Agreement showing signatures: Landlord Heather Hannon (06/22/26) and Tenant DaSean Mitchell (06/22/26). Address, terms, and included furnishings visible. Multi-page document photographed. | **Foundation document.** Signed, dated, photographed. Proves DaSean has a documented residential lease at 641 Samantha Ave, Lansing MI 48910. Contradicts Shayla's filing which claims DaSean resides at Cornerstone. |
+| **image1.jpeg** | **DaSean smoking in driveway — away from the house** | View from side of 641 Samantha showing driveway, side yard, electric meter on house. DaSean is in the driveway area smoking, away from the house where the girls are inside. Residential neighborhood, blue sky, recycling bins visible. | **Proactive responsibility.** DaSean smokes away from the children and outside the house. Establishes that his Homegrown restaurant job (where smoking may be a break habit) does not compromise the children's environment. He has already adjusted his behavior to keep smoke away from the kids. Factor (b) — capacity to provide guidance and healthy environment. |
+
+| File | Subject | Description | Custody Relevance |
+|------|---------|-------------|-------------------|
+| **IMG_erin_meal.jpeg** | **Meal prepared for Erin** | Smoked pork butt, smoked sweet potatoes, and pita bread wrapped in tinfoil on Kevin's kitchen counter. Prepared by Kevin for delivery to Erin at 722 Samantha (the neighbor who confronted him earlier). | Support network extends outward. Kevin cooked extra for a 65-year-old neighbor with no furnace, the same day she yelled at him. The community around 641 Samantha is being actively built and maintained. |
+
 *Created: June 23, 2026*
-*Updated: June 26, 2026 — added Thursday crisis response screenshot*
+*Updated: June 26, 2026 — added signed lease, smoking documentation, Erin meal*
