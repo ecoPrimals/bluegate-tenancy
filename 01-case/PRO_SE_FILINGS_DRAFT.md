@@ -73,14 +73,19 @@ flow from Plaintiff to Defendant per the Michigan Child Support
 Formula based on Plaintiff's verified income — not the "N/A"
 reported on Plaintiff's Verified Statement.
 
-**7.** As to Plaintiff's Verified Statement claiming income of
-"N/A" and employer "N/A": **DENIED.** Plaintiff is currently
-employed at Lake Trust Credit Union, a federally insured financial
-institution. This employment is verifiable and has been ongoing for
-multiple years. The children have confirmed their mother works at
-"a bank company" (Lake Trust). The representation of "N/A" income
-on a statement signed under penalty of perjury is a material
-misrepresentation.
+**7.** As to Plaintiff's Verified Statement regarding income and
+employment: **DENIED.** Plaintiff left her own employer and income
+fields entirely blank on the Verified Statement while writing
+"N/A" for Defendant's employer and income — an affirmative false
+representation about Defendant and a deliberate omission about
+herself. Plaintiff is currently employed at Lake Trust Credit
+Union, a federally insured financial institution. This employment
+is verifiable and has been ongoing for multiple years. The
+children have confirmed their mother works at "a bank company"
+(Lake Trust). Strategically leaving income and employer blank on
+a statement signed under penalty of perjury — while knowing the
+answers — is a material omission designed to avoid financial
+disclosure.
 
 **8.** As to Plaintiff's request for passport authority and
 international travel: **DENIED.** Plaintiff traveled internationally
@@ -92,8 +97,23 @@ travel, should be denied. Defendant requests a mutual passport
 restriction as set forth in the Counterclaim and Motion for
 Temporary Custody filed herewith.
 
-**9.** As to Plaintiff's claim of receiving public assistance:
-Defendant lacks sufficient information to admit or deny.
+**9.** As to public assistance: **DENIED.** Defendant does NOT
+receive any public assistance. Defendant's benefits are limited to
+U.S. Department of Veterans Affairs programs (VET TEC 2.0).
+Plaintiff checked "Unsure" for Defendant's public assistance on
+the Verified Statement, creating false ambiguity when Plaintiff
+knows Defendant does not receive public assistance. Further,
+Plaintiff did NOT disclose on the Verified Statement that the
+minor children receive SNAP benefits (food assistance). Plaintiff
+left her own public assistance field unchecked, concealing the
+children's benefit entirely. To qualify for SNAP, income and
+household composition must be reported to the Michigan Department
+of Health and Human Services. Plaintiff cannot leave income blank
+on a sworn court document while reporting income to a state agency
+to maintain SNAP eligibility. Defendant is further informed and
+believes that the children's SNAP benefits are controlled by and
+directed to Plaintiff rather than being used for the children's
+food needs.
 
 **10.** As to all remaining allegations not specifically addressed
 above: **DENIED.**
@@ -106,9 +126,15 @@ and the children reside in Ingham County. Venue is improper pursuant
 to MCL 600.1651. Defendant files a Motion to Change Venue
 simultaneously herewith.
 
-**2. Material Misrepresentation.** Plaintiff's Verified Statement
-contains material misrepresentations regarding income and employment,
-signed under penalty of perjury.
+**2. Material Misrepresentation and Omission.** Plaintiff's Verified
+Statement contains material misrepresentations and deliberate
+omissions, signed under penalty of perjury. Plaintiff left her own
+income and employer fields BLANK while writing "N/A" for
+Defendant's — an affirmative misrepresentation about Defendant
+and a strategic omission about herself. Plaintiff is employed at
+Lake Trust Credit Union and/or receives SNAP benefits requiring
+income disclosure to the state, contradicting the blank fields on
+her sworn statement to this Court.
 
 **3. Best Interests of the Children.** The children's best interests,
 as evaluated under MCL 722.23, are served by remaining in the
@@ -154,8 +180,8 @@ __________________________________________/
 Defendant DaSean Mitchell, appearing in propria persona, files this
 Counterclaim against Plaintiff Shayla Smith and states as follows:
 
-**1.** Defendant is the father of the minor children Sahana Mitchell
-(DOB 05/07/2017) and Allanna Mitchell (DOB 01/14/2019). Paternity was
+**1.** Defendant is the father of the minor children Sahana Sage Mitchell
+(DOB 05/07/2017) and Allanna Star Mitchell (DOB 01/14/2019). Paternity was
 acknowledged via Affidavit of Parentage for both children. Defendant
 is named on both birth certificates. Defendant chose both children's
 names.
@@ -197,8 +223,23 @@ children remained in Defendant's physical custody. Plaintiff now
 requests passport authority for the minor children in her Complaint.
 
 **8.** Plaintiff's Verified Statement, signed under penalty of
-perjury, lists her income and employer as "N/A" despite current and
-verifiable employment at Lake Trust Credit Union.
+perjury, contains a pattern of deliberate financial concealment:
+Plaintiff left her own employer and income fields entirely BLANK
+while writing "N/A" for Defendant's employer and income. Plaintiff
+is verifiably employed at Lake Trust Credit Union. Further,
+Plaintiff left her own public assistance field unchecked and
+checked "Unsure" for Defendant's — when in fact Defendant does NOT
+receive public assistance (VA benefits only) and the minor children
+receive SNAP benefits which Plaintiff concealed from this Court.
+SNAP eligibility requires income and household composition
+disclosure to the Michigan Department of Health and Human Services.
+Plaintiff cannot leave income blank on a sworn court document while
+reporting income to a state agency to maintain SNAP eligibility.
+The children's SNAP benefits are controlled by Plaintiff. Additionally, Plaintiff provided Defendant's Social
+Security number on this form, demonstrating access to Defendant's
+personal identifying information, while Defendant does not have
+access to the children's Social Security numbers because Plaintiff
+retains them in a locked safe.
 
 **9.** Plaintiff filed this action in Wayne County. Neither Defendant
 nor the minor children reside in Wayne County. Venue is improper.
@@ -245,8 +286,8 @@ primary physical custody of Defendant, based on the following:
 
 WHEREFORE, Defendant/Counter-Plaintiff respectfully requests:
 
-**A.** Primary physical custody of the minor children, Sahana
-Mitchell and Alana Mitchell, with the children's primary residence
+**A.** Primary physical custody of the minor children, Sahana Sage
+Mitchell and Allanna Star Mitchell, with the children's primary residence
 at 641 Samantha Ave, Lansing, MI 48910.
 
 **B.** Sole legal custody with a consultation requirement: Defendant

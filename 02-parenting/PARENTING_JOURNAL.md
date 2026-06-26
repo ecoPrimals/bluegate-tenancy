@@ -1858,11 +1858,53 @@ assistance** (or implied he does). This is a misrepresentation.
 - Her SNAP case number should be on file with Michigan DHHS and
   is discoverable
 
-**This is the third sworn misrepresentation identified**:
-1. Income: "N/A" (false — employed at Lake Trust CU)
-2. Employer: "N/A" (false — Lake Trust CU)
-3. Public assistance: attributed to DaSean (false — he doesn't
-   receive any; SHE does)
+#### Verified Statement Re-Analysis (Kevin's correction, 8:09 PM)
+
+Kevin re-examined the actual photos of the FOC 23 (IMG_5397).
+Critical distinction identified:
+
+**Shayla's section**: She LEFT HER OWN employer and income fields
+COMPLETELY BLANK — not "N/A," just empty. She also left her eye
+color, hair color, height, weight, race, and occupation ALL BLANK.
+
+**DaSean's section**: She wrote "N/A" for HIS employer and income.
+She filled in his physical description, his SSN, his addresses.
+
+**The pattern**: She made affirmative false representations about
+DaSean (he has "N/A" income/employer — false, he was the stay-at-
+home caregiver) while strategically omitting all information about
+herself. She didn't lie about her own income — she silently skipped
+it, hoping nobody would notice the blank fields.
+
+She did NOT check public assistance for herself — left it
+unchecked/blank. She checked "Unsure" for DaSean's. In reality:
+DaSean receives NO public assistance (VA benefits only). The
+CHILDREN receive SNAP benefits — and per DaSean, the money
+"always goes to" Shayla. She concealed the children's SNAP
+entirely on the form and created false doubt about DaSean.
+
+She put DaSean's SSN (372-13-0653) on this sworn form — proving
+she has full access to his PII. But DaSean doesn't know his own
+children's SSNs because Shayla controls them in a locked safe.
+
+**Sworn misrepresentations and omissions identified**:
+1. HIS income: wrote "N/A" (false — he was primary caregiver,
+   she was breadwinner; the "N/A" implies he's unemployable)
+2. HIS employer: wrote "N/A" (same false implication)
+3. HER income: LEFT BLANK (deliberate omission — she's employed
+   at Lake Trust CU)
+4. HER employer: LEFT BLANK (deliberate omission — Lake Trust CU)
+5. HIS public assistance: checked "Unsure" (false — she KNOWS
+   he doesn't receive any; creates false doubt about Defendant)
+6. HER public assistance: LEFT UNCHECKED — concealed entirely.
+   The CHILDREN receive SNAP but she didn't disclose it on the
+   form. The SNAP money "always goes to her" per DaSean —
+   children's food benefits funneled to the employed parent
+7. SNAP concealment: receiving means-tested benefits requires
+   income reporting to the state. She hid the benefit from the
+   court while presumably reporting income to qualify for it.
+   The income she reported to DHHS contradicts the blank income
+   fields on her sworn Verified Statement
 
 *Last updated: June 26, 2026*
 

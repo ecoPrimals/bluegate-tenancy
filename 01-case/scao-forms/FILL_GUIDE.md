@@ -150,7 +150,7 @@ NOTE: After Bradford apartment loss (Feb 2026), family split:
 | 41 | Occupation | Financial services / Credit union |
 | 42 | Employer | Lake Trust Credit Union |
 | 43 | Gross weekly income | Unknown — Plaintiff reported "N/A" on her Verified Statement |
-| 44 | Public assistance | **Yes — SNAP.** DaSean confirms Shayla or the girls receive SNAP benefits. Plaintiff reported "N/A" income on Verified Statement while receiving means-tested public assistance and maintaining employment at Lake Trust Credit Union. Check "Yes" and note "SNAP — recipient unknown (Plaintiff or children)" |
+| 44 | Public assistance | **Yes — SNAP (children).** DaSean confirms the CHILDREN receive SNAP but the money "always goes to" Shayla. Shayla left her own public assistance UNCHECKED on the FOC 23 and checked "Unsure" for DaSean. She concealed the children's SNAP entirely. Check "Yes" and note "Children receive SNAP benefits — Plaintiff controls and directs the funds" |
 | 45 | Other citizenship | Unknown |
 | 46 | Foreign IDs | Unknown |
 
