@@ -832,30 +832,54 @@ Shayla heart-reacted the photo. Then at 23:42:
    daughters playing in a Lansing neighborhood but said nothing
    about their happiness, activities, or stability there.
 
-#### Full Communication Pattern — All Messenger Exchanges
+#### Full Communication Timeline — Kevin ↔ Shayla (All Channels)
 
-| # | Date/Time | From | Message | Pattern |
-|---|-----------|------|---------|---------|
-| 1 | Tue ~20:01 | Shayla | "Hey Kevin, the girls said you guys wanted to take them to the lake Saturday or Sunday so I can pick them up Monday afternoon or sooner if plans have changed." | Intelligence gathering through children. Acknowledges Kevin as contact. Coming to Ingham County for pickup. |
-| 2 | Wed 07:20 | Kevin | Confirms Monday. Introduces July 4th and christening. Asks "what does your schedule look like for the next couple weeks?" | Cooperative, forward-looking, scheduling-focused. |
-| 3 | Wed–Thu | Shayla | **Seen — no reply** for ~26 hours | Avoidance when asked to commit to a schedule. |
-| 4 | Thu 07:13 | Kevin | Follow-up with farm store selfie. Two Monday pickup options (Cornerstone AM or Lansing PM). Repeats July 4th and scheduling question. | Third attempt to schedule. Both options benefit DaSean. |
-| 5 | Thu 10:01 | Shayla | "CRISIS" response: rejects Cornerstone ("bio mom moved" — false), dictates 5 PM Monday pickup, "kids will stay with me for July 4th," proposes "until the 12th" (response deadline). | Provable falsehood. Unilateral. Retention attempt through filing deadline. Still ignores scheduling question. |
-| 6 | Thu evening | Kevin | Birthday pivot: "the 5th? DaSean and I would love to bring the girls." + ukulele photo. | Warm, cooperative. Asks about Journey's birthday (Simone's child). Ignores her prior demands. |
-| 7 | Thu 23:42 | Shayla | "I'm not understanding... My plan is for them to stay Monday to Sunday or Monday to Monday" | Ignores birthday question. "My plan" — unilateral. Extended retention (7-8 days). Still no answer to any scheduling question Kevin has asked. |
+**Source**: Facebook Messenger screenshots, SMS records, in-person.
+Screenshots filed in `07-evidence/photos/messenger_history/` and
+throughout dated evidence folders.
 
-**Pattern summary**:
-- Kevin has asked scheduling questions **four times**. Shayla has
-  answered **zero**.
-- Shayla has made unilateral declarations **three times** ("until
-  the 12th," "Monday to Sunday," "Monday to Monday").
-- Shayla has used the children for intelligence **once** ("the
-  girls said").
-- Shayla has made a provable false statement **once** ("bio mom
-  moved").
-- Kevin has been cooperative, warm, and scheduling-focused in
-  every message. Shayla has been avoidant, unilateral, and
-  controlling in every response.
+**PRE-FILING (goodwill era)**:
+
+| # | Date | From | Channel | Message | Pattern |
+|---|------|------|---------|---------|---------|
+| 1 | Mar 20, 2025 10:27 AM | Shayla | Messenger | "Hey Kevin, hope you guys are doing well. Just sending love and hugs your way. Hope you're having a great day [heart]" | **She initiated.** Warm, familial. Screenshot: `messenger_history/image1.png` |
+| 2 | Mar 21, 2025 1:33 PM | Kevin | Messenger | "We are doing well, sun is finally breaking through. We've all enjoyed being outside. Hope to see y'all around Easter." | Warm, inviting, cooperative. Screenshot: `messenger_history/image2.png` |
+| 3 | Apr 1, 2025 1:17 PM | Shayla | Messenger | "Thanks Kevin. Yes. The girls have been asking when we're coming to visit. That would be great. Glad to know you guys are doing alright." | Acknowledges Kevin as family. Girls want to visit. Screenshot: `messenger_history/image2.png` |
+| — | Apr 2025 – Jun 2026 | — | — | *[GAP — need to scroll through Messenger for any messages in this period]* | — |
+
+**POST-FILING (June 2026)**:
+
+| # | Date | From | Channel | Message | Pattern |
+|---|------|------|---------|---------|---------|
+| 4 | Jun 17, evening | Shayla | Text to DaSean | Soiled underwear photo accusing neglect | Paper-trail construction. Filed complaint 4 days earlier. |
+| 5 | Jun 17, evening | Shayla | Text to Heather | "Feeling betrayed" | Cut off communication when Heather asked about beds for girls. |
+| 6 | Jun 22, 7:46 PM | Kevin | Messenger | Coordination text + photo of DaSean with girls and neighborhood kids at fire | Cooperative, warm, first outreach post-service. |
+| 7 | Jun 23, ~8:01 PM | Shayla | Messenger | "Hey Kevin, the girls said you guys wanted to take them to the lake Saturday or Sunday so I can pick them up Monday afternoon or sooner if plans have changed." | Intelligence gathering through children. Coming to Ingham County. |
+| 8 | Jun 23, 5:21 PM | Kevin | SMS | Farm store selfie, July 4th, christening, scheduling question. **Sent to wrong number (court).** Did not reach Shayla. | — |
+| 9 | Jun 25, 7:20 AM | Kevin | Messenger | Confirms Monday. Introduces July 4th + christening. "What does your schedule look like for the next couple weeks?" | Cooperative, scheduling-focused. |
+| 10 | Jun 25–26 | Shayla | Messenger | **Seen — no reply** for ~26 hours | Avoidance when asked to commit to a schedule. |
+| 11 | Jun 26, 7:13 AM | Kevin | Messenger | Follow-up with farm store selfie. Two Monday options (Cornerstone AM or Lansing PM). Repeats July 4th. | Third scheduling attempt. |
+| 12 | Jun 26, 10:01 AM | Shayla | Messenger | "I have not spoken to her and I don't know her new address... I will pick them up Monday evening like 5pm... until the 12th with me" | Provable falsehood (bio mom hasn't moved). Unilateral. Retention attempt through filing deadline. |
+| 13 | Jun 26, evening | Kevin | Messenger | Birthday pivot: "the 5th? DaSean and I would love to bring the girls." + ukulele photo. | Warm, cooperative. Journey birthday (Simone's child). |
+| 14 | Jun 26, 11:42 PM | Shayla | Messenger | "I'm not understanding... My plan is for them to stay Monday to Sunday or Monday to Monday" | "My plan." Ignores birthday question. Extended retention. |
+| 15 | Jun 27, 9:27 AM | Shayla | Messenger | "So what day would you all be picking the girls up before the 4th or will you be picking them up in the 4th?" | Assumes she has girls. Transport burden on Kevin/DaSean. Still no answers to Kevin's questions. |
+| 16 | Jun 27, 10:30 AM | Kevin | Messenger | "Girls are excited to see you. Packed and ready Monday... 4th was just an open invite... Journey's birthday the 5th? I have a little gift for her." | Cooperative. 4th reframed as invitation. Journey birthday = natural exchange point. |
+| — | Jun 27–29 | Kevin | — | **Intentional silence.** Sunday night confirmation planned. | Strategic patience. |
+| 17 | Jun 29, ~7-8 PM | Kevin | Messenger | *(PLANNED)* "Hey Shayla — just confirming, 5 PM tomorrow at 641 Samantha. Girls are packed and ready." | Logistics confirmation only. |
+
+**PATTERN SUMMARY (16 messages analyzed)**:
+- **Kevin asked scheduling questions**: 4 times. **Shayla answered**: 0.
+- **Shayla made unilateral declarations**: 3 times ("until the 12th,"
+  "Monday to Sunday/Monday," "what day would you all be picking up").
+- **Shayla used children for intelligence**: 1 time ("the girls said").
+- **Shayla made a provable false statement**: 1 time ("bio mom moved").
+- **Shayla initiated warm contact pre-filing**: Yes (March 2025).
+  Now hostile/controlling post-filing.
+- **Kevin's tone**: cooperative, warm, scheduling-focused in every
+  message across 15+ months.
+- **Shayla's tone shift**: love/hugs (2025) → unilateral control (2026).
+- **Shayla's Facebook profile**: "Shayla Mitchell" — uses DaSean's
+  name. "Lives in Bowling Green, Ohio" — not Detroit.
 
 #### Holiday Hoarding Pattern
 
@@ -2658,7 +2682,7 @@ groceries whenever he shops for himself and Heather. Kevin told
 him: if you say it because you are simply that honest with your
 daughters, that's fine — but I don't want or expect you to.
 
-Got McDonald's on the way back. NOT drinks — Dasean told them they can
+Got McDonald's on the way back. NOT drinks — Dasean pustold them they can
 all agree on 1 drink (2-liter) to pick up on the way home.
 
 **"SPRITE!"** — only unanimous decision from kids so far.
@@ -2687,4 +2711,49 @@ me. I think he's finally starting to get it.
   father. Credits his own grandfather with his path. This is a
   man who builds bridges, not walls.
 
-*Last updated: June 27, 2026 (4:36 PM)*
+---
+
+### Friday June 27 — 5:03 PM — Messenger history screenshots
+
+Kevin saved 3 screenshots from the beginning of his Facebook
+Messenger history with Shayla. Filed in:
+`07-evidence/photos/messenger_history/`
+
+**image0.png**: Shayla's Facebook profile header.
+- Name: **"Shayla Mitchell"** (uses DaSean's last name)
+- Handle: @shayla.mitchell.513325
+- "Lives in **Bowling Green, Ohio**" — NOT Detroit
+- "You're friends on Facebook"
+- "Active 1h ago"
+
+**image1.png**: March 20, 2025 at 10:27 AM — Shayla messaged Kevin:
+> "Hey Kevin, hope you guys are doing well. Just sending love and
+> hugs your way. Hope you're having a great day [heart emoji]"
+
+She initiated. Warm. Goodwill. Over a year before the filing.
+
+**image2.png**: March 21, 2025 at 1:33 PM — Kevin responded:
+> "We are doing well, sun is finally breaking through. We've all
+> enjoyed being outside. Hope to see y'all around Easter."
+
+April 1, 2025 at 1:17 PM — Shayla replied:
+> "Thanks Kevin. Yes. The girls have been asking when we're coming
+> to visit. That would be great. Glad to know you guys are doing
+> alright."
+
+Then a recent message (Monday, time 19:46) from Kevin coordinating
+pickup, with a photo of the girls at 641 Samantha.
+
+**What this establishes**:
+1. Shayla uses "Mitchell" (DaSean's name) — never legally married
+2. Her Facebook says "Lives in Bowling Green, Ohio" — not Detroit,
+   not 17370 Dresden
+3. She initiated warm contact with Kevin over a year ago — Kevin's
+   role in the family is not new or manufactured
+4. She acknowledged Kevin as part of the family: "hope you guys,"
+   "the girls have been asking when we're coming to visit"
+5. The contrast with her current posture is stark: March 2025 =
+   love and hugs. June 2026 = sole custody filing, Father's Day
+   service, financial concealment
+
+*Last updated: June 27, 2026 (5:03 PM)*
