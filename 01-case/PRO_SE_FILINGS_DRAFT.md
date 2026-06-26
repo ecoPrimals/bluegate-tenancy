@@ -283,15 +283,30 @@ identifying information, while Defendant does not have access to
 the children's Social Security numbers because Plaintiff retains
 all vital documents in a locked safe.
 
-**9.** Plaintiff's proposed parenting time schedule assigns Father
-parenting time on Wednesday — the same day Defendant attends
-classes in Detroit — effectively forcing Defendant to choose
-between his VA-funded education and time with his children. This
-schedule was crafted using class schedule information Plaintiff
-received the day before filing. The parenting time proposal is
-designed to undermine Defendant's ability to pursue career
-development and financial independence, not to serve the
-children's best interests.
+**9.** Plaintiff's parenting time attachment uses cooperative
+language — "meaningful relationship with both parents," "both
+parents shall share information," "location sharing on devices not
+permitted" — while simultaneously filing for sole legal custody,
+sole physical custody, and unilateral passport authority. The
+cooperative language on the parenting time page contradicts the
+substance of every other document Plaintiff filed:
+
+- Plaintiff wrote "both parents shall share information" while
+  leaving her own income and employer BLANK on the Verified
+  Statement.
+- Plaintiff wrote "location sharing on devices not permitted on
+  other parent's time" while maintaining one-way location tracking
+  on the children's devices without Defendant's knowledge.
+- Plaintiff proposed a 4-hour Right of First Refusal that would
+  apply to Defendant — the primary caregiver — while Plaintiff
+  works full-time at Lake Trust Credit Union and would require
+  far more childcare coverage during her own parenting time.
+- Plaintiff's proposed schedule assigns Father parenting time on
+  Wednesday — the same day Defendant attends classes in Detroit —
+  forcing Defendant to choose between his VA-funded education and
+  time with his children. This schedule was crafted using class
+  information Plaintiff received from Defendant's support network
+  the day before filing.
 
 **10.** Plaintiff filed this action in Wayne County. Neither Defendant
 nor the minor children reside in Wayne County. Venue is improper.

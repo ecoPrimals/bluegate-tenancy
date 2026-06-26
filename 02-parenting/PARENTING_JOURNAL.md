@@ -1926,6 +1926,27 @@ children's SSNs because Shayla controls them in a locked safe.
    cooperative family conversation to immediately file a custody
    complaint designed to undermine DaSean's education and
    financial trajectory.
+
+#### Trojan Horse Analysis — Parenting Time Attachment vs. Filing
+
+Kevin identified (8:35 PM) that the parenting time attachment
+(IMG_5396) is a **Trojan horse** — cooperative language masking
+a filing for total control. Key contradictions:
+
+| Parenting Time Page Says | Rest of Filing Does |
+|---|---|
+| "Meaningful relationship with both parents" | Requests SOLE legal + SOLE physical custody |
+| "Both parents shall share information" | Left her OWN info BLANK on Verified Statement |
+| "Location sharing not permitted" | She maintains ONE-WAY tracking on kids' devices |
+| 4-hr Right of First Refusal (targets Father) | SHE works full-time and needs more childcare |
+| "Major decisions communicated" | Requests sole legal = she decides everything |
+| "Mother shall maintain passports" | After undisclosed international trip to Senegal |
+
+The parenting time page was not legally required. She chose to
+include it to make the filing appear cooperative to a judge who
+skims the surface. But the substance of the complaint — sole
+custody, blank financials, passport control, reactive scheduling
+— reveals the actual intent: total control, not co-parenting.
 3. HER income: LEFT BLANK (deliberate omission — she's employed
    at Lake Trust CU). She told the truth about HIM to make him
    look bad, while hiding her own employment to avoid looking
