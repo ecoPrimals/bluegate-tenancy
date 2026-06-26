@@ -353,7 +353,18 @@ primary physical custody of Defendant, based on the following:
 - **(j) Willingness to facilitate relationship with other parent**:
   Defendant's support network has made repeated cooperative overtures
   to Plaintiff, including offers of housing, childcare, and family
-  activities — all declined or ignored.
+  activities — all declined or ignored. Plaintiff's parenting time
+  attachment uses cooperative language ("both parents shall share
+  information") while Plaintiff has a documented pattern of
+  withholding information from Defendant: concealing international
+  travel, concealing employment and income on sworn filings,
+  concealing children's SNAP benefits, retaining all vital
+  documents (birth certificates, Social Security cards, medical
+  records) in a locked safe inaccessible to Defendant, and using
+  the children as intermediaries for information gathering rather
+  than communicating directly. A third-party witness (non-party
+  homeowner) can testify to this pattern over the past year.
+  Plaintiff demands cooperation she does not provide.
 
 ### RELIEF REQUESTED
 

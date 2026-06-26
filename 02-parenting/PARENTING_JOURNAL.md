@@ -1947,6 +1947,30 @@ include it to make the filing appear cooperative to a judge who
 skims the surface. But the substance of the complaint — sole
 custody, blank financials, passport control, reactive scheduling
 — reveals the actual intent: total control, not co-parenting.
+
+**Kevin's testimony (8:37 PM)**: Kevin states he can testify that
+Shayla has NOT been providing information or cooperating in good
+faith over the past year — the very behavior she demands from
+DaSean and wrote into the parenting time page. Documented pattern
+of one-way demands:
+
+- Demands "share information" → hid Senegal trip, hid employment,
+  hid income, hid SNAP, left Verified Statement blank
+- Demands "both parents" cooperation → filed for SOLE custody
+- Demands "location sharing not permitted" → maintains one-way
+  tracking on children's devices without DaSean's knowledge
+- Demands document access → controls all vital documents (birth
+  certificates, SSNs, medical records) in a locked safe DaSean
+  cannot access
+- Demands communication → uses children for intelligence gathering
+  ("the girls said you guys wanted to take them to the lake")
+  rather than communicating directly with DaSean
+- Demands Right of First Refusal → she works full-time and would
+  need this more than the primary caregiver
+
+Kevin can testify to this pattern as a non-party third-party
+witness with no custody stake. His observations span the past
+year of direct involvement with DaSean and the children.
 3. HER income: LEFT BLANK (deliberate omission — she's employed
    at Lake Trust CU). She told the truth about HIM to make him
    look bad, while hiding her own employment to avoid looking
