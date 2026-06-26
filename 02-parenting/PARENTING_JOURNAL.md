@@ -875,6 +875,29 @@ cooperative language on paper, controlling behavior in practice.
 
 *Screenshot saved. Logged by Kevin, June 27, 2026, 6:57 AM*
 
+#### Kevin's Response Sent — Friday ~7:20 AM
+
+Kevin sent the Simone play message (drafted Thursday night):
+extended invitation to Simone's kids (Amir and Journey) to come
+play with their cousins in Lansing. Mentioned July 4th fireworks
+in Lansing. Did NOT engage with Shayla's "My plan" or "Monday to
+Monday" demands. Did NOT say no to anything. Did NOT mention
+beds, transportation, Right of First Refusal, or work schedule.
+
+**Strategic notes held in reserve (for court/attorney only):**
+- Shayla works full-time at Lake Trust CU. Every workday she
+  "has custody," she's handing the children to family members
+  for 8+ hours — triggering her own proposed 4-hour Right of
+  First Refusal (IMG_5396). DaSean should be called first.
+- The girls don't have their own beds at 17370 Dresden (6+
+  adults in the house). At 641 Samantha they have their own room.
+- Transportation is Shayla's responsibility — she has a car,
+  DaSean doesn't, Kevin and Heather are not obligated.
+- Shayla told Heather her family is "not supportive" — but her
+  filing puts the children in that same family's house.
+
+*Waiting for Shayla's response. Every outcome documented.*
+
 ---
 
 ### Note on the Lease — Kevin Mok, June 25, 2026
