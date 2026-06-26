@@ -1896,9 +1896,15 @@ children's SSNs because Shayla controls them in a locked safe.
    when his grandmother died of an OD (family tragedy). He has
    had multiple jobs — employment history available on resume.
    The "N/A" without context makes him look unemployable.
-2. HIS employer: wrote "N/A" — same selective truth. He was
-   between jobs, not incapable of working. He is NOW employed
-   (Homegrown, Lansing) and enrolled in DSDT College.
+2. HIS employer/occupation: wrote "N/A" — but DaSean was
+   enrolled in or accepted to DSDT College VET TEC 2.0 BEFORE
+   Shayla filed on June 13. She KNEW about the classes. His
+   occupation should have been listed as "Student" — a VA-funded
+   career program with a housing allowance. She wrote "N/A" to
+   make him look like he had no prospects.
+   **ACTION**: Confirm exact DSDT application/acceptance date
+   with DaSean. If enrollment predates June 13, this is another
+   deliberate omission on the sworn statement.
 3. HER income: LEFT BLANK (deliberate omission — she's employed
    at Lake Trust CU). She told the truth about HIM to make him
    look bad, while hiding her own employment to avoid looking

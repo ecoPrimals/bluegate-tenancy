@@ -90,9 +90,14 @@ Plaintiff's financial position remains invisible to the Court.
 Strategically leaving income and employer blank on a statement
 signed under penalty of perjury — while knowing the answers — is
 a material omission designed to avoid financial disclosure and
-child support obligations. Defendant is now employed at Homegrown
-restaurant in Lansing, MI and enrolled in DSDT College (VA VET
-TEC 2.0 program).
+child support obligations. Defendant was enrolled in or accepted
+to DSDT College's VA VET TEC 2.0 program — a federally funded
+career training program with a housing allowance — prior to
+Plaintiff's filing on June 13, 2026. Plaintiff was aware of this
+enrollment. Despite this, Plaintiff wrote "N/A" for Defendant's
+occupation rather than "Student," further obscuring Defendant's
+trajectory from the Court. Defendant is now also employed at
+Homegrown restaurant in Lansing, MI.
 
 **8.** As to Plaintiff's request for passport authority and
 international travel: **DENIED.** Plaintiff traveled internationally
@@ -233,13 +238,17 @@ requests passport authority for the minor children in her Complaint.
 perjury, contains a pattern of selective disclosure and deliberate
 financial concealment. Plaintiff wrote "N/A" for Defendant's
 employer and income while leaving her OWN employer and income
-fields entirely BLANK. Defendant was between employment at the
-time of filing — his unemployment resulted from selling his car
-to maintain the family's rent, Plaintiff charging Defendant to
-use her vehicle to commute to work (a form of financial control),
-and a family loss. Plaintiff, meanwhile, is verifiably employed
-at Lake Trust Credit Union and chose to conceal this from the
-Court.
+fields entirely BLANK. Defendant was between traditional employment at the time of filing,
+but was enrolled in or accepted to DSDT College's VA VET TEC 2.0
+program — a federally funded career training program with a
+housing allowance — and Plaintiff was aware of this enrollment.
+Plaintiff wrote "N/A" for Defendant's occupation rather than
+"Student." Defendant's gaps in employment resulted from selling
+his car to maintain the family's rent, Plaintiff charging
+Defendant to use her vehicle to commute to work (a form of
+financial control), and a family loss. Plaintiff, meanwhile, is
+verifiably employed at Lake Trust Credit Union and chose to
+conceal this from the Court.
 
 Further, Plaintiff left her own public assistance field unchecked
 and checked "Unsure" for Defendant's — when in fact Defendant does
