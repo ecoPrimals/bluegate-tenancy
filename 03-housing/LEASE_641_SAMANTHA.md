@@ -132,7 +132,7 @@ Authorized occupants:
 
 - DaSean Mitchell (Tenant)
 - Sahana Mitchell (child, age 9)
-- Alana Mitchell (child, age 7)
+- Allanna Mitchell (child, age 7)
 
 No other persons shall reside at the Premises without prior written consent of
 Landlord.

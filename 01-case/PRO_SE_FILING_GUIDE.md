@@ -71,7 +71,7 @@ https://michiganlegalhelp.org/resources/family/do-it-yourself-answer-and-counter
 | Form | Description | Copies | Notes |
 |------|-------------|--------|-------|
 | **Counterclaim for Custody, Parenting Time, and Child Support** | DaSean's affirmative request for custody, support, parenting time | 3 | This is the offensive filing |
-| **Affidavit of Parentage** | For each child (Sahana + Alana) | 3 each | Establishes DaSean as legal father |
+| **Affidavit of Parentage** | For each child (Sahana + Allanna) | 3 each | Establishes DaSean as legal father |
 | **UCCJEA Affidavit (MC 416)** | Uniform Child Custody Jurisdiction Enforcement Act | 3 | **Must be notarized.** Lists children's addresses for past 5 years, any other custody proceedings |
 | **Verified Statement (FOC 23)** | Friend of the Court financial information | 3 | Children's info, insurance, SSNs, addresses |
 | **Application for IV-D Child Support Services (DHS-1201D)** | Requests FOC child support enforcement | 3 | Triggers formal child support calculation |
@@ -160,7 +160,7 @@ For each paragraph in Shayla's complaint, DaSean responds:
 
 DaSean's counterclaim should request:
 
-1. **Primary physical custody** of Sahana and Alana
+1. **Primary physical custody** of Sahana and Allanna
 2. **Sole legal custody** with consultation requirement — Shayla is
    informed and heard on major decisions; DaSean has final authority
 3. **Child support from Shayla** per Michigan Child Support Formula
@@ -186,7 +186,7 @@ DaSean needs to list:
 - Prior: [Detroit addresses — confirm with DaSean]
 - `[CONFIRM]`: Complete 5-year address history
 
-**Alana (DOB [CONFIRM])**:
+**Allanna (DOB [CONFIRM])**:
 - Current: 641 Samantha Ave, Lansing, MI 48910 (with DaSean)
 - Prior: [Detroit addresses — confirm with DaSean]
 - `[CONFIRM]`: Complete 5-year address history
@@ -222,7 +222,7 @@ DaSean must provide:
    MI 48910. Defendant has a documented residential lease at this
    address. (Attach lease as exhibit.)
 
-3. The minor children, Sahana Mitchell and Alana Mitchell, currently
+3. The minor children, Sahana Mitchell and Allanna Mitchell, currently
    reside with Defendant at 641 Samantha Ave, Lansing, Ingham County.
    They have resided there continuously since on or about June 13,
    2026, the date Plaintiff signed the Complaint.

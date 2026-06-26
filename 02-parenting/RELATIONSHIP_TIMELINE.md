@@ -119,7 +119,7 @@ beyond his debt? Was there a specific timeline discussed for filing?
 
 - **Kevin and Heather legally married at Hawk Island, Lansing.**
 - **DaSean and Shayla were both present.**
-- **Sahana and Alana were the flower girls.**
+- **Sahana and Allanna were the flower girls.**
 - Officiant: **Dalton** (Kevin's contact from Michigan Works).
 - Other Lansing friends present.
 
@@ -137,7 +137,7 @@ girls have a documented, joyful connection to this home.
 
 - Kevin, Heather, DaSean, and Shayla spend time together as families.
 - Museums, holiday events, local outings (Hawk Island beach).
-- Girls (Sahana and Alana) grow attached to Kevin and Heather.
+- Girls (Sahana and Allanna) grow attached to Kevin and Heather.
 - **Both parents separately** told Kevin and Heather that the girls
   always asked when they would see them again, go to museums, or go
   to the beach.
@@ -282,9 +282,13 @@ this section carefully with the attorney and fill in what he can verify.
   — previously their relationship had been cordial.
 - Shayla's response: **"Fuck you."**
 - DaSean's sister told DaSean about the hostile response after the fact.
-- `[CONFIRM WITH DASEAN]`: Which sister? Approximate date? Was the
-  outreach by text, call, or in person? Is the hostile response preserved
-  in a text/message?
+- **Confirmed**: The sister is Simone (Shayla's sister who was also
+  her ride/transport). The "fuck you" exchange happened in connection
+  with the Instagram/police incident — Simone told Shayla that posting
+  the texts was "dirty laundry airing," and the falling out between
+  DaSean and Simone occurred then.
+- `[STILL NEEDED]`: Was the hostile response preserved in text/message?
+- *Confirmed by DaSean via Kevin, June 26, 2026*
 
 **For attorney**: Another data point on Factor (j). When DaSean's family
 attempted to bridge the conflict or maintain communication, Shayla
@@ -353,13 +357,28 @@ Shayla chose to burn the bridge.
 
 ### Police Called
 
-- Shayla called the police on DaSean — once or twice. Exact details
-  unclear.
-- `[CONFIRM WITH DASEAN]`: Dates? What were the circumstances? What
-  was the outcome? Were charges filed? Was he arrested? Any police
-  reports? **The attorney NEEDS to know this regardless of what happened.**
-  If there are police reports, they will come out. Better to disclose
-  now than be surprised.
+- Shayla called the police on DaSean — **twice**, both at 37055
+  Bradford Rd Apt 214, Sterling Heights, MI. **Zero charges, zero
+  arrests** on both occasions.
+- **Incident 1**: DaSean and Shayla fighting over text. DaSean texted
+  words to the effect of "if you send someone over here I'll put they
+  ass in the ground." Shayla had already posted the text conversation
+  to her Instagram stories publicly to shame him. Shayla's sister
+  Simone told Shayla that was "dirty laundry airing" — this is when
+  the falling out between DaSean and Simone occurred (the "fuck you"
+  exchange). Shayla used the text to call police, claiming she felt
+  unsafe. DaSean was at the apartment talking to his cousin Eric when
+  police knocked. He opened the door to find Shayla AND police — an
+  ambush. No charges filed.
+- **Incident 2**: Shayla felt "threatened" when DaSean was "too close"
+  — after she had been poking him. DaSean reports Shayla hit him
+  "sometimes, not often." Shayla called the cops. DaSean left the
+  house. A couple days later he received a call from a private number
+  — a detective. DaSean does not remember the detective's name or
+  badge number. No charges filed.
+- **FOIA pending**: Sterling Heights PD records division, for both
+  incident reports at 37055 Bradford Rd Apt 214.
+- *Confirmed by DaSean via Kevin, June 26, 2026*
 
 ### Bio Grandmother's Death
 
@@ -368,8 +387,13 @@ Shayla chose to burn the bridge.
   couple of decades.
 - Shayla showed no compassion during this loss. Kevin's characterization:
   "merciless and cruel."
-- `[CONFIRM WITH DASEAN]`: Approximate date? Was this before or after
-  the lease collapse? How did Shayla respond? Any texts?
+- DaSean lost his job at this time — he was Ubering with the car when
+  the grandmother died. The loss and the lease collapse are connected:
+  the job loss contributed to the inability to maintain rent, which
+  led to selling the car, which further reduced income.
+- `[STILL NEEDED]`: Approximate date of grandmother's death? Shayla's
+  specific response?
+- *Employment/car connection confirmed by DaSean via Kevin, June 26, 2026*
 
 ### Lease Collapse
 
@@ -381,9 +405,16 @@ Shayla chose to burn the bridge.
     eviction on his record
   - Despite these efforts, the girls' belongings were lost when the
     lease ended
-- `[CONFIRM WITH DASEAN]`: Address of the apartment? Lease dates?
-  Eviction filing or just non-renewal? Records of VA payment going to
-  rent? Car sale documentation?
+- **Address confirmed**: 37055 Bradford Rd Apt 214, Sterling Heights,
+  MI. Family lived there 2020 to February 2026. Shayla paid the last
+  month. DaSean has evidence of VA funds being used for housing
+  throughout. DaSean sold his car to keep paying rent. He had to Uber
+  to work because Shayla charged him to use her car. He lost a position
+  when his grandmother died of an OD — he was Ubering with the car
+  at the time.
+- `[STILL NEEDED]`: Exact lease dates, eviction vs. non-renewal, car
+  sale documentation, VA payment records.
+- *Address and car sale confirmed by DaSean via Kevin, June 26, 2026*
 
 ### Phone Control
 
@@ -572,7 +603,7 @@ While waiting for Shayla, Kevin interacted with Simone and her children
 - **Kevin brought a ukulele** (Fender, teal blue) anticipating the
   delays, was strumming and hanging out with the kids — particularly
   Journey — while waiting. This is the same instrument practice he
-  later extended to Sahana and Alana by purchasing three ukuleles
+  later extended to Sahana and Allanna by purchasing three ukuleles
   from Music Manor on June 25. The enrichment is consistent and
   predates the custody filing.
 - **Kevin told Simone directly** that 641 Samantha is a safe spot for

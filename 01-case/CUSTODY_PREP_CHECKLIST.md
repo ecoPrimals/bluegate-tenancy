@@ -166,7 +166,7 @@ work.
 ### Children
 
 - **Sahana Mitchell** — DOB: ________ (age 9)
-- **Alana Mitchell** — DOB: ________ (age 7)
+- **Allanna Mitchell** — DOB: ________ (age 7)
 - DaSean is on both birth certificates: **YES**
 
 ---
@@ -262,7 +262,7 @@ work.
 
 | When | What Happened | Who Did It | Evidence |
 |------|--------------|-----------|----------|
-| ________ | Alana born (~2019). Who was primary caregiver from birth? | | |
+| ________ | Allanna born (~2019). Who was primary caregiver from birth? | | |
 | ________ | Sahana born (~2017). Who was primary caregiver from birth? | | |
 | ________ | Who was home with the kids day-to-day as babies/toddlers? | | |
 | ________ | When did DaSean become the stay-at-home parent? | | |

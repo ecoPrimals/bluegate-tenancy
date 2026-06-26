@@ -1,7 +1,7 @@
 # Parenting Time Calendar — Who Has the Girls?
 
 **Purpose**: Visual day-by-day record showing which parent has physical
-custody of Sahana and Alana. Demonstrates that DaSean has been the
+custody of Sahana and Allanna. Demonstrates that DaSean has been the
 continuous custodial parent and Shayla's actual parenting time is minimal.
 
 **Key fact**: DaSean chose both girls' names — Sahana and Allanna.
@@ -124,7 +124,7 @@ gatekeeping — and it maps directly to Factor (j).
      Girls    Bikes,  Farm    Today
      with     neigh-  store,
      DaSean.  bor     play-
-     Alana    girl,   ground,
+     Allanna    girl,   ground,
      bedwet.  Home-   campfire.
              grown    DaSean
              intrvw.  reads

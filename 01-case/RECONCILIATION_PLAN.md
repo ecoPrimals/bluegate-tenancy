@@ -188,7 +188,7 @@ their legal marriage and as a professional in housing stability.
 
 **What the covenant means in practice**:
 
-- The safe space extends to **all the children**: Sahana, Alana,
+- The safe space extends to **all the children**: Sahana, Allanna,
   Amir, Journey, Leilani, and any child who comes through that door
 - It extends to **Shayla**: DaSean can make himself scarce. Shayla
   can stay the night. The house serves the children first, and the
@@ -230,7 +230,7 @@ who won and a mother who was allowed to recover.
 If Shayla moves to Lansing, transfers to the Lake Trust branch on
 Miller Road, gets an apartment, and shows up for her daughters on
 schedule — that's the victory. Not the court order. Not the child
-support check. The victory is Sahana and Alana growing up knowing
+support check. The victory is Sahana and Allanna growing up knowing
 both their parents showed up.
 
 DaSean will carry them. I will carry him. And if Shayla lets us,

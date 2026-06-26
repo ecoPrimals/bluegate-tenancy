@@ -1,7 +1,7 @@
 # School Options — Lansing vs. Detroit
 
 **For**: Sahana Mitchell (age 9, DOB 05/07/2017, entering 4th grade)
-        Alana Mitchell (age 7, DOB 01/14/2019, entering 2nd grade)
+        Allanna Mitchell (age 7, DOB 01/14/2019, entering 2nd grade)
 **Address**: 641 Samantha Ave, Lansing, MI 48910 (Old Everett)
 **District**: Lansing School District (open enrollment)
 **Date**: June 22, 2026
@@ -26,7 +26,7 @@
 | **Resources & Environment** | **9.2/10** (Excellent) |
 | **Diversity** | 76% minority enrollment |
 
-**Covers both girls**: Sahana (4th grade) and Alana (2nd grade) both fit
+**Covers both girls**: Sahana (4th grade) and Allanna (2nd grade) both fit
 within the PK–4 range for the 2026–2027 school year.
 
 **Key strength**: The student *progress* score (8.9/10) is more meaningful

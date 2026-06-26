@@ -34,7 +34,7 @@ and Motion to Change Venue.**
 
 ### 1. Status Quo — DaSean Is the Custodial Parent
 
-The minor children, Sahana Mitchell (DOB 05/07/2017) and Alana
+The minor children, Sahana Mitchell (DOB 05/07/2017) and Allanna
 Mitchell (DOB [CONFIRM]), have been residing with their father,
 DaSean Mitchell, at 641 Samantha Ave, Lansing, MI 48910 (Ingham
 County) continuously since on or about June 13, 2026.

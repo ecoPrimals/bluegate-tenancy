@@ -141,12 +141,15 @@ Complaint, Shayla returned from Senegal to Cornerstone, gathered
 intelligence from Kevin about DaSean's Lansing plans, and signed
 the next day.
 
-`[CONFIRM WITH DASEAN]`: Exact date Kevin drove DaSean and girls
-from Cornerstone to Lansing — was it the evening of June 12 (the
-same day as Shayla's return/intelligence gathering)? Or the
-following day (June 13, same day she signed)? If the children were
-en route to or already in Lansing on June 13, Shayla filed claiming
-they lived at Dresden while knowing they were in Ingham County.
+**PARTIALLY RESOLVED**: Kevin picked up DaSean and the girls from
+Cornerstone on June 12 — the same day Shayla returned from Senegal.
+Kevin told Shayla about DaSean's Mon-Wed class schedule during that
+visit. Shayla signed the complaint the next day (June 13). The
+children moved to Lansing on or about June 13. Shayla filed claiming
+they lived at Dresden while knowing they were leaving with Kevin.
+*Confirmed by Kevin, June 26, 2026.*
+`[STILL NEEDED]`: Exact time of departure from Cornerstone on June 12
+— did they leave that evening or the next morning?
 
 ---
 
@@ -330,9 +333,13 @@ show intent and preparation — not a scramble in response to a lawsuit.
 
 ## June 2026
 
-### ~June 13–14, 2026 — Kevin Picks Up DaSean and Girls from Detroit
+### June 12, 2026 — Kevin Picks Up DaSean and Girls from Detroit
 
-`[CONFIRM WITH DASEAN]`: Exact date needed.
+**Date confirmed**: June 12, 2026. Kevin picked up DaSean and the
+girls from Cornerstone. Shayla returned from Senegal the same day.
+Kevin spent hours with the family (Simone, Amir, Journey, Alex,
+MeeMaw). Kevin told Shayla about DaSean's Mon-Wed class schedule.
+*Confirmed by Kevin, June 26, 2026.*
 
 **Context**: After days of delay tactics from Shayla's family (shifting
 excuses about laundry, flight delays, guilt trips), Kevin drove to
@@ -430,7 +437,7 @@ narrative context.
 
 | Event | Detail |
 |-------|--------|
-| Morning | **Alana (7) wet the bed.** Per DaSean, bedwetting was **not common before the separation.** This is the first overnight at 641 Samantha following papers being served the day prior. |
+| Morning | **Allanna (7) wet the bed.** Per DaSean, bedwetting was **not common before the separation.** This is the first overnight at 641 Samantha following papers being served the day prior. |
 | Daytime | Kevin purchased a second bicycle and helmets for both daughters. Both girls now have bikes at 641 Samantha. |
 | Daytime | **Both daughters riding bikes and playing with a neighbor girl across the street (same age).** Community integration — the girls are making friends in the neighborhood organically. |
 | | DaSean has job interview scheduled for Tuesday June 23 with **Homegrown** (cannabis dispensary, Lansing). |
@@ -524,7 +531,7 @@ parental rights. The attorney should probe this directly.
 | ~10:15 AM | Kevin tells DaSean to wake the girls up — Kevin is going to grab allergy meds for Jolly (one of two Rottweilers at 4422 Southgate; both dogs love the girls) and will take the daughters to the **farm store to see baby chicks** while DaSean interviews. |
 | | DaSean's response: big grin. |
 | (Mid-morning) | **DaSean interviews at Homegrown** (cannabis dispensary, ~0.5 mi from 641 Samantha). |
-| (Mid-morning) | **Kevin takes Sahana and Alana to farm store.** Enrichment activity, childcare covered, DaSean free to focus on employment. |
+| (Mid-morning) | **Kevin takes Sahana and Allanna to farm store.** Enrichment activity, childcare covered, DaSean free to focus on employment. |
 
 **For the record**: This morning shows the support system functioning
 exactly as designed:
@@ -546,8 +553,8 @@ happy and sleeping in. This is what a functioning system looks like.
 | Time (approx.) | Event |
 |-----------------|-------|
 | (Late morning) | DaSean returns from Homegrown interview in good spirits. |
-| (Late morning) | Kevin takes Sahana and Alana to **Amson Vet Clinic** (picking up allergy meds for Olly the Rottweiler), then to **Family Farm and Home** ("the farm store"). |
-| (At farm store) | Girls tour the store — see baby chicks at various developmental stages. **Photo taken of girls near giant metal chicken sculpture.** Alana wanted the sunflower sculpture instead — sisters argued briefly, Kevin worked through communication (Alana was whining/crying and hard to understand). Normal sibling dynamics, resolved with patience. |
+| (Late morning) | Kevin takes Sahana and Allanna to **Amson Vet Clinic** (picking up allergy meds for Olly the Rottweiler), then to **Family Farm and Home** ("the farm store"). |
+| (At farm store) | Girls tour the store — see baby chicks at various developmental stages. **Photo taken of girls near giant metal chicken sculpture.** Allanna wanted the sunflower sculpture instead — sisters argued briefly, Kevin worked through communication (Allanna was whining/crying and hard to understand). Normal sibling dynamics, resolved with patience. |
 | (At farm store) | **Girls insisted Kevin take a selfie with them.** Spontaneous — shows comfort and affection with Kevin, not performative. |
 | (Drive back) | **DaSean called Kevin to check that the girls weren't giving him any trouble.** Active parenting — checking in on his daughters' welfare even when he's not with them. |
 | (Afternoon) | Kevin stopped by **Heather's workplace** (Tenant Resource Center, off Miller near the Meijer ~1 mile south of 641 Samantha) to move items inside. |
@@ -737,9 +744,10 @@ was in danger," the police calls may actually support DaSean's case
 rather than undermine it. But the attorney needs the full picture
 before any strategy is built around this.
 
-`[CONFIRM WITH DASEAN — PRIORITY]`: Full details of police calls.
-Dates, circumstances, who called, who was named, outcome. This cannot
-be a surprise in court.
+**RESOLVED**: Police call details fully confirmed by DaSean via Kevin,
+June 26, 2026. Two incidents at 37055 Bradford Rd Apt 214, Sterling
+Heights. Both zero charges, zero arrests. See journal entry at 8:05 PM
+June 26 for full details. FOIA request to Sterling Heights PD pending.
 
 ---
 
@@ -895,7 +903,7 @@ Documentation). Photos from parenting time go in `../07-evidence/photos/` with d
 **DaSean**: On Zoom for school orientation/class meeting. Making
 progress on his own education while parenting. Girls in basement
 playing ukuleles that Kevin purchased from Music Manor ($30-range
-sopranos — three total, one each for Sahana, Alana, and neighbor
+sopranos — three total, one each for Sahana, Allanna, and neighbor
 Leilani). Kevin plays ukulele and brought one to Detroit pickup —
 this is a natural extension of enrichment already happening in
 the household.
@@ -991,7 +999,7 @@ courtroom directly.
 #### Wednesday June 25, ~5:00 PM — Parenting Moment
 
 **Sahana recovering**: Looked significantly better by late afternoon.
-Now playing with Alana and neighbor Leilani — all three outside.
+Now playing with Allanna and neighbor Leilani — all three outside.
 
 **Girls asked Kevin to go to the park** (Kendon Elementary area).
 Kevin said no — busy with attorney outreach. Girls accepted it
@@ -1023,7 +1031,7 @@ everything a judge needs to see:
 Kevin went to grab a used mini-fridge to replace the porch cooler
 full of kids' drinks. Before leaving, went to confirm DaSean was
 back from the store. **Heard guitar being practiced in the basement.**
-Three girls (Sahana, Alana, Leilani) playing together in the bedroom.
+Three girls (Sahana, Allanna, Leilani) playing together in the bedroom.
 Kevin left him be and went for the fridge.
 
 Returned approximately one hour later. Kids back outside on bikes.
@@ -1127,7 +1135,7 @@ includes:
 - If she picks Option 1, DaSean's bio mom provides transition
   childcare — his support network facilitating her parenting time
 - If she picks Option 2, Kevin plans to have all kids (Sahana,
-  Alana, Leilani) playing outside when she arrives — she sees the
+  Allanna, Leilani) playing outside when she arrives — she sees the
   integrated neighborhood
 - July 4th scheduling hook is now in its third repetition. If she
   continues to avoid answering, the documented pattern of avoidance
@@ -1174,7 +1182,7 @@ carry everything else." DaSean agreed. This is how that looks.
 
 | Date | Item | Cost | Purpose |
 |------|------|------|---------|
-| June 25 | 3x ukuleles from Music Manor | ~$90-120 | Musical enrichment for Sahana, Alana, and neighbor Leilani |
+| June 25 | 3x ukuleles from Music Manor | ~$90-120 | Musical enrichment for Sahana, Allanna, and neighbor Leilani |
 | June 25 | Used mini-fridge | ~$30-50 | Replace porch cooler — kids' drinks |
 | June 25 | Dog meds (Jolly, Mason Vet) | ~$30+ | Household pet care |
 | June 25 | Groceries (Aldi) | ~$50+ | Family food |
@@ -1690,15 +1698,15 @@ WORST_CASE_OPS.md.
 
 ### Thursday, June 26, 2026 — ~6:15 PM
 
-#### Erin Meal Delivery + Alana Food Conversation
+#### Erin Meal Delivery + Allanna Food Conversation
 
 Kevin walked to 722 Samantha with tinfoil-wrapped food for Erin:
 smoked pork butt, smoked sweet potatoes, and pita bread.
 
-On the walk, Alana and Leilani spotted Kevin and asked about the
-tinfoil. Asked to come along. Kevin talked with Alana about the
+On the walk, Allanna and Leilani spotted Kevin and asked about the
+tinfoil. Asked to come along. Kevin talked with Allanna about the
 sweet potatoes — she doesn't really like them (but Leilani does).
-Alana said she doesn't like how some food smells. Kevin made a
+Allanna said she doesn't like how some food smells. Kevin made a
 joke about "pork butt" and had both girls smell the sweet potatoes
 and smoked pork. All three agreed it smelled great.
 
@@ -1707,7 +1715,7 @@ that he and Erin are friends now, and that all the yelling earlier
 was because they were both doing the same thing — watching out for
 the kids. Handed her the food. Her response: **"God bless."**
 
-Leilani and Alana stuck around afterward. Leilani said she has a
+Leilani and Allanna stuck around afterward. Leilani said she has a
 special candy at her house (Hi-Chews) that they don't have at
 Southgate. Kevin noted this — good candy to buy for Leilani to
 share with the girls from time to time. Kevin specifically does
@@ -1717,9 +1725,9 @@ not want to step on Leilani's kindness by stocking them himself.
 - Kevin cooked extra and delivered a meal to a 65-year-old neighbor
   with no furnace, the same day she confronted him. The support
   network extends outward
-- Alana walked with Kevin voluntarily — she feels safe with him
+- Allanna walked with Kevin voluntarily — she feels safe with him
   and initiates interactions
-- The food conversation with Alana is a small parenting moment:
+- The food conversation with Allanna is a small parenting moment:
   Kevin engaged her about her food preferences, didn't force
   anything, made it fun. That's Factor (a) in miniature
 - Erin's "God bless" after "leave the kids alone" is a complete

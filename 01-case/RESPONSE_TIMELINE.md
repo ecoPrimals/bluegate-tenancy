@@ -403,7 +403,7 @@ After service, her choices narrow:
 | Hire an attorney | With what money? Income is "N/A" per her own filing. If she pays an attorney, she proves the lie. If she doesn't, she's pro se against a represented opponent with a binder. |
 | Respond pro se | She's now answering a counter-petition, discovery requests, a venue challenge, a passport flag, AND a request that she lose decision-making authority. Pro se against a prepared respondent. |
 | Accept the consultation model | Honestly the best outcome for her. She keeps generous parenting time (~30–35%), stays informed on all decisions, avoids the income lie going deeper, avoids discovery. The kids are in a better school. She just can't control anymore. |
-| Settle / negotiate | This is the ideal outcome for the kids. DaSean's generous proposed parenting time shows willingness to co-parent. If she comes to the table, everyone wins — especially Sahana and Alana. |
+| Settle / negotiate | This is the ideal outcome for the kids. DaSean's generous proposed parenting time shows willingness to co-parent. If she comes to the table, everyone wins — especially Sahana and Allanna. |
 | Ignore / default | If she fails to respond to the counter-petition, DaSean can move for default judgment on sole legal + primary physical. |
 | Escalate (emergency motions, false allegations) | Possible, but she's now on the record with an income lie. Every escalation gets scrutinized harder. And she's fighting against a consultation model, not exclusion — what's her argument? "I should be able to block my children's school enrollment"? |
 

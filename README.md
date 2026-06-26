@@ -184,7 +184,7 @@ bluegate-tenancy/
 ## Case Summary (One Page)
 
 **DaSean Mitchell** is a US Army veteran and the primary caregiver of his
-two daughters — Sahana (9) and Alana (7) — since birth. Their mother,
+two daughters — Sahana (9) and Allanna (7) — since birth. Their mother,
 Shayla Smith, has been the household breadwinner (employed at Lake Trust
 Credit Union) throughout the children's lives.
 

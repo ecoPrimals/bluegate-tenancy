@@ -109,14 +109,14 @@ NOTE: After Bradford apartment loss (Feb 2026), family split:
 | 5 | Driver's license | [ASK DASEAN — MI license #] |
 | 6 | Mailing/residence address | 641 Samantha Ave, Lansing, MI 48910 |
 | 7 | Email | daseanmitchell1991@gmail.com |
-| 8 | Eye color | [ASK DASEAN] |
-| 9 | Hair color | [ASK DASEAN] |
-| 10 | Height | [ASK DASEAN] |
-| 11 | Weight | [ASK DASEAN] |
+| 8 | Eye color | Brown (from Shayla's filing) |
+| 9 | Hair color | Brown/"BRO" (from Shayla's filing) |
+| 10 | Height | 5'9" (from Shayla's filing) |
+| 11 | Weight | [ASK DASEAN — fill by hand] |
 | 12 | Race | Black/African American |
 | 13 | Gender | Male |
-| 14 | Scars, tattoos | [ASK DASEAN] |
-| 15 | Mobile phone | (313) 458-9882 |
+| 14 | Scars, tattoos | Verbatim from Shayla's own addendum (IMG_5399): "Lion Tattoo on upper arm, wedding band tattoo on left ring finger, Cross on forearm with road, Large tattoo on torso/chest" |
+| 15 | Mobile phone | (313) 458-8982 |
 | 16 | Home phone | N/A |
 | 17 | Work phone | N/A |
 | 18 | Occupation | Food service / Student |
@@ -230,7 +230,7 @@ NOTE: After Bradford apartment loss (Feb 2026), family split:
 - Name: DaSean Mitchell
 - SSN: [ASK DASEAN]
 - Address: 641 Samantha Ave, Lansing, MI 48910
-- Phone: (313) 458-9882
+- Phone: (313) 458-8982
 
 **Section C — Family Violence:**
 - Check **No**

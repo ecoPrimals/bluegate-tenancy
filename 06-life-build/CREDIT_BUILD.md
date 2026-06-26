@@ -166,7 +166,7 @@ DaSean Mitchell — Banking Architecture
 | **Emergency Savings** | Savings | True emergency only. Don't touch it. Proves financial cushion to court and mortgage lender. | $0 | $1,500 by Dec 2026 |
 | **Utility Reserve** | Savings (separate sub-account or labeled transfer) | Pre-fund months 3–6 of utilities BEFORE they're due. When Phase 2 hits (Month 4), DaSean is already covered. | $0 | **$900–$1,500** (6 months × $150–250/mo utilities) |
 | **Sahana's Account** | UTMA Custodial Savings | DaSean is custodian. Even $25/mo shows intentional savings for her future. | $10 | Ongoing |
-| **Alana's Account** | UTMA Custodial Savings | DaSean is custodian. Same structure. | $10 | Ongoing |
+| **Allanna's Account** | UTMA Custodial Savings | DaSean is custodian. Same structure. | $10 | Ongoing |
 
 ### UTMA Accounts for the Girls
 
@@ -236,7 +236,7 @@ sees the money.
 | Emergency savings | $150/payday | Emergency Savings | Each payday |
 | Utility reserve | $100/payday | Utility Reserve | Each payday |
 | Sahana's account | $12.50/payday ($25/mo) | Sahana UTMA | Each payday |
-| Alana's account | $12.50/payday ($25/mo) | Alana UTMA | Each payday |
+| Allanna's account | $12.50/payday ($25/mo) | Allanna UTMA | Each payday |
 | **Total auto-transfer** | **$275/payday ($550/mo)** | | |
 
 On $1,800/mo income after $700 fixed expenses, that leaves $550 for
@@ -251,7 +251,7 @@ Uber income start flowing.
 | Emergency | $300 | $600 | $900 | On track ($1,500 by Month 6) |
 | Utility Reserve | $200 | $400 | $600 | **4 months pre-funded** at $150/mo |
 | Sahana UTMA | $35 | $60 | $85 | Growing |
-| Alana UTMA | $35 | $60 | $85 | Growing |
+| Allanna UTMA | $35 | $60 | $85 | Growing |
 | **Total saved** | **$570** | **$1,120** | **$1,670** | Yes |
 
 By the time Phase 2 starts (Month 4, utilities transfer to DaSean),
@@ -471,7 +471,7 @@ utility reporting. Three more positive payment data points every month.
 |--------|------|-----|
 | Open CU accounts: Checking + Emergency Savings + Utility Reserve | Free (+ $50 buffer in checking) | DaSean |
 | Open Sahana UTMA custodial savings | $10 | DaSean |
-| Open Alana UTMA custodial savings | $10 | DaSean |
+| Open Allanna UTMA custodial savings | $10 | DaSean |
 | Open Discover it Secured ($200 deposit) | $200 (Kevin fronts, refundable) | DaSean applies |
 | Open Self Credit Builder ($48/mo Medium plan) | $9 admin fee + $48 first payment = $57 | DaSean |
 | Open Metro by T-Mobile (3 lines) | ~$100-110 setup | Kevin fronts |
@@ -635,7 +635,7 @@ DaSean walks into a meeting with an MSHDA-participating lender:
 |---|--------|-----|-------|
 | 1 | **Open LMCU accounts** — Primary Checking + Emergency Savings + Utility Reserve. Use 641 Samantha address. | DaSean + Kevin (drive to LMCU branch) | This is the future mortgage lender. Start the relationship now. |
 | 2 | **Open Sahana UTMA custodial savings** at LMCU | DaSean (as custodian) | $10 opening deposit |
-| 3 | **Open Alana UTMA custodial savings** at LMCU | DaSean (as custodian) | $10 opening deposit |
+| 3 | **Open Allanna UTMA custodial savings** at LMCU | DaSean (as custodian) | $10 opening deposit |
 | 4 | Set up LMCU online banking + mobile app | DaSean | Same visit |
 | 5 | **Call Navy Federal** (1-888-842-6328) — confirm membership eligibility with OTH discharge | DaSean | If yes: open membership ($5 savings). If no: skip to USAA or Discover path. |
 

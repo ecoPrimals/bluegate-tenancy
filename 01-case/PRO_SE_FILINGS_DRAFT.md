@@ -878,7 +878,7 @@ Same day or next day:
 
 ## CONFIRM WITH DaSEAN BEFORE FILING
 
-- [x] ~~Alana's date of birth~~ — **01/14/2019** (Allanna)
+- [x] ~~Allanna's date of birth~~ — **01/14/2019** (Allanna)
 - [x] ~~DaSean's exact DOB~~ — **08/08/1991**
 - [x] ~~DaSean's SSN~~ — **ON FILE (do not commit)**
 - [x] ~~DaSean's middle name~~ — **Eddie** (alias: "Leo")

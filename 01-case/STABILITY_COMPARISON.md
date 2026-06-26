@@ -202,7 +202,7 @@ a long-standing Army friendship with direct educational and childcare capacity.
 
 | Category | Detail |
 |----------|--------|
-| **Relationship** | Landlord, neighbor, Shayla's wedding witness (Hawaii). Kevin & Heather married April 28, 2024 at Hawk Island — DaSean and Shayla attended; **Sahana and Alana were flower girls.** |
+| **Relationship** | Landlord, neighbor, Shayla's wedding witness (Hawaii). Kevin & Heather married April 28, 2024 at Hawk Island — DaSean and Shayla attended; **Sahana and Allanna were flower girls.** |
 | **Military service** | **US Navy veteran** |
 | **Employment** | **Tenant Resource Center of Mid-Michigan** — professional housing stability organization |
 | **Professional relevance** | Heather works in tenant services professionally. The lease at 641 Samantha was prepared by someone whose career is housing stability — not a casual favor from a friend. |
