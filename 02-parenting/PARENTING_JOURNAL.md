@@ -1902,9 +1902,30 @@ children's SSNs because Shayla controls them in a locked safe.
    occupation should have been listed as "Student" — a VA-funded
    career program with a housing allowance. She wrote "N/A" to
    make him look like he had no prospects.
-   **ACTION**: Confirm exact DSDT application/acceptance date
-   with DaSean. If enrollment predates June 13, this is another
-   deliberate omission on the sworn statement.
+   **CONFIRMED**: Kevin personally told Shayla about DaSean's
+   Mon-Tue-Wed class schedule on **June 12, 2026** — the day
+   she returned from Senegal and THE DAY BEFORE SHE FILED.
+   Kevin picked up DaSean and the girls from Cornerstone that
+   day and spent hours with Shayla's family (Simone as Shayla's
+   ride, Amir, Journey, Alex, MeeMaw — all present/witnesses).
+   Kevin specifically told Shayla DaSean would be back in Detroit
+   at least 3 days a week, Monday through Wednesday, for classes.
+
+   **She filed the next day.**
+
+   Her parenting time proposal (IMG_5396) gives Father Wednesday
+   pickup/overnight — the SAME DAY he'd be in class in Detroit.
+   This is not coincidence. She structured the parenting time to
+   conflict with the class schedule she learned 24 hours earlier,
+   forcing DaSean to choose between his VA-funded education and
+   his children. Then she wrote "N/A" for his occupation on the
+   sworn statement.
+
+   **The filing was reactive to Kevin's disclosure about the
+   classes.** Shayla used the information provided in a
+   cooperative family conversation to immediately file a custody
+   complaint designed to undermine DaSean's education and
+   financial trajectory.
 3. HER income: LEFT BLANK (deliberate omission — she's employed
    at Lake Trust CU). She told the truth about HIM to make him
    look bad, while hiding her own employment to avoid looking

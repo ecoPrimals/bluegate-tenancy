@@ -90,14 +90,23 @@ Plaintiff's financial position remains invisible to the Court.
 Strategically leaving income and employer blank on a statement
 signed under penalty of perjury — while knowing the answers — is
 a material omission designed to avoid financial disclosure and
-child support obligations. Defendant was enrolled in or accepted
-to DSDT College's VA VET TEC 2.0 program — a federally funded
-career training program with a housing allowance — prior to
-Plaintiff's filing on June 13, 2026. Plaintiff was aware of this
-enrollment. Despite this, Plaintiff wrote "N/A" for Defendant's
-occupation rather than "Student," further obscuring Defendant's
-trajectory from the Court. Defendant is now also employed at
-Homegrown restaurant in Lansing, MI.
+child support obligations. Defendant was enrolled in DSDT College's VA VET TEC 2.0 program —
+a federally funded career training program with a housing
+allowance — prior to Plaintiff's filing. On June 12, 2026 — the
+day before Plaintiff signed the Complaint — a member of
+Defendant's support network informed Plaintiff in person that
+Defendant would be attending classes Monday through Wednesday in
+Detroit. This conversation occurred at 3409 Cornerstone Blvd in
+the presence of multiple members of Plaintiff's family. Plaintiff
+filed the next day. Despite knowing Defendant was an enrolled
+student, Plaintiff wrote "N/A" for Defendant's occupation.
+Further, Plaintiff's proposed parenting time schedule (Option A)
+assigns Father parenting time on Wednesday — the same day
+Defendant would be in class in Detroit — effectively forcing
+Defendant to choose between his VA-funded education and time with
+his children. This schedule was crafted using information received
+the previous day. Defendant is now also employed at Homegrown
+restaurant in Lansing, MI.
 
 **8.** As to Plaintiff's request for passport authority and
 international travel: **DENIED.** Plaintiff traveled internationally
@@ -231,8 +240,14 @@ actively building career skills to provide for his children.
 
 **7.** Plaintiff traveled internationally to Senegal in or around
 early June 2026 without informing Defendant. During this trip, the
-children remained in Defendant's physical custody. Plaintiff now
-requests passport authority for the minor children in her Complaint.
+children remained in Defendant's physical custody. Plaintiff
+returned from Senegal on or about June 12, 2026. On that same
+date, a member of Defendant's support network informed Plaintiff,
+in person and in the presence of multiple members of Plaintiff's
+family, that Defendant was enrolled in classes Monday through
+Wednesday. Plaintiff signed and filed this Complaint the following
+day, June 13, 2026. Plaintiff now requests passport authority for
+the minor children in her Complaint.
 
 **8.** Plaintiff's Verified Statement, signed under penalty of
 perjury, contains a pattern of selective disclosure and deliberate
@@ -268,10 +283,20 @@ identifying information, while Defendant does not have access to
 the children's Social Security numbers because Plaintiff retains
 all vital documents in a locked safe.
 
-**9.** Plaintiff filed this action in Wayne County. Neither Defendant
+**9.** Plaintiff's proposed parenting time schedule assigns Father
+parenting time on Wednesday — the same day Defendant attends
+classes in Detroit — effectively forcing Defendant to choose
+between his VA-funded education and time with his children. This
+schedule was crafted using class schedule information Plaintiff
+received the day before filing. The parenting time proposal is
+designed to undermine Defendant's ability to pursue career
+development and financial independence, not to serve the
+children's best interests.
+
+**10.** Plaintiff filed this action in Wayne County. Neither Defendant
 nor the minor children reside in Wayne County. Venue is improper.
 
-**10.** It is in the best interests of the minor children, as
+**11.** It is in the best interests of the minor children, as
 evaluated under MCL 722.23 factors (a) through (l), to be in the
 primary physical custody of Defendant, based on the following:
 
