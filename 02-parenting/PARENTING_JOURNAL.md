@@ -1971,6 +1971,30 @@ of one-way demands:
 Kevin can testify to this pattern as a non-party third-party
 witness with no custody stake. His observations span the past
 year of direct involvement with DaSean and the children.
+
+#### Verification Question — Filed vs. Served Copy (8:39 PM)
+
+Kevin raised the possibility that Shayla may have filled in her
+employer/income on the ORIGINAL filed with the court, but the
+copy served on DaSean has those fields blank. The children's SSNs
+are also "N/A" on the served copy, while Shayla has them in her
+safe.
+
+**Action required**: DaSean must pull the complete case file from
+the Wayne County Clerk to compare the filed original against the
+served copy. If they differ, that's an additional issue (serving
+a materially different document). If they match, the blanks on
+the served copy are confirmed as blanks on the sworn filing.
+
+**Add to July 13 Detroit trip objectives**:
+1. File pro se packet (if needed)
+2. DSDT orientation (12:00 PM)
+3. Birth certificates (Wayne County Clerk)
+4. **Pull complete case file 26-108221-DC from Wayne County Clerk
+   — compare filed original to served copy**
+
+Until verified, all references in legal documents should specify
+"on the copy served on Defendant" when describing blank fields.
 3. HER income: LEFT BLANK (deliberate omission — she's employed
    at Lake Trust CU). She told the truth about HIM to make him
    look bad, while hiding her own employment to avoid looking
