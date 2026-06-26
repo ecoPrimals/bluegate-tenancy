@@ -1,0 +1,250 @@
+Delivered-To: mok.kevin.c@gmail.com
+Received: by 2002:a05:7022:fe0b:b0:139:cd2c:78cb with SMTP id vc11csp1516398dlb;
+        Thu, 25 Jun 2026 12:55:45 -0700 (PDT)
+X-Received: by 2002:a05:7300:6919:b0:2be:7fc2:fc38 with SMTP id 5a478bee46e88-30c84b72f63mr4585279eec.5.1782417345508;
+        Thu, 25 Jun 2026 12:55:45 -0700 (PDT)
+ARC-Seal: i=2; a=rsa-sha256; t=1782417345; cv=pass;
+        d=google.com; s=arc-20260327;
+        b=HF0SrHbfPF7uo06qGL1YZfop+e7xrGWkn6yX4az9db18bLTFPtLgVXWDmqdJGByQ+B
+         CdJKA8TtbTyhlFr0iv+HE6/MJ0bfdHjgnoJfge4jPt+9lBUXN4NNzX8Nw12AlOCboVCA
+         D+qK3DeNm3B6PQFdy7KnHMwhXhL3CSVReOjgk0UnwCP29+8L+xsuxA0iSUShiRK6ots8
+         mpKC3Nk9ZxaV0oXkcN9rluUzvTcZjAEl1ExusnuFoNzJWY4fVRSF+WLFF9oSpFdUH57b
+         zfu3hrrWX4f2o+Oz7fy9ogWKNe7jK1wfiA0F/dGMxT5h5rUFvuZrm2K6/HQLrTQw57s8
+         9jCQ==
+ARC-Message-Signature: i=2; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=wbxdT2yAZo9zPvZHTlgaDekhyfI+GTjdjtY5koGJLnA=;
+        fh=6clzs/pdeJMCPzSNHUJMjdWeaFVx5LlYDTlNAsx9kuE=;
+        b=EfRZetxGq3gZMqhCLC7rS1SpE+BlDMOlKfZgzzv0JSIOuLFJlpBzcqSQSas/z38ahS
+         /QYWCADURvtfXuYPkeTvn+JCpiCzHT/2kMvT5Hj20orQNpyZgH/o8fOODDXvTg3i0TNg
+         wvfZLlIgp05v3e4JKXhR0ne9Ilhxq5esEmuLoNHxRiOyhsU1S8ouMrWFMHgH45Nrk4oV
+         0dJ5mzxaXnnTR4rdq7wx7pE1lDM2y1uL3jZMN6+PyrQ3lFugC/W1T75447+Grc6WdvGZ
+         z39VU9mDVHs5CRqmMw2/bfHwvWeeypU/yAXgrGCQgOArEcXStBmKAqiN30NxB3hUohXd
+         oyDA==;
+        dara=google.com
+ARC-Authentication-Results: i=2; mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20251104 header.b=FYaDEBcX;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of daseanmitchell1991@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=daseanmitchell1991@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+Return-Path: <daseanmitchell1991@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [209.85.220.41])
+        by mx.google.com with SMTPS id 5a478bee46e88-30c1be454ebsor5015674eec.21.2026.06.25.12.55.45
+        for <mok.kevin.c@gmail.com>
+        (Google Transport Security);
+        Thu, 25 Jun 2026 12:55:45 -0700 (PDT)
+Received-SPF: pass (google.com: domain of daseanmitchell1991@gmail.com designates 209.85.220.41 as permitted sender) client-ip=209.85.220.41;
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@gmail.com header.s=20251104 header.b=FYaDEBcX;
+       arc=pass (i=1);
+       spf=pass (google.com: domain of daseanmitchell1991@gmail.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=daseanmitchell1991@gmail.com;
+       dmarc=pass (p=NONE sp=QUARANTINE dis=NONE) header.from=gmail.com;
+       dara=pass header.i=@gmail.com
+ARC-Seal: i=1; a=rsa-sha256; t=1782417345; cv=none;
+        d=google.com; s=arc-20260327;
+        b=C0hhllvvZ7VQkJXJLM9OiAkL5wLbbKs/CpjcjUC6UUf+tYDfr5rbl/8aq+FA/WmuFV
+         rLeT/wcTq4SpP6EHZ2NULArp9HdW+brw51B829CQSM9a9yiuH1oYPKVuCnJC75C8DRem
+         MHGNrIKWQ7B4+yXQh/D3G9iLGczJVqUirFkUkEBVQYLbiLp7k+GbzyapKCmxhFhZeuTB
+         JESyNb2dojyxos1nSO9xeXKHLiQItvy1qCbPYosp25m5hHgIIdRGjoGHOio1u+q0XZnj
+         GT5BPtvHO+CvtNYyElwFR1sY+KraXw5EvwdTyjwWLewLNHmFN7y6ZKgR2jT2V5l60wwh
+         /ypA==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20260327;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :dkim-signature;
+        bh=wbxdT2yAZo9zPvZHTlgaDekhyfI+GTjdjtY5koGJLnA=;
+        fh=6clzs/pdeJMCPzSNHUJMjdWeaFVx5LlYDTlNAsx9kuE=;
+        b=l4INQzNCLq84BlOPunjTGRI6eox1VUrZLfrWIUqNoh+TIGtJySCjlo2SGJF7vbFJEa
+         Iibwd3CStGYcGnYrMHGbndxFSpeufE6t+Hw8wUS1cI3dr68fWk9TyqwvlAghlyaTwahs
+         TiNeqmS8Bd5kYgZKgzSs4eaVBUbSgu3DX/fzIiutL5xI1L+DcEQxHBgncv2Hwzdb+0DC
+         hIXNGdyQkYo3yv/+DpFRVrH8qtaF9++KoL9HaHQiiNlOMpNRK44tE9v07ByzA18ssT9/
+         X9e8UUQors5+Ygj7fFBgvNqZRBEm0htoJZ4PZ0gkFsBYJf79+JLZeejjCo0QDyDMghwZ
+         zqvQ==;
+        dara=google.com
+ARC-Authentication-Results: i=1; mx.google.com; arc=none
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20251104; t=1782417345; x=1783022145; dara=google.com;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=wbxdT2yAZo9zPvZHTlgaDekhyfI+GTjdjtY5koGJLnA=;
+        b=FYaDEBcX9q5T3bNhbCc0YD3UkqYqZbfbjjU9NTY0SmQaZPV0I7gG6QsS8ncCoyxHxc
+         L37cBJKOPNrcm+7gJoZB3VXgyzhnY7rfAt0kcwRDLozJgOVM/hASv3W9cN6+zga6xD9/
+         Bi7JJqDHM+6eI+cz3nQiDguh8P1sVSs5zKOCIbXkFZb7j4A+xaJSRWWICYdCAj/rBOXD
+         Zoy19TEs5XUpuUE1ORSEJgAWsN7Ett3DLkt6XCHNj6wYmNdRqg9okGVSDVt7B3eClXz2
+         tjW5kb3nGExWfzXRTwpKDFhN4kt3CrDrTozCM63J3gnNcO7yXFFYgyBZ93OvEnrc5d0x
+         R/LQ==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20251104; t=1782417345; x=1783022145;
+        h=to:subject:message-id:date:from:in-reply-to:references:mime-version
+         :x-gm-gg:x-gm-message-state:from:to:cc:subject:date:message-id
+         :reply-to;
+        bh=wbxdT2yAZo9zPvZHTlgaDekhyfI+GTjdjtY5koGJLnA=;
+        b=O6Zr1DALYQz/eod79yPH4jd5MtB4bxbivHGmtKMxqkPTTTXhrSR2Pchen3Q19PCyLk
+         8Ghj2qi5LB8ra7O77otcLPIZkezbP+mo2ywUpfTK7lrmEpj69PWTsYD43x2HWDK/Dr4s
+         /C1JM+kotMqGO1E0S+qr99Lb8uJ5nFjlRVBD5ewTyNiQ6TClPYMOFW/DXp1sXwIPN5Be
+         YRoiGp8dPAVvQrBkezwGKhSlpVAVvVCXSmEdp40y1yoZLWE9vezeHayaqBRgOqkH4/3k
+         HZwqjsspNbRO7IJIUhwH30LL3NtDzTdtMIXugAoTVQ7NPoa/O5phrjRAu7cZOee27xWK
+         dwnQ==
+X-Gm-Message-State: AOJu0YwGyTasE2Vh9eqNc/1CVVB3l1eFuxGuce94NzQPvJnLIMQEunU+
+	y1iJma6snzoTZfzwaRPbZBlClQmK/Ve2s/zqJAtuLGA00XX7n6efFZ+cXes/QA31zchotsZ7edm
+	yB3vzEdV/LkotPmUyJAySARCJavnXzMKMgQ==
+X-Gm-Gg: AfdE7cnegNyyKezC2zHsWjTa7ycUR6+oBBMRMZbL1aozdPzs5zWm9oZXE5PnMbQrXmf
+	8Kcr4ckwbYgIHh7d6sdwT6wHyg0ijoSWdy2Y99q+20e/dj+bmjc2DDGHuCCWCIwTo/yF+yyrHkB
+	gEIQsVBPXqKd/LFMEIFU4nJB43iRS2qXQuBfIZClVfQLSA6syRwDcXzMgFgdGLQYDp72KBV6SoC
+	gIY3feKBZrtjfZx8bNnuHg0Drkm5wPlyGMFv4Mf9Y0bSFUxwTLGZJpSTmFvXly4qOVF/OenwMFL
+	xpiflmBb44r88H1xWBFm4OFxFFn52Fo=
+X-Received: by 2002:a05:7022:41a6:b0:139:8148:30d5 with SMTP id
+ a92af1059eb24-139dbab9b66mr3059645c88.28.1782417344664; Thu, 25 Jun 2026
+ 12:55:44 -0700 (PDT)
+MIME-Version: 1.0
+References: <0100019f0050e3e7-51eabe1e-42ca-481e-84a8-aa287d1c800b-000000@email.amazonses.com>
+In-Reply-To: <0100019f0050e3e7-51eabe1e-42ca-481e-84a8-aa287d1c800b-000000@email.amazonses.com>
+From: Dasean Mitchell <daseanmitchell1991@gmail.com>
+Date: Thu, 25 Jun 2026 15:55:32 -0400
+X-Gm-Features: AVVi8CdBIm87ODIe_KaudM-yRn3txwZpvx48HP71uir1XJhUADQBLvlQGIhsxCE
+Message-ID: <CAF13EMo5VXOGW+W_JuEN93qujTO3qTD=Ng+F7kp5KNYquFJVfQ@mail.gmail.com>
+Subject: =?UTF-8?Q?Fwd=3A_Mandatory_New_Student_Orientation_=E2=80=93_Classes_B?=
+	=?UTF-8?Q?egin_July_20=2C_2026?=
+To: "mok.kevin.c@gmail.com" <mok.kevin.c@gmail.com>
+Content-Type: multipart/alternative; boundary="000000000000ab99880655196040"
+
+--000000000000ab99880655196040
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+---------- Forwarded message ---------
+From: Racquel Williams <dsdt@populi.co>
+Date: Thu, Jun 25, 2026 at 3:45=E2=80=AFPM
+Subject: Mandatory New Student Orientation =E2=80=93 Classes Begin July 20,=
+ 2026
+To: <daseanmitchell1991@gmail.com>
+
+
+Hello,
+
+Congratulations on your acceptance to DSDT College! We are excited to
+welcome you as you begin your educational journey with us.
+
+As part of the enrollment process, *attendance at New Student Orientation
+is mandatory* for all incoming students. During orientation, we will review
+important information regarding your program, academic expectations,
+financial aid, student resources, technology access, and other essential
+information to help you start your first semester successfully.
+
+*Classes begin on Monday, July 20, 2026.* It is important that you attend
+one of the orientation sessions prior to the start of classes to ensure you
+are prepared for your first day and have all of the information and
+resources needed to be successful.
+
+Please attend *one* of the following orientation sessions:
+
+*Monday, July 13, 2026*
+
+   - VET TEC 2.0 New Student Orientation | Monday, July 13th at 12:00 PM
+   <https://teams.microsoft.com/meet/257698866988214?p=3DwBHBPSm2sGUyZBzYbA=
+>
+   - VET TEC 2.0 New Student Orientation | Monday, July 13th at 3:30 PM
+   <https://teams.microsoft.com/meet/257698866988214?p=3DwBHBPSm2sGUyZBzYbA=
+>
+
+*Thursday, July 16, 2026*
+
+   - VET TEC 2.0 New Student Orientation | Thursday, July 16th at 12:00 PM
+   <https://teams.microsoft.com/meet/257698866988214?p=3DwBHBPSm2sGUyZBzYbA=
+>
+   - VET TEC 2.0 New Student Orientation | Thursday, July 16th at 3:30 PM
+   <https://teams.microsoft.com/meet/257698866988214?p=3DwBHBPSm2sGUyZBzYbA=
+>
+
+You may attend whichever session best fits your schedule. Please log in a
+few minutes early so we can begin promptly. We look forward to welcoming
+you to DSDT College and helping you prepare for a successful start. If you
+have any questions before orientation, please contact the Admissions Office=
+.
+
+
+DSDT
+Unsubscribe from this mailing list
+<https://dsdt.populiweb.com/unsubscribe.php?hash=3Dg2190652f4fc0ce962158f96=
+2f121220718ea48b4368fcc84b47a1ef58d5ced3cda6c922e4b3dd725f737c8633346c948ff=
+278c57dd153dfc2726bb73dc4d55b5047f77f3d0e2d42165e41857811a2383339766d0c4cd2=
+0b824c18f789cc06f996e8efed4>
+  |  Unsubscribe from all dsdt.edu mailing lists
+<https://dsdt.populiweb.com/unsubscribe.php?hash=3Dg46fbb3c8d91c8943cdde624=
+b87dcc802881ec0a261b3d3fcbcfd9c1e9d3e5511a8e6c5452b71501b8e10dcad0eaba6858d=
+663ee842f95fb868c6de7f086651bcba23ebbe9e1561f8b0620f9595fd7dfbb44556f5c68f7=
+55e22a813c38a2017ed472e06>
+
+--000000000000ab99880655196040
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<div><br></div><div><br><div class=3D"gmail_quote gmail_quote_container"><d=
+iv dir=3D"ltr" class=3D"gmail_attr">---------- Forwarded message ---------<=
+br>From: <strong class=3D"gmail_sendername" dir=3D"auto">Racquel Williams</=
+strong> <span dir=3D"auto">&lt;<a href=3D"mailto:dsdt@populi.co">dsdt@popul=
+i.co</a>&gt;</span><br>Date: Thu, Jun 25, 2026 at 3:45=E2=80=AFPM<br>Subjec=
+t: Mandatory New Student Orientation =E2=80=93 Classes Begin July 20, 2026<=
+br>To:  &lt;<a href=3D"mailto:daseanmitchell1991@gmail.com">daseanmitchell1=
+991@gmail.com</a>&gt;<br></div><br><br><p>Hello,</p>
+<p>Congratulations on your acceptance to DSDT College! We are excited to we=
+lcome you as you begin your educational journey with us.</p>
+<p>As part of the enrollment process, <strong>attendance at New Student Ori=
+entation is mandatory</strong> for all incoming students. During orientatio=
+n, we will review important information regarding your program, academic ex=
+pectations, financial aid, student resources, technology access, and other =
+essential information to help you start your first semester successfully.</=
+p>
+<p><strong>Classes begin on Monday, July 20, 2026.</strong> It is important=
+ that you attend one of the orientation sessions prior to the start of clas=
+ses to ensure you are prepared for your first day and have all of the infor=
+mation and resources needed to be successful.</p>
+<p>Please attend <strong>one</strong> of the following orientation sessions=
+:</p>
+<p><strong>Monday, July 13, 2026</strong></p>
+<ul>
+<li>
+<div><a href=3D"https://teams.microsoft.com/meet/257698866988214?p=3DwBHBPS=
+m2sGUyZBzYbA" rel=3D"noreferrer noopener" target=3D"_blank">VET TEC 2.0 New=
+ Student Orientation | Monday, July 13th at 12:00 PM</a></div>
+</li>
+<li>
+<div><a href=3D"https://teams.microsoft.com/meet/257698866988214?p=3DwBHBPS=
+m2sGUyZBzYbA" rel=3D"noreferrer noopener" target=3D"_blank">VET TEC 2.0 New=
+ Student Orientation | Monday, July 13th at 3:30 PM</a></div>
+</li>
+</ul>
+<p><strong>Thursday, July 16, 2026</strong></p>
+<ul>
+<li>
+<div><a href=3D"https://teams.microsoft.com/meet/257698866988214?p=3DwBHBPS=
+m2sGUyZBzYbA" rel=3D"noreferrer noopener" target=3D"_blank">VET TEC 2.0 New=
+ Student Orientation | Thursday, July 16th at 12:00 PM</a></div>
+</li>
+<li>
+<div><a href=3D"https://teams.microsoft.com/meet/257698866988214?p=3DwBHBPS=
+m2sGUyZBzYbA" rel=3D"noreferrer noopener" target=3D"_blank">VET TEC 2.0 New=
+ Student Orientation | Thursday, July 16th at 3:30 PM</a></div>
+</li>
+</ul>
+<p>You may attend whichever session best fits your schedule. Please log in =
+a few minutes early so we can begin promptly. We look forward to welcoming =
+you to DSDT College and helping you prepare for a successful start. If you =
+have any questions before orientation, please contact the Admissions Office=
+.</p>
+<p><span></span></p>
+<p>=C2=A0</p><div style=3D"font-size:x-small;padding-top:9px;margin-top:18p=
+x;border-top:1px solid #999;color:#aaa">DSDT<br><a style=3D"color:#aaa" hre=
+f=3D"https://dsdt.populiweb.com/unsubscribe.php?hash=3Dg2190652f4fc0ce96215=
+8f962f121220718ea48b4368fcc84b47a1ef58d5ced3cda6c922e4b3dd725f737c8633346c9=
+48ff278c57dd153dfc2726bb73dc4d55b5047f77f3d0e2d42165e41857811a2383339766d0c=
+4cd20b824c18f789cc06f996e8efed4" target=3D"_blank">Unsubscribe from this ma=
+iling list</a>=C2=A0=C2=A0|=C2=A0=C2=A0<a style=3D"color:#aaa" href=3D"http=
+s://dsdt.populiweb.com/unsubscribe.php?hash=3Dg46fbb3c8d91c8943cdde624b87dc=
+c802881ec0a261b3d3fcbcfd9c1e9d3e5511a8e6c5452b71501b8e10dcad0eaba6858d663ee=
+842f95fb868c6de7f086651bcba23ebbe9e1561f8b0620f9595fd7dfbb44556f5c68f755e22=
+a813c38a2017ed472e06" target=3D"_blank">Unsubscribe from all dsdt.edu maili=
+ng lists</a></div></div></div>
+
+--000000000000ab99880655196040--

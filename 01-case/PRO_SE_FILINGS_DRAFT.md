@@ -108,7 +108,7 @@ Defendant would be in class in Detroit — effectively forcing
 Defendant to choose between his VA-funded education and time with
 his children. This schedule was crafted using information received
 the previous day. Defendant is now also employed at Homegrown
-restaurant in Lansing, MI.
+in Lansing, MI.
 
 **8.** As to Plaintiff's request for passport authority and
 international travel: **DENIED.** Plaintiff traveled internationally
@@ -175,7 +175,7 @@ _________________________________
 DaSean Mitchell, Defendant
 641 Samantha Ave
 Lansing, MI 48910
-(313) 458-8982
+(313) 458-6982
 daseanmitchell1991@gmail.com
 
 Date: _______________
@@ -334,7 +334,7 @@ primary physical custody of Defendant, based on the following:
   veterans (one employed in housing stability), enrollment in a
   VA-funded career training program (DSDT College, classes begin
   July 20, 2026), a VA housing allowance, and current employment
-  at Homegrown restaurant in Lansing, MI. Defendant has a history
+  at Homegrown in Lansing, MI. Defendant has a history
   of employment and has consistently sacrificed personal resources
   for family stability — including selling his vehicle to maintain
   rent. Defendant's periods of unemployment resulted from
@@ -422,7 +422,7 @@ _________________________________
 DaSean Mitchell, Defendant/Counter-Plaintiff
 641 Samantha Ave
 Lansing, MI 48910
-(313) 458-8982
+(313) 458-6982
 daseanmitchell1991@gmail.com
 
 Date: _______________
@@ -538,7 +538,7 @@ _________________________________
 DaSean Mitchell, Defendant
 641 Samantha Ave
 Lansing, MI 48910
-(313) 458-8982
+(313) 458-6982
 daseanmitchell1991@gmail.com
 
 Date: _______________
@@ -667,7 +667,7 @@ _________________________________
 DaSean Mitchell, Defendant
 641 Samantha Ave
 Lansing, MI 48910
-(313) 458-8982
+(313) 458-6982
 daseanmitchell1991@gmail.com
 
 Date: _______________
@@ -716,13 +716,14 @@ Date: _______________
 - DOB: 08/08/1991
 - SSN: **ON FILE — fill by hand at printing, do NOT commit to repo**
 - Address: 641 Samantha Ave, Lansing, MI 48910
-- Phone: (313) 458-8982
+- Phone: (313) 458-6982
 - Email: daseanmitchell1991@gmail.com
 - Employer: Homegrown, Lansing, MI (starting June 30, 2026) +
   Student at DSDT College (VET TEC 2.0, VA-funded, classes start
   July 20, 2026)
-- Income: Homegrown wages (starting June 30) + VET TEC housing
-  allowance (BAH rate at school zip 48216, starting July 20)
+- Income: Homegrown $14/hr x ~20 hrs/wk part-time (starting June 30)
+  = ~$280/week. VET TEC BAH $2,361/mo (E-5 w/dep, Detroit MHA 48216,
+  starting July 20) = ~$545/week. Combined: ~$825/week (~$3,574/mo)
 - Public assistance: **No.** VA benefits only (VET TEC 2.0).
 - Race: Black/African American | Gender: Male
 - Height: 5'9" | Weight: [DaSean fills] | Eyes: Brown | Hair: Brown
@@ -810,7 +811,7 @@ _________________________________
 DaSean Mitchell
 641 Samantha Ave
 Lansing, MI 48910
-(313) 458-8982
+(313) 458-6982
 
 Date: _______________
 

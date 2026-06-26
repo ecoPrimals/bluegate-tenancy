@@ -1,6 +1,6 @@
 # DASEAN EDDIE MITCHELL
 
-Lansing, MI | (313) 458-6982 | Daseanmitchell1991@gmail.com
+641 Samantha Ave, Lansing, MI 48910 | (313) 458-6982 | daseanmitchell1991@gmail.com
 
 ---
 
@@ -115,8 +115,8 @@ January 2012 – May 2015
 
 ## EDUCATION
 
-**VET TEC Program** — [School Name], Detroit, MI
-Starting July 2026 (Technology education, VA-funded)
+**Cybersecurity Analyst (CySA+)** — DSDT College, 1759 W. 20th St, Detroit, MI
+Starting July 20, 2026 (VA VET TEC 2.0 program, federally funded)
 
 **Medical Assisting Diploma** — Everest Institute, Detroit, MI
 Completed June 2010
@@ -141,4 +141,4 @@ Completed May 2012
 - Michigan Works! registered career seeker (Capital Area Michigan Works, Lansing)
 - Post-9/11 GI Bill education benefits recipient
 - Available for veteran hiring preference opportunities
-- Relocating to Lansing, MI — available for Mid-Michigan employment
+- Resident of Lansing, MI — available for Mid-Michigan employment

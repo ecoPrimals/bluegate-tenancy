@@ -116,12 +116,12 @@ NOTE: After Bradford apartment loss (Feb 2026), family split:
 | 12 | Race | Black/African American |
 | 13 | Gender | Male |
 | 14 | Scars, tattoos | Verbatim from Shayla's own addendum (IMG_5399): "Lion Tattoo on upper arm, wedding band tattoo on left ring finger, Cross on forearm with road, Large tattoo on torso/chest" |
-| 15 | Mobile phone | (313) 458-8982 |
+| 15 | Mobile phone | (313) 458-6982 |
 | 16 | Home phone | N/A |
 | 17 | Work phone | N/A |
-| 18 | Occupation | Food service / Student |
+| 18 | Occupation | Retail / Student |
 | 19 | Employer | Homegrown, Lansing, MI (starting June 30, 2026). Also enrolled: DSDT College, Detroit (VET TEC 2.0, classes begin July 20) |
-| 20 | Gross weekly income | [ASK DASEAN: hourly rate x hours at Homegrown. VET TEC BAH starting July 20] |
+| 20 | Gross weekly income | $280/week (Homegrown: $14/hr x 20 hrs part-time, starting June 30). VET TEC BAH adds ~$545/week ($2,361/mo at Detroit 48216 E-5 w/dep rate) starting July 20. Combined: ~$825/week |
 | 21 | Public assistance | **No** — DaSean does NOT receive public assistance. Has VA benefits only. NOTE: Shayla or the girls receive SNAP — verify who is listed as recipient. If Shayla claimed DaSean receives assistance on her filing, that is a misrepresentation |
 | 22 | Other citizenship | USA only |
 | 23 | Foreign IDs | None |
@@ -232,7 +232,7 @@ NOTE: After Bradford apartment loss (Feb 2026), family split:
 - Name: DaSean Mitchell
 - SSN: [ASK DASEAN]
 - Address: 641 Samantha Ave, Lansing, MI 48910
-- Phone: (313) 458-8982
+- Phone: (313) 458-6982
 
 **Section C — Family Violence:**
 - Check **No**

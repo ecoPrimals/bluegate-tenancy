@@ -65,6 +65,6 @@ Full binder available on USB, online, or in print upon consultation.
 ---
 
 **Contact**:
-DaSean Mitchell — (313) 458-8982 — daseanmitchell1991@gmail.com
+DaSean Mitchell — (313) 458-6982 — daseanmitchell1991@gmail.com
 
 *Prepared June 23, 2026 — 2 days after service*

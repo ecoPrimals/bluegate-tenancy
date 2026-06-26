@@ -2273,8 +2273,13 @@ and his rebuild. Kevin covers household food and daily expenses.
 - Set up direct deposit for Homegrown paycheck
 - Set up automatic disbursement from first paycheck into child
   savings fund (529 or dedicated savings sub-account)
-- DaSean gets a debit card — solves the no-credit-card problem
-  for online transactions (USPS, etc.)
+- DaSean currently has only a prepaid debit card (not backed by a
+  bank — no formal banking relationship). Opening a real account
+  solves this and establishes financial independence
+- NOTE: DaSean has no bank account despite living with someone
+  employed at a credit union for years. Shayla works at Lake Trust
+  Credit Union and never helped him open an account — another data
+  point in the financial control pattern
 
 **Why this matters for the case**:
 - Factor (c): DaSean is employed, banking locally, and directing
@@ -2284,4 +2289,172 @@ and his rebuild. Kevin covers household food and daily expenses.
 - Child savings from day one: no judge ignores a father who sets
   up savings for his kids before he buys anything for himself
 
-*Last updated: June 26, 2026*
+---
+
+### Friday June 26 — 9:27 AM — Shayla message re: July 4th
+
+**Screenshot**: `friday_626_morning_shayla_4th.png`
+
+Shayla messaged Kevin via Messenger at 9:27 AM:
+
+> "So what day would you all be picking the girls up before the 4th
+> or will you be picking them up in the 4th?"
+
+**What she's doing**:
+1. Still hasn't answered Kevin's birthday question from yesterday
+2. Assumes she will have the girls from June 30 through July 4+
+3. Puts transportation burden on "you all" — despite knowing
+   DaSean has no car and she does
+4. Frames it as Kevin/Heather/DaSean coming to GET the girls from
+   HER, not her RETURNING them
+5. No proposed schedule, no times, no plan — just "what day would
+   you all be picking them up"
+6. Listed as "Shayla Mitchell" in Kevin's phone — uses DaSean's
+   last name despite never legally marrying him
+
+**Pattern**: Every message from Shayla avoids answering questions
+asked of her while posing new questions that assume her control.
+She has not once proposed returning the girls — only asks when
+someone will come collect them. She knows DaSean has no car. She
+has a car. She is the one who needs to provide transportation.
+
+**Response strategy**: Updated — see 10:00 AM entry below.
+
+**CORRECTION**: Previous references to "Sahana's birthday" pivot
+were an error — Sahana's birthday is May 7 (already passed). The
+birthday question was always about **Journey's birthday (July 5)**.
+
+---
+
+### Friday June 26 — ~10:00 AM — DaSean conversation + clarity
+
+DaSean texted Kevin the night before wanting to talk this morning.
+Extended conversation this morning. Key points:
+
+1. **DaSean called his mom and grandad the night before** to talk
+   through the situation. It was important to him to consult his
+   family before deciding how to handle the exchange.
+
+2. **"I'm not gonna play keep away with my kids."** DaSean is
+   clear — he does not want to use the children as leverage. He
+   asked the girls directly. They want to see their mom.
+
+3. **He is not afraid of Shayla keeping the kids.** He has clarity
+   and confidence. He trusts the process and his own position.
+
+4. **McDonald's application**: DaSean walked to McDonald's to fill
+   out an application. He had already been in contact with a
+   manager there who invited him to apply. This is in addition to
+   Homegrown (starting June 30). Shows continued initiative —
+   pursuing multiple income streams independently.
+
+5. **July 4th**: The Lansing fireworks was just a pitch/idea from
+   Kevin. DaSean is fine with the girls seeing their mom for the
+   holiday. The girls are excited to see Shayla and will be packed
+   and ready to go Monday whenever she can pick them up.
+
+**WHY THIS IS THE STRONGEST POSITION**:
+- Factor (j) — willingness to facilitate relationship with other
+  parent: DaSean consulted his family, asked his daughters what
+  they wanted, and decided to cooperate. He is not withholding
+  the children. He is not making demands. He is facilitating.
+- This is the OPPOSITE of what Shayla has done — using holidays
+  as leverage, filing without notice, concealing information,
+  controlling documents.
+- The filing still happens Monday. Being cooperative does not
+  mean being unprotected. DaSean files to establish legal
+  structure, not to punish Shayla.
+- A judge who sees a father who willingly sends his kids to mom
+  while simultaneously filing for legal protections understands:
+  this man isn't trying to destroy the other parent. He's trying
+  to stop being controlled by her.
+
+**Response to Shayla — updated strategy**: Warm, cooperative,
+short. The girls are ready. She picks them up. No games.
+
+---
+
+### Friday June 26 — McDonald's application
+
+DaSean independently pursued McDonald's employment. Manager had
+previously invited him to apply. He walked there this morning
+to fill out the application. This is in addition to Homegrown
+(dispensary, $14/hr, starts June 30).
+
+Employment trajectory:
+- Homegrown (confirmed, starts June 30)
+- McDonald's (application submitted, manager-invited)
+- DSDT College CySA+ (classes start July 20, VET TEC BAH $2,361/mo)
+
+---
+
+### Friday June 26 — 10:30 AM — Message sent to Shayla
+
+Kevin sent via Messenger:
+
+> "Hey Shayla — the girls are excited to see you. They'll be packed
+> and ready Monday, whenever works for you to pick them up. Just
+> let us know a time so they're ready.
+>
+> And about the 4th — that was just an open invite in case you
+> wanted to come out and meet some of the girls' new friends here.
+> But you're totally free to do whatever you had planned.
+>
+> Journey's birthday is the 5th right? We'd love to celebrate with
+> her. Do you have a location yet? I have a little gift for her.
+> Could be a good time to meet up."
+
+**What this accomplishes**:
+- Cooperative: girls packed and ready, no resistance
+- Transportation: "whenever works for you to pick them up" — she
+  drives, not us
+- July 4th: reframed as an invitation she's free to decline, not
+  a demand
+- Journey's birthday: natural exchange point July 5th, gift for
+  the cousin, asks for a location
+- Tone: warm, inclusive, impossible to frame as adversarial
+
+---
+
+### Friday June 26 — ~10:30 AM — Bissett call + e-filing discovery
+
+**Peter Bissett called Kevin back.** Cannot take the case but
+gave other attorney leads. Critical intel:
+
+1. **Wayne County is the poorest in the state** — many people
+   self-represent. Pro se filings are common and expected.
+2. **Wayne County has its own e-filing system** — the Domestic
+   Case Filings System at www.3rdcc.org/agency-resources.
+
+**E-FILING DETAILS** (researched immediately after call):
+- Portal: www.3rdcc.org/agency-resources → Outside Agency Web Access
+- Hours: Mon-Fri 8:00 AM - 4:00 PM only
+- Format: PDF only, black-and-white
+- Motions + exhibits must be combined into single PDF
+- Case type DC (Custody) is eligible
+- Fees: pay in advance at www.allpaid.com, code 6223
+- Fee waiver: CAN be submitted electronically — if denied, 14
+  days to pay or request review
+- System does NOT serve opposing party — certified mail still
+  required
+- After filing motion: fill out ePraecipe online at 3rdcc.org
+  to get hearing date
+- After accepted: email copy to assigned judge's courtroom email
+- Technical help: helpdesk@3rdcc.org
+
+**IN-PERSON FILING NOW MONDAYS AND THURSDAYS ONLY**
+8:00 AM - 12:00 PM and 1:00 - 4:00 PM (must be in line by 3:30)
+Coleman A. Young Municipal Center, Room 201
+
+**WHAT THIS CHANGES**:
+- Kevin can e-file the entire packet from Lansing as PDFs
+- No 3-hour round trip required for filing
+- Monday in-person is still an option (and allows pulling case
+  file + birth certs in same trip)
+- E-filing means if something prevents the Monday drive, filing
+  still happens on time
+- Still need to mail certified copies to Shayla regardless
+
+**Bissett attorney leads**: [GET FROM KEVIN — names/numbers]
+
+*Last updated: June 26, 2026 (10:35 AM)*
