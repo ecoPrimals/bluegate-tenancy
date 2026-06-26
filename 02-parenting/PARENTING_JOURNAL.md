@@ -919,6 +919,31 @@ come here. She's had Memorial Day and Father's Day. DaSean and
 the girls have the 4th. If her own parenting time proposal says
 "holidays shall alternate" — she's had two, he gets the next one.
 
+#### Additional Details (Kevin, 7:35 AM)
+
+**Simone served DaSean on Father's Day.** Shayla did not serve him
+personally — she had her sister Simone deliver the papers. The
+same Simone who was present on June 12 when Kevin discussed
+DaSean's class schedule with Shayla. The same Simone who is now
+being invited to bring her kids to Lansing.
+
+**Child support as threat**: Kevin reports that Shayla previously
+threatened DaSean with child support: words to the effect of
+"you're lucky I don't take you for child support." She used child
+support as a weapon/punishment — not a child welfare tool. Then
+she FILED for child support from DaSean anyway.
+
+The irony: with proper income disclosure, Shayla (employed at
+Lake Trust CU) would be the one PAYING child support to DaSean
+(primary caregiver). She threatened him with the very thing that
+would actually benefit him and the children. She left her income
+BLANK on the Verified Statement to prevent this reality from
+materializing.
+
+`[CONFIRM WITH DASEAN]`: Approximate date/context of the "lucky
+I don't take you for child support" threat? Was it in person or
+by text? Any witnesses? If by text, is it preserved?
+
 *This is a court argument, NOT for the Messenger thread.*
 
 *Waiting for Shayla's response. Every outcome documented.*
