@@ -9,7 +9,9 @@
 
 - **Kevin** (user): White male veteran, homeowner of 641 Samantha Ave AND 643 Samantha Ave, Lansing MI 48910. Works in housing stability (MSHDA/veteran services). Tech background (ecoPrimals project, AI, network topology). NOT a party to the case — third-party support network member, journaling witness. Heather Hannon is Kevin's partner, co-owns properties, signed the lease as landlord.
 - **DaSean Mitchell** (Defendant): Black male veteran (Army infantry, OTH discharge), DOB 08/08/1991, middle name Eddie, alias "Leo." Primary caregiver of both children since birth (~9 years). Currently resides at 641 Samantha Ave, Lansing MI 48910. Employed at Homegrown restaurant (Lansing, starting June 30, 3-10 PM). Enrolled in DSDT College Cybersecurity Analyst (CySA+) program via VA VET TEC 2.0, classes start July 20 (Mon-Tue-Wed in Detroit). Kevin is his support network and mentor.
-- **Shayla Smith** (Plaintiff): Black female, DOB 08/17/1995, maiden name Smith. ~5'2", ~180 lbs, brown eyes. Employed at Lake Trust Credit Union (financial institution). Lives at 17370 Dresden, Detroit MI 48205 (her parents' house). Filed pro se custody complaint June 13, 2026.
+- **Shayla Smith** (Plaintiff): Black female, DOB 08/17/1995, maiden name Smith. ~5'2", ~180 lbs, brown eyes. Employed at Lake Trust Credit Union (financial institution). Lives at 17370 Dresden, Detroit MI 48205 (her mother's house). Filed pro se custody complaint June 13, 2026. Previously told Heather she "doesn't have a supportive family" — contradicts filing claiming kids live at her mom's house.
+- **Shayla's family**: Mother (owns 17370 Dresden), Simone Smith (sister, mother of Journey + Amir — NOT Shayla's kids).
+- **DaSean's family**: MeeMaw (grandmother figure, owns 3409 Cornerstone Blvd), bio mom (also at Cornerstone), cousin Eric.
 - **Children**: Sahana Sage Mitchell (F, DOB 05/07/2017, age 9) and Allanna Star Mitchell (F, DOB 01/14/2019, age 7). Both born at Henry Ford West Bloomfield Hospital. Currently reside with DaSean at 641 Samantha, Lansing. Have been there continuously since ~June 13, 2026.
 
 ---

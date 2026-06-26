@@ -751,6 +751,50 @@ June 26 for full details. FOIA request to Sterling Heights PD pending.
 
 ---
 
+### Thursday, June 26, 2026 — 9:12 PM
+
+#### Family Tree Corrections (Kevin)
+
+**DaSean's side:**
+- **MeeMaw** — DaSean's grandmother (or grandmother figure). Owns
+  3409 Cornerstone Blvd, Detroit. This is where DaSean and the girls
+  stayed Feb–June 2026 after the Bradford apartment was lost.
+- **Bio mom** — also at Cornerstone
+- **Cousin Eric** — was present at Bradford during police incident 1
+
+**Shayla's side:**
+- **Shayla's mom** — lives at 17370 Dresden, Detroit MI 48205. This
+  is the address Shayla put on the complaint as the children's
+  residence.
+- **Simone Smith** — Shayla's sister. Mother of Journey and Amir
+  (NOT Shayla's children). Simone was Shayla's ride/transport on
+  June 12 at Cornerstone. Journey's birthday is July 5.
+- **Alex** — [confirm relationship — Simone's partner?]
+
+**Journey and Amir are Simone's children, NOT Shayla's.** Neither
+Shayla nor DaSean has other children besides Sahana and Allanna.
+
+#### "Not a Supportive Family" — Shayla's Own Words
+
+Kevin reports that Shayla previously told Heather that she **"doesn't
+have a supportive family."** This is a direct contradiction to her
+filing, which claims the children live at her mother's house (17370
+Dresden). If Shayla herself characterizes her family as unsupportive:
+
+1. How is her mother's house a suitable custodial environment?
+2. Why would the children be better off at an unsupportive family's
+   home vs. 641 Samantha where DaSean has a documented support
+   network?
+3. This undermines Factor (d) — permanence of the family unit —
+   and Factor (h) — home, school, and community record.
+
+**Heather can testify to this statement.** Shayla made it to Heather
+directly, in a context where she was confiding, not posturing.
+
+*Confirmed by Kevin, June 26, 2026*
+
+---
+
 ### Note on the Lease — Kevin Mok, June 25, 2026
 
 The lease at 641 Samantha was emailed to Heather a few days before it
