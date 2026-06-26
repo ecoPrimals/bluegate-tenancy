@@ -1888,23 +1888,51 @@ she has full access to his PII. But DaSean doesn't know his own
 children's SSNs because Shayla controls them in a locked safe.
 
 **Sworn misrepresentations and omissions identified**:
-1. HIS income: wrote "N/A" (false — he was primary caregiver,
-   she was breadwinner; the "N/A" implies he's unemployable)
-2. HIS employer: wrote "N/A" (same false implication)
+1. HIS income: wrote "N/A" — technically accurate at time of
+   filing (he was unemployed), but SELECTIVELY TRUE. DaSean was
+   unemployed because: he sold his car to keep paying rent
+   (family sacrifice), had to Uber to work because Shayla charged
+   him to use her car (financial control), and lost a position
+   when his grandmother died of an OD (family tragedy). He has
+   had multiple jobs — employment history available on resume.
+   The "N/A" without context makes him look unemployable.
+2. HIS employer: wrote "N/A" — same selective truth. He was
+   between jobs, not incapable of working. He is NOW employed
+   (Homegrown, Lansing) and enrolled in DSDT College.
 3. HER income: LEFT BLANK (deliberate omission — she's employed
-   at Lake Trust CU)
+   at Lake Trust CU). She told the truth about HIM to make him
+   look bad, while hiding her own employment to avoid looking
+   like the one who should pay child support.
 4. HER employer: LEFT BLANK (deliberate omission — Lake Trust CU)
-5. HIS public assistance: checked "Unsure" (false — she KNOWS
-   he doesn't receive any; creates false doubt about Defendant)
-6. HER public assistance: LEFT UNCHECKED — concealed entirely.
-   The CHILDREN receive SNAP but she didn't disclose it on the
-   form. The SNAP money "always goes to her" per DaSean —
+5. HIS public assistance: checked "Unsure" (misleading — she
+   knows he doesn't receive any; creates false doubt)
+6. CHILDREN'S SNAP: LEFT UNCHECKED — concealed entirely. The
+   children receive SNAP but she didn't disclose it anywhere on
+   the form. Per DaSean, the SNAP money "always goes to her" —
    children's food benefits funneled to the employed parent
 7. SNAP concealment: receiving means-tested benefits requires
    income reporting to the state. She hid the benefit from the
    court while presumably reporting income to qualify for it.
    The income she reported to DHHS contradicts the blank income
    fields on her sworn Verified Statement
+
+**Additional context from DaSean (employment/car history)**:
+- DaSean has had jobs throughout the relationship, not just
+  the stay-at-home role. His resume can be scrubbed for a
+  detailed employment timeline.
+- He sold his car to keep paying rent at Bradford — a sacrifice
+  for housing stability that Shayla benefited from.
+- Shayla CHARGED HIM to use her car to commute to work — she
+  turned basic transportation into a revenue stream, a form
+  of financial control that contributed to his inability to
+  maintain employment.
+- He lost a position after his grandmother died of an overdose.
+  He was Ubering with the car at the time. This was a family
+  crisis, not irresponsibility.
+- Shayla has historically been the primary breadwinner, with
+  DaSean as primary caregiver — but his unemployment wasn't
+  voluntary idleness; it was the result of her financial
+  control, his caregiving role, and family tragedy.
 
 *Last updated: June 26, 2026*
 

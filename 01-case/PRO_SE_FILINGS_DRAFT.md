@@ -74,18 +74,25 @@ Formula based on Plaintiff's verified income — not the "N/A"
 reported on Plaintiff's Verified Statement.
 
 **7.** As to Plaintiff's Verified Statement regarding income and
-employment: **DENIED.** Plaintiff left her own employer and income
-fields entirely blank on the Verified Statement while writing
-"N/A" for Defendant's employer and income — an affirmative false
-representation about Defendant and a deliberate omission about
-herself. Plaintiff is currently employed at Lake Trust Credit
-Union, a federally insured financial institution. This employment
-is verifiable and has been ongoing for multiple years. The
-children have confirmed their mother works at "a bank company"
-(Lake Trust). Strategically leaving income and employer blank on
-a statement signed under penalty of perjury — while knowing the
-answers — is a material omission designed to avoid financial
-disclosure.
+employment: **DENIED IN PART.** While Defendant was between
+employment at the time of filing, Plaintiff's Verified Statement
+creates a materially misleading picture through selective
+disclosure. Plaintiff wrote "N/A" for Defendant's employer and
+income — accurate in isolation — while leaving her OWN employer
+and income fields entirely BLANK. Plaintiff is currently employed
+at Lake Trust Credit Union, a federally insured financial
+institution. This employment is verifiable and has been ongoing
+for multiple years. The children have confirmed their mother works
+at "a bank company" (Lake Trust). By disclosing Defendant's
+unemployment while concealing her own employment, Plaintiff
+created a false impression that Defendant lacks resources while
+Plaintiff's financial position remains invisible to the Court.
+Strategically leaving income and employer blank on a statement
+signed under penalty of perjury — while knowing the answers — is
+a material omission designed to avoid financial disclosure and
+child support obligations. Defendant is now employed at Homegrown
+restaurant in Lansing, MI and enrolled in DSDT College (VA VET
+TEC 2.0 program).
 
 **8.** As to Plaintiff's request for passport authority and
 international travel: **DENIED.** Plaintiff traveled internationally
@@ -126,15 +133,15 @@ and the children reside in Ingham County. Venue is improper pursuant
 to MCL 600.1651. Defendant files a Motion to Change Venue
 simultaneously herewith.
 
-**2. Material Misrepresentation and Omission.** Plaintiff's Verified
-Statement contains material misrepresentations and deliberate
-omissions, signed under penalty of perjury. Plaintiff left her own
-income and employer fields BLANK while writing "N/A" for
-Defendant's — an affirmative misrepresentation about Defendant
-and a strategic omission about herself. Plaintiff is employed at
-Lake Trust Credit Union and/or receives SNAP benefits requiring
-income disclosure to the state, contradicting the blank fields on
-her sworn statement to this Court.
+**2. Material Omission and Selective Disclosure.** Plaintiff's
+Verified Statement contains deliberate omissions and selective
+disclosures, signed under penalty of perjury. Plaintiff disclosed
+Defendant's unemployment ("N/A") while leaving her own income and
+employer fields entirely BLANK — concealing her employment at Lake
+Trust Credit Union. Plaintiff also concealed the children's SNAP
+benefits from the Court. This pattern of selective disclosure was
+designed to create a misleading picture of the parties' relative
+financial positions and avoid child support obligations.
 
 **3. Best Interests of the Children.** The children's best interests,
 as evaluated under MCL 722.23, are served by remaining in the
@@ -223,23 +230,34 @@ children remained in Defendant's physical custody. Plaintiff now
 requests passport authority for the minor children in her Complaint.
 
 **8.** Plaintiff's Verified Statement, signed under penalty of
-perjury, contains a pattern of deliberate financial concealment:
-Plaintiff left her own employer and income fields entirely BLANK
-while writing "N/A" for Defendant's employer and income. Plaintiff
-is verifiably employed at Lake Trust Credit Union. Further,
-Plaintiff left her own public assistance field unchecked and
-checked "Unsure" for Defendant's — when in fact Defendant does NOT
-receive public assistance (VA benefits only) and the minor children
-receive SNAP benefits which Plaintiff concealed from this Court.
-SNAP eligibility requires income and household composition
+perjury, contains a pattern of selective disclosure and deliberate
+financial concealment. Plaintiff wrote "N/A" for Defendant's
+employer and income while leaving her OWN employer and income
+fields entirely BLANK. Defendant was between employment at the
+time of filing — his unemployment resulted from selling his car
+to maintain the family's rent, Plaintiff charging Defendant to
+use her vehicle to commute to work (a form of financial control),
+and a family loss. Plaintiff, meanwhile, is verifiably employed
+at Lake Trust Credit Union and chose to conceal this from the
+Court.
+
+Further, Plaintiff left her own public assistance field unchecked
+and checked "Unsure" for Defendant's — when in fact Defendant does
+NOT receive public assistance (VA benefits only) and the minor
+children receive SNAP benefits which Plaintiff concealed from this
+Court. SNAP eligibility requires income and household composition
 disclosure to the Michigan Department of Health and Human Services.
 Plaintiff cannot leave income blank on a sworn court document while
 reporting income to a state agency to maintain SNAP eligibility.
-The children's SNAP benefits are controlled by Plaintiff. Additionally, Plaintiff provided Defendant's Social
-Security number on this form, demonstrating access to Defendant's
-personal identifying information, while Defendant does not have
-access to the children's Social Security numbers because Plaintiff
-retains them in a locked safe.
+Defendant is informed and believes that the children's SNAP
+benefits are controlled by and directed to Plaintiff rather than
+being used for the children's food needs.
+
+Additionally, Plaintiff provided Defendant's Social Security
+number on this form, demonstrating access to Defendant's personal
+identifying information, while Defendant does not have access to
+the children's Social Security numbers because Plaintiff retains
+all vital documents in a locked safe.
 
 **9.** Plaintiff filed this action in Wayne County. Neither Defendant
 nor the minor children reside in Wayne County. Venue is improper.
@@ -257,8 +275,14 @@ primary physical custody of Defendant, based on the following:
   Defendant has a documented lease, a support network including two
   veterans (one employed in housing stability), enrollment in a
   VA-funded career training program (DSDT College, classes begin
-  July 20, 2026), and a VA housing allowance. Defendant is building
-  financial independence through education and employment.
+  July 20, 2026), a VA housing allowance, and current employment
+  at Homegrown restaurant in Lansing, MI. Defendant has a history
+  of employment and has consistently sacrificed personal resources
+  for family stability — including selling his vehicle to maintain
+  rent. Defendant's periods of unemployment resulted from
+  Plaintiff's financial control (charging Defendant to use her
+  vehicle for work commutes) and family tragedy, not inability
+  or unwillingness to work.
 - **(d) Permanence of the family unit**: The children are settled
   at 641 Samantha Ave with friends, activities, and community
   integration. USPS change of address records (federal) confirm
