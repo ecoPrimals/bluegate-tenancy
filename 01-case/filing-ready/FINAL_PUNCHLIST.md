@@ -55,31 +55,64 @@
 - [ ] Notary stamps/signs all 3
 - [ ] Cost: ~$10 per signature (~$30 total)
 
-## FILING OPTIONS (pick one)
+## STRATEGIC TIMELINE — FILE TUESDAY, SERVE AFTER KIDS RETURN
 
-### OPTION A: E-FILE FROM LANSING (no drive required)
-- Portal: www.3rdcc.org/agency-resources → Outside Agency Web Access
-- Create account first (do this BEFORE Monday)
-- Hours: Mon-Fri 8:00 AM - 4:00 PM
-- All docs must be PDF, black-and-white
-- Motions + exhibits combined into single PDF each
-- Pay fees at www.allpaid.com (code 6223) — include receipt
-- OR submit fee waiver electronically (14 days to pay if denied)
-- After accepted: fill out ePraecipe at 3rdcc.org for hearing date
-- Still must mail certified copies to Shayla separately
+Shayla filed June 13, served Father's Day June 21 (8-day gap).
+We file July 1, serve Wednesday July 9 (8-day gap). Mirror image.
 
-### OPTION B: IN-PERSON AT WAYNE COUNTY (Monday drive)
-- MONDAYS AND THURSDAYS ONLY
-- Room 201, Coleman A. Young Municipal Center
-- 8:00 AM - 12:00 PM and 1:00 - 4:00 PM (line by 3:30)
-- Can also pull case file + birth certs same trip
-- [ ] 3 complete filing packets (court, DaSean, Shayla)
-- [ ] $300 cash (fees ~$200 if waiver denied + birth certs $68 + postage)
-- [ ] DaSean's photo ID
-- [ ] Blue ink pen
-- [ ] Large envelope for certified mailing to Shayla
-- [ ] Birth cert applications + money orders ($34 x 2)
-- [ ] Notepad for clerk instructions/hearing dates
+| Date | Day | Action |
+|------|-----|--------|
+| **Fri June 27** | Fri | DaSean signs all docs. Notary for MC 416 if UPS Store open. Screenshot Navy Federal (overdrawn). |
+| **Sat June 28** | Sat | Notary for MC 416 (backup). Scan all signed docs. Kevin re-runs build script. Final review. |
+| **Sun June 29** | Sun | Final packet review. Everything in efile_uploads/ ready to go. |
+| **Mon June 30** | Mon | Shayla picks up girls. Cooperative. Documented. Girls packed and ready. |
+| **Tue July 1** | Tue | **E-FILE on 3rdcc.org** (8 AM - 4 PM). Upload all 4 packets. Pay fees at allpaid.com or submit fee waiver. Fill out ePraecipe for hearing dates. |
+| **Wed July 2** | Wed | Verify filing accepted (check email from court). |
+| **Fri July 4** | Fri | July 4th — girls with Shayla. |
+| **Sat July 5** | Sat | Journey's birthday — natural exchange. Girls return to DaSean. |
+| **Sun July 6** | Sun | Girls settled back at 641 Samantha. |
+| **Mon July 7** | Mon | Confirm girls are home. Prep certified mail packet. |
+| **Wed July 9** | Wed | **SERVE SHAYLA** — mail certified copies to 17370 Dresden. Keep tracking number. Fill Proof of Service. |
+| **Thu July 10** | Thu | E-file Proof of Service on 3rdcc.org. |
+| **Sat July 12** | Sat | DaSean's Answer deadline — already filed July 1. Safe. |
+| **Sun July 13** | Sun | DSDT orientation option 1 (Monday July 13 at noon or 3:30). |
+
+**WHY THIS SEQUENCE WORKS**:
+- Answer filed 11 days before deadline — no rush, no panic
+- Kids are with DaSean when Shayla gets served — she can't retain
+  in reaction
+- 8-day file-to-serve gap mirrors Shayla's own timing exactly
+- Service on a Wednesday is professional, not provocative
+- Shayla's 21-day counterclaim clock starts July 9 → expires ~July 30
+- DaSean is the cooperative parent who sent his kids willingly AND
+  filed for legal protections — not contradictions, same thing
+
+## E-FILING DETAILS (Tuesday July 1)
+
+Portal: www.3rdcc.org/agency-resources → Outside Agency Web Access
+Account: Already created (Hello, DaSean Mitchell)
+Hours: Mon-Fri 8:00 AM - 4:00 PM
+
+**Upload order**:
+1. Click "Fee Waiver" → upload UPLOAD_1_FEE_WAIVER.pdf
+2. Click "Pleading" → upload UPLOAD_2_PLEADING.pdf (case # 26-108221-DC)
+3. Click "Motion" → upload UPLOAD_3_MOTION_VENUE.pdf
+4. Click "Motion" → upload UPLOAD_4_MOTION_TEMP_CUSTODY.pdf
+
+**Fees**: Pay at www.allpaid.com code 6223 (~$200) OR submit fee
+waiver first. If waiver denied, 14 days to pay.
+
+**After filing accepted**: Fill out ePraecipe at 3rdcc.org for
+hearing dates on both motions.
+
+## IN-PERSON TRIP (optional — separate from filing)
+
+Can do anytime in July. Not urgent now that e-filing handles the
+response. Multi-objective:
+- [ ] Pull complete case file 26-108221-DC from Clerk
+- [ ] Compare filed original to served copy
+- [ ] Birth certificates at Wayne County Clerk ($34 x 2 = $68)
+- [ ] DSDT orientation July 13 or 16 (virtual — can do from Lansing)
 
 ## AFTER FILING (same day)
 

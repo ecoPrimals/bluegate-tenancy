@@ -181,9 +181,9 @@ DaSean signs and dates. This is under penalty of perjury.
 **Assets:**
 - No vehicle
 - No real property
-- No bank account (prepaid debit card only — not backed by a financial institution)
+- One bank account: Navy Federal Credit Union (overdrawn — negative balance at time of filing)
 - Documented lease at 641 Samantha Ave, Lansing MI 48910
-- All jointly accumulated property and vital documents in sole possession of Plaintiff
+- All jointly accumulated property and vital documents in sole possession of Plaintiff (who works at Lake Trust Credit Union)
 
 ---
 

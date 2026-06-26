@@ -181,10 +181,23 @@ def main():
             found_dsdt = True
             break
     if not found_dsdt and os.path.exists(dsdt_txt):
-        out = os.path.join(upload_dir, "exhibit_D_dsdt_enrollment.pdf")
-        md_to_pdf(dsdt_txt, out)
-        exhibit_files["D_dsdt"] = out
-        print(f"    Exhibit D (DSDT enrollment): CONVERTED from email")
+        out_text = os.path.join(upload_dir, "exhibit_D_dsdt_text.pdf")
+        md_to_pdf(dsdt_txt, out_text)
+        # Check for screenshot to append as proof
+        dsdt_screenshot = os.path.join(EVIDENCE_DIR, "..", "photos", "dsdt_enrollment_email_screenshot.png")
+        if not os.path.exists(dsdt_screenshot):
+            dsdt_screenshot = os.path.join(os.path.dirname(EVIDENCE_DIR), "photos", "dsdt_enrollment_email_screenshot.png")
+        if os.path.exists(dsdt_screenshot):
+            out_screenshot = os.path.join(upload_dir, "exhibit_D_dsdt_screenshot.pdf")
+            image_to_pdf(dsdt_screenshot, out_screenshot, label="EXHIBIT D (continued) -- Screenshot of original email")
+            # Merge text + screenshot
+            out_combined = os.path.join(upload_dir, "exhibit_D_dsdt_enrollment.pdf")
+            merge_pdfs([out_text, out_screenshot], out_combined)
+            exhibit_files["D_dsdt"] = out_combined
+            print(f"    Exhibit D (DSDT enrollment): TEXT + SCREENSHOT combined")
+        else:
+            exhibit_files["D_dsdt"] = out_text
+            print(f"    Exhibit D (DSDT enrollment): TEXT only (no screenshot found)")
         found_dsdt = True
     if not found_dsdt:
         print(f"    Exhibit D (DSDT enrollment): MISSING")

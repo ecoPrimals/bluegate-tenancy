@@ -2273,13 +2273,15 @@ and his rebuild. Kevin covers household food and daily expenses.
 - Set up direct deposit for Homegrown paycheck
 - Set up automatic disbursement from first paycheck into child
   savings fund (529 or dedicated savings sub-account)
-- DaSean currently has only a prepaid debit card (not backed by a
-  bank — no formal banking relationship). Opening a real account
-  solves this and establishes financial independence
-- NOTE: DaSean has no bank account despite living with someone
-  employed at a credit union for years. Shayla works at Lake Trust
-  Credit Union and never helped him open an account — another data
-  point in the financial control pattern
+- DaSean has one bank account: Navy Federal Credit Union (military
+  CU from his service). It is currently OVERDRAWN (negative balance).
+  Opening a Lansing CU account establishes local financial
+  independence and direct deposit for Homegrown
+- FINANCIAL CONTROL PATTERN: DaSean's military credit union account
+  is overdrawn. Shayla works at Lake Trust Credit Union. She never
+  helped him financially despite having institutional access to
+  banking services. He has negative net worth. She concealed her
+  income on the Verified Statement. The contrast is the argument
 
 **Why this matters for the case**:
 - Factor (c): DaSean is employed, banking locally, and directing
@@ -2335,8 +2337,12 @@ Extended conversation this morning. Key points:
    through the situation. It was important to him to consult his
    family before deciding how to handle the exchange.
 
-2. **"I'm not gonna play keep away with my kids."** DaSean is
-   clear — he does not want to use the children as leverage. He
+2. **"I'm not gonna play keep away with my kids."** Kevin walked
+   DaSean explicitly through what status quo means for custody —
+   that the children being in his physical possession at the time
+   of filing strengthens his legal position, and that letting them
+   go to Shayla before filing carries risk. DaSean understood the
+   legal implications fully and this was his honest response. He
    asked the girls directly. They want to see their mom.
 
 3. **He is not afraid of Shayla keeping the kids.** He has clarity
@@ -2457,4 +2463,156 @@ Coleman A. Young Municipal Center, Room 201
 
 **Bissett attorney leads**: [GET FROM KEVIN — names/numbers]
 
-*Last updated: June 26, 2026 (10:35 AM)*
+---
+
+### Friday June 26 — ~11:30 AM — Kevin reflection on DaSean's decision
+
+During this morning's conversation, DaSean told Kevin he trusted
+him completely with the legal preparation. Then he asked Kevin:
+"Do you trust me?" Kevin said yes. DaSean said he wants the girls
+to spend time with their mom. Kevin said OK, I'll get it done.
+
+Kevin had been operating on an accelerated timeline — trying to
+file before Monday's exchange, trying to match what he believed
+DaSean wanted. DaSean's clarity this morning shifted the posture:
+the cooperation is genuine, the timeline returns to the original
+schedule, and the filing happens from strength, not panic.
+
+Kevin noted: "A weight was lifted off of me. His depth of will
+allows me to do all this on the long schedule rather than the
+accelerated. Even if I disagree with him, it's easier to act on
+what he wants, rather than what I believe he wants."
+
+**Why this matters for the record**:
+- DaSean is making his own decisions. He is not being directed
+  by Kevin or anyone else. He consulted his parents, asked his
+  daughters, and communicated his decision clearly.
+- Kevin is the support network, not the decision-maker. He
+  builds the tools. DaSean chooses when and how to use them.
+- The cooperation with Shayla is authentic — DaSean genuinely
+  wants his children to see their mother. The legal filing
+  protects structure, not punishes Shayla.
+- This is Factor (j) lived, not performed.
+
+---
+
+### Friday June 26 — 1:27 PM — Neighborhood + DaSean's healing
+
+Kevin's note:
+
+DaSean has enabled me to know more of my neighbors — both through
+his own magnetic fatherly personality and how cooperative his
+daughters are — than I have met in the last five years living
+here. I'm pulled away from time to time. A knock on my door. One
+of several kids asking me a question, or asking for help with a
+bike chain.
+
+After this morning's conversation I almost feel like I'm on
+vacation. The work is mostly done, and beyond the quality most
+would ever see or expect from an attorney, let alone pro se.
+
+By telling me how completely he trusted me, and asking me in
+earnest if I trusted him, he was acknowledging that my weight
+ends at decisions over his daughters. The timeline has dissipated
+from urgent to normal because he is healing.
+
+"I know I'm a good father."
+
+---
+
+### Friday June 26 — 3:30 PM — Monday handoff prep
+
+**Shayla confirmed**: Monday at 5 PM pickup. She will come to
+Lansing.
+
+**The "grandma" lie**: In her Thursday message, Shayla wrote "The
+kids would probably notice to see their grandmother but I have not
+spoken to her and I don't know her new address." This is provably
+false:
+- DaSean's bio mom has NOT moved from 3409 Cornerstone Blvd
+- Shayla was physically AT Cornerstone on June 12 (the day before
+  she filed the complaint)
+- DaSean was at Cornerstone on Father's Day waiting for the kids
+  — Shayla knew where it was because she drew him to Dresden to
+  serve him
+- Shayla interacted with everyone at Cornerstone two weeks ago
+
+**Kevin's interpretation**: Shayla said 5 PM Monday and Lansing.
+She's aware DaSean doesn't have transportation. She is not
+entitled to DaSean borrowing Kevin's truck. She has a car. She
+drives to Lansing. She picks up.
+
+**Monday handoff plan:**
+- Girls packed and ready by 5 PM Monday at 641 Samantha
+- Shayla drives to Lansing (she has a car, DaSean does not)
+- DaSean hands off cooperatively — documented
+- Kevin is home but not central to the exchange
+- No drama, no negotiation at the door
+- Screenshot/document the exchange time
+
+**Response plan**: Let today's message sit. Do NOT reply this
+weekend. Sunday night (~7-8 PM) send a one-line confirmation:
+"Hey Shayla — just confirming, 5 PM tomorrow at 641 Samantha.
+Girls are packed and ready."
+
+Why wait: She has everything she needs from this morning's message.
+Silence over the weekend is not avoidance — it's a man who said
+his piece and is busy living with his kids. Sunday night confirms
+logistics with enough time for her to plan but not enough time
+to manufacture drama.
+
+---
+
+### Friday June 26 — 3:45 PM — Memorial Day / Senegal timeline
+
+**Critical discovery**: Reconstructing the May-June timeline reveals
+Shayla was NOT the custodial parent at any point before filing.
+
+**Sequence**:
+1. DaSean was in Lansing with Kevin (pre-Memorial Day). Building
+   the life plan.
+2. Shayla guilt-tripped DaSean back to Detroit: "the girls miss
+   you." DaSean told Kevin he "felt like a bad parent." Kevin
+   suspects this was Shayla's manipulation — she needed him back
+   in Detroit to watch the kids because she was about to leave
+   the country.
+3. DaSean returned to Cornerstone (Detroit) before Kevin's
+   Memorial Day BBQ (May 26).
+4. School was ending approximately June 5 — DaSean told Kevin
+   this multiple times.
+5. Shayla departed for Senegal approximately June 4-5. Told
+   DaSean she was "out of state" — NOT that she was leaving the
+   country. This is a lie.
+6. **While Shayla was in Senegal**: Who brought the girls to
+   school for the last days? NOT Shayla (in Senegal). NOT DaSean
+   (no car at Cornerstone). ANSWER: Shayla's parents at Dresden.
+   The same household she claims the children "live at" on her
+   filing.
+7. Shayla was gone 10+ days, extended 2-3 days by weather delays.
+8. Shayla returned June 12. Did NOT see the kids for 2-3 days
+   after landing(?). Went to Cornerstone same day.
+9. **Filed for sole custody June 13** — the day after returning
+   from an international trip where she left her children.
+
+**What this means**:
+- She pulled DaSean back to Detroit so HE would be there to parent
+  while SHE left the country
+- She then filed for sole custody claiming the kids live at her
+  mom's house — the same house that was babysitting while she
+  was in Senegal
+- She was not the custodial parent at any point in this sequence
+- She lied about her destination (said "out of state," was out
+  of the country)
+- Her first act upon returning wasn't seeing her children — it
+  was filing a custody complaint
+- She filed for sole custody of children she had just abandoned
+  for 10+ days to travel internationally
+
+**For the filing**: This strengthens the passport restriction
+argument (Document 4). She has already demonstrated willingness
+to leave the country without informing the other parent. If she
+obtains passports for the children, she could take them
+internationally without DaSean's knowledge — just as she left
+without his knowledge.
+
+*Last updated: June 26, 2026 (3:45 PM)*

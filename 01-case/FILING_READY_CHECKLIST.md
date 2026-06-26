@@ -153,66 +153,75 @@ Each stack contains:
 
 ---
 
-## PHASE 6: FILING DAY (whenever you pull the trigger)
+## PHASE 6: STRATEGIC TIMELINE — FILE JULY 1, SERVE JULY 9
 
-### Morning
+Shayla filed June 13, served Father's Day June 21 (8-day gap).
+We file July 1, serve Wednesday July 9 (8-day gap). Mirror image.
+Kids return to DaSean before Shayla is served.
 
-| Time | Action |
+| Date | Action |
 |------|--------|
-| 6:00 AM | Leave Lansing. Kevin drives. DaSean rides. Girls stay with Heather/trusted person |
-| 7:30 AM | Arrive Detroit. Park near courthouse |
-| 8:00 AM | Wayne County Circuit Court opens. DaSean walks to Family Division clerk window |
-| 8:00-8:30 | File everything. Clerk stamps all copies. Pay fee or submit waiver |
-| 8:30-9:00 | Walk to Wayne County Clerk (same complex) — file birth cert applications |
-| 9:00-9:15 | Walk to nearest USPS — mail Shayla's stack via Certified Mail, Return Receipt |
-| 9:15 | Write down tracking number. Fill in Proof of Service. Keep receipt |
+| Fri June 27 | DaSean signs docs. Notary MC 416. Screenshot Navy Fed (overdrawn). |
+| Sat June 28 | Backup notary. Scan signed docs. Re-run build script. |
+| Sun June 29 | Final packet review. efile_uploads/ ready. |
+| **Mon June 30** | **Shayla picks up girls. Cooperative. Documented.** |
+| **Tue July 1** | **E-FILE on 3rdcc.org (8 AM-4 PM). All 4 uploads. Fee waiver or pay at allpaid.com.** |
+| Wed July 2 | Verify filing accepted (email from court). Fill ePraecipe for hearing dates. |
+| Fri July 4 | July 4th — girls with Shayla. |
+| **Sat July 5** | **Journey's birthday — girls return to DaSean.** |
+| Mon July 7 | Confirm girls home. Prep certified mail packet (2 copies printed). |
+| **Wed July 9** | **SERVE SHAYLA — certified mail to 17370 Dresden. Keep tracking #. Fill Proof of Service.** |
+| Thu July 10 | E-file Proof of Service on 3rdcc.org. |
+| Sat July 12 | Answer deadline — already filed July 1. Safe. |
+| Mon July 13 | DSDT orientation option (noon or 3:30, virtual via Teams). |
 
-### If July 13 — Add DSDT Orientation
+### Why this works
 
-| Time | Action |
-|------|--------|
-| 9:30-11:30 | Free time. Get breakfast. Relax |
-| 12:00 PM | DSDT orientation (1759 W. 20th St) |
-
-### Return
-
-| Time | Action |
-|------|--------|
-| After filing (or after orientation) | Drive back to Lansing |
-| Evening | File Proof of Service by mail to Wayne County (or hold for next appearance) |
-| Evening | Journal the day. Screenshot the certified mail receipt |
+- Answer filed 11 days before deadline
+- Kids safely with DaSean when Shayla gets served
+- She cannot retain children in reaction — they're already home
+- 8-day gap mirrors her own filing-to-service timing exactly
+- Service on a Wednesday is professional, not provocative
+- Shayla's 21-day counterclaim clock: July 9 → ~July 30
+- DaSean is the cooperative parent who sent kids willingly AND
+  filed for protections — same posture, strongest position
 
 ---
 
-## PHASE 7: AFTER FILING
+## PHASE 7: AFTER FILING + SERVICE
 
 | Action | When |
 |--------|------|
-| Shayla receives certified mail | ~3-5 business days |
-| Her 21-day clock starts on Counterclaim | Date of receipt |
-| Court processes venue motion | 1-2 weeks (or hearing scheduled) |
-| Court schedules temp custody hearing | 1-3 weeks |
-| Referee phase begins | After hearing scheduled |
-| Birth certs arrive (if mailed from clerk) | Same day to 1 week |
+| E-filing accepted by court | July 1-2 (email confirmation) |
+| ePraecipe submitted for hearing dates | July 2-3 |
+| Shayla receives certified mail | ~July 11-14 (3-5 business days from July 9) |
+| Her 21-day clock starts on Counterclaim | Date of receipt (~July 30) |
+| Court processes venue motion | 1-3 weeks after filing |
+| Court schedules temp custody hearing | 1-3 weeks after filing |
+
+### In-person Detroit trip (optional, not urgent)
+
+Can schedule anytime in July. E-filing handles the response.
+
+- [ ] Pull case file 26-108221-DC — compare filed vs served copy
+- [ ] Birth certs at Wayne County Clerk ($34 x 2 = $68)
+- [ ] DSDT orientation July 13 or 16 (virtual — can attend from Lansing)
 
 ---
 
-## IF SHAYLA MAKES A FUSS MONDAY (EMERGENCY FILING)
+## EMERGENCY OVERRIDE
 
-If she shows up Monday demanding the kids, or calls/texts
-escalating — you file TUESDAY MORNING. Everything is already in
-the folder. You just grab it and go.
+If Shayla escalates before July 1 (refuses to return kids, makes
+threats, shows up unannounced) — e-file IMMEDIATELY. Packet is
+ready. Just upload and serve same day via certified mail.
 
 | Scenario | Action |
 |----------|--------|
-| She shows up Monday at 641 | DaSean follows denial plan (WORST_CASE_OPS.md). Kevin documents. File Tuesday |
-| She calls/texts demanding pickup | Don't respond immediately. Screenshot. File Tuesday |
-| She threatens police | Let her call. Officers will not remove kids without a court order. File Tuesday |
-| She threatens to come with family | Same response. Warm, calm, firm. File Tuesday |
-| Attorney (Bissett/Davis) retained before Monday | Hand them the folder. They file. You're done |
+| She refuses to return kids after pickup | E-file immediately. Serve same day. |
+| She threatens or escalates | Screenshot. E-file. Serve. |
+| Attorney retained before July 1 | Hand them the binder. They file. |
 
-**The point: no matter what happens, the folder is ready. The only
-decision is WHEN to file, not WHETHER you can.**
+**The packet is built. The account is live. Filing takes 15 minutes.**
 
 ---
 
