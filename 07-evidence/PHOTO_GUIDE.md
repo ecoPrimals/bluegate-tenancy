@@ -242,6 +242,12 @@ but always keep the originals untouched in a separate backup.
 
 | **shayla_response_thursday_crisis.png** | **Shayla's Messenger response — Thursday 10:01 AM — CRISIS** | Shayla's full response: rejects Cornerstone (claims bio mom moved — false), dictates Monday 5 PM pickup, declares children "will stay with me" for July 4th, proposes keeping them "until the 12th" — the response deadline. Contains provable falsehood and attempts to take children for entire filing window. | **Critical evidence for temporary custody motion.** Demonstrates: (1) provable false statement about bio mom's address, (2) unilateral dictation rather than co-parenting, (3) attempt to retain children through the response deadline, (4) continued avoidance of scheduling questions (still no response to "what does your schedule look like for the next couple weeks"). |
 
+### Friday, June 27, 2026 — `photos/friday_june27/`
+
+| File | Subject | Description | Custody Relevance |
+|------|---------|-------------|-------------------|
+| **shayla_response_friday_myplan.png** | **Shayla's Messenger response — Thu 23:42 (logged Fri AM)** | Kevin's birthday pivot: "the 5th? DaSean and I would love to bring the girls" + ukulele photo (IMG_5444). Shayla heart-reacted the photo, then: "I'm not understanding. What day before the 5th are you guys trying to pick them where you would have to bring them back on the 5th. My plan is for them to stay Monday to Sunday or Monday to Monday." | **Pattern evidence**: (1) Ignores birthday question entirely — Kevin has now asked scheduling questions 4 times with zero answers. (2) "My plan" = unilateral dictation, 3rd consecutive message. (3) "Monday to Sunday or Monday to Monday" = 7-8 day retention demand, reduced from 13 days but still extended. (4) Confusion reveals she assumes girls are coming TO HER — doesn't acknowledge they live with DaSean. (5) Heart react on photo = acknowledges girls' happiness in Lansing without commenting on it. Combined with Memorial Day + Father's Day possession = holiday hoarding pattern. Her own parenting time attachment says "holidays shall alternate" but she's taken every holiday this summer. |
+
 ---
 
 ## Thursday June 26, 2026 — Afternoon

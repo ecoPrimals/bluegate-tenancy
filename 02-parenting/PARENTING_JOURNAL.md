@@ -795,6 +795,88 @@ directly, in a context where she was confiding, not posturing.
 
 ---
 
+## Friday, June 27, 2026
+
+### Friday, June 27, 2026 — 6:57 AM
+
+#### Shayla's Response to Birthday Pivot (Thu 23:42)
+
+Kevin sent the birthday pivot message Thursday evening: "the 5th?
+DaSean and I would love to bring the girls." Attached the ukulele
+photo (IMG_5444 — Leilani and Allanna with ukuleles, front yard).
+
+Shayla heart-reacted the photo. Then at 23:42:
+
+> "I'm not understanding. What day before the 5th are you guys
+> trying to pick them where you would have to bring them back on
+> the 5th. My plan is for them to stay Monday to Sunday or Monday
+> to Monday"
+
+**Analysis:**
+1. **Ignored the birthday question entirely.** Kevin asked where
+   Journey's party is. She didn't answer. She redirected to her
+   own custody schedule.
+2. **"My plan"** — unilateral dictation, not co-parenting. This
+   is the third consecutive message where she dictates rather
+   than discusses.
+3. **Confusion reveals her assumption**: She thinks the girls are
+   coming TO HER and Kevin would need to "pick them up" and
+   "bring them back." She does not acknowledge that the girls
+   live with DaSean. The girls aren't visiting Shayla — Shayla
+   would be picking them up.
+4. **Extended retention**: "Monday to Sunday" = 7 days. "Monday to
+   Monday" = 8 days. Previous message proposed "until the 12th"
+   = 13 days. She backed down from 13 to 7-8 but is STILL
+   demanding multi-day blocks, not cooperative scheduling.
+5. **Heart react on the photo**: Acknowledged the photo of her
+   daughters playing in a Lansing neighborhood but said nothing
+   about their happiness, activities, or stability there.
+
+#### Full Communication Pattern — All Messenger Exchanges
+
+| # | Date/Time | From | Message | Pattern |
+|---|-----------|------|---------|---------|
+| 1 | Tue ~20:01 | Shayla | "Hey Kevin, the girls said you guys wanted to take them to the lake Saturday or Sunday so I can pick them up Monday afternoon or sooner if plans have changed." | Intelligence gathering through children. Acknowledges Kevin as contact. Coming to Ingham County for pickup. |
+| 2 | Wed 07:20 | Kevin | Confirms Monday. Introduces July 4th and christening. Asks "what does your schedule look like for the next couple weeks?" | Cooperative, forward-looking, scheduling-focused. |
+| 3 | Wed–Thu | Shayla | **Seen — no reply** for ~26 hours | Avoidance when asked to commit to a schedule. |
+| 4 | Thu 07:13 | Kevin | Follow-up with farm store selfie. Two Monday pickup options (Cornerstone AM or Lansing PM). Repeats July 4th and scheduling question. | Third attempt to schedule. Both options benefit DaSean. |
+| 5 | Thu 10:01 | Shayla | "CRISIS" response: rejects Cornerstone ("bio mom moved" — false), dictates 5 PM Monday pickup, "kids will stay with me for July 4th," proposes "until the 12th" (response deadline). | Provable falsehood. Unilateral. Retention attempt through filing deadline. Still ignores scheduling question. |
+| 6 | Thu evening | Kevin | Birthday pivot: "the 5th? DaSean and I would love to bring the girls." + ukulele photo. | Warm, cooperative. Asks about Journey's birthday (Simone's child). Ignores her prior demands. |
+| 7 | Thu 23:42 | Shayla | "I'm not understanding... My plan is for them to stay Monday to Sunday or Monday to Monday" | Ignores birthday question. "My plan" — unilateral. Extended retention (7-8 days). Still no answer to any scheduling question Kevin has asked. |
+
+**Pattern summary**:
+- Kevin has asked scheduling questions **four times**. Shayla has
+  answered **zero**.
+- Shayla has made unilateral declarations **three times** ("until
+  the 12th," "Monday to Sunday," "Monday to Monday").
+- Shayla has used the children for intelligence **once** ("the
+  girls said").
+- Shayla has made a provable false statement **once** ("bio mom
+  moved").
+- Kevin has been cooperative, warm, and scheduling-focused in
+  every message. Shayla has been avoidant, unilateral, and
+  controlling in every response.
+
+#### Holiday Hoarding Pattern
+
+Kevin notes Shayla had the children on:
+- **Memorial Day** — with Shayla
+- **Father's Day** — with Shayla (she served DaSean that day)
+- **July 4th** — now demanding the entire week
+
+Her parenting time attachment (IMG_5396) states: "Major holidays
+shall alternate year to year between the parents." But in practice,
+she has taken or attempted to take EVERY major holiday this summer.
+
+Additionally, her own parenting time proposal says holidays should
+be shared — while her MESSAGES demand sole possession for every
+holiday block. This is the Trojan horse pattern in real-time:
+cooperative language on paper, controlling behavior in practice.
+
+*Screenshot saved. Logged by Kevin, June 27, 2026, 6:57 AM*
+
+---
+
 ### Note on the Lease — Kevin Mok, June 25, 2026
 
 The lease at 641 Samantha was emailed to Heather a few days before it
