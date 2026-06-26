@@ -308,7 +308,10 @@ allowance at Post-9/11 GI Bill BAH rate for school zip code.
 - Monday, July 13, 2026 — 12:00 PM or 3:30 PM
 - Thursday, July 16, 2026 — 12:00 PM or 3:30 PM
 
-**Specific program**: `[CONFIRM WITH DASEAN]` — DSDT offers under
+**Specific program**: **Cybersecurity Analyst (CySA+)** — CONFIRMED.
+DaSean chose cybersecurity inspired by Kevin's work (ecoPrimals
+project, home network topology, AI development). Wants to understand
+Kevin's work better and build parallel skills. DSDT offers under
 VET TEC 2.0:
 - AI Prompt Specialist
 - Full Stack Web Development
@@ -322,7 +325,7 @@ VET TEC 2.0:
 | Detail | Status |
 |--------|--------|
 | School | **DSDT College** — 1759 W. 20th St, Detroit MI 48216 |
-| Program | VET TEC 2.0 — specific track TBD (confirm with DaSean) |
+| Program | **VET TEC 2.0 — Cybersecurity Analyst (CySA+)** |
 | Start date | **July 20, 2026** |
 | Orientation | **July 13 or 16** (recommend July 13 — aligns with Detroit filing trip) |
 | Enrolled | **Yes** — acceptance email received June 25 from Racquel Williams (dsdt@populi.co) |

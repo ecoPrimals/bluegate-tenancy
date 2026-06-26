@@ -231,14 +231,18 @@ deliberate decision not to file, citing Defendant's debts from
 military service. No prior custody order exists.
 
 **6.** Defendant is a United States Army veteran (infantry). Defendant
-is currently enrolled in DSDT College, 1759 W. 20th Street, Detroit,
-MI 48216, in the VA VET TEC 2.0 program (Veteran Employment Through
-Technology Education Courses), a federally funded career training
-program through the U.S. Department of Veterans Affairs. Classes begin
-July 20, 2026. The VA has approved Defendant for this program, which
-includes tuition coverage and a housing allowance. DSDT provides
-career services and an internship pathway to employment. Defendant is
-actively building career skills to provide for his children.
+is currently enrolled in the Cybersecurity Analyst (CySA+) program at
+DSDT College, 1759 W. 20th Street, Detroit, MI 48216, through the VA
+VET TEC 2.0 program (Veteran Employment Through Technology Education
+Courses), a federally funded career training program through the U.S.
+Department of Veterans Affairs. Classes begin July 20, 2026. The VA
+has approved Defendant for this program, which includes tuition
+coverage and a housing allowance. DSDT provides career services and
+an internship pathway to employment. Defendant's interest in
+cybersecurity was inspired by mentorship from a member of his support
+network, a veteran employed in housing stability who also works in
+technology. Defendant is actively building career skills to provide
+for his children.
 
 **7.** Plaintiff traveled internationally to Senegal in or around
 early June 2026 without informing Defendant. During this trip, the
@@ -720,7 +724,11 @@ Date: _______________
   allowance (BAH rate at school zip 48216, starting July 20)
 - Public assistance: **No.** VA benefits only (VET TEC 2.0).
 - Race: Black/African American | Gender: Male
-- Height/Weight/Eyes/Hair/Tattoos: [DaSean fills at printing]
+- Height: 5'9" | Weight: [DaSean fills] | Eyes: Brown | Hair: Brown
+- Scars/tattoos (verbatim from Plaintiff's own Verified Statement
+  addendum, IMG_5399): "Lion Tattoo on upper arm, wedding band
+  tattoo on left ring finger, Cross on forearm with road, Large
+  tattoo on torso/chest"
 
 **Plaintiff's information (as known)**:
 - Name: Shayla Smith (maiden name: Smith)
@@ -883,10 +891,10 @@ Same day or next day:
 - [x] ~~Shayla's DOB~~ — **08/17/1995**
 - [x] ~~Public assistance~~ — **DaSean: NO. Children receive SNAP (concealed by Shayla)**
 - [x] ~~Shayla's physical description~~ — **~5'2", ~180 lbs, brown eyes**
-- [ ] Which DSDT program he enrolled in (AI? Cybersecurity? Full Stack?)
-- [ ] Internship pathway details he mentioned
-- [ ] Any other proceedings or court involvement (DaSean says none — confirm)
-- [ ] DaSean's physical description for FOC 23 (height, weight, eye color, hair, scars/tattoos beyond addendum)
+- [x] ~~Which DSDT program~~ — **Cybersecurity Analyst (CySA+)** — inspired by Kevin's tech work (ecoPrimals, network topology, AI)
+- [ ] Internship pathway details (confirm with DSDT at orientation)
+- [x] ~~Any other proceedings or court involvement~~ — **NONE.** No prior custody, criminal, or civil proceedings. Both police calls at Bradford resulted in **zero charges, zero arrests** — nuisance/check-in calls weaponized by Plaintiff.
+- [ ] DaSean's weight (for FOC 23 — height 5'9" already confirmed)
 - [ ] DaSean's driver's license number
 
 ---

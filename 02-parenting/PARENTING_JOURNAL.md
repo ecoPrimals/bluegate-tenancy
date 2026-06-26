@@ -1827,12 +1827,21 @@ Shayla called the cops. DaSean left the house. A couple days later
 he received a call from a private number — a detective. DaSean
 does not remember the detective's name or badge number.
 
+**Outcome**: Both incidents resulted in **zero charges and zero
+arrests.** These were nuisance/check-in calls — not genuine
+safety concerns.
+
 **Kevin's analysis**: Both incidents show the same pattern — Shayla
-escalates (posts to Instagram, pokes/hits DaSean), then uses
-DaSean's reaction to call police and position herself as the
-victim. This is documented abuse with DARVO characteristics
-(Deny, Attack, Reverse Victim and Offender). The police records
-will show the calls were made but no charges were filed.
+escalates (posts to Instagram, pokes/hits DaSean), provokes a
+reaction, then calls police and positions herself as the victim.
+This is documented abuse with DARVO characteristics (Deny, Attack,
+Reverse Victim and Offender). The police records will confirm no
+charges filed. Kevin notes the racial power dynamic: calling
+police on a Black man carries inherent threat of violence and
+systemic bias — Shayla weaponized this dynamic as a control
+mechanism. The detective calling from a private number days later
+was the system working as intended — intimidation without legal
+basis. No other court proceedings of any kind exist.
 
 #### SNAP DISCOVERY — CRITICAL
 
