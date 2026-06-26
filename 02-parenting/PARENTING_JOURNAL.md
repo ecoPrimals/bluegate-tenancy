@@ -2615,4 +2615,76 @@ obtains passports for the children, she could take them
 internationally without DaSean's knowledge — just as she left
 without his knowledge.
 
-*Last updated: June 26, 2026 (3:45 PM)*
+---
+
+### Friday June 27 — Afternoon/Evening — East Lansing outing
+
+Heather sent Kevin a message about the Jazz Fest in East Lansing.
+DaSean and Kevin took the girls (Sahana, Allanna, and neighbor
+Leilani) to East Lansing.
+
+**Timeline**:
+- Arrived in East Lansing. Festival not started yet (starts at 6).
+  Walked around East Lansing and the closed-off festival area.
+- Went to **Pinball Pete's** — old school arcade.
+- ~$7 in quarters between three kids. Skeeball, basketball.
+  Kevin played a video game with Sahana. Allanna was upset she
+  only got to play 1 game — so $6 became $7 (had .50 left, needed
+  1.00). DaSean played the basketball game with her.
+- Kids got their ticket return stubs. Looked at the prize toys.
+  Only ~50 tickets between the three of them. Guy behind the
+  counter was generous with the math. Leilani got a finger trap.
+  Sahana and Allanna decided to save theirs.
+- **Ride home — Leilani opens up**: Talked about her siblings —
+  3 brothers, 2 sisters, same father. DaSean talking to Kevin,
+  discussed how Leilani's father is incarcerated. Taylor (Leilani's
+  mom) had told him about DaSean spending time with Leilani. DaSean
+  said he wanted to meet the man — to clear the air, to introduce
+  himself. He put himself in the place of the other father. A man
+  in prison hearing another man is around his daughter — DaSean
+  understood what that would feel like. He told Kevin he intends
+  to go see him, simply because he is Leilani's father.
+  Kevin joked about his closest reference being OZ or The Wire.
+  DaSean has had plenty of brothers go through it. His grandad is
+  who he credits with giving him a different path.
+
+**The McDonald's moment**:
+Sahana was hungry and grumpy. Wanted McDonald's. DaSean said:
+"Daddy is too broke."
+
+Kevin's response: "Dude, don't do that on my account or any other
+person." They talked about food at home, Kevin supplementing
+groceries whenever he shops for himself and Heather. Kevin told
+him: if you say it because you are simply that honest with your
+daughters, that's fine — but I don't want or expect you to.
+
+Got McDonald's on the way back. NOT drinks — Dasean told them they can
+all agree on 1 drink (2-liter) to pick up on the way home.
+
+**"SPRITE!"** — only unanimous decision from kids so far.
+
+Kevin dropped them at home. Went and got a few 2-liters and
+restocked the ice chest with ice.
+
+**Kevin's note**:
+
+Parking, arcade quarters, McDonald's — these are trivial to me
+in the face of what needs to be done and who he is. I'll keep no
+true log of the cost. There is no ledger with a balance he owes
+me. I think he's finally starting to get it.
+
+**Case relevance**:
+- Factor (d): permanence — girls integrated into East Lansing
+  community activities with neighborhood friends
+- Factor (b): guidance — DaSean played basketball with Allanna
+  when she was upset about only getting one game. He didn't
+  dismiss her. He fixed it.
+- Factor (i): community — Jazz Fest, Pinball Pete's, East Lansing
+  walkabout with a neighbor's child included
+- Support network: Kevin, Heather, Leilani's family — this is a
+  village, not a crisis
+- DaSean's character: intends to visit Leilani's incarcerated
+  father. Credits his own grandfather with his path. This is a
+  man who builds bridges, not walls.
+
+*Last updated: June 27, 2026 (4:36 PM)*
