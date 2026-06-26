@@ -166,8 +166,10 @@ NOTE: After Bradford apartment loss (Feb 2026), family split:
 | 47e Address | 641 Samantha Ave, Lansing, MI 48910 | 641 Samantha Ave, Lansing, MI 48910 |
 
 **Field 48 — Other minor children of either party:**
-- Journey [LAST NAME] — Shayla's son from prior relationship
-  [ASK DASEAN: DOB? Does he know Journey's details?]
+- **None.** Journey and Amir are Simone Smith's children (Shayla's
+  sister), NOT Shayla's. Shayla has no other children besides Sahana
+  and Allanna. DaSean has no other children.
+- *Confirmed by Kevin, June 26, 2026*
 
 **Field 49 — Health care coverage:**
 
