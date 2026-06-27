@@ -2,8 +2,9 @@
 
 **Complainant**: Kevin Mok (US Army infantry veteran)
 **Location**: Lansing Pride Festival, Cesar E. Chavez Ave (westbound),
-near river bank / drink tent area, Lansing, MI
-**Date/Time**: Saturday, June 28, 2026, approximately early-mid afternoon
+at the entrance to the Brenke Fish Ladder, near the river bank /
+drink tent area, Lansing, MI
+**Date/Time**: Saturday, June 28, 2026, approximately 1:00 PM
 **Status**: Charges pressed. Police report filed. Card received from officer.
 
 ---
@@ -28,9 +29,10 @@ the river bank.
 
 ### The altercation
 
-Kevin was at the river bank. The sound of food truck engines had
-him thinking about how the fish ladder could be running them
-instead with no noise. Behind him and to the left, he heard
+Kevin was at the river bank near the entrance to the Brenke Fish
+Ladder (~1:00 PM). The sound of food truck engines had him thinking
+about how the fish ladder could be running them instead with no
+noise. Behind him and to the left, he heard
 something like "fuck off fat ass" and looked over his shoulder.
 
 **The victims**: 3-4 young girls. Youngest appeared approximately
