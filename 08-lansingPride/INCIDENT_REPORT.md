@@ -172,7 +172,7 @@ basement and typed this report.
 ## Kevin's conduct during incident
 
 - Verbal de-escalation only — no physical force used
-- Hands at sides initially, raised in air during and after strikes
+- Hands up at shoulder level initially, fully raised in air during and after strikes
 - Positioned himself between aggressor and victims at all times
 - Did not strike, push, grab, or physically engage the aggressor
 - Announced "stop assaulting me" audibly for witnesses
