@@ -43,9 +43,10 @@ He turned back to the water. The yelling continued. The oldest
 girl was telling the male (albeit vulgarly) to leave them alone.
 
 **The aggressor**: Male. Taller than Kevin by a few inches.
-Approximately 100 lbs heavier than Kevin. Bald. Wearing a light
-blue shirt with a monogram (not fully caught). He was standing
-BEHIND the chair swing near the girls.
+Approximately 100 lbs heavier than Kevin. Grey ball cap. Grey
+facial hair. Wearing a light blue shirt with a monogram (not
+fully caught). He was standing BEHIND the chair swing near the
+girls.
 
 ### Kevin's intervention
 
@@ -76,6 +77,8 @@ The male was now locked into Kevin. Stepping forward. He then
 began to strike Kevin in the face:
 
 - **Open palm, straight arm, right-handed — to face and nose only**
+- **Two-handed shoves** — after each shove, continued stepping
+  forward into the space created
 - All strikes targeted the face/nose. No strikes to body.
 - Attempted to physically push his body past Kevin
 - Kevin yelled: **"STOP ASSAULTING ME"**
@@ -162,9 +165,10 @@ basement and typed this report.
 | Sex | Male |
 | Height | Taller than Kevin by a few inches |
 | Weight | Approximately 100 lbs heavier than Kevin |
-| Hair | Bald |
+| Hair | Grey ball cap |
+| Facial hair | Grey |
 | Clothing | Light blue shirt with monogram (not fully identified) |
-| Behavior | Verbally aggressive toward minor girls (~12-18). Physically struck Kevin — open palm, straight arm, right hand, face/nose only — x4+, plus body check x1. Attempted to follow girls after initial confrontation. |
+| Behavior | Verbally aggressive toward minor girls (~12-18). Physically struck Kevin — open palm, straight arm, right hand, face/nose only — x4+, two-handed shoves x2+, body check x1. Continued stepping forward into space after each shove. Attempted to follow girls after initial confrontation. |
 | Apparent motive | Aggression toward young girls at a Pride event. Kevin is a straight white male wearing rainbow suspenders. The aggressor's targets — women, children, and anyone he perceived as gay — suggest bias-motivated conduct. |
 
 ---
@@ -203,3 +207,25 @@ This is how he treats women, children, and anyone he reads as queer.
 *Written: Saturday, June 28, 2026 — same day, approximately
 2:00 PM, immediately upon returning home*
 *Author: Kevin Mok*
+
+---
+
+## Addendum — 5:39 PM same day
+
+**Corrections to initial report:**
+- Aggressor was wearing a grey ball cap (not bald — initial error)
+- Aggressor had grey facial hair
+- In addition to open-palm strikes, there were two-handed shoves;
+  after each shove he continued stepping forward into the space
+
+**After typing report:**
+Friend Joe texted Kevin on Messenger about running into Heather
+at the festival. Kevin finished breathing/decompressing, then
+drove back to Pride for a couple more hours while Heather
+continued to canvass booths and browse stalls.
+
+**Proximity note:** The assault took place approximately 100 feet
+from the LGBTIA lawyer Heather had been speaking with ~15 minutes
+earlier.
+
+*Addendum written: Saturday, June 28, 2026, 5:39 PM*
