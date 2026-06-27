@@ -1,9 +1,8 @@
 # Lansing Pride Incident — Saturday, June 28, 2026
 
 **Complainant**: Kevin Mok (US Army infantry veteran)
-**Location**: Lansing Pride Festival, Cesar E. Chavez Ave (westbound),
-at the entrance to the Brenke Fish Ladder, near the river bank /
-drink tent area, Lansing, MI
+**Location**: Entrance to the Brenke Fish Ladder, Lansing, MI
+(within the Lansing Pride Festival perimeter)
 **Date/Time**: Saturday, June 28, 2026, approximately 1:00 PM
 **Status**: Charges pressed. Police report filed. Card received from officer.
 
