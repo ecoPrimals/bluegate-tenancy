@@ -2756,4 +2756,61 @@ pickup, with a photo of the girls at 641 Samantha.
    love and hugs. June 2026 = sole custody filing, Father's Day
    service, financial concealment
 
-*Last updated: June 27, 2026 (5:03 PM)*
+---
+
+### Friday June 27 — Evening — Kendon Park + campfire
+
+Heather and Kevin took Sahana, Allanna, and Leilani to Kendon Park.
+Eli and Aubrey (neighbors on the other side of 641 Samantha) also
+joined. DaSean with Eli, Allanna, and Leilani visible through
+Kevin's kitchen window. Kevin lit another campfire — the kids enjoy
+cooking hot dogs over the fire.
+
+**Photos**: `07-evidence/photos/friday_627_evening/`
+- IMG_5460 through IMG_5472 (9 photos + 1 video)
+- Heather and Kevin with the three girls at Kendon Park
+- Neighborhood kids (Eli, Aubrey) integrated
+- DaSean with kids through kitchen window — domestic, natural
+- Campfire hot dogs — third or fourth fire this week
+
+**Case relevance**:
+- Factor (d): permanence — neighbors on BOTH sides of 641 now
+  integrated with DaSean's daughters
+- Factor (i): established custodial environment — Eli, Aubrey,
+  Leilani all regulars. Park outings, campfires, shared meals.
+  This is a settled neighborhood life, not a temporary arrangement.
+- Support network depth: Heather (Kevin's partner) actively co-
+  parenting alongside Kevin and DaSean. Multiple adults invested
+  in these children's wellbeing.
+
+---
+
+### Friday June 27 — Evening — Heather intel: Bowling Green loans
+
+Heather mentioned that Shayla went to Bowling Green State
+University (Ohio — out of state). She did NOT finish the degree
+but DID take out student loans.
+
+**Significance**: If Shayla took out-of-state student loans and
+didn't complete her degree, those loans are still being serviced.
+This may explain where the family's assets have disappeared to —
+Shayla has been servicing student loan debt for a degree she
+never completed, from an out-of-state school, while DaSean had
+no income and was selling his car to keep rent.
+
+**To confirm with DaSean tomorrow**:
+- Did Shayla finish her degree at BGSU?
+- What was her major/program?
+- Does she still have student loan payments?
+- How much? Monthly payment?
+- Was this discussed during the relationship?
+- Did DaSean know about the loans when they were together?
+
+**Pattern**: Shayla left her income BLANK on the Verified Statement.
+If she has student loan payments eating into her income, that
+explains why she concealed it — her net income after loan payments
+may be lower than her gross suggests, and disclosing income would
+reveal the debt. But concealing it from the Court is still perjury
+by omission on a sworn document.
+
+*Last updated: June 27, 2026 (9:57 PM)*
