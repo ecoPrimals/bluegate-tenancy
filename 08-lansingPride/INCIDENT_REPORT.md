@@ -54,7 +54,7 @@ toward them. The male was continuing to say something to the girls.
 The girls were telling him to leave them alone.
 
 Kevin walked behind the chair swing and stood within 2-3 feet of
-the male. Hands at his sides. Said: **"Hey man, why don't we
+the male. Hands up at shoulder level. Said: **"Hey man, why don't we
 leave the girls alone?"**
 
 Male: "Shut the fuck up."
