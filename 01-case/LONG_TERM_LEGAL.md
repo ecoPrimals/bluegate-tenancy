@@ -156,6 +156,27 @@ of uncompensated domestic services from DaSean.
   no savings, no car, no income history
 - She accrued full benefit: free childcare enabling full-time
   employment, protected credit, protected assets
+- **BGSU student loan debt (est. $60K–$80K+)**: Shayla attended
+  Bowling Green State University (Ohio — out of state) before the
+  children were born. She did NOT complete the degree. Full out-of-
+  state tuition + room/board (~$26K/yr x 2 years = $52K+). With
+  10+ years of interest, current balance estimated $65K–$90K. This
+  debt has been serviced from household income throughout the
+  children's lives — while DaSean had no income, sold his car to
+  keep rent, and was charged to use her vehicle. The non-marriage
+  protected her from any obligation to account for where the family
+  income was going. If they had been legally married, DaSean would
+  have had visibility into this debt and its impact on the family.
+  A financial professional at a credit union made the deliberate
+  decision to keep the marriage papers unfiled — protecting her
+  student loan debt from joint financial oversight.
+- **The non-marriage protected Shayla, not DaSean**: She cited HIS
+  military debts as the reason. But the real beneficiary was her:
+  no spousal support obligation after 9 years of free childcare,
+  no property division, no retirement split, no disclosure of
+  where her income goes. A man who served his country got exploited
+  by a woman who works in finance — and her mechanism for exploitation
+  was simply not filing a piece of paper.
 
 **Promissory estoppel (secondary theory)**: Promise to marry + his
 reliance + her breach = detrimental reliance claim.

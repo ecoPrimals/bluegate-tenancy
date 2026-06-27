@@ -2813,4 +2813,30 @@ may be lower than her gross suggests, and disclosing income would
 reveal the debt. But concealing it from the Court is still perjury
 by omission on a sworn document.
 
-*Last updated: June 27, 2026 (9:57 PM)*
+---
+
+### Saturday June 28 — 7:46 AM — Pancake breakfast + reflection
+
+Kevin cooking bacon, pancakes, and eggs. Promised the girls a
+pancake breakfast. Told Leilani to invite her mom (Taylor) and
+brother. Heather and Kevin are excited for when DaSean begins to
+interact with the older kids in the neighborhood — expect another
+wave of new people to meet and feed.
+
+**Kevin's reflection on the week**:
+
+Monday DaSean was a despondent man. Friday morning an informed,
+stable father told me with affirmative consent what he wanted.
+
+**Assessment**: This will never make it past the referee. The
+binder is attorney-quality. The e-filing is staged. The calendar
+proves 9 years of continuous custody. The Senegal timeline exposes
+her filing as reactive, not protective. The financial concealment
+is provable. The cooperation is documented and genuine. And now
+the Bowling Green loan angle explains where the family's money
+went — and why she didn't file marriage papers.
+
+The battlefield is mapped. The packet is built. The rest is
+patience and pancakes.
+
+*Last updated: June 28, 2026 (7:53 AM)*
