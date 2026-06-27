@@ -74,10 +74,11 @@ his face.
 The male was now locked into Kevin. Stepping forward. He then
 began to strike Kevin in the face:
 
-- **Open palm, straight arm to the nose** — 2-3 times
+- **Open palm, straight arm, right-handed — to face and nose only**
+- All strikes targeted the face/nose. No strikes to body.
 - Attempted to physically push his body past Kevin
 - Kevin yelled: **"STOP ASSAULTING ME"**
-- Male struck again
+- Male struck again (face/nose, same method)
 
 More attention was drawn. Girls were fully out of the area. They
 were now near the drink tent. Kevin had been backing that direction
@@ -162,7 +163,8 @@ basement and typed this report.
 | Weight | Approximately 100 lbs heavier than Kevin |
 | Hair | Bald |
 | Clothing | Light blue shirt with monogram (not fully identified) |
-| Behavior | Verbally aggressive toward minor girls. Physically struck Kevin (open palm x4+, body check x1). Attempted to follow girls after initial confrontation. |
+| Behavior | Verbally aggressive toward minor girls (~12-18). Physically struck Kevin — open palm, straight arm, right hand, face/nose only — x4+, plus body check x1. Attempted to follow girls after initial confrontation. |
+| Apparent motive | Aggression toward young girls at a Pride event. Kevin is a straight white male wearing rainbow suspenders. The aggressor's targets — women, children, and anyone he perceived as gay — suggest bias-motivated conduct. |
 
 ---
 
@@ -176,6 +178,13 @@ basement and typed this report.
 - Identified himself to police as a veteran pressing charges
 - Returned to parade rest involuntarily as adrenaline subsided
 - Voluntarily departed scene after police completed interview
+
+**Context**: Kevin is a straight white male. He was wearing rainbow
+suspenders at Lansing Pride. The aggressor's targets were minor
+girls at a Pride event and a man he perceived as gay. His conduct
+— harassing children, striking someone intervening, attempting to
+follow the girls after — is consistent with bias-motivated assault.
+This is how he treats women, children, and anyone he reads as queer.
 
 ---
 
