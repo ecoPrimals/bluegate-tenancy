@@ -864,8 +864,8 @@ throughout dated evidence folders.
 | 14 | Jun 26, 11:42 PM | Shayla | Messenger | "I'm not understanding... My plan is for them to stay Monday to Sunday or Monday to Monday" | "My plan." Ignores birthday question. Extended retention. |
 | 15 | Jun 27, 9:27 AM | Shayla | Messenger | "So what day would you all be picking the girls up before the 4th or will you be picking them up in the 4th?" | Assumes she has girls. Transport burden on Kevin/DaSean. Still no answers to Kevin's questions. |
 | 16 | Jun 27, 10:30 AM | Kevin | Messenger | "Girls are excited to see you. Packed and ready Monday... 4th was just an open invite... Journey's birthday the 5th? I have a little gift for her." | Cooperative. 4th reframed as invitation. Journey birthday = natural exchange point. |
-| — | Jun 27–29 | Kevin | — | **Intentional silence.** Sunday night confirmation planned. | Strategic patience. |
-| 17 | Jun 29, ~7-8 PM | Kevin | Messenger | *(PLANNED)* "Hey Shayla — just confirming, 5 PM tomorrow at 641 Samantha. Girls are packed and ready." | Logistics confirmation only. |
+| — | Jun 27–28 AM | Kevin | — | **Intentional silence.** Weekend with the girls. | Strategic patience. |
+| 17 | Jun 28, ~12:30 PM | Kevin | Messenger | Gifts photo (3 wrapped). Allanna training wheels video offer. "Confirming 5 PM tomorrow at 641 Samantha. Girls are packed and ready." | Goodwill + milestone + confirmation. Impossible to weaponize. |
 
 **PATTERN SUMMARY (16 messages analyzed)**:
 - **Kevin asked scheduling questions**: 4 times. **Shayla answered**: 0.
@@ -2839,4 +2839,60 @@ went — and why she didn't file marriage papers.
 The battlefield is mapped. The packet is built. The rest is
 patience and pancakes.
 
-*Last updated: June 28, 2026 (7:53 AM)*
+---
+
+### Sunday June 28 — 12:34 PM — Message to Shayla: goodwill + confirmation
+
+**Context**: Kevin has 3 wrapped gifts (2 going with the girls to
+Shayla's, 1 being given at Journey's birthday on the 5th). Also has
+video of Allanna riding a bike without training wheels — Leilani
+taught her this morning, unprompted. Allanna learned on her own.
+
+**Message strategy**: Lead with goodwill (gifts photo, training
+wheels milestone), then confirm Monday pickup. The warm content
+makes the logistics confirmation feel natural, not cold.
+
+**Kevin sent via Messenger** (12:XX PM):
+
+> [Photo: 3 wrapped gifts]
+> "Hey Shayla — got a few things for the girls! Two of these are
+> going with them tomorrow. The third is for Journey on the 5th.
+>
+> Also — Allanna learned to ride without training wheels this
+> morning! Leilani was teaching her and she just got it. I have a
+> video if you want to see it.
+>
+> Confirming 5 PM tomorrow at 641 Samantha. Girls are packed and
+> ready. See you then!"
+
+**What this accomplishes**:
+1. **Gifts photo**: Shows generosity, community (gifts for Shayla's
+   niece too). Shayla sees Kevin investing in the children and
+   extended family — not adversarial
+2. **Training wheels video**: Major childhood milestone. Happened
+   in Lansing, in the neighborhood, taught by a neighbor kid.
+   This is established custodial environment in a single sentence.
+   Offering to share the video = cooperative, inclusive
+3. **Monday confirmation**: Buried after two warm items. No
+   demands, no questions — just "5 PM, here, ready"
+4. **Tone impossible to weaponize**: gifts, milestones, cooperation.
+   If she screenshots this for court, it helps DaSean
+
+**Parenting milestone documented**:
+- Allanna (age 7) learned to ride without training wheels
+- Sunday, June 28, 2026, morning
+- Location: 641 Samantha Ave, Lansing (neighborhood sidewalk)
+- Teacher: Leilani (neighbor, age ~10)
+- Unprompted — Leilani decided to teach, Allanna decided to try
+- Video on Kevin's phone — preserve for evidence
+
+**Case relevance**:
+- Factor (a): love, affection, emotional ties — milestone happened
+  in DaSean's custodial environment, supported by community
+- Factor (d): permanence — neighborhood friendships producing
+  developmental milestones
+- Factor (i): established custodial environment — a neighbor child
+  teaching DaSean's daughter to ride a bike is the definition of
+  a stable, integrated community
+
+*Last updated: June 28, 2026 (12:40 PM)*
