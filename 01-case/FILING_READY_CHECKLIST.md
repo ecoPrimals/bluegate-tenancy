@@ -153,36 +153,35 @@ Each stack contains:
 
 ---
 
-## PHASE 6: STRATEGIC TIMELINE — FILE JULY 1, SERVE JULY 9
+## PHASE 6: STRATEGIC TIMELINE — E-FILE BY FRIDAY, MAIL JULY 5
 
-Shayla filed June 13, served Father's Day June 21 (8-day gap).
-We file July 1, serve Wednesday July 9 (8-day gap). Mirror image.
-Kids return to DaSean before Shayla is served.
+Shayla picks up girls Monday. While they're with her, we sprint.
+All bulk work Tuesday (signatures, notary, scans, exhibits).
+E-file by Friday. Mail certified packet Saturday — same day girls
+come home for Journey's birthday.
 
 | Date | Action |
 |------|--------|
-| Fri June 27 | DaSean signs docs. Notary MC 416. Screenshot Navy Fed (overdrawn). |
-| Sat June 28 | Backup notary. Scan signed docs. Re-run build script. |
-| Sun June 29 | Final packet review. efile_uploads/ ready. |
 | **Mon June 30** | **Shayla picks up girls. Cooperative. Documented.** |
-| **Tue July 1** | **E-FILE on 3rdcc.org (8 AM-4 PM). All 4 uploads. Fee waiver or pay at allpaid.com.** |
-| Wed July 2 | Verify filing accepted (email from court). Fill ePraecipe for hearing dates. |
-| Fri July 4 | July 4th — girls with Shayla. |
-| **Sat July 5** | **Journey's birthday — girls return to DaSean.** |
-| Mon July 7 | Confirm girls home. Prep certified mail packet (2 copies printed). |
-| **Wed July 9** | **SERVE SHAYLA — certified mail to 17370 Dresden. Keep tracking #. Fill Proof of Service.** |
-| Thu July 10 | E-file Proof of Service on 3rdcc.org. |
-| Sat July 12 | Answer deadline — already filed July 1. Safe. |
+| **Tue July 1** | **SPRINT DAY: DaSean signs all docs. MC 416 notarized (UPS Store). Scan everything. Gather exhibits (lease, screenshots, Navy Fed, resume). Run convert + build scripts. Kevin assembles packets.** |
+| Wed July 2 | Final review of efile_uploads/. Fix any issues. |
+| Thu July 3 | E-file on 3rdcc.org (8 AM-4 PM). All 4 uploads. Fee waiver or allpaid.com. |
+| Fri July 4 | Backup e-file day if Thu had issues. July 4th — girls with Shayla. |
+| **Sat July 5** | **Journey's birthday — girls return to DaSean. MAIL certified packet to 17370 Dresden. Keep tracking #.** |
+| Sun July 6 | Fill Proof of Service with tracking # and mailing details. |
+| Mon July 7 | E-file Proof of Service on 3rdcc.org. Verify filing accepted. |
+| Sat July 12 | Answer deadline — already filed. Safe. |
 | Mon July 13 | DSDT orientation option (noon or 3:30, virtual via Teams). |
 
 ### Why this works
 
-- Answer filed 11 days before deadline
-- Kids safely with DaSean when Shayla gets served
-- She cannot retain children in reaction — they're already home
-- 8-day gap mirrors her own filing-to-service timing exactly
-- Service on a Wednesday is professional, not provocative
-- Shayla's 21-day counterclaim clock: July 9 → ~July 30
+- Answer filed before July 12 deadline — safe margin
+- All bulk work done Tuesday while girls are with Shayla
+- Kids safely home with DaSean before Shayla opens certified mail
+- She cannot retain children in reaction — they're already back
+- Serving on Journey's birthday = natural handoff, not confrontation
+- Shayla receives mid-week (~July 8-9). Her 21-day counterclaim
+  clock starts on receipt (~July 28-30 deadline)
 - DaSean is the cooperative parent who sent kids willingly AND
   filed for protections — same posture, strongest position
 
@@ -192,10 +191,10 @@ Kids return to DaSean before Shayla is served.
 
 | Action | When |
 |--------|------|
-| E-filing accepted by court | July 1-2 (email confirmation) |
-| ePraecipe submitted for hearing dates | July 2-3 |
-| Shayla receives certified mail | ~July 11-14 (3-5 business days from July 9) |
-| Her 21-day clock starts on Counterclaim | Date of receipt (~July 30) |
+| E-filing accepted by court | July 3-4 (email confirmation) |
+| ePraecipe submitted for hearing dates | July 7 |
+| Shayla receives certified mail | ~July 8-10 (3-5 business days from July 5) |
+| Her 21-day clock starts on Counterclaim | Date of receipt (~July 28-30) |
 | Court processes venue motion | 1-3 weeks after filing |
 | Court schedules temp custody hearing | 1-3 weeks after filing |
 
@@ -211,7 +210,7 @@ Can schedule anytime in July. E-filing handles the response.
 
 ## EMERGENCY OVERRIDE
 
-If Shayla escalates before July 1 (refuses to return kids, makes
+If Shayla escalates before e-filing (refuses to return kids, makes
 threats, shows up unannounced) — e-file IMMEDIATELY. Packet is
 ready. Just upload and serve same day via certified mail.
 
