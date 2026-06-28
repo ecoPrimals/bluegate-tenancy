@@ -718,8 +718,8 @@ makes the logistics confirmation feel natural, not cold.
 > morning! Leilani was teaching her and she just got it. I have a
 > video if you want to see it.
 >
-> Confirming 5 PM tomorrow at 641 Samantha. Girls are packed and
-> ready. See you then!"
+> Confirming 5 PM tomorrow at 641 Samantha. Girls will be packed
+> and ready. See you then!"
 
 **What this accomplishes**:
 1. **Gifts photo**: Shows generosity, community (gifts for Shayla's
