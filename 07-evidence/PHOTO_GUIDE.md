@@ -4,6 +4,10 @@
 IMG filenames to descriptions so attorneys, DaSean, or Kevin can find
 what they need without guessing.
 
+> **Master catalog**: `EVIDENCE_INDEX.md` is the authoritative evidence
+> index. This file is a printable quick-reference subset. New evidence
+> should be cataloged in `EVIDENCE_INDEX.md` first.
+
 ---
 
 ## Custody Papers — `photos/custody_papers/`
