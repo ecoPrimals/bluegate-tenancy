@@ -154,7 +154,8 @@ basement and typed this report.
 | Witnesses | Drink tent staff (called security). Bystanders. | Identified by police |
 | Victims | 3-4 young girls, ages ~12-18. Oldest: brown/blonde split hair. | May not come forward |
 | Police report | Filed. Card received from officer. | Follow up for report # |
-| Kevin's physical condition | Not harmed. Adrenaline response noted. No visible injuries. | Self-reported |
+| Kevin's physical condition (same day) | Not harmed. Adrenaline response noted. No visible injuries. | Self-reported |
+| Kevin's physical condition (next morning) | No visible bruising. Nose slightly tender. Neck and back muscles tight on right side (from resisting blows to the face). | Self-assessed Sunday June 29 |
 
 ---
 
@@ -198,7 +199,7 @@ This is how he treats women, children, and anyone he reads as queer.
 - [ ] Follow up with officer for police report number
 - [ ] Retrieve biometric data from watch (heart rate spike timestamps)
 - [ ] Check iPhone for location/time data
-- [ ] Document any delayed physical effects (bruising, swelling)
+- [x] Document any delayed physical effects — see Addendum June 29
 - [ ] Consult on assault charge status
 - [ ] Check if festival had security cameras in the area
 
@@ -229,3 +230,53 @@ from the LGBTIA lawyer Heather had been speaking with ~15 minutes
 earlier.
 
 *Addendum written: Saturday, June 28, 2026, 5:39 PM*
+
+---
+
+## Addendum — Sunday, June 29, 8:37 AM (morning after)
+
+**Physical assessment — next day:**
+- No visible bruising
+- Nose slightly tender
+- Neck and back muscles tight on right side (from resisting
+  repeated blows to the face while maintaining position)
+
+**Tactical assessment of the aggressor's strikes:**
+
+The straight-arm palm thrust to the nose is a well-known and
+taught defensive/combative technique designed to cause serious
+grievous harm (broken nose, disorientation, potential cartilage
+damage to the nasal septum). This was not flailing — this was
+deliberate, targeted, and repeated. He struck with intent to
+injure.
+
+The reason Kevin sustained minimal damage: Kevin is a trained
+infantry combatant. He recognized the incoming strikes and
+absorbed/deflected the impact. The aggressor was taller, which
+reduced the effectiveness of the downward angle. The damage was
+minimized entirely by Kevin's training and composure — not by
+the aggressor's restraint.
+
+**Behavioral profile:**
+
+This is a dangerous individual who:
+- Identified a soft target environment (Pride event, few adult
+  men in the immediate area near the fish ladder)
+- Approached and harassed a group of young women (minors)
+- When confronted by an adult male in a non-threatening defensive
+  posture (hands visible, verbal only), escalated to repeated
+  physical assault
+- Used a strike technique designed to cause serious injury
+- After the initial confrontation ended, RETURNED to re-escalate
+  (body check + additional strikes)
+- Attempted to follow in the direction the girls had fled
+- Presented a fabricated cover story to police ("chastising
+  litterbugs")
+
+This is predatory, calculated behavior — not a momentary loss
+of temper. He selected his targets, tested boundaries, escalated
+when challenged, and attempted to re-engage after being
+separated.
+
+*Addendum written: Sunday, June 29, 2026, 8:37 AM*
+*Author: Kevin Mok*
