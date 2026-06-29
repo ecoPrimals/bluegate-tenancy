@@ -796,23 +796,58 @@ throughout dated evidence folders.
 | 15 | Jun 27, 9:27 AM | Shayla | Messenger | "So what day would you all be picking the girls up before the 4th or will you be picking them up in the 4th?" | Assumes she has girls. Transport burden on Kevin/DaSean. Still no answers to Kevin's questions. |
 | 16 | Jun 27, 10:30 AM | Kevin | Messenger | "Girls are excited to see you. Packed and ready Monday... 4th was just an open invite... Journey's birthday the 5th? I have a little gift for her." | Cooperative. 4th reframed as invitation. Journey birthday = natural exchange point. |
 | — | Jun 27–28 AM | Kevin | — | **Intentional silence.** Weekend with the girls. | Strategic patience. |
-| 17 | Jun 28, ~12:30 PM | Kevin | Messenger | Gifts photo (3 wrapped). Allanna training wheels video offer. "Confirming 5 PM tomorrow at 641 Samantha. Girls are packed and ready." | Goodwill + milestone + confirmation. Impossible to weaponize. |
+| 17 | Jun 28, ~12:30 PM | Kevin | Messenger | Gifts photo (3 wrapped). Allanna training wheels video offer. "Confirming 5 PM tomorrow at 641 Samantha. Girls will be packed and ready." | Goodwill + milestone + confirmation. Impossible to weaponize. |
+| 18 | Jun 28, ~evening | Shayla | Messenger | **Confirmed pickup within 30 minutes of Kevin's message.** | First prompt, cooperative response. No pushback on time/location. |
 
 ---
 
-## PATTERN SUMMARY (16 messages analyzed)
+### Message #18 — Sunday June 28, evening — Shayla confirms
 
-- **Kevin asked scheduling questions**: 4 times. **Shayla answered**: 0.
+Shayla responded to Kevin's goodwill message within approximately
+30 minutes, confirming the Monday 5 PM pickup at 641 Samantha.
+
+**Significance**: This is the first time in the entire communication
+timeline that Shayla has responded promptly and cooperatively to a
+scheduling message. No counter-demands, no "my plan," no transport
+burden shifted. Just confirmation.
+
+**What this could mean**:
+- The goodwill approach (gifts, milestone, warm tone) may have
+  broken through the adversarial posture
+- She may be in a more cooperative mental space — if sustained,
+  this makes co-parenting possible without court-ordered structure
+- It does NOT change the filing timeline — DaSean still needs the
+  legal protections. But cooperative co-parenting strengthens his
+  position, not weakens it
+
+**Monday handoff plan (updated)**:
+- Girls packed, presents wrapped, ready by 5 PM
+- DaSean at Homegrown (first day of work) — not present at handoff
+- Heather likely at work
+- **Kevin handles the handoff** — homeowner, third-party, calm
+- Document the exchange: time, condition of the girls, cooperative
+  tone
+- DaSean's absence is organic: he's at work, not avoiding. A father
+  working his first day at a new job while his children transition
+  smoothly to their mother = stability on both sides
+
+---
+
+## PATTERN SUMMARY (18 messages analyzed)
+
+- **Kevin asked scheduling questions**: 4 times. **Shayla answered**: 0
+  (pre-June 28). First direct answer: message #18.
 - **Shayla made unilateral declarations**: 3 times ("until the 12th,"
   "Monday to Sunday/Monday," "what day would you all be picking up").
 - **Shayla used children for intelligence**: 1 time ("the girls said").
 - **Shayla made a provable false statement**: 1 time ("bio mom moved").
 - **Shayla initiated warm contact pre-filing**: Yes (March 2025).
-  Now hostile/controlling post-filing.
+  Hostile/controlling post-filing. **Possible thaw**: message #18.
 - **Kevin's tone**: cooperative, warm, scheduling-focused in every
   message across 15+ months.
-- **Shayla's tone shift**: love/hugs (2025) → unilateral control (2026).
+- **Shayla's tone shift**: love/hugs (2025) → unilateral control
+  (2026) → cooperative confirmation (Jun 28 evening).
 - **Shayla's Facebook profile**: "Shayla Mitchell" — uses DaSean's
   name. "Lives in Bowling Green, Ohio" — not Detroit.
 
-*Last updated: June 28, 2026*
+*Last updated: June 29, 2026*

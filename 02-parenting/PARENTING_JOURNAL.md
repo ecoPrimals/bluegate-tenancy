@@ -1274,4 +1274,31 @@ without training wheels — Sunday morning at 641 Samantha, taught by
 neighbor Leilani. Video on Kevin's phone.
 *Evidence catalog: `../07-evidence/EVIDENCE_INDEX.md` — Pending.*
 
-*Last updated: June 28, 2026 (12:40 PM)*
+---
+
+### Sunday June 28, evening — Shayla confirms Monday pickup
+
+Shayla responded to Kevin's Messenger message within ~30 minutes.
+Confirmed Monday 5 PM pickup at 641 Samantha. No counter-demands.
+
+See **`SHAYLA_COMMS.md`** — message #18.
+
+---
+
+### Monday June 29 — Handoff day
+
+**DaSean**: First day at Homegrown (dispensary, $14/hr). Not
+present at handoff — at work.
+**Heather**: At work.
+**Kevin**: Handling handoff at 641 Samantha.
+
+Girls packed, presents wrapped (2 gifts going with the girls,
+1 reserved for Journey's birthday July 5).
+
+| Time | Event |
+|------|-------|
+| (TBD) | Kevin wraps presents, girls pack |
+| 5:00 PM | Shayla pickup at 641 Samantha |
+| (TBD) | Document exchange: time, who was present, condition |
+
+*Last updated: June 29, 2026 (8:13 AM)*
