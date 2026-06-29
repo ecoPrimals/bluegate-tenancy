@@ -796,7 +796,7 @@ throughout dated evidence folders.
 | 15 | Jun 27, 9:27 AM | Shayla | Messenger | "So what day would you all be picking the girls up before the 4th or will you be picking them up in the 4th?" | Assumes she has girls. Transport burden on Kevin/DaSean. Still no answers to Kevin's questions. |
 | 16 | Jun 27, 10:30 AM | Kevin | Messenger | "Girls are excited to see you. Packed and ready Monday... 4th was just an open invite... Journey's birthday the 5th? I have a little gift for her." | Cooperative. 4th reframed as invitation. Journey birthday = natural exchange point. |
 | — | Jun 27–28 AM | Kevin | — | **Intentional silence.** Weekend with the girls. | Strategic patience. |
-| 17 | Jun 28, ~12:30 PM | Kevin | Messenger | Gifts photo (3 wrapped). Allanna training wheels video offer. "Confirming 5 PM tomorrow at 641 Samantha. Girls will be packed and ready." | Goodwill + milestone + confirmation. Impossible to weaponize. |
+| 17 | Jun 28, ~12:30 PM | Kevin | Messenger | Gifts photo (3 unwrapped). Allanna training wheels video offer. "Confirming 5 PM tomorrow at 641 Samantha. Girls will be packed and ready." | Goodwill + milestone + confirmation. Impossible to weaponize. |
 | 18 | Jun 28, ~evening | Shayla | Messenger | **Confirmed pickup within 30 minutes of Kevin's message.** | First prompt, cooperative response. No pushback on time/location. |
 
 ---

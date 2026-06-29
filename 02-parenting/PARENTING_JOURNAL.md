@@ -1297,8 +1297,21 @@ Girls packed, presents wrapped (2 gifts going with the girls,
 
 | Time | Event |
 |------|-------|
+| 8:31 AM | Kevin called Lansing PD — re-confirmed case #26-0 5409, intent to press charges, prepared statement available. |
+| ~10:00 AM | **DaSean called Kevin**: stepping out to **Wilde Bill's Smoke Shop** (<1/4 mile walk from 641 Samantha). Had applied for counter position. **Manager wants him for assistant manager.** |
 | (TBD) | Kevin wraps presents, girls pack |
 | 5:00 PM | Shayla pickup at 641 Samantha |
 | (TBD) | Document exchange: time, who was present, condition |
 
-*Last updated: June 29, 2026 (8:13 AM)*
+**Employment trajectory (updated)**:
+- **Homegrown** (dispensary, $14/hr) — confirmed, first day today
+- **Wilde Bill's Smoke Shop** (assistant manager offer) — <1/4 mile walk
+- **McDonald's** (application submitted, manager-invited)
+- **DSDT College CySA+** (classes start July 20, VET TEC BAH $2,361/mo)
+
+Two job offers in 10 days. Both within walking distance of 641
+Samantha. Neither required a car. The man Shayla wrote "N/A" for
+on the employment line now has more local job traction than she
+documented for herself.
+
+*Last updated: June 29, 2026 (10:28 AM)*
