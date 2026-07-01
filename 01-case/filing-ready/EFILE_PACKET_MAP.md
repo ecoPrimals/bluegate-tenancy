@@ -30,27 +30,21 @@ version. Write SSN by hand on the 2 physical copies only.
 
 ---
 
-## UPLOAD 3: MOTION #1 (click "Motion" button)
+## UPLOAD 3: MOTION (click "Motion" button)
 
-**Single combined PDF — Venue Motion + exhibits**:
-1. Motion to Change Venue (03_VENUE_MOTION.pdf — signed)
+**Single combined PDF — Passport Restriction + Document Production + exhibits**:
+1. Motion for Mutual Passport Restriction and Document Production
+   (04_TEMP_CUSTODY_MOTION.pdf — signed)
 2. Exhibit A: Lease (641 Samantha Ave — scan/photo)
-3. Exhibit B: Evidence of Lansing residency:
-   - DaSean's resume (showing Lansing address)
-   - Homegrown employment (if offer letter/schedule available)
-   - McDonald's application (shows local job search)
-   - USPS confirmation (add later when it arrives)
-
----
-
-## UPLOAD 4: MOTION #2 (click "Motion" button)
-
-**Single combined PDF — Temp Custody Motion + exhibits**:
-1. Motion for Temporary Custody (04_TEMP_CUSTODY.pdf — signed)
-2. Exhibit C: Shayla's "until the 12th" message (screenshot)
-3. Exhibit D: DSDT College enrollment email
-4. Exhibit E: Shayla's Verified Statement showing blank fields
+3. Exhibit B: Shayla's "until the 12th" message (screenshot)
+4. Exhibit C: DSDT College enrollment email
+5. Exhibit D: Shayla's Verified Statement showing blank fields
    (IMG_5397 — photo of her actual filing)
+
+**NOTE**: Venue Motion (03_VENUE_MOTION.txt) DRAFTED but NOT
+FILED per attorney consultation. Judge Triplett's criminal law
+background is advantageous — staying in Wayne County. Venue
+challenge reserved for later if needed.
 
 ---
 
@@ -73,13 +67,9 @@ Everything above, printed:
 | ID | Description | Source | Status |
 |----|-------------|--------|--------|
 | A | Lease — 641 Samantha Ave, Lansing | Kevin's files | READY — need scan/photo |
-| B1 | DaSean's resume (Lansing address) | resume file | READY — convert to PDF |
-| B2 | Homegrown employment proof | offer letter/schedule | ASK DASEAN |
-| B3 | McDonald's application | DaSean applied today | PENDING — get confirmation |
-| B4 | USPS change of address confirmation | USPS mail | PENDING — arrives in days |
-| C | Shayla's "until the 12th" message | Screenshot in evidence | READY |
-| D | DSDT enrollment email | DaSean forwarded | READY — need PDF |
-| E | Shayla's Verified Statement (blank fields) | IMG_5397 | READY |
+| B | Shayla's "until the 12th" message | Screenshot in evidence | READY |
+| C | DSDT enrollment email | DaSean forwarded | READY — need PDF |
+| D | Shayla's Verified Statement (blank fields) | IMG_5397 | READY |
 
 ---
 
