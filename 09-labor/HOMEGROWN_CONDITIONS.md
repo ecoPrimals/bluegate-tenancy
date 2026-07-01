@@ -129,30 +129,16 @@ Approach is constructive, not adversarial:
 
 ---
 
-## Connection to Lansing Pride / NIMBY
+## Why This Matters
 
-This is the same principle: Kevin sees something wrong in his
-community and acts. The man at Pride harassed children. The
-manager at Homegrown is running a sweatshop with young people
-in 90-degree heat with no water.
+This is a shop in my neighborhood. I've been a customer for
+years. They employ young people in my community. No water in
+90-degree heat is not a management style — it's a hazard. Phone
+confiscation means an employee having a heat stroke can't call
+for help.
 
-Kevin's stance: Not In My Back Yard. Not the assault. Not the
-labor exploitation. Not while I live here.
-
----
-
-## Impact on DaSean's Custody Case
-
-DaSean is employed and earning. That fact doesn't change
-regardless of working conditions. However:
-
-- If Homegrown becomes untenable, **Wilde Bill's assistant
-  manager offer** is the immediate backup (< 1/4 mile walk)
-- DaSean should NOT quit without another position confirmed
-- Document everything — if conditions worsen, a constructive
-  discharge claim is possible
-- The employment trajectory (2 offers in 10 days + DSDT) is
-  the story, not any single employer
+This is the same principle as the fish ladder: something wrong
+is happening where I live, and I'm not walking past it.
 
 ---
 
