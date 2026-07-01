@@ -6,10 +6,9 @@
 |---|----------|--------|---------------|
 | 1 | 01_ANSWER.txt | PRINTED — needs DaSean signature + date x3 | 3 |
 | 2 | 02_COUNTERCLAIM.txt | PRINTED — needs DaSean signature + date x3 | 3 |
-| 3 | 03_VENUE_MOTION.txt | PRINTED — needs DaSean signature + date x3 | 3 |
-| 4 | 04_TEMP_CUSTODY_MOTION.txt | PRINTED — needs DaSean signature + date x3 | 3 |
+| 3 | 03_VENUE_MOTION.txt | DRAFTED — NOT FILING (held in reserve per Davis) | -- |
+| 4 | 04_TEMP_CUSTODY_MOTION.txt | AMENDED — now Passport Restriction + Doc Production. REPRINT needed. | 3 |
 | 5 | 05_PROOF_OF_SERVICE.txt | PRINTED — DO NOT sign yet (fill after mailing) | 3 |
-| 6 | 06_FEE_WAIVER_CONTENT.txt | PRINTED — reference for MC 20 form | -- |
 
 ## SCAO PDFs (Kevin filled — need review)
 
@@ -17,7 +16,7 @@
 |---|------|---------|-------------|--------|
 | 7 | MC 416 (UCCJEA) | Kevin filled | **NOTARY** — DaSean signs in front of notary | 3 |
 | 8 | FOC 23 (Verified Statement) | Kevin filled | SSN + DL# by hand AFTER printing. Weight by hand. | 3 |
-| 9 | MC 20 (Fee Waiver) | Kevin filled | DaSean signature | 3 |
+| 9 | MC 20 (Fee Waiver) | DROPPED — filing from strength, paying fees | -- |
 | 10 | DHS-1201D (IV-D) | Kevin filled | SSN by hand. DaSean signature. Check: "Father" + "Father" for who child lives with | 3 |
 
 ## HAND-FILL ITEMS (DaSean fills on printed copies)
@@ -31,19 +30,16 @@
 ## EXHIBITS TO PRINT (3 copies each)
 
 - [ ] Exhibit A: Lease (641 Samantha Ave) — photo or scan
-- [ ] Exhibit B: USPS Change of Address confirmation
-- [ ] Exhibit C: Shayla's "until the 12th" message — screenshot
-- [ ] Exhibit D: DSDT enrollment/acceptance email
-- [ ] Exhibit E: Shayla's Verified Statement (IMG_5397) — shows blank fields
+- [ ] Exhibit B: Shayla's "until the 12th" message — screenshot
+- [ ] Exhibit C: DSDT enrollment/acceptance email
+- [ ] Exhibit D: Shayla's Verified Statement (IMG_5397) — shows blank fields
 
 ## SIGNATURES NEEDED (all blue ink, all 3 copies)
 
 - [ ] 01_ANSWER — sign + date
 - [ ] 02_COUNTERCLAIM — sign + date
-- [ ] 03_VENUE_MOTION — sign + date
-- [ ] 04_TEMP_CUSTODY — sign + date
+- [ ] 04_PASSPORT_RESTRICTION — sign + date
 - [ ] FOC 23 — sign + date (after hand-filling SSN, DL#, weight)
-- [ ] MC 20 — sign + date
 - [ ] DHS-1201D — sign + date (after hand-filling SSN)
 - [ ] MC 416 — sign IN FRONT OF NOTARY ONLY (do NOT pre-sign)
 
@@ -66,7 +62,7 @@ We file July 1, serve Wednesday July 9 (8-day gap). Mirror image.
 | **Sat June 28** | Sat | Notary for MC 416 (backup). Scan all signed docs. Kevin re-runs build script. Final review. |
 | **Sun June 29** | Sun | Final packet review. Everything in efile_uploads/ ready to go. |
 | **Mon June 30** | Mon | Shayla picks up girls. Cooperative. Documented. Girls packed and ready. |
-| **Tue July 1** | Tue | **E-FILE on 3rdcc.org** (8 AM - 4 PM). Upload all 4 packets. Pay fees at allpaid.com or submit fee waiver. Fill out ePraecipe for hearing dates. |
+| **Mon July 6** | Mon | **E-FILE on 3rdcc.org** (8 AM - 4 PM). Upload 2 packets. Pay fees at allpaid.com. Fill out ePraecipe for hearing date on motion. |
 | **Wed July 2** | Wed | Verify filing accepted (check email from court). |
 | **Fri July 4** | Fri | July 4th — girls with Shayla. |
 | **Sat July 5** | Sat | Journey's birthday — natural exchange. Girls return to DaSean. |
@@ -94,13 +90,11 @@ Account: Already created (Hello, DaSean Mitchell)
 Hours: Mon-Fri 8:00 AM - 4:00 PM
 
 **Upload order**:
-1. Click "Fee Waiver" → upload UPLOAD_1_FEE_WAIVER.pdf
-2. Click "Pleading" → upload UPLOAD_2_PLEADING.pdf (case # 26-108221-DC)
-3. Click "Motion" → upload UPLOAD_3_MOTION_VENUE.pdf
-4. Click "Motion" → upload UPLOAD_4_MOTION_TEMP_CUSTODY.pdf
+1. Click "Pleading" → upload UPLOAD_1_PLEADING.pdf (case # 26-108221-DC)
+2. Click "Motion" → upload UPLOAD_2_MOTION.pdf
 
-**Fees**: Pay at www.allpaid.com code 6223 (~$200) OR submit fee
-waiver first. If waiver denied, 14 days to pay.
+**Fees**: Pay at www.allpaid.com code 6223 (~$200). Cash ready
+as backup. Filing from strength — no fee waiver.
 
 **After filing accepted**: Fill out ePraecipe at 3rdcc.org for
 hearing dates on both motions.

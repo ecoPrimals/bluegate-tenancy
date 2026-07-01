@@ -1,10 +1,13 @@
 """
-Build the 4 e-filing PDFs for Wayne County 3rdcc.org Domestic Case Filings.
+Build the 2 e-filing PDFs for Wayne County 3rdcc.org Domestic Case Filings.
 
-Upload 1: FEE_WAIVER.pdf        -> "Fee Waiver" button
-Upload 2: PLEADING.pdf           -> "Pleading" button
-Upload 3: MOTION_VENUE.pdf       -> "Motion" button (first)
-Upload 4: MOTION_TEMP_CUSTODY.pdf -> "Motion" button (second)
+Upload 1: PLEADING.pdf  -> "Pleading" button
+Upload 2: MOTION.pdf    -> "Motion" button
+
+Dropped per attorney consultation (Davis, July 1 2026):
+  - Fee Waiver (MC 20) — filing from strength
+  - Venue Motion — Judge Triplett's criminal background is advantageous
+  - Temp Custody request — slimmed to passport restriction + doc production
 
 Run this AFTER:
   - DaSean signs all docs and you scan them (replace unsigned PDFs with scans)
@@ -26,6 +29,7 @@ FILING_DIR = os.path.dirname(os.path.abspath(__file__))
 EVIDENCE_DIR = os.path.join(os.path.dirname(FILING_DIR), "..", "07-evidence", "photos")
 RESUME_DIR = os.path.join(os.path.dirname(FILING_DIR), "..", "05-employment")
 LEASE_DIR = os.path.join(os.path.dirname(FILING_DIR), "..", "records", "housing")
+
 
 def md_to_pdf(md_path, pdf_path):
     """Convert a markdown/text file to a simple PDF."""
@@ -121,7 +125,7 @@ def main():
     upload_dir = os.path.join(FILING_DIR, "efile_uploads")
 
     print("=" * 60)
-    print("BUILDING E-FILE PACKETS")
+    print("BUILDING E-FILE PACKETS (2 uploads)")
     print("=" * 60)
 
     # --- Build exhibit PDFs from images ---
@@ -143,32 +147,22 @@ def main():
     else:
         print(f"    Exhibit A (lease): MISSING -- add lease scan/photo")
 
-    # Exhibit B: Resume (residency evidence)
-    resume_md = os.path.join(RESUME_DIR, "RESUME_DASEAN_MITCHELL.md")
-    if os.path.exists(resume_md):
-        out = os.path.join(upload_dir, "exhibit_B_resume.pdf")
-        md_to_pdf(resume_md, out)
-        exhibit_files["B_resume"] = out
-        print(f"    Exhibit B (resume): CONVERTED")
-    else:
-        print(f"    Exhibit B (resume): MISSING")
-
-    # Exhibit C: Shayla "until the 12th" / crisis message
+    # Exhibit B: Shayla "until the 12th" / crisis message
     crisis_candidates = [
         os.path.join(EVIDENCE_DIR, "wednesday625", "shayla_response_thursday_crisis.png"),
         os.path.join(EVIDENCE_DIR, "friday_june27", "shayla_response_friday_myplan.png"),
     ]
     for c in crisis_candidates:
         if os.path.exists(c):
-            out = os.path.join(upload_dir, f"exhibit_C_{os.path.basename(c).replace('.png', '.pdf')}")
-            image_to_pdf(c, out, label="EXHIBIT C -- Plaintiff's message demonstrating retention intent")
-            exhibit_files["C_crisis"] = out
-            print(f"    Exhibit C (Shayla message): CONVERTED from {os.path.basename(c)}")
+            out = os.path.join(upload_dir, f"exhibit_B_{os.path.basename(c).replace('.png', '.pdf')}")
+            image_to_pdf(c, out, label="EXHIBIT B -- Plaintiff's message demonstrating retention intent")
+            exhibit_files["B_crisis"] = out
+            print(f"    Exhibit B (Shayla message): CONVERTED from {os.path.basename(c)}")
             break
     else:
-        print(f"    Exhibit C (Shayla crisis message): MISSING")
+        print(f"    Exhibit B (Shayla crisis message): MISSING")
 
-    # Exhibit D: DSDT enrollment
+    # Exhibit C: DSDT enrollment
     dsdt_txt = os.path.join(upload_dir, "exhibit_D_dsdt_enrollment.txt")
     dsdt_pdf_candidates = [
         os.path.join(EVIDENCE_DIR, "..", "..", "records", "education", "dsdt_enrollment.pdf"),
@@ -176,69 +170,47 @@ def main():
     found_dsdt = False
     for c in dsdt_pdf_candidates:
         if os.path.exists(c):
-            exhibit_files["D_dsdt"] = c
-            print(f"    Exhibit D (DSDT enrollment PDF): FOUND")
+            exhibit_files["C_dsdt"] = c
+            print(f"    Exhibit C (DSDT enrollment PDF): FOUND")
             found_dsdt = True
             break
     if not found_dsdt and os.path.exists(dsdt_txt):
-        out_text = os.path.join(upload_dir, "exhibit_D_dsdt_text.pdf")
+        out_text = os.path.join(upload_dir, "exhibit_C_dsdt_text.pdf")
         md_to_pdf(dsdt_txt, out_text)
-        # Check for screenshot to append as proof
         dsdt_screenshot = os.path.join(EVIDENCE_DIR, "..", "photos", "dsdt_enrollment_email_screenshot.png")
         if not os.path.exists(dsdt_screenshot):
             dsdt_screenshot = os.path.join(os.path.dirname(EVIDENCE_DIR), "photos", "dsdt_enrollment_email_screenshot.png")
         if os.path.exists(dsdt_screenshot):
-            out_screenshot = os.path.join(upload_dir, "exhibit_D_dsdt_screenshot.pdf")
-            image_to_pdf(dsdt_screenshot, out_screenshot, label="EXHIBIT D (continued) -- Screenshot of original email")
-            # Merge text + screenshot
-            out_combined = os.path.join(upload_dir, "exhibit_D_dsdt_enrollment.pdf")
+            out_screenshot = os.path.join(upload_dir, "exhibit_C_dsdt_screenshot.pdf")
+            image_to_pdf(dsdt_screenshot, out_screenshot, label="EXHIBIT C (continued) -- Screenshot of original email")
+            out_combined = os.path.join(upload_dir, "exhibit_C_dsdt_enrollment.pdf")
             merge_pdfs([out_text, out_screenshot], out_combined)
-            exhibit_files["D_dsdt"] = out_combined
-            print(f"    Exhibit D (DSDT enrollment): TEXT + SCREENSHOT combined")
+            exhibit_files["C_dsdt"] = out_combined
+            print(f"    Exhibit C (DSDT enrollment): TEXT + SCREENSHOT combined")
         else:
-            exhibit_files["D_dsdt"] = out_text
-            print(f"    Exhibit D (DSDT enrollment): TEXT only (no screenshot found)")
+            exhibit_files["C_dsdt"] = out_text
+            print(f"    Exhibit C (DSDT enrollment): TEXT only (no screenshot found)")
         found_dsdt = True
     if not found_dsdt:
-        print(f"    Exhibit D (DSDT enrollment): MISSING")
+        print(f"    Exhibit C (DSDT enrollment): MISSING")
 
-    # Exhibit E: Shayla's Verified Statement (IMG_5397)
+    # Exhibit D: Shayla's Verified Statement (IMG_5397)
     img5397 = os.path.join(EVIDENCE_DIR, "custody_papers", "IMG_5397.jpeg")
     if os.path.exists(img5397):
-        out = os.path.join(upload_dir, "exhibit_E_shayla_verified_statement.pdf")
-        image_to_pdf(img5397, out, label="EXHIBIT E -- Plaintiff's Verified Statement showing blank income/employer fields")
-        exhibit_files["E_verified"] = out
-        print(f"    Exhibit E (Shayla Verified Statement): CONVERTED")
+        out = os.path.join(upload_dir, "exhibit_D_shayla_verified_statement.pdf")
+        image_to_pdf(img5397, out, label="EXHIBIT D -- Plaintiff's Verified Statement showing blank income/employer fields")
+        exhibit_files["D_verified"] = out
+        print(f"    Exhibit D (Shayla Verified Statement): CONVERTED")
     else:
-        print(f"    Exhibit E (IMG_5397): MISSING")
-
-    # Exhibit F: Shayla July 4th message (bonus -- shows pattern)
-    july4_img = os.path.join(EVIDENCE_DIR, "friday_626_morning_shayla_4th.png")
-    if os.path.exists(july4_img):
-        out = os.path.join(upload_dir, "exhibit_F_shayla_4th_message.pdf")
-        image_to_pdf(july4_img, out, label="EXHIBIT F -- Plaintiff's message re: July 4th pickup (transportation burden pattern)")
-        exhibit_files["F_july4"] = out
-        print(f"    Exhibit F (July 4th message): CONVERTED")
+        print(f"    Exhibit D (IMG_5397): MISSING")
 
     print(f"\n    Total exhibits ready: {len(exhibit_files)}")
 
-    # --- Build the 4 upload packets ---
+    # --- Build the 2 upload packets ---
     print("\n[2] Building upload packets...")
 
-    # UPLOAD 1: Fee Waiver
-    print("\n  UPLOAD 1: FEE_WAIVER.pdf")
-    fw_source = os.path.join(FILING_DIR, "MC20_Fee_Waiver.pdf")
-    fw_output = os.path.join(upload_dir, "UPLOAD_1_FEE_WAIVER.pdf")
-    if os.path.exists(fw_source):
-        import shutil
-        shutil.copy2(fw_source, fw_output)
-        print(f"    -> {fw_output}")
-        print(f"    NOTE: Make sure MC 20 is FILLED and SIGNED before uploading")
-    else:
-        print(f"    MC20 not found!")
-
-    # UPLOAD 2: Pleading (Answer + Counterclaim + FOC 23 + MC 416 + DHS-1201D)
-    print("\n  UPLOAD 2: PLEADING.pdf")
+    # UPLOAD 1: Pleading (Answer + Counterclaim + FOC 23 + MC 416 + DHS-1201D)
+    print("\n  UPLOAD 1: PLEADING.pdf")
     pleading_parts = [
         os.path.join(FILING_DIR, "01_ANSWER.pdf"),
         os.path.join(FILING_DIR, "02_COUNTERCLAIM.pdf"),
@@ -246,36 +218,25 @@ def main():
         os.path.join(FILING_DIR, "MC416_UCCJEA_Affidavit.pdf"),
         os.path.join(FILING_DIR, "DHS1201D_IV-D_Application.pdf"),
     ]
-    pleading_output = os.path.join(upload_dir, "UPLOAD_2_PLEADING.pdf")
+    pleading_output = os.path.join(upload_dir, "UPLOAD_1_PLEADING.pdf")
     merge_pdfs(pleading_parts, pleading_output)
     print(f"    -> {pleading_output}")
     print(f"    NOTE: Replace FOC23 + MC416 + DHS1201D with FILLED/SIGNED scans before uploading")
 
-    # UPLOAD 3: Motion - Venue + exhibits
-    print("\n  UPLOAD 3: MOTION_VENUE.pdf")
-    venue_parts = [os.path.join(FILING_DIR, "03_VENUE_MOTION.pdf")]
+    # UPLOAD 2: Motion - Passport Restriction + Doc Production + exhibits
+    print("\n  UPLOAD 2: MOTION.pdf")
+    motion_parts = [os.path.join(FILING_DIR, "04_TEMP_CUSTODY_MOTION.pdf")]
     if "A_lease" in exhibit_files:
-        venue_parts.append(exhibit_files["A_lease"])
-    if "B_resume" in exhibit_files:
-        venue_parts.append(exhibit_files["B_resume"])
-    venue_output = os.path.join(upload_dir, "UPLOAD_3_MOTION_VENUE.pdf")
-    merge_pdfs(venue_parts, venue_output)
-    print(f"    -> {venue_output}")
-
-    # UPLOAD 4: Motion - Temp Custody + exhibits
-    print("\n  UPLOAD 4: MOTION_TEMP_CUSTODY.pdf")
-    custody_parts = [os.path.join(FILING_DIR, "04_TEMP_CUSTODY_MOTION.pdf")]
-    if "C_crisis" in exhibit_files:
-        custody_parts.append(exhibit_files["C_crisis"])
-    if "D_dsdt" in exhibit_files:
-        custody_parts.append(exhibit_files["D_dsdt"])
-    if "E_verified" in exhibit_files:
-        custody_parts.append(exhibit_files["E_verified"])
-    if "F_july4" in exhibit_files:
-        custody_parts.append(exhibit_files["F_july4"])
-    custody_output = os.path.join(upload_dir, "UPLOAD_4_MOTION_TEMP_CUSTODY.pdf")
-    merge_pdfs(custody_parts, custody_output)
-    print(f"    -> {custody_output}")
+        motion_parts.append(exhibit_files["A_lease"])
+    if "B_crisis" in exhibit_files:
+        motion_parts.append(exhibit_files["B_crisis"])
+    if "C_dsdt" in exhibit_files:
+        motion_parts.append(exhibit_files["C_dsdt"])
+    if "D_verified" in exhibit_files:
+        motion_parts.append(exhibit_files["D_verified"])
+    motion_output = os.path.join(upload_dir, "UPLOAD_2_MOTION.pdf")
+    merge_pdfs(motion_parts, motion_output)
+    print(f"    -> {motion_output}")
 
     # Summary
     print("\n" + "=" * 60)
@@ -293,7 +254,7 @@ def main():
     print("  3. Replace FOC23 with version that has SSN='ON FILE'")
     print("  4. Add DSDT enrollment email when available")
     print("  5. Re-run this script to rebuild packets")
-    print("  6. Pay fees at allpaid.com (code 6223) or submit fee waiver first")
+    print("  6. Pay fees at allpaid.com (code 6223)")
 
 
 if __name__ == "__main__":

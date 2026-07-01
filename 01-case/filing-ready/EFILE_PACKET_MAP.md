@@ -6,13 +6,7 @@ Judge: Hon. Regina Triplett
 
 ---
 
-## UPLOAD 1: FEE WAIVER (click "Fee Waiver" button)
-
-**Single PDF**: MC 20 (filled, signed by DaSean)
-
----
-
-## UPLOAD 2: PLEADING (click "Pleading" button)
+## UPLOAD 1: PLEADING (click "Pleading" button)
 
 **Single combined PDF — in this order**:
 1. Answer to Complaint (01_ANSWER.pdf — signed)
@@ -30,7 +24,7 @@ version. Write SSN by hand on the 2 physical copies only.
 
 ---
 
-## UPLOAD 3: MOTION (click "Motion" button)
+## UPLOAD 2: MOTION (click "Motion" button)
 
 **Single combined PDF — Passport Restriction + Document Production + exhibits**:
 1. Motion for Mutual Passport Restriction and Document Production
@@ -55,9 +49,7 @@ Everything above, printed:
 - FOC 23 (SSN redacted on her copy too)
 - MC 416
 - DHS-1201D
-- Venue Motion + exhibits
-- Temp Custody Motion + exhibits
-- Fee Waiver copy (optional — she doesn't need this)
+- Passport Restriction + Document Production Motion + exhibits
 - Proof of Service (filled after mailing)
 
 ---
@@ -82,4 +74,4 @@ Before clicking submit on each upload:
 - [ ] MC 416 shows notary stamp and signature (scanned)
 - [ ] No SSNs in digital uploads
 - [ ] Motions + exhibits combined into single PDF each
-- [ ] Fee receipt from allpaid.com included (or fee waiver filed)
+- [ ] Filing fee paid via allpaid.com (code 6223)
