@@ -41,7 +41,7 @@ Allanna Star Mitchell:
 
 - DaSean Mitchell (Father/Defendant) — 641 Samantha Ave, Lansing, MI 48910
 - Shayla Smith (Mother/Plaintiff) — 17370 Dresden, Detroit, MI 48205
-- [DaSean's grandmother — NEED FULL LEGAL NAME] — 3409 Cornerstone Blvd, Detroit, MI 48201
+- Deanna Mitchell (paternal grandmother / biological mother) — 3409 Cornerstone Blvd, Detroit, MI 48201
 
 **Section 4 — Other proceedings:**
 NONE.
@@ -85,12 +85,12 @@ Leave unchecked.
 | 2. Other names | Leo |
 | 3. Date of birth | 08/08/1991 |
 | 4. Social security number | **FILL BY HAND IN BLUE INK** |
-| 5. Driver's license | **FILL BY HAND — get from DaSean** |
+| 5. Driver's license | M 324 135 169 620 — **FILL BY HAND IN BLUE INK** (Chauffeur's License, issued 04/23/2025, exp 08/08/2029. NOTE: Address on license is still Bradford — update to 641 Samantha before court date) |
 | 6. Mailing/residence | 641 Samantha Ave, Lansing, MI 48910 |
 | 7. Email | daseanmitchell1991@gmail.com |
 | 8. Eye color | Brown |
 | 9. Hair color | Brown |
-| 10. Height | 5'9" |
+| 10. Height | 5'10" (per MI Chauffeur's License) |
 | 11. Weight | **ASK DASEAN — FILL BY HAND** |
 | 12. Race | African American |
 | 13. Gender | Male |

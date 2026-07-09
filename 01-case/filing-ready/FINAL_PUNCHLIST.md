@@ -107,6 +107,7 @@ response. Multi-objective:
 - [ ] Compare filed original to served copy
 - [ ] Birth certificates at Wayne County Clerk ($34 x 2 = $68)
 - [ ] DSDT orientation July 13 or 16 (virtual — can do from Lansing)
+- [ ] Update DaSean's Chauffeur's License address from Bradford to 641 Samantha (Secretary of State) — BEFORE court date
 
 ## AFTER FILING (same day)
 
