@@ -9,8 +9,7 @@ Judge: Hon. Regina Triplett
 ## UPLOAD 1: PLEADING (click "Pleading" button)
 
 **Single combined PDF — in this order**:
-1. Answer to Complaint (01_ANSWER.pdf — signed)
-2. Counterclaim for Custody (02_COUNTERCLAIM.pdf — signed)
+1. Answer and Counterclaim (01_ANSWER_AND_COUNTERCLAIM.pdf — signed)
 3. FOC 23 Verified Statement (filled, signed, SSN/DL# by hand
    on physical copies only — REDACT or leave blank on digital)
 4. MC 416 UCCJEA Affidavit (filled, signed, NOTARIZED — scan
@@ -45,7 +44,7 @@ challenge reserved for later if needed.
 ## WHAT SHAYLA GETS (certified mail — identical to court)
 
 Everything above, printed:
-- Answer + Counterclaim
+- Answer and Counterclaim (combined)
 - FOC 23 (SSN redacted on her copy too)
 - MC 416
 - DHS-1201D

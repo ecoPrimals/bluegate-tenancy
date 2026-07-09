@@ -212,8 +212,7 @@ def main():
     # UPLOAD 1: Pleading (Answer + Counterclaim + FOC 23 + MC 416 + DHS-1201D)
     print("\n  UPLOAD 1: PLEADING.pdf")
     pleading_parts = [
-        os.path.join(FILING_DIR, "01_ANSWER.pdf"),
-        os.path.join(FILING_DIR, "02_COUNTERCLAIM.pdf"),
+        os.path.join(FILING_DIR, "01_ANSWER_AND_COUNTERCLAIM.pdf"),
         os.path.join(FILING_DIR, "FOC23_Verified_Statement.pdf"),
         os.path.join(FILING_DIR, "MC416_UCCJEA_Affidavit.pdf"),
         os.path.join(FILING_DIR, "DHS1201D_IV-D_Application.pdf"),
