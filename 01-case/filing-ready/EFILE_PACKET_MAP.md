@@ -25,14 +25,13 @@ version. Write SSN by hand on the 2 physical copies only.
 
 ## UPLOAD 2: MOTION (click "Motion" button)
 
-**Single combined PDF — Passport Restriction + Document Production + exhibits**:
-1. Motion for Mutual Passport Restriction and Document Production
-   (04_TEMP_CUSTODY_MOTION.pdf — signed)
-2. Exhibit A: Lease (641 Samantha Ave — scan/photo)
-3. Exhibit B: Shayla's "until the 12th" message (screenshot)
-4. Exhibit C: DSDT College enrollment email
-5. Exhibit D: Shayla's Verified Statement showing blank fields
+**Single combined PDF — Temporary Order Motion + exhibits**:
+1. Motion for Temporary Order (tempOrder.pdf — signed)
+2. Exhibit A: Lease (bluegateLease.pdf — 641 Samantha Ave)
+3. Exhibit B: DSDT College enrollment email (screenshot)
+4. Exhibit C: Shayla's Verified Statement showing blank fields
    (IMG_5397 — photo of her actual filing)
+5. Exhibit D: DD-214 (dd214Mitchell.pdf — military service proof)
 
 **NOTE**: Venue Motion (03_VENUE_MOTION.txt) DRAFTED but NOT
 FILED per attorney consultation. Judge Triplett's criminal law
@@ -57,10 +56,10 @@ Everything above, printed:
 
 | ID | Description | Source | Status |
 |----|-------------|--------|--------|
-| A | Lease — 641 Samantha Ave, Lansing | Kevin's files | READY — need scan/photo |
-| B | Shayla's "until the 12th" message | Screenshot in evidence | READY |
-| C | DSDT enrollment email | DaSean forwarded | READY — need PDF |
-| D | Shayla's Verified Statement (blank fields) | IMG_5397 | READY |
+| A | Lease — 641 Samantha Ave, Lansing | bluegateLease.pdf (scanned) | READY |
+| B | DSDT enrollment email | dsdt_enrollment_email.png (screenshot) | READY |
+| C | Shayla's Verified Statement (blank fields) | IMG_5397.jpeg | READY |
+| D | DD-214 — military service | dd214Mitchell.pdf (scanned) | READY |
 
 ---
 
