@@ -1198,3 +1198,225 @@ Documentation). Photos from parenting time go in `../07-evidence/photos/` with d
 ---
 
 *Last updated: June 28, 2026 — extracted from PARENTING_JOURNAL.md*
+
+---
+
+## July 9, 2026 — Post-Filing Strategy (Filed July 10)
+
+### Core Principle
+
+The Counterclaim is the MINIMUM — it is both the opening position
+and the acceptable outcome. DaSean accepting true joint legal from
+the court is a tactical capability that never surfaces in
+negotiation. To Shayla, the options are: accept the Counterclaim
+terms, or fight and risk losing everything.
+
+The Counterclaim asks for sole legal with consultation + primary
+physical + child support from her + 50/50 parenting time. If she
+capitulates, DaSean gets what he actually wants (joint legal, 50/50,
+structure). If she fights, she risks landing on sole-to-DaSean.
+
+---
+
+### Track A: If She Fights (Escalation Playbook)
+
+**Escalation ladder — each step triggered ONLY by her resistance:**
+
+1. **Day 1-21 (passive)**: Filing is served. IV-D processes through
+   FOC. Do nothing. Clock runs. Every day strengthens established
+   custodial environment.
+
+2. **Day 22 (if no response)**: Motion for Default Judgment on
+   Counterclaim. She forfeits everything.
+
+3. **If she responds but fights the Motion**: Hearing is scheduled.
+   DaSean testifies (he's a strong self-witness since the Davis
+   consult). Kevin testifies as third-party witness. Exhibits speak.
+   Her blank Verified Statement is compared to his complete one.
+
+4. **FOC income verification (automatic)**: Once IV-D is processed,
+   FOC sends income verification to Lake Trust Credit Union. This is
+   standard IV-D process — DaSean doesn't initiate it. Her HR
+   department receives the inquiry.
+
+5. **If she lies about income at hearing**: Request court-ordered
+   income discovery. Subpoena Lake Trust payroll records. Compare
+   against what she reported (nothing) on the Verified Statement.
+
+6. **Perjury angle**: At any hearing, raise the blank Verified
+   Statement as a credibility issue. The court can refer to the
+   prosecutor for perjury (MCL 750.423). DaSean doesn't file that —
+   the court sees it and acts.
+
+7. **SNAP inconsistency**: If she reported income to DHHS for SNAP
+   eligibility but left income blank on a sworn court document,
+   that's a factual inconsistency the system identifies on its own.
+   DHHS Office of Inspector General is the referral path.
+
+**CRITICAL RULE: Do NOT send anything to Lake Trust HR, Shayla's
+family, or any third party.**
+- Could be construed as harassment or intimidation
+- Could trigger tortious interference counterclaim
+- Undermines "cooperative reasonable parent" positioning
+- FOC income verification reaches Lake Trust through proper channels
+- Let the SYSTEM do the work — that's what IV-D is for
+
+**What DaSean controls vs what the system does:**
+
+| DaSean's job | System's job |
+|---|---|
+| Continue cooperative exchanges | FOC processes IV-D |
+| Document everything | FOC sends income verification to Lake Trust |
+| Show up to hearings | Court schedules temp order hearing |
+| Testify truthfully | Court compares two Verified Statements |
+| Keep the kids stable | DHHS/SNAP records exist in the system |
+
+**Key insight**: Fighting costs DaSean almost nothing (one $200 fee,
+already paid). Fighting costs her everything: lawyer ($3K-10K+),
+income exposure, SNAP scrutiny, perjury risk, time off work for
+hearings. Asymmetric warfare.
+
+---
+
+### Track B: If She Folds (Cooperation + Protection Protocol)
+
+**What "folding" looks like:**
+- She contacts DaSean or Kevin and says she wants to work it out
+- She proposes a parenting schedule voluntarily
+- She stops fighting and starts cooperating
+- She produces documents without a court order
+- She agrees to mediation or a consent order
+
+**Once she capitulates: she is functionally under our protection.**
+
+The fires started by filing do not stop automatically. FOC income
+verification, SNAP inconsistency exposure, perjury risk — these are
+systemic processes already triggered. If she folds, the goal shifts
+from "let the system pressure her" to "actively manage the fallout
+so it doesn't destroy the co-parenting relationship."
+
+**Firefighting plan (what we help soften):**
+
+| Incoming blow | How we shield her |
+|---|---|
+| FOC income verification hits Lake Trust HR | File consent order with stipulated income BEFORE FOC processes — employer never gets subpoena |
+| SNAP inconsistency | Help her correct DHHS reporting (kids live with DaSean, benefits follow them). Inconsistency resolves. |
+| Perjury exposure (blank Verified Statement) | Consent order makes the Verified Statement moot — filed in contested context that settled. No one pursues perjury on settled cases. |
+| Her family finding out | Can't control this (letter arrived at Dresden). But fast fold = "we worked it out" narrative, not "she lost." |
+| Her reputation at Lake Trust | If consent order preempts FOC subpoena, employer never knows. Faster she settles, less institutional exposure. |
+
+**The deal she gets for capitulating:**
+- The machine stops
+- We help her land softly on SNAP/income issues
+- We actively prevent unnecessary escalation
+- She keeps her job undisturbed
+- She keeps her family relationships intact
+- She gets 50/50 time with her daughters
+- She gets consulted on every major decision (or true joint if
+  trust is earned)
+- DaSean doesn't pursue any financial misconduct angles
+
+**Rebuild plan (co-parenting infrastructure):**
+
+1. Consent order drafted jointly — submit as stipulated agreement.
+   Judge rubber-stamps. Done in one hearing.
+2. SNAP correction — help her update household composition with
+   DHHS. Kids live primarily with DaSean; benefits follow.
+3. Document handover — she produces birth certs, SSNs, medical
+   records. We acknowledge receipt. No contempt, no enforcement.
+4. Parenting calendar — alternating weeks, holidays split per FOC
+   standard. Written. Clear. No ambiguity.
+5. Communication protocol — direct DaSean-Shayla for logistics.
+   Texts/app for scheduling. No intermediaries once stable.
+6. Child support — calculate per Michigan formula based on actual
+   incomes. Fair. Not punitive.
+7. Transportation — split based on who has a car. Practical, not
+   weaponized.
+
+**DaSean's minimum terms (non-negotiable if consent order):**
+- Joint legal custody (true joint acceptable if she cooperates)
+- Primary physical to DaSean (641 Samantha = primary residence)
+- Alternating-week parenting time
+- Mutual passport restriction stays
+- Document sharing (she produces all vital records)
+- Child support per formula (based on actual incomes)
+- SNAP benefits split or redirected to children's actual household
+
+**DaSean's concessions (available if she cooperates):**
+- True joint legal (no consultation requirement — full equal say)
+- Flexibility on specific days/holidays
+- No pursuit of perjury referral
+- No further discovery on financial concealment
+- Transportation flexibility (not always on her)
+
+---
+
+### Tit-for-Tat with Forgive-One Protocol (Both Tracks)
+
+| Her action | DaSean's response |
+|---|---|
+| Cooperates on exchange | Cooperate back. Document. |
+| Cooperates on scheduling | Cooperate back. Be flexible. Document. |
+| Produces documents voluntarily | Acknowledge. Don't escalate. |
+| Proposes reasonable terms | Consider. Counter if needed. Don't reject outright. |
+| Defects once (misses pickup, withholds info) | **Forgive one.** Document. Do not escalate. |
+| Defects twice (pattern resumes) | Return to hard line. File motion to enforce. |
+
+---
+
+### Communication Rules (Both Tracks)
+
+1. All communication through Kevin (or DaSean directly for logistics)
+2. Nothing in writing that reveals strategy
+3. Every message written as if a judge will read it
+4. Never threaten. Never reference filings as leverage. Let the
+   documents speak.
+5. If she asks "what do you want?" the answer is: "Read the
+   Counterclaim. That's the offer."
+
+---
+
+### The Meta-Game: Why Protection After Capitulation Works
+
+If Shayla fights: every system consequence lands on her unshielded.
+FOC, court, DHHS, employer — all hit independently. DaSean does
+nothing; the machine runs.
+
+If Shayla folds: DaSean (through Kevin) actively intercepts and
+softens those blows. The consent order preempts the FOC subpoena.
+The voluntary disclosure preempts the perjury question. The SNAP
+correction preempts the fraud referral.
+
+This creates an asymmetry she will eventually see:
+- Fighting costs everything and gains nothing beyond what the
+  Counterclaim already offers
+- Cooperating costs pride but preserves job, family, reputation,
+  and relationship with her daughters
+
+The faster she sees it, the less damage. The longer she waits, the
+more systems activate that Kevin can no longer intercept. There is a
+window. The window closes as FOC processes IV-D and schedules hearings.
+
+**DaSean's posture throughout**: "I want my daughters to have their
+mother in their lives. I want structure. I don't want to destroy
+you. But I will not be controlled."
+
+If she receives that message — the protection is real.
+
+---
+
+### What "We Stop" Means
+
+If she capitulates:
+- No further motions filed
+- No escalation of financial discovery
+- No pursuit of perjury
+- No SNAP fraud referral
+- No subpoenas to Lake Trust
+- The machine stops
+
+But the Counterclaim stays on file. The temp order (if granted)
+stays in place. The IV-D stays active (child support is for the
+kids, not punishment). These are structural protections, not weapons.
+
+*Added: July 9, 2026 — night before e-filing*
