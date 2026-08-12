@@ -298,3 +298,192 @@ DaSean decides what to pursue. Kevin carries the logistics. The
 attorney advises on viability and timing.**
 
 *Created: June 25, 2026*
+*Updated: July 16, 2026 — Track A active, escalation planning activated*
+
+---
+
+## V. ESCALATION ARSENAL — Activated July 16, 2026
+
+**Context**: Shayla received the filing July 14. On July 15, DaSean
+offered to meet and discuss. She refused: "he said it all in the
+serve" — she wants court. Consent order sweeteners are withdrawn.
+Joint legal is not volunteered. These escalation items are now
+active planning, not hypothetical reserves.
+
+### A. Promissory Estoppel — The Non-Marriage
+
+**The core claim**: Shayla and DaSean had TWO wedding ceremonies
+(local ~2022, Hawaii ~2022). Kevin Mok and Heather Hannon signed
+as witnesses in Hawaii. Community and family believed them married.
+Shayla uses "Shayla Mitchell" on Facebook. She operates socially
+as his wife while deliberately refusing to file the legal paperwork.
+
+**Her stated reason**: DaSean's military debts from his OTH
+discharge. A financial professional at a credit union decided
+the man she had two ceremonies with wasn't worth the legal
+commitment — because his debts would become her problem.
+
+**What the non-marriage protected**:
+
+| Protected for HER | Denied to HIM |
+|--------------------|---------------|
+| No spousal support obligation after separation | No claim to marital assets after 9 years |
+| No property division | No visibility into her finances |
+| No retirement/401(k) split | No retirement security |
+| No joint financial disclosure obligation | No access to her income information |
+| Student loan debt stays invisible | No idea where household income goes |
+| Credit score protected from his debts | No credit history built during relationship |
+| Full control of her financial identity | Zero financial identity of his own |
+
+**Elements of promissory estoppel under Michigan law**:
+
+1. **Promise**: Two ceremonies. Shared name. Social presentation
+   as married. "Planned to get legally married this year" (2026).
+2. **Reasonable reliance**: DaSean gave up employment opportunity,
+   career development, and financial independence in reliance on
+   the relationship and implied future marriage. He was the
+   stay-at-home parent BECAUSE they were building a family.
+3. **Detrimental reliance**: After 9 years, DaSean has no credit,
+   no savings, no car, no employment history, no retirement, no
+   property, and no financial identity. She has all of these.
+4. **Injustice**: Enforcement of the non-marriage status would
+   allow Shayla to extract 9 years of free full-time caregiving
+   labor from a man she led to believe was her husband, while
+   retaining every financial benefit of the arrangement.
+
+### B. 401(k) and Retirement Discovery
+
+**What we know**: Shayla has been employed at Lake Trust CU for
+years. Financial institutions typically offer 401(k) or 403(b)
+retirement plans with employer matching. A bank employee with
+years of tenure has been accumulating retirement assets throughout
+the period DaSean was providing unpaid caregiving.
+
+**Discovery targets**:
+- 401(k)/403(b) account balance and contribution history
+- Employer match percentage and vesting schedule
+- Any other retirement or investment accounts
+- IRA accounts (traditional or Roth)
+- Pension benefits if applicable
+
+**Why it matters**: In a marriage, these assets would be subject
+to equitable distribution. By not filing the marriage paperwork,
+Shayla ensured these assets remain solely hers — while DaSean
+accumulated nothing. Under the unjust enrichment theory, the
+value of the retirement assets accumulated during the caregiving
+period represents part of the benefit Shayla received from
+DaSean's unpaid labor. His caregiving enabled her uninterrupted
+employment, which enabled her retirement contributions.
+
+**At hearing or in discovery**: Request production of retirement
+account statements from 2017-present. The contrast — her growing
+401(k) vs his overdrawn checking account — is the financial
+abuse pattern made numeric.
+
+### C. Backpay / Retroactive Child Support
+
+**Michigan law**: Under MCL 552.605a, the court can order
+retroactive child support back to the date of the filing. Shayla
+filed June 13, 2026. DaSean counter-filed July 10, 2026.
+
+**The argument**: DaSean has been the primary physical custodian
+since at least June 2026 (and arguably for 9 years). Shayla
+has been employed and earning throughout. She has paid ZERO
+child support. She has contributed ZERO to the children's
+housing, food, clothing, or activities at 641 Samantha.
+
+**Retroactive support request**:
+- From June 13, 2026 (her filing date) to present
+- Calculated per MCSF using her verified income
+- Includes the period she was in Senegal (not caring for
+  children, not paying for their care)
+- Every month that passes adds to the retroactive amount
+
+**At hearing**: Request retroactive support from the date of
+her filing. She asked the court to evaluate child support —
+the court evaluates it in BOTH directions. She earns more.
+He has primary custody. The formula runs in his favor.
+
+### D. Student Loan Debt Exposure
+
+**What we know**: Shayla attended Bowling Green State University
+(Ohio — out of state). Did not complete degree. Estimated
+2 years of out-of-state tuition + room/board = ~$52K+.
+With 10+ years of interest, current balance estimated
+$65K-$90K.
+
+**Discovery target**: Student loan balance, servicer, monthly
+payment, repayment status (current, deferred, IBR).
+
+**Why it matters for custody**:
+- Her net disposable income is lower than gross — she's
+  servicing significant debt from an incomplete degree
+- This debt was serviced from household income while DaSean
+  sold his car to keep rent
+- It explains why she concealed income — disclosure reveals
+  the debt burden
+- The non-marriage meant DaSean never had visibility into this
+
+**Why it matters for unjust enrichment**:
+- She used family resources (including DaSean's VA funds for
+  rent) to service personal educational debt
+- He had no knowledge of the debt's existence or magnitude
+- A financial professional deliberately kept this information
+  from her partner while benefiting from his unpaid labor
+
+### E. NCUA Regulatory Exposure
+
+**12 USC § 1785(d)**: Prohibits persons convicted of dishonesty
+from working at federally insured credit unions without NCUA
+written consent.
+
+**Application**: If the blank Verified Statement is adjudicated
+as perjury or fraud, or if SNAP inconsistency is referred to
+prosecution, a conviction or plea involving dishonesty triggers
+this statute. Lake Trust CU (NCUA-insured) would be required to
+terminate her or obtain NCUA waiver.
+
+**This is NOT a weapon we deploy. This is a consequence of her
+own actions that we make her aware of through counsel.** An
+attorney can say: "My client has no desire to threaten your
+employment. But you should be aware that the income
+misrepresentation on a sworn court document, if prosecuted,
+has employment consequences specific to your industry."
+
+### F. Facebook Identity Inconsistency
+
+**Current profile**: "Shayla Mitchell" — uses DaSean's surname.
+"Lives in Bowling Green, Ohio" — not Detroit.
+
+**Discovery value**:
+- Uses his name socially while refusing legal marriage
+- Lists a city she hasn't lived in for years (BGSU connection)
+- If profile is public, screenshot as exhibit
+- If profile shows travel photos (Senegal), those are evidence
+
+---
+
+## VI. ESCALATION LADDER — Sequenced Deployment
+
+These are deployed in ORDER. Each step is triggered ONLY by
+her continued resistance. DaSean approves each step.
+
+| Step | Action | Trigger | Impact |
+|------|--------|---------|--------|
+| 1 | Custody hearing — present full binder | Hearing scheduled | Court sees everything |
+| 2 | Discovery requests — income, retirement, travel, SNAP | At or before hearing | Her financial life is opened |
+| 3 | Retroactive child support motion | At hearing | Back-support from Jun 13 forward |
+| 4 | Passport/travel discovery — State Dept, airlines, bank | At hearing | International travel pattern exposed |
+| 5 | Signal unjust enrichment to her counsel | Post-hearing if she appeals or escalates | $210K-$312K civil claim becomes visible |
+| 6 | File unjust enrichment civil action | Only if DaSean chooses, post-custody | Separate civil case — her retirement, assets, income all discoverable |
+| 7 | NCUA implications communicated via counsel | Only if perjury/fraud is adjudicated | Employment consequence — she understands the full weight |
+
+**The rule**: Each step is a consequence, not an attack. Each
+step is triggered by HER resistance, not DaSean's aggression.
+If she stops at any point and agrees to the Counterclaim terms,
+the escalation stops at whatever step was reached. But it
+doesn't roll back — what's been filed stays filed.
+
+**DaSean's posture throughout**: "I want my daughters to have
+their mother in their lives. I filed for what's fair. Everything
+that happened after is a consequence of her choices, not mine."

@@ -1315,3 +1315,287 @@ on the employment line now has more local job traction than she
 documented for herself.
 
 *Last updated: June 29, 2026 (10:28 AM)*
+
+---
+
+## Week of June 30 – July 6, 2026
+
+### June 30 (Monday) — Shayla Pickup
+
+Shayla picked up girls at 641 Samantha at 5:00 PM as confirmed.
+DaSean at Homegrown (first day). Kevin handled handoff.
+Cooperative exchange. Girls packed, presents wrapped.
+
+### July 1–9 — Girls with Shayla / Filing Prep Sprint
+
+Girls with Shayla at Dresden. DaSean and Kevin used the window
+for attorney consult (Davis Zoom, July 9), filing preparation,
+document signing, notarization, and scanning.
+
+**Kevin's $2K advance to DaSean** (~early July):
+Kevin advanced DaSean $2,000 against his upcoming BAH
+($2,361/mo starting with DSDT July 20). Framed as an advance
+Kevin needs back in time — not charity. Purpose: activation
+energy.
+
+Allocation:
+- ~$500 → Navy Federal overdraft + minor debts (iPhone)
+- Remainder → operational capital (car rental, Uber activation,
+  filing fees)
+
+This advance enabled:
+- Filing with NO fee waiver — paid from DaSean's own account
+  ($175 pleading + $20 motion via allpaid.com). Filed from
+  strength.
+- Car rental → Uber driving resumed (DaSean's primary flexible
+  employment — gives him wheels, income, and schedule control
+  superior to Homegrown)
+- DaSean transitioned from Homegrown ($14/hr, poor conditions)
+  to Uber as primary income while in school
+
+Kevin's actual intent: let DaSean hold the balance as emergency
+buffer while he builds his own savings. Target: $500 emergency
+fund + basic accounts for himself and the girls + a car.
+The $2K is activation energy — it unlocks every other financial
+step.
+
+**Why this matters for Factor (c)**: DaSean went from overdrawn
+to operational in one week. The support network doesn't just
+provide housing — it provides the financial bridge to
+independence. Kevin invests, DaSean executes. The $2K becomes
+filing fees, a rental car, Uber income, and a path to his own
+vehicle.
+
+---
+
+## Week of July 7–13, 2026
+
+### July 10 (Thursday) — FILING DAY
+
+See BATTLEFIELD_MAP.md for complete filing record.
+
+- E-filed Answer + Counterclaim (Pleading) at 8:32 AM
+- E-filed Motion for Temporary Order at 8:34 AM
+- Certified mail sent at 10:08 AM (USPS tracking:
+  9589 0710 5270 3836 6398 30)
+- Proof of Service signed by DaSean, scanned, e-filed
+- Total cost: $202.74 (paid from DaSean's account)
+- All filings approved by clerk same day
+
+### ~July 7-10 — DaSean with Girls + Nephew TJ
+
+DaSean had the girls back. Also brought nephew TJ (same age
+as Sahana) — TJ had a blast with the cousins. Sahana wanted
+to stay at Deanna's (Cornerstone) because TJ was there, so
+DaSean brought all 3 kids to Cornerstone.
+
+**Case relevance**: DaSean naturally integrates extended family.
+His daughters have cousins, a grandmother, and a father who
+facilitates those relationships. Factor (a), (d), (i).
+
+### Friday (~July 11) — DaSean to Detroit
+
+DaSean headed to Detroit as TJ had family coming to pick him
+up. Girls at Cornerstone/Dresden area.
+
+### Sunday July 13 — Shayla Late Pickup (Again)
+
+Shayla texted DaSean saying pickup would be at 4:30 PM.
+
+At 6:50 PM DaSean texted Kevin: she still hadn't picked them
+up. He was missing intended Uber hours.
+
+**Pattern**: This mirrors the Father's Day delay — confirm a
+time, then don't show for hours. DaSean loses income. She
+controls his schedule by controlling pickup timing.
+
+**Document**: Screenshots of her 4:30 PM text and DaSean's
+6:50 PM text to Kevin.
+
+### July 14 (Monday) — Certified Mail Delivered
+
+USPS delivered the service packet to 17370 Dresden at 4:18 PM.
+Left with an individual. Shayla has the filing.
+
+---
+
+## Week of July 14–20, 2026
+
+### July 14 (Monday) — DaSean Returns to Lansing
+
+DaSean came back to Lansing. Began Ubering in the Lansing area.
+Uber is now primary employment over Homegrown — provides:
+- Flexible schedule (works around DSDT classes)
+- Vehicle access (rental car)
+- Higher effective hourly rate with control over hours
+- Mobility for Detroit trips when needed
+
+### July 15 (Tuesday) — Shayla Responds to Filing
+
+Shayla texted DaSean about receiving the packet. DaSean offered
+to meet and discuss. She refused: "he said it all in the serve"
+— wants to take it to court.
+
+**Track A confirmed.** She chose litigation over cooperation.
+
+DaSean's offer to meet = Factor (j) evidence. Screenshot saved.
+
+### July 15-16 — Kids' Unprompted Statement
+
+Children told DaSean, without being asked, that mom is planning
+another trip with her friend. DaSean did not ask follow-up
+questions. Possible second Senegal trip during pending custody
+case.
+
+**Document**: Date, time, exact words as recalled by DaSean.
+
+### July 20 (Sunday) — DaSean Picks Up Girls
+
+Scheduled pickup. Document exchange.
+<!-- KEVIN: fill in time, location, how it went, girls' condition -->
+
+### July 20 — DSDT Update
+
+~~DaSean begins CySA+ program.~~ DSDT classes nearly collapsed
+due to VET TEC paperwork errors. VET TEC approval did not come
+through — no BAH ($2,361/mo) will flow.
+
+DaSean's DSDT contact arranged a **scholarship** to cover tuition
+outside the VET TEC pathway. DaSean started classes approximately
+one week late.
+
+Kevin purchased a laptop for DaSean as an early birthday gift:
+16GB DDR5 modern laptop for classwork. SwiftGate (Kevin's home
+lab server) set up as a training battlestation at Bluegate (641
+Samantha).
+
+**Financial impact**: No BAH removes $2,361/mo from projected
+income. Uber is now sole income source. 10% VA disability rating
+becomes critical to unlock GI Bill Chapter 33 independently of
+VET TEC. This is a new urgent workstream.
+
+**For the case**: DSDT enrollment still demonstrates investment
+in education and career trajectory. The financial gap strengthens
+the child support argument — Shayla concealed her income while
+DaSean was building from zero.
+
+---
+
+## Late July — Post-Filing Pattern (General Arc)
+
+### Shayla's Communication Pattern
+
+After receiving the service packet and refusing to negotiate
+(July 15), Shayla shifted to indirect communication:
+
+- **Blocked DaSean** on her phone (intermittently)
+- Communicates through **Simone**, **Deanna**, and the
+  **girls' phones** rather than directly with DaSean
+- Attempting to establish Deanna as a "neutral" communications
+  intermediary — controlling information flow and avoiding
+  direct accountability
+- Says things like "get together to set the girls' schedules"
+  but provides no specific dates or times — performative
+  cooperation with no follow-through
+- Kevin excluded from communications chain despite being the
+  documented logistics coordinator
+
+**Pattern significance**: Using children as messengers is a
+Factor (k) concern. Routing through third parties while blocking
+the co-parent directly is Factor (j) evidence — unwillingness to
+facilitate the parent-child relationship.
+
+### Exchange Pattern
+
+Shayla is consistently late for every exchange. No advance
+communication about pickup/dropoff times. Pattern includes:
+
+- No confirmation texts before exchanges
+- Late arrivals with no notice
+- Disrupts DaSean's work schedule (Uber requires flexible but
+  predictable availability)
+<!-- KEVIN: specific dates and approximate lateness for each
+exchange from July 20 through August 10 -->
+
+### Schedule Manipulation
+
+When DaSean has the girls, Shayla schedules events in Detroit
+on his parenting time — requiring him to be in Detroit rather
+than Lansing, without prior notice. She has also informed
+DaSean of medical appointments on his time after the fact,
+preventing him from being in Lansing for work.
+<!-- KEVIN: specific dates and events -->
+
+### Document Control — Continued
+
+DaSean asked Shayla for the girls' **birth certificates**. She
+refused.
+<!-- KEVIN: date of request, method (text?), her exact response -->
+
+Shayla stated the girls are **not enrolled at the school in
+Detroit** and told DaSean "he can find out when school starts."
+<!-- KEVIN: date, method, exact words if possible — SCREENSHOT
+THIS, it's an exhibit -->
+
+**Strategic significance**: Her admission that the girls are not
+enrolled in Detroit schools, combined with her refusal to produce
+birth certificates, opens the door for DaSean to enroll them in
+**Lansing School District** immediately. Michigan law allows
+enrollment without birth certificates (30-day grace period).
+Whoever enrolls the children establishes the educational home
+base before the October 9 CMC.
+
+### Clothing
+
+Shayla has stopped sending clothes with the girls for exchanges.
+DaSean and Kevin providing all clothing during his parenting
+time.
+<!-- KEVIN: approximate date this started -->
+
+### Counterclaim Deadline — No Response
+
+Shayla's 21-day deadline to respond to the Counterclaim expired:
+- By mailing calculation (from July 10): **July 31, 2026**
+- By delivery calculation (from July 14): **August 4, 2026**
+
+As of August 10, 2026, the Court's Register of Actions shows
+**zero filings** by Shayla since June 17, 2026. She told DaSean
+"see you in court" and then did not appear.
+
+Default motion filed: **August 10, 2026**.
+
+### Court Calendar Update
+
+The Case Management Conference originally scheduled for August 3,
+2026 was **reset by the Court to October 9, 2026** (12:00 PM
+Zoom, Judicial Officer Triplett, Regina).
+<!-- KEVIN: when did you receive notice of this reset? Mail? 
+3rdcc.org? -->
+
+---
+
+## Employment — August 2026
+
+DaSean is working **Uber only**. Homegrown is no longer active.
+Uber provides:
+- Flexible schedule around DSDT classes and parenting time
+- Vehicle access (rental car)
+- Ability to work in both Lansing and Detroit markets
+- Control over hours — critical given Shayla's unpredictable
+  exchange schedule
+
+---
+
+## DaSean — Self-Stabilization (Kevin's Observation)
+
+Since filing, DaSean has self-stabilized. He is maintaining his
+own routine, managing exchanges, attending DSDT, and working.
+The parenting journal transitions from day-to-day documentation
+to general arc tracking. DaSean is self-sustaining; Kevin
+continues as logistics/legal support and strategic advisor.
+
+---
+
+*Last updated: August 10, 2026*
+*Journal format shift: day-to-day → general arc*
+*Kevin to fill in specific dates marked with <!-- KEVIN --> tags*
