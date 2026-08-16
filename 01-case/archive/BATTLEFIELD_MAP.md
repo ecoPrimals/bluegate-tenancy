@@ -21,7 +21,7 @@
 
 ---
 
-## II. CRITICAL DATES & DEADLINES (Updated Aug 10)
+## II. CRITICAL DATES & DEADLINES (Updated Aug 14)
 
 ### Completed
 
@@ -32,10 +32,14 @@
 | **Jul 14** | USPS delivered to 17370 Dresden, 4:18 PM | DONE — confirmed |
 | **Jul 15** | Shayla acknowledged receipt. DaSean offered to meet. She refused. | DONE — screenshot saved |
 | **Jul 15-16** | Kids volunteered info about mom's planned trip | DONE — documented |
+| **Jul 22** | **Shayla enrolled girls at Purpose Charter Academy** (8 days post-counterclaim) — confirmed from school docs | HER ACTION — proved from her own exhibits |
 | **Jul 31** | Shayla's counterclaim deadline (mailing calc) | EXPIRED — no response |
 | **Aug 3** | Original CMC date | RESET by court → Oct 9 |
 | **Aug 4** | Shayla's counterclaim deadline (delivery calc) | EXPIRED — no response |
-| **Aug 10** | Default motion filed + served | TODAY |
+| **Aug 10** | Default motion filed + served | DONE |
+| **Aug 11-12** | Communication protocol texts sent (DaSean + Kevin to Shayla) | DONE — screenshotted |
+| **Aug 14** | Request for Admissions mailed (restricted certified, tracking 9589 0710 5270 3836 6398 47) | DONE |
+| **Aug 14** | Shayla's response packet received (7 documents via certified mail) | RECEIVED — full review complete |
 
 ### Forward Calendar
 
@@ -68,25 +72,53 @@ These processes are in motion. DaSean does nothing — the machine runs.
 | **IV-D processing** | FOC receives the IV-D application and opens a child support case | Filed Jul 10 | She becomes a respondent in a support proceeding | UNKNOWN — confirm with Wayne County FOC |
 | **FOC income verification** | FOC sends income inquiry to Lake Trust CU (her employer) | ~30-60 days from IV-D receipt | Her HR gets a government inquiry. Her income is revealed. | UNKNOWN — may have already occurred |
 | **Verified Statement comparison** | Court has HER blank form and HIS complete form side by side | At CMC / hearing | Her credibility is immediately damaged | READY |
-| **SNAP cross-reference** | DHHS records exist showing children receive SNAP — she didn't disclose this | If raised at hearing | Inconsistency between DHHS reporting and court filing | READY |
-| **Default processing** | Clerk processes default motion, enters default against Shayla | After Aug 10 filing | She must move to set aside or lose on Counterclaim | FILING TODAY |
+| **SNAP cross-reference** | DHHS records exist showing children receive SNAP — she didn't disclose this | If raised at hearing | Inconsistency between DHHS reporting and court filing | CONFIRMED — she submitted her own MDHHS file |
+| **Default processing** | Clerk processes default motion, enters default against Shayla | After Aug 10 filing | She must move to set aside or lose on Counterclaim | FILED — she responded Aug 14 but response helps us more than her |
+| **Discovery clock** | Request for Admissions served Aug 14 — 28-day deadline ~Sept 15 | Automatic | If unanswered, all 38 items deemed admitted (MCR 2.312(D)) | CLOCK RUNNING |
 
 **DaSean's job**: Do nothing about these. Don't mention them. Don't threaten with them. Let the system work.
 
 ---
 
-## IV. WHAT SHAYLA ACTUALLY DID (Confirmed Pattern — Aug 10)
+## IV. WHAT SHAYLA ACTUALLY DID (Confirmed Pattern — Aug 14)
 
-~~The scenarios below replace the original seven scenarios from July 10.~~
-~~We no longer speculate. We document what happened.~~
+### Her Legal Response: FILED LATE (Aug 14 — after default motion served)
 
-### Her Legal Response: NOTHING
+- Said "see you in court" (Jul 15) → filed nothing for 31 days
+- Only filed AFTER learning about the default motion (she admits this in Doc 2)
+- Her response is AI-assisted (polished language, organizational structure)
+- Dropped from sole to joint LEGAL custody (major concession)
+- Submitted exhibits that prove DaSean's active involvement
+- Submitted MDHHS documents proving she knew about his employment
+- Submitted school docs proving unilateral school change
+- **Net effect**: Her filing helps us more than it helps her
 
-- Said "see you in court" (Jul 15) → filed nothing
-- 21-day deadline expired (Jul 31 / Aug 4) → no responsive pleading
-- No attorney appearance on docket
-- Zero filings since June 17, 2026
-- **She started a legal process and abandoned it while continuing to fight through behavior**
+### CONFIRMED FROM HER OWN FILINGS (Aug 14 Review)
+
+| Proven Fact | Source | Factor |
+|---|---|---|
+| Girls attended MMSA in Warren — DaSean chaperoned field trips | Doc 4, pp.20-21 | (j) — active father |
+| Shayla secretly explored private school (MHTCA) Feb-July 2026 | Doc 4, pp.4-14 | (j) — excludes father from decisions |
+| Enrolled girls at Purpose Charter Academy July 22 without DaSean | Doc 4, pp.1-3 | (j) — unilateral major decision |
+| Told PCA she was "switching school districts" | Doc 4, p.3 | Deliberate, knowing act |
+| Got enrollment verification "for something" (court filing) July 31 | Doc 4, p.3 | Strategic, not cooperative |
+| Was OUT OF COUNTRY June 10, delayed flight | Doc 4, pp.13-14 | Senegal trip confirmed — children with third parties |
+| Filed custody June 13 — 3 days after returning from international travel | Timeline | Premeditated, not protective |
+| Previous address: 37055 Bradford Apt 214, Sterling Heights (March 2025) | Doc 5, p.2 | Third address — instability |
+| Previous address: 22237 Virginia Ave, Eastpointe (May-June 2026) | Doc 4, pp.15-16 | Second address — instability |
+| Current: 17370 Dresden, Detroit (parents' house, no lease) | Known | Temporary, overcrowded |
+| Receives Medicaid, FIP (cash), SNAP (Bridge Card) | Doc 6, pp.1,20 | Factor (b) — reliance on state |
+| MDHHS sent her FOUR employment notifications about DaSean | Doc 6, pp.4-19 | She KNEW he was working |
+| Wage match: Expedient Staffing, $4,250/quarter | Doc 6, p.36 | Proves "N/A" was a lie |
+| Wage match: Refined Staffing, $112/quarter | Doc 6, p.30 | Additional documented income |
+| Wrote "N/A" for DaSean's income on sworn Verified Statement | Her court filing | Provable perjury |
+| DaSean listed as emergency contact on ALL medical forms | Doc 5, all pages | Recognized parent |
+| Kevin's messages show milestone-sharing, family inclusion | Doc 7, Exhibits 23,28,31 | Factor (j) — facilitation |
+| Her own text exhibits show functional co-parenting pre-filing | Doc 7, all | Pattern of cooperation SHE broke |
+| Her Temp Order asks "no unilateral enrollment" — SHE ALREADY DID IT | Doc 3 vs Doc 4 | Hypocrisy on record |
+| "Decisions should come directly and involve both parents" (her words) | Doc 7, Exhibit 4 | Standard she violates |
+| June 12 intel gathering from Kevin → filed June 13 | Doc 7, Exhibit context | Premeditated |
+| Sahana immunization WAIVER used without DaSean's knowledge | Doc 4, p.1 | Medical decision without father |
 
 ### Her Behavioral Response: CONTROL WITHOUT ACCOUNTABILITY
 
@@ -116,16 +148,18 @@ started.
 ### What This Means for the CMC
 
 Judge Triplett will see:
-1. A plaintiff who filed and then abandoned her own case
+1. A plaintiff who filed and then responded ONLY after a default motion forced her hand
 2. A defendant who responded timely, offered cooperation, and was rejected
-3. A default on the Counterclaim
-4. A documented pattern of interference by the plaintiff
+3. A plaintiff who dropped from sole to joint legal custody (concession of weakness)
+4. A documented pattern of unilateral decisions by the plaintiff (school change, medical, travel)
 5. A defendant who enrolled the children in school, maintained employment, and built stability
+6. A plaintiff whose own exhibits prove the defendant was an active, involved parent
+7. A plaintiff whose MDHHS documents prove she lied about defendant's income on a sworn form
+8. Discovery already served (Admissions Aug 14) — 28-day clock running
 
-**Shayla's strategy is invisible to the court.** Blocking phones,
-routing through Deanna, scheduling events on his time — none of
-this shows up on the docket. DaSean's strategy is on the docket.
-The judge only sees what's filed. And only one side is filing.
+**Her filing changed the game in our favor.** Before Aug 14, she was invisible —
+blocking and controlling without a paper trail. Now she's ON RECORD with positions
+we can challenge, contradictions we can prove, and admissions we can use.
 
 ### Remaining Risk Scenarios
 
@@ -208,14 +242,56 @@ what I'm asking for." But we no longer offer it — she asks for it.
 
 | Priority | Task | Owner | Status |
 |----------|------|-------|--------|
-| **CRITICAL** | File default motion on 3rdcc.org ($20) | Kevin | TODAY |
-| **CRITICAL** | Mail default motion to Dresden (first-class) | Kevin | TODAY |
-| **CRITICAL** | DaSean texts Shayla: comms protocol + document request | DaSean | TODAY |
-| **CRITICAL** | Kevin texts Shayla: establishes contact point | Kevin | TODAY |
-| **CRITICAL** | DaSean briefs Deanna (use DEANNA_BRIEF.md) | DaSean | TODAY |
+| **CRITICAL** | File default motion on 3rdcc.org ($20) | Kevin | DONE Aug 10 |
+| **CRITICAL** | Mail default motion to Dresden (first-class) | Kevin | DONE Aug 10 |
+| **CRITICAL** | DaSean texts Shayla: comms protocol + document request | DaSean | DONE Aug 11 |
+| **CRITICAL** | Kevin texts Shayla: establishes contact point | Kevin | DONE Aug 11 |
+| **CRITICAL** | DaSean briefs Deanna (use DEANNA_BRIEF.md) | DaSean | DONE |
+| **CRITICAL** | Mail Request for Admissions — restricted certified | Kevin/DaSean | DONE Aug 14 |
+| **CRITICAL** | Review Shayla's response packet (all 7 docs) | Kevin | DONE Aug 14 — see SHAYLA_RESPONSE_ANALYSIS.md |
 | **HIGH** | Kevin texts Simone — warm outreach, Amir computer offer | Kevin | This week |
 | **HIGH** | Begin Lansing School District enrollment for both girls | DaSean/Kevin | This week |
 | **HIGH** | Call Ingham County Health Dept — pull immunization records from MCIR | Kevin | This week |
+| **HIGH** | Call Wayne County FOC — confirm IV-D processing | Kevin | This week |
+| **HIGH** | DaSean reviews DASEAN_BRIEF_AUG14.md — confirms/answers questions | DaSean | ASAP |
+
+### Phase 1B: Discovery — STAGGERED SERVE (Let Her Lock In Before Next Arrives)
+
+**Strategy**: Serve each discovery document separately so she commits to
+positions on one before knowing the next is coming. Each answer constrains
+the next. Lies on Admissions break under Interrogatories. Lies on
+Interrogatories break under Production.
+
+| Serve | File | When | 28-Day Deadline | If Ignored |
+|-------|------|------|-----------------|------------|
+| **SERVE 2** | Request for Admissions (file 10) | **Aug 14 — SENT** | ~Sept 15-16 (from delivery) | All 38 items admitted as fact (MCR 2.312(D)) |
+| **SERVE 3** | Interrogatories (file 09) | ~Aug 29 | ~Sept 29-30 | Motion to Compel → sanctions |
+| **SERVE 4** | Request for Production (file 08) | ~Sept 12 | ~Oct 13 | Motion to Compel → sanctions |
+| **SERVE 5** | Promissory Estoppel (separate civil case) | ~Sept 26 | ~Oct 20 | Default on second case |
+
+**AUG 14 ADVANTAGE**: Her filings lock her into positions. The Interrogatories
+(Serve 3) now ask questions we already KNOW the answers to from her exhibits.
+If she lies on the Interrogatories, we prove perjury using her own documents.
+If she tells the truth, she admits to school change, income knowledge, travel.
+Either way, she loses.
+
+(Serve 1 = Default Motion, mailed Aug 10)
+
+**Serve method**: Restricted certified mail (recipient signature only). If she's
+not home (e.g., travels), the pickup delay is documented by USPS. If she doesn't
+pick up, delivery attempt records prove avoidance.
+
+**Timing**: Every ~2 weeks. Timed to arrive during her non-parenting time (when
+girls are with DaSean). If she leaves the country, the certified mail sits at the
+post office generating a documented delay.
+
+**Tracking**:
+- Serve 1 (Default): 9589 0710 5270 3836 6398 30
+- Serve 2 (Admissions): 9589 0710 5270 3836 6398 47 — sent Aug 14, restricted certified
+
+**Each serve**: Print, DaSean signs + dates by hand, restricted certified mail to Dresden.
+**Discovery is NOT e-filed** (MCR 2.302(H)) — served party-to-party only.
+**Grace period**: Wait 3-5 days past each deadline before filing Motion to Compel.
 
 ### Phase 2: August (Aug 17-31)
 
@@ -232,6 +308,12 @@ what I'm asking for." But we no longer offer it — she asks for it.
 
 | Priority | Task | Owner | Status |
 |----------|------|-------|--------|
+| **CRITICAL** | ~Sept 12: Admissions deadline — if unanswered, all 34 items deemed admitted | — | Automatic (MCR 2.312(D)) |
+| **CRITICAL** | ~Sept 17: File Motion to Compel on Admissions if no response (5-day grace) | Kevin | E-file on 3rdcc.org |
+| **CRITICAL** | ~Sept 19-22: Interrogatories deadline — if unanswered, Motion to Compel ready | Kevin | 5-day grace then file |
+| **CRITICAL** | ~Sept 29-Oct 3: Production deadline — if unanswered, Motion to Compel ready | Kevin | 5-day grace then file |
+| **CRITICAL** | ~Sept 8-12: File & serve promissory estoppel (separate civil case) | Kevin | Second case number, second serve at Dresden |
+| **HIGH** | Draft Motion to Compel template (reusable for all 3 discovery failures) | Kevin | Have ready by Sept 10 |
 | **HIGH** | Girls established in Lansing schools — 2+ weeks attendance | DaSean | By CMC |
 | **HIGH** | VA disability claim filed — 10% rating for GI Bill access | DaSean | Before Oct 9 |
 | **HIGH** | Prepare CMC binder — all filings, evidence index, pattern log | Kevin | Before Oct 9 |
@@ -281,10 +363,11 @@ to know:
 ### Key Points to Make (if asked)
 
 - **On cooperation**: "I offered to meet with Plaintiff on July 15 to discuss the Counterclaim. She refused. I have offered reasonable parenting time in my Counterclaim — alternating weeks."
-- **On communication**: "Plaintiff has blocked my phone intermittently and communicates about our daughters through third parties rather than directly with me. I have requested direct communication in writing."
-- **On documents**: "I have requested the children's birth certificates, immunization records, and school records. Plaintiff has refused."
-- **On school**: "Plaintiff informed me the children were not enrolled in her local school. I enrolled them in Lansing School District where they currently reside."
-- **On the Verified Statement**: "Plaintiff's Verified Statement filed with her Complaint contains blank fields for employment and income. I am aware she is employed at Lake Trust Credit Union."
+- **On communication**: "Plaintiff has blocked my phone intermittently and communicates about our daughters through third parties rather than directly with me. I have requested direct communication in writing. I established a written communication protocol on August 11."
+- **On documents**: "I have requested the children's birth certificates, immunization records, and school records. Plaintiff has refused. I have served formal discovery — Request for Admissions on August 14."
+- **On school**: "Plaintiff changed the children's school in July 2026 without informing or consulting me. I was actively involved at their previous school — chaperoning field trips as recently as April 2026. Her own exhibits confirm this. I enrolled them in Lansing School District where they reside with me."
+- **On the Verified Statement**: "Plaintiff's Verified Statement lists my income as 'N/A.' Her own MDHHS documents — which she submitted to this court — show the State of Michigan sent her four separate notifications about my employment and specific income figures. She knew."
+- **On custody**: "Plaintiff originally requested sole legal custody but has now proposed joint legal custody in her Temporary Order response. I have always requested joint legal and primary physical custody. Plaintiff's own actions — changing schools without notice, scheduling medical appointments without consulting me, traveling internationally without informing me — demonstrate she does not facilitate my parental relationship."
 
 ### What NOT to Say
 - Don't use words like "perjury," "liar," or "criminal"
@@ -301,7 +384,7 @@ to know:
 
 ---
 
-## VIII. STRENGTH ASSESSMENT — WHERE WE STAND (Aug 10)
+## VIII. STRENGTH ASSESSMENT — WHERE WE STAND (Aug 14 — Post-Review)
 
 ### DaSean's Advantages
 - 9 years as primary caregiver (Factor a, b, i)
@@ -309,37 +392,60 @@ to know:
 - Employment: Uber (flexible around parenting + school) (Factor c)
 - Education: DSDT College — scholarship, actively attending (Factor c)
 - Support network: Kevin, Heather, neighborhood (Factor i)
-- Kevin's investment: laptop, filing fees, housing support, strategic prep (Factor i)
-- Documented cooperation: sent girls to mom voluntarily, offered to meet Jul 15 (Factor j)
+- Kevin's investment: laptop, filing fees, housing support (Factor i)
+- Documented cooperation: sent girls to mom, offered to meet Jul 15 (Factor j)
 - Military veteran using VA resources (character evidence)
 - Complete, accurate Verified Statement vs her blank one (credibility)
 - Counterclaim offers generous 50/50 parenting time (reasonableness)
-- **NEW**: Filed timely, she didn't — he engaged the process, she abandoned it
-- **NEW**: Enrolled girls in Lansing schools (if completed this week) — she left them unenrolled
-- **NEW**: Established communication protocol in writing — documented
-- **NEW**: Default on the Counterclaim — she didn't respond
+- Filed timely, she didn't — he engaged the process, she abandoned it
+- Enrolled girls in Lansing schools — she moved them unilaterally
+- Established communication protocol in writing — documented
+- **AUG 14**: Her own exhibits prove he chaperoned field trips at MMSA
+- **AUG 14**: Her exhibits prove Kevin was polite, milestone-sharing communicator
+- **AUG 14**: Her MDHHS docs prove she lied about his income ("N/A")
+- **AUG 14**: Her school docs prove SHE made unilateral decisions
+- **AUG 14**: Concession from sole → joint legal custody = retreat
+- **AUG 14**: Three addresses in 16 months vs his stable lease
+- **AUG 14**: Her counterresponse is ALL provider/decider, never caregiver
 
-### Shayla's Vulnerabilities (original + confirmed behavior)
+### Shayla's Vulnerabilities (confirmed from her own Aug 14 filings)
 - Blank Verified Statement under penalty of perjury (credibility)
-- Concealed income from Lake Trust CU (perjury by omission)
-- Concealed children's SNAP benefits (DHHS inconsistency)
-- Undisclosed Senegal trip during custody of children (trust)
+- **CONFIRMED**: "N/A" for DaSean's income despite 4 state employment notifications (Doc 6)
+- **CONFIRMED**: Receives SNAP/FIP/Medicaid while employed at City of Warren (Doc 6)
+- **CONFIRMED**: Senegal trip June 10 → custody filing June 13 — 3 days (Doc 4)
+- **CONFIRMED**: Three addresses in 16 months (Docs 4, 5, 6)
+- **CONFIRMED**: Unilateral school change MMSA → PCA July 22 without DaSean (Doc 4)
+- **CONFIRMED**: Explored Most Holy Trinity Catholic Academy secretly Feb-July (Doc 4)
+- **CONFIRMED**: Temp Order proposal violates rule she already broke (Doc 3 vs Doc 4)
+- **CONFIRMED**: "Decisions should involve both parents" — her violation (Doc 7, Ex.4)
+- **CONFIRMED**: Sahana immunization waiver without DaSean's knowledge (Doc 4)
+- **CONFIRMED**: Monitoring children's devices / spying on conversations (Doc 1, para 13)
+- **CONFIRMED**: Only filed response after learning of default motion (Doc 2)
 - Filed for sole custody despite never being primary caregiver (overreach)
-- 17370 Dresden is overcrowded (6+ adults, children displaced)
-- Filed on Father's Day via ambush service (pattern of control)
-- Parenting time attachment contradicts every substantive request (Trojan horse)
-- Document control: holds all vital records, refuses production (access denial)
-- **NEW**: Defaulted on the Counterclaim — acknowledged service, chose not to respond
-- **NEW**: Blocks DaSean's phone — controls when he can communicate about his children
-- **NEW**: Routes communication through DaSean's mother (Deanna) — manipulation
-- **NEW**: Routes communication through children's phones — inappropriate
-- **NEW**: Family blockade — parents and Simone blocked DaSean
-- **NEW**: Late every exchange, no advance notice — interference pattern
-- **NEW**: Schedules events/appointments on DaSean's time without notice — keeps girls in Detroit
-- **NEW**: Stopped sending clothes with girls
-- **NEW**: Refused birth certificates after direct request
-- **NEW**: Admitted girls are not enrolled in Detroit schools
-- **NEW**: Performative cooperation — "let's get together to set schedule" with no follow-through
+- 17370 Dresden: no lease, 3BR/1BA, ~9 people, girls in displaced room (Factor b, d)
+- DaSean has TWO homes with girls' own room. Shayla has ZERO.
+- Blocks DaSean's phone, routes through third parties
+- Family blockade — parents and Simone blocked DaSean
+- Late every exchange, stopped sending clothes
+- Performative cooperation — words without follow-through
+
+### THE PROVIDER vs. CAREGIVER DISTINCTION (Key from Aug 14 filing)
+
+Her counterresponse frames her role as PROVIDER/DECIDER exclusively:
+- "I pay for..." / "I enrolled..." / "I scheduled..."
+- Never describes hands-on caregiving (bedtime, homework, emotional support)
+- Admits being "breadwinner" (Point 4) — cements her as the earner, not caregiver
+- DaSean = CAREGIVER — the one who raises the children daily
+- Factor (b): love, affection, guidance = caregiver role = DaSean's lane
+
+### THE JUNE 10-13 TIMELINE (Confirmed — Critical for Trial)
+
+| Date | Event | Source |
+|---|---|---|
+| June 10 | Shayla OUT OF COUNTRY, delayed flight | Doc 4, pp.13-14 |
+| June 12 | Returns. "Ain't sending me money." Gets intel from Kevin. | Witnesses + Doc 7 |
+| June 13 | Signs and files custody complaint | Court docket |
+| June 21 | DaSean served (Father's Day weekend) | Court docket |
 
 ### Risks to Manage
 - DaSean's OTH discharge (if raised — counter: actively using VA, enrolled in DSDT)
@@ -350,7 +456,92 @@ to know:
 
 ---
 
-## IX. THE COUNTERCLAIM IS THE OFFER
+## IX. HOUSING COMPARISON — The Core Factor (b) / (d) Case
+
+### Side-by-Side
+
+| | DaSean — 641 Samantha, Lansing | DaSean — 3409 Cornerstone, Detroit (Deanna's) | Shayla — 17370 Dresden, Detroit (Parents') |
+|---|---|---|---|
+| **Lease/Ownership** | Signed lease, 6/22/26 (photographed) | Deanna's home — grandmother's house | Parents' house. No lease. No ownership. |
+| **Girls' sleeping** | Dedicated bedroom, bunk beds (IMG_5372-73) | Own room at grandmother's | No beds of their own. Co-sleep with Shayla in Amir's displaced room. |
+| **Bedrooms** | Girls have their own room | Girls have their own room | 3 bedrooms, ~6 adults + 3 children. Girls have no dedicated space. |
+| **Bathrooms** | [Documented in photos] | [TBD] | 1 bathroom for ~9 people |
+| **Stability** | Leaseholder. His home. | Family home — always available | Guest. Can be asked to leave at any time. No documentation of tenancy. |
+| **Impact on others** | None — designed for children | None — grandmother welcomes them | Displaced Amir (Simone's son) from his bedroom |
+| **Outdoor space** | Fenced yard, trampoline, bikes, picnic table (photographed) | [TBD] | [TBD] |
+| **Enrichment** | Art station, keyboard, books, play kitchen, world map (photographed, 400+ lines in Evidence Index) | [TBD] | [TBD] |
+
+### Why This Is Devastating for Shayla
+
+- **She filed for sole custody from a house she doesn't lease or own.** Her housing is dependent on her parents' goodwill.
+- **The girls don't have beds at their mother's home.** They co-sleep with Shayla in a room that was taken from their cousin (Amir).
+- **3BR/1BA with ~9 occupants.** A home study evaluator counts heads and beds. This ratio is a Factor (b) and Factor (d) problem.
+- **Shayla displaced Simone's son.** This creates internal household tension that could surface at any time. If Simone pushes back, Shayla's living situation collapses.
+- **DaSean has TWO documented homes where the girls have their own room** — 641 Samantha (primary) and 3409 Cornerstone (secondary, grandmother's). Shayla has ZERO.
+
+### What a Home Study Reveals
+
+If FOC or the court orders a home investigation:
+- **641 Samantha**: 400+ lines of photographic evidence already cataloged. Fenced yard, bunk beds, art station, food in the fridge, lease on file. Evaluator walks into a prepared, child-centered home.
+- **17370 Dresden**: 3BR/1BA, overcrowded, no dedicated children's space, girls sleeping in a displaced child's room, no lease documentation. Evaluator sees instability.
+- **The contrast speaks for itself.** DaSean doesn't need to criticize Shayla's housing — the evaluator draws the conclusion.
+
+---
+
+## X. PRESSURE NET — Filing Timeline for Maximum Effect
+
+**Principle**: Every legitimate filing adds a thread. Each thread makes Shayla's position harder to maintain. Her support network watches her choices. The court record speaks.
+
+### Thread Map
+
+| Thread | Filing/Action | When to Pull | What It Forces | Who Feels Pressure |
+|--------|--------------|-------------|----------------|-------------------|
+| **Default** | Motion for Default Judgment | DONE (Aug 10) | She must respond to court or lose on DaSean's terms | Shayla directly |
+| **IV-D / FOC** | Already filed with pleadings | Processing now — follow up | Income disclosure from Lake Trust, child support calculation | Shayla's finances, her employer gets FOC inquiry |
+| **Home Study** | Request through FOC or at CMC | At CMC or via FOC motion | Evaluator visits both homes. Dresden's overcrowding becomes record. | Shayla's parents (their home is evaluated), Simone (Amir's displacement documented) |
+| **School Enrollment** | Enroll girls in Lansing | This week | Shayla must cooperate or explain to judge why she won't | Shayla's "they live with me" narrative |
+| **Birth Certificate Order** | Wayne County Clerk ($34 x 2) | Next Detroit trip | Bypasses Shayla's document control entirely | Shayla loses leverage |
+| **Promissory Estoppel** | Separate civil filing, Circuit Court | September — before CMC | Second case number. Second serve. Financial accountability. | Shayla directly, her parents see escalation |
+| **Consent Order (full ask)** | Available but not offered | Only if she asks | She signs DaSean's terms or goes to hearing in default | Shayla, her attorney if she gets one |
+
+### Sequencing for Maximum Cumulative Effect
+
+| Date | Serve # | What Arrives at Dresden | Cumulative Effect |
+|------|---------|------------------------|-------------------|
+| **Aug 10** (done) | SERVE 1 | Default Motion (certified mail) | She knows DaSean is organized and moving |
+| **Aug 13-14** | — | Default arrives in mailbox | She holds the default in her hands. Panic or denial. |
+| **Aug 14** (done) | SERVE 2 | **Request for Admissions** (38 items) — restricted certified | Arrives ~Aug 17-18. She must sign for it personally. 28-day clock starts. She commits to yes/no positions. |
+| **Aug 18-22** | — | Girls enrolled in Lansing schools. FOC follow-up call. Clerk call re: hearing. | Her "they live with me" narrative crumbles while she's processing admissions |
+| **~Aug 29** | SERVE 3 | **Interrogatories** (29 questions under oath) | She's already locked in on admissions. Now must explain in detail. Second 28-day clock. |
+| **Early Sept** | — | Birth certs ordered. DL updated. School attendance documented. | DaSean acting as primary parent in every official system |
+| **~Sept 12** | SERVE 4 | **Request for Production** (24 document categories) | Must produce proof of everything she said. Third 28-day clock. |
+| **~Sept 15-16** | — | Admissions deadline expires | If unanswered: all 38 items = admitted fact |
+| **~Sept 20** | — | Motion to Compel on Admissions (5-day grace) | Court now involved in her non-response |
+| **~Sept 26** | SERVE 5 | **Promissory Estoppel** (separate civil case) | SECOND case number. Financial claim. Fifth restricted certified letter in 6 weeks. |
+| **~Sept 29-30** | — | Interrogatories deadline expires | If unanswered: Motion to Compel ready |
+| **~Oct 13** | — | Production deadline expires | If unanswered: third Motion to Compel |
+| **Oct 9** | — | **CMC** — DaSean presents complete record | Judge sees: default, 38 admitted facts, unanswered discovery, five serves, one parent who built everything |
+
+**Each serve timed for her non-parenting time** — when girls are with DaSean.
+Restricted delivery = she must sign personally. If she's traveling, USPS
+documents the pickup delay. If she avoids pickup, that's documented avoidance.
+
+### The Net Effect on Her Support Network
+
+This is NOT about attacking her circle. It's about the legal process making her situation visible to the people around her.
+
+| Person | What the Process Reveals to Them | Likely Reaction |
+|--------|--------------------------------|-----------------|
+| **Her parents (Leon, Marquita)** | Five certified letters in 30 days. Home study at their house. Second civil case filed. FOC inquiries. | "Why didn't you just respond to the court?" Hosting fatigue. Escalation visible. |
+| **Simone** | Home study documents Amir displaced. Overcrowding on record. | Internal household tension about Shayla's impact on Simone's son |
+| **Any attorney she consults** | Blank Verified Statement, default, docket contrast, concealed income | "You need to settle. This is going to cost you $5-10K+ to fight and you'll likely lose." |
+| **Lake Trust CU (employer)** | FOC income verification inquiry (routine, not punitive) | HR processes it. Shayla's income enters the court record through the proper channel. |
+
+**Kevin's role**: Stay warm with all of these people. Don't reveal strategy. Let the process do the talking. When they ask questions, be kind and factual. The net catches — you don't need to push anyone into it.
+
+---
+
+## XI. THE COUNTERCLAIM IS THE OFFER (was IX)
 
 If she asks "what do you want?" — the answer is always:
 
@@ -376,7 +567,7 @@ The faster she sees this, the less damage. The window closes as FOC processes IV
 
 ---
 
-## X. POSTURE STATEMENT
+## XII. POSTURE STATEMENT
 
 DaSean's position, in one sentence, for any audience:
 
@@ -386,7 +577,7 @@ DaSean's position, in one sentence, for any audience:
 
 ---
 
-## XI. SITUATION REPORT — August 10, 2026
+## XIII. SITUATION REPORT — August 10, 2026
 
 ### What Changed Since July 16
 
@@ -416,7 +607,7 @@ DaSean's position, in one sentence, for any audience:
 
 ---
 
-## XII. FORWARD ROUTES — Default Filed, CMC Oct 9
+## XIV. FORWARD ROUTES — Default Filed, CMC Oct 9
 
 ### Route 1: DEFAULT HOLDS — She Does Nothing Through Oct 9
 **Likelihood**: HIGH — her pattern is behavioral control, not legal engagement.
@@ -454,7 +645,7 @@ DaSean's position, in one sentence, for any audience:
 
 ---
 
-## XIII. COMMUNICATION PROTOCOL (Established Aug 10)
+## XV. COMMUNICATION PROTOCOL (Established Aug 10)
 
 ### Who Talks to Whom
 
@@ -484,4 +675,5 @@ DaSean's position, in one sentence, for any audience:
 
 *Created: July 10, 2026 — day of e-filing*
 *Major update: August 10, 2026 — default filed, battlefield remapped*
+*Update: August 13, 2026 — housing comparison, pressure net, home study strategy added*
 *Internal document — NEVER share outside the war room*

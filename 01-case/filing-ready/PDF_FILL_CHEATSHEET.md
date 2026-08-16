@@ -98,9 +98,9 @@ Leave unchecked.
 | 15. Mobile phone | (313) 458-6982 |
 | 16. Home phone | N/A |
 | 17. Work phone | N/A |
-| 18. Occupation | Retail / Student |
-| 19. Employer | Homegrown, Lansing, MI. Also: DSDT College, 1759 W. 20th St, Detroit MI 48216 (VET TEC 2.0, starts July 20, 2026) |
-| 20. Gross weekly income | $280/week (Homegrown: $14/hr x 20 hrs part-time). VET TEC BAH adds $545/week ($2,361/mo) starting July 20. Combined: ~$825/week |
+| 18. Occupation | Rideshare Driver / Student |
+| 19. Employer | Uber (self-employed, Lansing area). Also: DSDT College, 1759 W. 20th St, Detroit MI 48216 (VA-funded program, Mon-Wed) |
+| 20. Gross weekly income | **ASK DASEAN — current Uber weekly average.** DSDT is education, not income. Confirm whether any stipend/BAH applies. Be honest and precise — this is under oath. |
 | 21. Public assistance | Check "No" |
 | 22. Other citizenship | N/A |
 | 23. Foreign ID | N/A |
@@ -205,3 +205,44 @@ DaSean signs and dates. This is under penalty of perjury.
 | Exhibit B: Shayla message | Print screenshot | "until the 12th" |
 | Exhibit C: DSDT enrollment | Print email text + screenshot | Already in efile_uploads |
 | Exhibit D: Shayla Verified Statement | Print IMG_5397 | Shows blank fields |
+
+---
+
+## AMENDED FILINGS — August 2026 Update
+
+### Amended FOC 23 — What Changed Since July 10
+
+File an AMENDED Verified Statement reflecting current info. Changes:
+
+| Field | Original (Jul 10) | Updated (Aug) | Why |
+|-------|-------------------|---------------|-----|
+| Occupation | Retail / Student | Rideshare Driver / Student | Employment changed |
+| Employer | Homegrown + DSDT | Uber (self-employed) + DSDT | Homegrown ended; Uber current |
+| Gross weekly income | $280/wk + BAH | ASK DASEAN — Uber avg | Must be current and honest |
+| Shayla public asst | Yes (SNAP) | Yes (SNAP + Medicaid eff 05/01) | Medicaid confirmed via her Doc 6 |
+
+Label it: "DEFENDANT'S AMENDED VERIFIED STATEMENT" at top.
+DaSean signs under oath. No notary needed (FOC 23 = perjury, not notarized).
+
+### Updated MC 416 (UCCJEA) — What Changed
+
+Children at 641 Samantha for ~2 months (Jun 13 onward).
+Update Section 2 address history. Add: Lansing School District enrollment (once enrolled).
+Must be NOTARIZED. DaSean needs a notary.
+
+### Filing Sequence — Monday Aug 18
+
+| Order | Document | Method |
+|-------|----------|--------|
+| 1 | Notice of Preservation Requests Served (with 4 letters) | E-file 3rdcc.org |
+| 2 | Reply Brief on Temp Order Motion | E-file 3rdcc.org |
+| 3 | Amended FOC 23 | E-file 3rdcc.org |
+| 4 | Proof of Service (Reply Brief) | E-file 3rdcc.org |
+| 5 | Reply Brief to Shayla | Restricted certified mail |
+
+### GAL Motion — Hold Until Strategic Moment
+
+13_MOTION_GAL.txt is drafted and ready. Do not file yet.
+Hold until right before CMC (Oct 9) or if she escalates.
+Signals confidence and child-centered posture.
+Another restricted certified mailing to Dresden when filed.

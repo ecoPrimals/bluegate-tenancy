@@ -10,6 +10,7 @@ integrity. Organized by date and category.
 - Photos: `photos/` subdirectories
 - Custody papers: `photos/custody_papers/`
 - Messenger screenshots: `photos/messenger_history/`
+- August 2026 comms protocol: `comms_aug2026/`
 - Lansing Pride (separate case): `../08-lansingPride/photos/`
 
 **Cross-references**:
@@ -37,6 +38,9 @@ integrity. Organized by date and category.
 | June 27, 2026 | `photos/messenger_history/` | image0–image2 | Pre-filing Messenger history |
 | June 27, 2026 (eve) | `photos/friday_627_evening/` | IMG_5460–IMG_5472 (9 photos + 1 video) | Kendon Park, campfire |
 | June 28, 2026 | Kevin's phone (pending) | Allanna training-wheels video | Parenting milestone |
+| Aug 10, 2026 | `../01-case/filing-ready/` | Motion for Default Judgment (served via certified mail) | Default filing |
+| Aug 11–12, 2026 | `comms_aug2026/` | 5 screenshots — protocol texts + Shayla refusal + school pin | Comms protocol evidence |
+| Aug 14, 2026 | `../01-case/shayla-response-aug14/` | 7 PDFs (192 pages total) — counterresponse, school docs, medical, MDHHS, exhibits | **Shayla's filings = our evidence** — see SHAYLA_RESPONSE_ANALYSIS.md |
 
 > **Note**: `PHOTO_GUIDE.md` remains a printable quick-reference subset
 > of this index. This file is the authoritative master catalog.
@@ -372,13 +376,104 @@ IMG_5418.PNG  → 35_phonelog_dasean_checkin_call.jpeg
 
 ---
 
+## August 11–12, 2026 — Communication Protocol Establishment
+
+**Location**: `comms_aug2026/`
+**Context**: After Shayla's continued pattern of blocking DaSean, routing
+communication through third parties (Simone, Deanna, kids' phones), and
+refusing to engage with the court process, DaSean and Kevin sent parallel
+messages establishing a direct communication protocol. Shayla's responses
+confirm her refusal to communicate with Kevin and her insistence on
+routing through family members — exactly what the protocol was designed
+to document.
+
+| File | Subject | Description | Custody Relevance |
+|------|---------|-------------|-------------------|
+| **01_kevin_to_shayla_protocol_msg1.png** | **Kevin → Shayla (Messenger) — Protocol message** | Kevin's initial message establishing himself as backup contact (586-453-7233), explaining DaSean's request, offering to coordinate schedules. Clarifies Deanna is for day-of pickup/dropoff only. | Documented attempt to establish reasonable communication. Factor (j) — willingness to facilitate relationship. |
+| **02_kevin_to_shayla_protocol_msg2_seen.png** | **Kevin → Shayla (Messenger) — Seen receipt** | Shows Shayla saw Kevin's protocol message. Status: Seen. | Proof of receipt — she cannot claim she didn't receive it. |
+| **03_shayla_response_refuse_kevin_p1.png** | **Shayla → Kevin (Messenger) — Refusal, Part 1** | Shayla states she does not want Kevin to contact her regarding co-parenting matters. States she prefers to communicate through family members. | **Critical evidence**: Shayla explicitly refuses neutral communication and insists on routing through family — the exact control tactic being documented. Factor (j) violation. |
+| **04_shayla_response_refuse_kevin_p2.png** | **Shayla → Kevin (Messenger) — Refusal, Part 2** | Continuation of refusal message. "As previously stated, please do not contact me regarding co-parenting matters. Thank you." | Reinforces her pattern of refusing all reasonable communication channels except ones she controls. |
+| **05_kevin_school_pin_shayla_final.png** | **Kevin → Shayla (Messenger) — School enrollment pin** | Kevin's follow-up: won't push contact, but clarifies DaSean was told girls were enrolled at the Detroit school they'd discussed. Asks if that changed, or which school they're enrolled in. Notes he needs this to coordinate on his end. Shayla responds: "Any necessary information regarding the children, including school information, will be communicated directly to their father." | **Double evidence**: (1) Shayla admits school info will go to DaSean — pins her to provide it. (2) Her "previously stated, please do not contact me" confirms she said this before — pattern of shutting down neutral parties. Factor (k) — domestic violence/control indicators via communication isolation. |
+
+### Key Observations — August Comms
+
+- **Shayla's "communicate through family" demand** directly contradicts her
+  own behavior: she blocked DaSean, making family the ONLY channel. Then
+  when a neutral third party (Kevin) steps in, she refuses him too. She
+  wants communication to flow ONLY through people she can influence.
+- **School enrollment pin**: Kevin's question was carefully worded — DaSean
+  was previously told the girls were at a specific Detroit school. Shayla's
+  response neither confirms nor denies. Her answer ("will be communicated
+  directly to their father") dodges the question while creating an
+  obligation she has not fulfilled.
+- **"As previously stated"** — Shayla references a prior refusal, establishing
+  this is a pattern, not a one-time reaction.
+- **Timestamp evidence**: Messages show Shayla is "Active now" when she reads
+  and responds, undermining any claim of being unavailable or unaware.
+
+---
+
+## August 14, 2026 — Shayla's Response Packet (Her Own Exhibits = Our Evidence)
+
+**Location**: `../01-case/shayla-response-aug14/`
+**Full Analysis**: `../01-case/SHAYLA_RESPONSE_ANALYSIS.md`
+**Context**: Shayla served a 7-document response packet via certified mail.
+These documents — submitted by HER as HER evidence — contain critical
+admissions and contradictions that strengthen DaSean's case.
+
+### Source Files
+
+| File | Document | Pages | Key Evidence |
+|------|----------|-------|---|
+| `01_counterresponse.pdf` | Answer to DaSean's Counterclaim | 12 | Admits birth certs, Senegal, blocking, income reporting to DHHS |
+| `02_default_response.pdf` | Response to Default Motion | 4 | Admits only filing because of default motion |
+| `03_temp_order_response.pdf` | Response to Temp Order | 6 | Concedes from sole → joint legal; proposes rule she already broke |
+| `04_school_docs.pdf` | School Documents | 32 | **SMOKING GUN** — proves school change, Senegal dates, DaSean's involvement |
+| `05_girls_medical.pdf` | Medical Records | 10 | Third address (Sterling Heights); DaSean on all forms as parent |
+| `06_other_docs.pdf` | MDHHS Benefits Docs | 36 | 4 employment notifications about DaSean; proves "N/A" was a lie |
+| `07_exhibits.pdf` | Master Exhibit Packet (M-01 to M-40) | 48 | Kevin's cooperative communication; DaSean's regular involvement |
+
+### Converted Images
+
+- Page images: `../01-case/shayla-response-aug14/pages/` (Docs 1-6)
+- Exhibit images: `../01-case/shayla-response-aug14/exhibit_pages/` (Doc 7)
+
+### Top Admissions (Usable at Trial)
+
+| Admission | Source | Cite As |
+|---|---|---|
+| Girls attended MMSA in Warren; DaSean chaperoned field trips | Doc 4, pp.20-21 | "Plaintiff's own Exhibit Doc 4, pp.20-21" |
+| She enrolled girls at PCA July 22 without DaSean's knowledge | Doc 4, pp.1-3 | "Plaintiff's own Exhibit Doc 4, pp.1-3" |
+| She was out of the country June 10 (Senegal, delayed flight) | Doc 4, pp.13-14 | "Plaintiff's own Exhibit Doc 4, pp.13-14" |
+| MDHHS sent her 4 employment notifications about DaSean | Doc 6, pp.4-19, 30-36 | "Plaintiff's own Exhibit Doc 6" |
+| She wrote "N/A" despite $4,250+/qtr documented income | Doc 6 wage match vs her Verified Statement | Cross-reference |
+| Kevin shared milestones, gifts, included extended family | Doc 7, Exhibits M-32, M-37, M-40 | "Plaintiff's own Exhibit M-40" |
+| "Decisions should involve both parents" (her own words) | Doc 7, Exhibit M-13 | "Plaintiff's own Exhibit M-13" |
+| She demands "no unilateral school enrollment" in her proposal | Doc 3 | "Plaintiff's own Temp Order proposal" |
+| DaSean listed as parent on all medical forms | Doc 5, all pages | "Plaintiff's own Exhibit Doc 5" |
+| Three addresses in 16 months (Sterling Heights, Eastpointe, Dresden) | Docs 4, 5, 6 | Composite cite |
+| Sahana immunization waiver (decision without DaSean) | Doc 4, p.1 | "Plaintiff's own Exhibit Doc 4, p.1" |
+| She monitors children's devices / admits "overhearing" | Doc 1, para 13 | "Plaintiff's own Counterresponse, para 13" |
+
+### Cross-Reference to Discovery
+
+These admissions are now locked in. Our staggered discovery exploits them:
+
+- **Admissions (served Aug 14)**: Items 11-14 (school), 17-19 (docs), 35-36 (Senegal), 37-38 (income) — all PROVEN by her own exhibits
+- **Interrogatories (serve ~Aug 29)**: Will ask questions we ALREADY know answers to — any lie = perjury vs her own documents
+- **Production (serve ~Sept 12)**: Will request documents she ALREADY proved exist (MMSA records, PCA enrollment, MDHHS forms)
+
+---
+
 ## Chain of Custody
 
 - **Originals**: Remain on Kevin's and DaSean's phones with EXIF timestamps intact.
 - **Copies**: Organized in `07-evidence/photos/` subdirectories by date/event.
 - **Screenshots**: Messenger and SMS captures include visible timestamps where possible.
+- **Shayla's filings**: Original PDFs preserved in `../01-case/shayla-response-aug14/`
 - **Separate case**: Lansing Pride incident photos (IMG_5475+) cataloged in
   `../08-lansingPride/PHOTO_GUIDE.md` — not duplicated here.
 
 *Created: June 28, 2026*
+*Updated: August 14, 2026 — added Shayla's response packet analysis*
 *Consolidates: `PHOTO_GUIDE.md`, evidence sections from `PARENTING_JOURNAL.md`*
