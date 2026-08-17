@@ -195,6 +195,7 @@
 |------|-------|--------|
 | 08/07/2026 1:45 PM | Dental appointment for girls — scheduled by Shayla on DaSean's time | Exhibit M-30 |
 | **08/10/2026** | **Motion for Default Judgment filed + mailed** | Court docket; USPS |
+| ~early Aug 2026 | Shayla tells the girls to tell DaSean he needs to buy their school uniforms — no direct communication to DaSean about school name, uniform requirements, or any details. Uses children as financial messengers. Triggered comms alignment effort. | DaSean (girls' text/verbal) |
 | 08/11/2026 | DaSean sends communication protocol text to Shayla | Screenshots (comms_aug2026) |
 | 08/11/2026 | Kevin sends protocol message re: backup contact role | Screenshots (comms_aug2026) |
 | 08/11-12/2026 | Shayla responds: "Please do not contact me regarding co-parenting matters" / "school information will be communicated directly to their father" | Screenshots (comms_aug2026) |
@@ -205,7 +206,12 @@
 | **08/14/2026** | **Request for Admissions (38 items) mailed — restricted certified** (tracking: 9589 0710 5270 3836 6398 47) | USPS |
 | **08/08/2026** | **DaSean's birthday** — Shayla scheduled girls at friend's birthday party on his time; no accommodation offered | DaSean/Kevin |
 | **08/15/2026** | Reply Brief + Preservation Letters (Shayla, Simone, Leon, Marquita) prepared | Internal |
-| **08/18/2026** | **Shayla's birthday** — falls on DaSean's time; DaSean voluntarily offers girls to Shayla. No reciprocal accommodation was made on DaSean's birthday or Father's Day | DaSean/Kevin |
+| **08/18/2026 06:00** | Kevin sends "Happy Birthday!" to Shayla via Facebook Messenger. Clean, one-line message. No follow-up. | Kevin — Messenger screenshot |
+| **08/18/2026** | **Shayla's birthday** — falls on DaSean's time; DaSean voluntarily gives girls to Shayla for Monday. Plans pickup via Simone to return girls for his week. No reciprocal accommodation was made on DaSean's birthday or Father's Day | DaSean/Kevin |
+| **08/18/2026** | **Admissions (38 items) arrive at Dresden** — restricted certified mail | USPS tracking |
+| **08/17/2026** | Reply Brief on Temp Order e-filed (Pleading, Case 26-108221-DC, Status: Pending) + mailed to Shayla restricted certified | E-filing + USPS |
+| **08/17/2026** | Preservation Notice e-filed (previous day) | E-filing |
+| **08/16/2026 ~14:30** | Marquita texts DaSean: Shayla wants $160 for girls' hair for school. DaSean responds: Shayla can talk to him directly. Shayla sends Zelle demand for $160 — no discussion, no details, no salon info, no appointment date. No prior consultation. Breadwinner with undisclosed income demands payment from lower-income caregiver via mother as intermediary, then impersonal payment demand. DaSean screenshots, does not respond to Zelle (no response required — Zelle is not a conversation). Ties to Jun 12 statement to Kevin: "ain't sending me any money." Admissions (38 items) arrive Monday 08/18; preservation letters to Marquita/Simone/Leon arrive ~08/20. Marquita's text is now preserved material. | Screenshots pending — Marquita text, DaSean reply, Shayla Zelle demand |
 | 08/29/2026 | PCA Back to School Bash (scheduled) | Doc 4 |
 | ~08/29/2026 | SERVE 3: Interrogatories (planned) | STRATEGY.md |
 

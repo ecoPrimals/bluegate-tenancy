@@ -1,6 +1,6 @@
 # STRATEGY — Case 26-108221-DC
 ## DaSean Mitchell v. Shayla Smith | Wayne County 3rd Circuit | Hon. Regina Triplett
-**Updated: August 15, 2026** | For DaSean + Kevin — internal only
+**Updated: August 16, 2026** | For DaSean + Kevin — internal only
 
 ---
 
@@ -26,7 +26,7 @@ Discovery is running. CMC is October 9. The case is DaSean's to lose.
 | **Discovery** | Admissions served Aug 14 (28-day clock) — Interrogatories/Production pending |
 | **Motions filed** | Temp Order + Reply Brief, Compel Verified, Non-Party Subpoenas, Interim Support |
 | **Motions ready** | GAL (hold for CMC or escalation) |
-| **Preservation** | Letters served on Shayla, Simone, Leon, Marquita |
+| **Preservation** | Letters served on Shayla, Simone, Leon, Marquita, Crowder (Aug 16) |
 | **School** | Girls enrolling Lansing School District |
 | **Support** | IV-D filed; Motion for Interim Support filed; FOC processing |
 
@@ -103,7 +103,9 @@ forces a response, and advances specific objectives.
 | 12 | Preservation Letters + Notice | Aug 15 | Lock documents; establish spoliation framework | Destruction = adverse inference |
 | 13 | Motion for GAL | HOLD → pre-CMC or escalation | Invite independent scrutiny of both homes | Judge likely grants — favors transparent parent |
 | 14 | Motion to Compel Amended FOC 23 | ~Sept 5 | Force her to disclose income/employer on sworn form | Court can impute income or sanction |
-| 15 | Motion for Non-Party Subpoenas | ~Aug 22 | Get documents from Simone, Leon, Marquita | Court authorizes subpoenas |
+| 15 | Motion for Non-Party Subpoenas (WAVE 1 — Family) | Aug 20-21 | Subpoenas: Simone, Leon, Marquita, Crowder | Court authorizes subpoenas |
+| 19 | Supplemental Motion for Non-Party Subpoenas (WAVE 2 — Institutions) | Same week as #15 | Subpoenas: Lake Trust (employer), MMSA, PCA, MHTCA, Amy Parker DDS, MDHHS (6 targets) | Court authorizes; bypasses Shayla's concealment |
+| 20 | Second Supplemental Motion for Non-Party Subpoenas (WAVE 3 — Financial) | Post-CMC or upon non-compliance | Subpoenas: Lake Trust (bank), MI Treasury, IRS, student loan servicers | Court authorizes; total financial disclosure |
 | 16 | Motion to Compel Admissions | ~Sept 17 | Deem all 38 items admitted if no response | 38 facts become conclusive |
 | 17 | Motion for Interim Support | ~Sept 22 | She's the breadwinner; he has the kids | Court orders interim support |
 
@@ -124,7 +126,8 @@ cross-reference against her prior statements.
 | **This week** | File Amended FOC 23 + Updated UCCJEA | DaSean/Kevin |
 | **This week** | Ingham County Health Dept — MCIR immunization records | Kevin |
 | **This week** | Wayne County FOC — confirm IV-D processing | Kevin |
-| **~Aug 22** | E-file + serve: Motion for Non-Party Subpoenas | Kevin |
+| **Aug 20-21** | E-file + serve: Motion for Non-Party Subpoenas WAVE 1 (4 family/individuals) | Kevin |
+| **Aug 20-21** | E-file + serve: Supplemental Motion for Non-Party Subpoenas WAVE 2 (6 institutions) — same week as Wave 1 | Kevin |
 | **Late Aug** | Lansing schools open — girls attending | DaSean |
 | **Before Sept** | DL updated to 641 Samantha (Secretary of State) | DaSean |
 | **Before Sept** | MSUFCU account + Uber direct deposit | DaSean/Kevin |
@@ -301,13 +304,30 @@ at [time/place]. Please confirm." Document every no-show.
 Cooperate fully. House clean and documented. Kevin present as homeowner.
 Get names and badge numbers. Every retaliatory act strengthens CMC credibility.
 
-### Discovery Non-Response
+### Discovery Non-Response — Escalation Ladder
 
-- Admissions (~Sept 15): 38 items deemed admitted if ignored → Motion to Compel filed
-- Interrogatories/Production: Motion to Compel → sanctions
-- Her Aug 14 filings = perjury proof if she lies on Interrogatories
+Each level triggers only if the prior level fails. Sequential, documented,
+proportional.
+
+| Level | Tool | Trigger | Doc |
+|-------|------|---------|-----|
+| 1 | Motion to Compel | She misses a discovery deadline | #14, #16 |
+| 2 | Deemed Admissions | She ignores admissions 28 days (automatic) | MCR 2.312(D) |
+| 3 | Discovery Sanctions | Compelled and still doesn't comply — facts established, evidence prohibited, pleadings struck | #22 |
+| 4 | Adverse Inference | Destroys evidence after preservation notice — destroyed evidence presumed unfavorable | #23 |
+| 5 | Order to Show Cause | Repeated non-compliance / violates court order — appear and explain or face contempt | #24 |
+| 6 | Civil Contempt | Refuses to comply with court order — fines, coercive measures, custody modification | MCR 3.606 |
+| 7 | Strike Pleadings / Default | Extreme discovery abuse — her filings struck, case defaults | MCR 2.313(B)(2)(c) |
+| 8 | Sanctions with Criminal Reservation | Provable perjury vs. own exhibits — sanctions + footnote reserving criminal rights | MCR 2.114(E) |
+| 9 | Criminal Referral + Emergency Order | LAST RESORT — danger to children, evidence destruction, physical escalation | MCL 750.423, 750.539c, MCR 3.207 |
+
+**Standing discovery deadlines**:
+- Admissions (~Sept 15): 38 items deemed admitted if ignored
+- Interrogatories (~Sept 29): Motion to Compel → sanctions
+- Production (~Oct 13): Motion to Compel → sanctions
+- FOC 23: Motion to Compel → court imputes income
 - Non-Party Subpoenas: Court-authorized; non-compliance = contempt
-- Compel Amended FOC 23: Court orders disclosure or imputes income
+- Her Aug 12 filings = perjury proof if she contradicts on interrogatories
 
 ### She Asks to Settle
 
@@ -340,7 +360,8 @@ available if she asks. Terms don't sweeten with time.
 2. Discovery clocks (income, retirement, travel, SNAP)
 3. Motion for Interim Child Support (filed — from breadwinner to caregiver)
 4. Motion to Compel Amended Verified Statement (filed — her blank FOC 23)
-5. Non-Party Subpoenas (filed — Simone, Leon, Marquita)
+5. Non-Party Subpoenas Wave 1 (filed — 4 individuals: family + Crowder)
+6. Non-Party Subpoenas Wave 2 (filed — 4 institutions: Lake Trust, School, Dentist, MDHHS)
 6. GAL appointment (filed — independent investigation of both homes)
 7. Retroactive child support motion (from Jun 13 or Jul 10 forward)
 8. Passport/travel discovery

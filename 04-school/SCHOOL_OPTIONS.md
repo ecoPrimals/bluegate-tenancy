@@ -1,47 +1,106 @@
-# School Options — Lansing vs. Detroit
+# School Planning — Lansing (Spring 2027)
 
 **For**: Sahana Mitchell (age 9, DOB 05/07/2017, entering 4th grade)
         Allanna Mitchell (age 7, DOB 01/14/2019, entering 2nd grade)
-**Address**: 641 Samantha Ave, Lansing, MI 48910 (Old Everett)
+**Home**: 641 Samantha Ave, Lansing, MI 48910 (Old Everett neighborhood)
 **District**: Lansing School District (open enrollment)
-**Date**: June 22, 2026
+**Updated: August 16, 2026**
+
+**Plan**: Girls attend PCA (Detroit) this fall semester. Enroll in
+Lansing for Spring 2027 with court authorization at CMC (Oct 9).
+
+**Home support**: Kevin Mok (MS Data Science, MSU; BS Microbiology;
+Army veteran) — 5 years in Lansing, walking distance from schools,
+available for homework help across math, science, reading, and tech.
+DaSean Mitchell (DSDT digital technology program) — present parent.
 
 ---
 
-## Zone School: Cavanaugh STEAM Elementary
+## The Neighborhood Schools
+
+### 1. Kendon Elementary — THE WALKABLE SCHOOL
+
+| Detail | Info |
+|--------|------|
+| **Address** | 827 Kendon Dr, Lansing MI 48910 |
+| **Phone** | (517) 755-5706 |
+| **Distance from 641 Samantha** | **~0.3 miles (6-8 min walk)** |
+| **Grades** | K-5 (some sources say PK-3; confirm with school) |
+| **Enrollment** | ~159-224 students |
+| **Student-Teacher Ratio** | **12:1** |
+| **Math Proficiency** | 25% |
+| **Reading Proficiency** | 25% |
+| **Niche Ranking** | #48 of 1,873 elementary schools in MI |
+| **Diversity** | 33% Black, 19% White, 19% Latinx, 5% Asian |
+| **Free/Reduced Lunch** | 95% |
+
+**Why Kendon matters**: The girls already play at the Kendon playground.
+They know the building. They know the neighborhood. This is their
+community school. Kevin walks past it. It's 6 minutes from the front
+door. Small classes (12:1 ratio) mean individual attention.
+
+**Grade question**: Confirm whether Kendon goes through 5th grade. If
+yes, both girls fit (Sahana 4th, Allanna 2nd). If it's only through
+3rd grade, Allanna fits and Sahana would need Cavanaugh or another
+school for 4th grade.
+
+**Proficiency context**: 25% math/reading is below state average (35%/45%)
+but this is a high-poverty school in an urban district. The 12:1
+student-teacher ratio and the fact the girls will have Kevin's direct
+academic support at home (MS-level math, science background) changes
+the equation. The school provides the structure; the home provides the
+enrichment.
+
+### 2. Cavanaugh STEAM Elementary — HIGHEST RATED NEARBY
 
 | Detail | Info |
 |--------|------|
 | **Address** | 300 W Cavanaugh Rd, Lansing MI 48910 |
 | **Phone** | (517) 755-1250 |
-| **Grades** | PreK–4 |
-| **Distance from 641 Samantha** | **~0.4 miles** (walkable, <2 min drive) |
-| **Enrollment** | ~271 students |
-| **Student-Teacher Ratio** | 15:1 |
-| **Focus** | STEAM (Science, Technology, Engineering, Arts, Math) |
+| **Distance from 641 Samantha** | **~0.4 miles (walkable)** |
+| **Grades** | PK-3 (confirm — some sources say PK-4) |
+| **Enrollment** | ~245 students |
+| **Student-Teacher Ratio** | 14:1 |
+| **Focus** | **STEAM** (Science, Technology, Engineering, Arts, Math) |
 | **Program** | Gifted & Talented offered |
-| **GreatSchools Rating** | **6/10** (average — performing at state level) |
-| **MySchoolScout Rating** | **8.6/10** — ranked **#124 of 3,192 schools in MI** |
-| **Student Progress Score** | **8.9/10** (Excellent — students are growing) |
-| **Resources & Environment** | **9.2/10** (Excellent) |
-| **Diversity** | 76% minority enrollment |
+| **GreatSchools Rating** | **6/10** |
+| **MI Ranking** | **#124 of 3,192 schools** (MySchoolScout) |
+| **Student Progress Score** | **8.9/10 (Excellent)** |
+| **Resources & Environment** | **9.2/10 (Excellent)** |
+| **Math Proficiency** | 45-49% |
+| **Reading Proficiency** | 30-39% |
+| **Diversity** | 78% minority enrollment |
 
-**Covers both girls**: Sahana (4th grade) and Allanna (2nd grade) both fit
-within the PK–4 range for the 2026–2027 school year.
+**Why Cavanaugh matters**: Highest-rated school in the 48910 zip code.
+STEAM focus aligns with Kevin's science/tech background for homework
+support. Student progress score of 8.9/10 means kids here are actually
+growing academically. The Gifted & Talented program is an option if
+the girls qualify.
 
-**Key strength**: The student *progress* score (8.9/10) is more meaningful
-than raw proficiency scores for a custody argument. It means kids at
-Cavanaugh are growing academically — the school is actively improving
-outcomes. This matters more than a snapshot proficiency number.
+**Grade limitation**: If Cavanaugh only goes through 3rd or 4th grade,
+Sahana may need a different school. Allanna fits either way.
+
+### 3. Forest View Elementary
+
+| Detail | Info |
+|--------|------|
+| **Address** | 3119 Stoneleigh Dr, Lansing MI 48910 |
+| **Phone** | (517) 755-1330 |
+| **Distance from home** | ~1 mile |
+| **Grades** | PK-4 |
+| **Enrollment** | ~262 students |
+| **Student-Teacher Ratio** | **12:1** |
+| **GreatSchools** | 3/10 |
+| **Diversity** | 72% minority |
+
+Backup option. Similar small-class ratio to Kendon. Slightly further
+but still accessible.
 
 ---
 
-## After Cavanaugh — Pathway for 5th Grade+
+## The Pathway After Elementary
 
-When Sahana finishes 4th grade (end of 2026–2027), she moves to a 5–8 school.
-Lansing SD is open enrollment, so there are choices:
-
-### Mt. Hope STEAM School (Grades 4–8)
+### Mt. Hope STEAM School (Grades 4-8)
 
 | Detail | Info |
 |--------|------|
@@ -49,141 +108,54 @@ Lansing SD is open enrollment, so there are choices:
 | **Phone** | (517) 755-1550 |
 | **Distance from home** | ~1.5 miles |
 | **Enrollment** | ~323 students |
-| **Student-Teacher Ratio** | 16:1 |
 | **Focus** | STEAM |
-| **Facility** | **Brand new, state-of-the-art building** — science/tech labs, media center, art/music spaces, outdoor classrooms, reading nooks |
-| **GreatSchools** | Low raw scores (common in high-poverty districts) |
-| **Niche** | 1 review, 5.0 stars ("amazing time, the staff is amazing") |
+| **Facility** | **Brand new building** — science/tech labs, media center, art/music spaces, outdoor classrooms |
 
-**Note**: Mt. Hope is the natural STEAM feeder from Cavanaugh. New facility
-is a major asset — modern learning environment vs. aging buildings.
+Natural feeder from Cavanaugh/Kendon for upper elementary and middle
+school. New facility is a major asset.
 
-### Magnet School Options (K–8, open enrollment)
+### Magnet Options (open enrollment)
 
-| School | Grades | Focus | Distance | GreatSchools |
-|--------|--------|-------|----------|-------------|
-| **Dwight Rich School of the Arts** | K–8 | Visual, Performing, Communication Arts | ~2.5 mi | 3/10 |
-| **Attwood New Tech Magnet** | K–8 | Project-Based Learning (New Tech Network) | ~1.1 mi | 2/10 |
-| **Gardner International Magnet** | PK–8 | International / Waldorf-Inspired | ~3 mi | — |
-| **Wexford Montessori Academy** | PK–8 | Montessori | ~4 mi | — |
-| **Pattengill Biotechnical Magnet** | PK–8 | Biotechnology | ~3 mi | — |
-| **Sheridan Road STEM Magnet** | 5–8 | STEM | ~6 mi | — |
+| School | Grades | Focus | Distance |
+|--------|--------|-------|----------|
+| **Dwight Rich School of the Arts** | K-8 | Visual, Performing, Communication Arts | ~2.5 mi |
+| **Attwood New Tech Magnet** | K-8 | Project-Based Learning | ~1.1 mi |
+| **Pattengill Biotechnical Magnet** | PK-8 | Biotechnology | ~3 mi |
+| **Gardner International** | PK-8 | International / Waldorf-Inspired | ~3 mi |
+| **Wexford Montessori** | PK-8 | Montessori | ~4 mi |
 
-**For Sahana specifically**: If the girls have any arts interest (the basement
-art station suggests yes), Dwight Rich could be compelling despite lower test
-scores. Arts-focused education is an enrichment argument. But Cavanaugh is
-the strongest starting position.
+If the girls show specific interests (arts, biotech, etc.), these are
+options through open enrollment. Worth visiting once we're settled.
 
 ### High School Pipeline
 
-| School | Grades | Distance | Notes |
-|--------|--------|----------|-------|
-| **Everett High School** | 9–12 | ~0.3 miles from Cavanaugh | Traditional HS + New Tech Magnet + Visual/Performing Arts. The neighborhood high school. |
-| Eastern High School | 9–12 | ~3 mi | International Baccalaureate (IB) + Career Readiness |
-| Sexton High School | 9–12 | ~3 mi | Engineering, Advanced Manufacturing, Project Lead the Way |
+| School | Distance | Notes |
+|--------|----------|-------|
+| **Everett High School** | ~0.3 mi from Cavanaugh | Neighborhood HS. New Tech Magnet + Visual/Performing Arts |
+| Eastern High School | ~3 mi | International Baccalaureate (IB) |
+| Sexton High School | ~3 mi | Engineering, Project Lead the Way |
 
-**Everett is across the street from Cavanaugh.** The girls could walk from
-elementary through high school graduation without leaving the neighborhood.
-
----
-
-## Detroit Comparison — Schools Near 17370 Dresden (48205)
-
-Bio mom's current residence. These are the DPSCD neighborhood schools serving
-the 48205 zip code:
-
-### Pulaski Elementary-Middle School
-
-| Detail | Info |
-|--------|------|
-| **Address** | 13840 Lappin St, Detroit MI 48205 |
-| **Grades** | K–8 |
-| **GreatSchools Rating** | **4/10** |
-| **Math Proficiency** | **6%** |
-| **Reading Proficiency** | **10%** |
-| **MI Ranking** | #1106–1475 of 1,873 elementary schools |
-| **Enrollment** | ~377 students |
-
-### Brenda Scott Academy for Theatre Arts
-
-| Detail | Info |
-|--------|------|
-| **Address** | 18440 Hoover St, Detroit MI 48205 |
-| **Grades** | PK–8 |
-| **GreatSchools Rating** | **3/10** |
-| **Math Proficiency** | **4%** |
-| **Reading Proficiency** | **7%** |
-| **MI Ranking** | #1106–1475 of 1,873 elementary schools |
-| **Enrollment** | ~789 students |
-| **Student-Teacher Ratio** | 20:1 |
-
-### Fisher Magnet Academy
-
-| Detail | Info |
-|--------|------|
-| **Address** | 15510 E State Fair Ave, Detroit MI 48205 |
-| **GreatSchools Rating** | **3/10** |
+**Everett is across the street from Cavanaugh.** K through 12 graduation
+without leaving the neighborhood.
 
 ---
 
-## Head-to-Head Comparison
+## What the Girls' Week Looks Like (Spring 2027)
 
-| Factor | Lansing (Cavanaugh) | Detroit (48205 schools) | Advantage |
-|--------|-------------------|----------------------|-----------|
-| **GreatSchools Rating** | 6/10 | 3–4/10 | **Lansing** |
-| **Student Progress** | 8.9/10 (Excellent) | Not reported/low | **Lansing** |
-| **Math Proficiency** | 39% | 4–6% | **Lansing** |
-| **Reading Proficiency** | 38% | 7–10% | **Lansing** |
-| **Student-Teacher Ratio** | 15:1 | 20:1 | **Lansing** |
-| **Distance from Home** | 0.4 miles (walkable) | Varies | **Lansing** |
-| **STEAM/Specialty Focus** | Yes (STEAM + Gifted) | Limited | **Lansing** |
-| **Facility Condition** | Maintained; new Mt. Hope nearby | Aging DPSCD buildings | **Lansing** |
-| **K–12 Pathway** | Cavanaugh → Mt. Hope → Everett (all <1.5 mi) | Fragmented | **Lansing** |
-| **Neighborhood Safety** | Residential, kids playing outside | Cornerstone Estates area | **Lansing** |
-| **After-School Care** | Father walkable from work (Homegrown, 0.5 mi) | Paternal grandmother (proposed, unconfirmed) | **Lansing** |
+| Time | Activity |
+|------|----------|
+| 7:30 AM | Walk to school with Kevin or DaSean (6-8 min) |
+| 8:00 AM - 3:00 PM | School |
+| 3:00 PM | Walk home / Kevin picks up |
+| 3:00 - 5:00 PM | Homework with Kevin (math, science, reading) |
+| 5:00 PM+ | Dinner, family time, play |
+| Weekend | Activities, parks, community |
 
-**The numbers are not close.** Cavanaugh's math proficiency (39%) is
-6–10x higher than the Detroit 48205 schools (4–6%). Reading proficiency
-is 4–5x higher. The student progress score (8.9/10) indicates kids at
-Cavanaugh are gaining ground academically. The school is walkable from
-home, and the father's prospective employer is half a mile away.
-
----
-
-## Enrollment Requirements — Lansing School District
-
-**Source**: lansingschools.net/academic-choices/enrollment/
-**Contact**: enroll@lansingschools.net
-
-### Required Documents
-
-| Document | What's Accepted | Status |
-|----------|----------------|--------|
-| **Birth Certificate** | Official government-issued birth certificate, passport, Green Card, I-94, or official court documents with full name and DOB | DaSean to provide |
-| **Proof of Residency** (2 forms) | Utility bill, **lease agreement** (with address + signature page), rent receipt (signed with property address), mortgage statement, cable/internet bill | **Lease = 1 form. Need 1 more (utility bill or USPS mail).** |
-| **Immunization Records** | Official record from healthcare provider or health department | DaSean to obtain from previous school or pediatrician |
-
-### Additional Documents (if applicable)
-
-| Document | Notes |
-|----------|-------|
-| **Custody or Guardianship Documentation** | May be needed once court proceedings are underway. DaSean is on birth certificates. |
-| **IEP or 504 Plan** | If either daughter has one — check with previous school |
-| **Transcript / Exit Grades** | From previous school — request from the Warren charter |
-
-### Process
-
-1. Complete online enrollment application at lansingschools.net
-2. Upload all required documents to the application
-3. Application cannot be completed without all required uploads
-4. Contact enrollment office for questions or appointment: enroll@lansingschools.net
-
-### Proof of Residency Note
-
-If DaSean is not on the utility bills (landlord pays utilities in Phase 1),
-the person on the utility account (Heather Hannon) can fill out a **Proof
-of Residence Affidavit** as part of the enrollment application. The signed
-lease at 641 Samantha counts as the primary proof.
+No buses. No long drives. No staging from a second residence. Walk
+out the front door, walk to school, walk home. DaSean is present.
+Kevin and Heather are the support network. The girls are in their
+community — the playground they already know, the neighborhood they
+already live in.
 
 ---
 
@@ -191,47 +163,56 @@ lease at 641 Samantha counts as the primary proof.
 
 | Item | Status | Action Needed |
 |------|--------|---------------|
-| Lease at 641 Samantha (signed) | Pending — sign this week | **P0** |
-| Birth certificates for both girls | DaSean to confirm he has copies | Check |
-| Immunization records | Request from previous school or pediatrician | DaSean action |
-| Previous school records / transcripts | Request from Warren charter school | DaSean action |
+| Lease at 641 Samantha | **SIGNED** | Done |
+| Birth certificates (both girls) | Shayla has them ("safekeeping") | **Get certified copies — Wayne County Clerk or MI Vital Records** |
+| Immunization records | Need from MMSA or health dept | **Request from Ingham County Health Dept (MCIR)** |
+| Previous school records / transcripts | Need from MMSA Lorraine (Warren) | **Call (586) 920-2163** |
 | IEP / 504 (if any) | Confirm with DaSean | Ask |
-| USPS change of address | Do this week — creates mail proof | **P0** |
-| Utility bill in DaSean's name OR Proof of Residence Affidavit from Heather | Phase 1 = landlord pays, so affidavit route | Prepare |
+| USPS change of address | Done / in progress | **Get confirmation receipt** |
+| Proof of residency (2 forms) | Lease + USPS COA confirmation | Ready |
+| Proof of Residence Affidavit (Heather) | Backup if needed | Prepare |
+
+**Birth certificate path**: DaSean doesn't need Shayla's cooperation.
+Order certified copies from Michigan Vital Records or Wayne County
+Clerk. ~$26 per copy. Takes 2-4 weeks. Start now.
 
 ---
 
-## Legal Note — DO NOT ENROLL WITHOUT ATTORNEY SIGN-OFF
+## Enrollment Timeline
 
-Everything above is **reconnaissance and preparation**. The enrollment
-paperwork can be ready to submit the day the attorney says go. But
-enrolling the children in Lansing schools before the court rules (or
-before a motion for temporary orders is filed) could be characterized
-as a unilateral school change — the same behavior being criticized in
-bio mom's filing.
-
-**The clean path**: Attorney files Answer + Counterclaim + Motion for
-Temporary Orders requesting children be enrolled in Lansing School
-District for the 2026–2027 school year. Judge approves. Enrollment
-happens with court blessing.
-
-**Timeline**: School year starts late August / early September. There is
-time. But the attorney needs to know this is on the table NOW so the
-motion includes it.
+| When | Action |
+|------|--------|
+| **Now (Aug)** | Order birth certificates. Request immunization records. |
+| **Aug-Sept** | Call MMSA Lorraine for transcripts / school records |
+| **Oct 9 (CMC)** | Present school comparison to judge. Request authorization to enroll in Lansing for Spring 2027. |
+| **Oct-Nov** | Complete Lansing SD enrollment paperwork online |
+| **Nov-Dec** | Visit Kendon and/or Cavanaugh. Meet teachers. Tour. |
+| **Jan 2027** | Girls start in Lansing. Walk to school. |
 
 ---
 
-## What the Attorney Should See
+## The Argument for the Judge (Oct 9)
 
-Hand the attorney this page with one sentence:
+DaSean walks into the CMC with this:
 
-> "Cavanaugh STEAM Elementary is 0.4 miles from the father's home, rated
-> 6/10 on GreatSchools with an 8.6/10 composite score and 8.9/10 student
-> progress. The schools near the mother's residence in Detroit 48205 are
-> rated 3–4/10 with 4–10% proficiency rates. The father can walk to the
-> school, walk to work, and be home for pickup. We request enrollment in
-> Lansing School District as part of the motion for temporary orders."
+> "Your Honor, Plaintiff enrolled the children at Purpose Charter
+> Academy on July 22, 2026 without my knowledge or consent. PCA is a
+> brand-new school that has never operated. Its founder's only other
+> school, MacDowell Preparatory Academy, is ranked #2,941 out of 3,025
+> schools in Michigan with 3% math proficiency. PCA was designed to
+> serve students experiencing homelessness, chronic absenteeism, and
+> juvenile justice involvement. My daughters are none of those things.
+>
+> My home at 641 Samantha Ave is 0.3 miles from Kendon Elementary and
+> 0.4 miles from Cavanaugh STEAM Elementary, which is rated 6/10 on
+> GreatSchools with a student progress score of 8.9/10. Cavanaugh's
+> math proficiency is 45-49%. My support network includes a household
+> member with a Master of Science degree who is available to walk the
+> children to school and assist with homework daily. I am requesting
+> the Court authorize enrollment in the Lansing School District for
+> the Spring 2027 semester."
 
 ---
 
-*Last updated: June 22, 2026*
+*Updated: August 16, 2026*
+*See also: SCHOOL_BRIEF.md (PCA intelligence), SCHOOL_DASEAN.md (DaSean guide)*

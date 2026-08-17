@@ -29,12 +29,12 @@ custody case, including the children's living arrangements,
 caregiving, and the circumstances of service of process.
 
 3. Defendant served Preservation of Documents and Communications
-requests on each non-party by United States Certified Mail,
-Restricted Delivery on _____________, 2026, notifying each of
+requests on each individual non-party by United States Certified
+Mail, Restricted Delivery on August 16, 2026, notifying each of
 their obligation to preserve relevant materials. (See Notice
-of Service of Preservation Requests, filed _____________, 2026.)
+of Service of Preservation Requests, filed August 18, 2026.)
 
-PROPOSED NON-PARTY SUBPOENAS
+PROPOSED NON-PARTY SUBPOENAS — INDIVIDUALS
 
 A. SIMONE SMITH
    17370 Dresden St, Detroit, MI 48205
@@ -89,7 +89,10 @@ C. MARQUITA L. SMITH
    17370 Dresden St, Detroit, MI 48205
    Relationship to case: Plaintiff's mother; co-owner of the
    property; primary after-school caregiver for the children
-   during Plaintiff's work hours.
+   during Plaintiff's work hours. On August 16, 2026, Marquita
+   Smith texted Defendant on Plaintiff's behalf to demand $160
+   for the children's hair, demonstrating her role as a
+   communication intermediary.
 
    Documents sought:
    (1) Any communications with Shayla Smith regarding the
@@ -100,14 +103,25 @@ C. MARQUITA L. SMITH
        children's care during Shayla Smith's international
        travel in June 2026;
    (3) Any communications with Shayla Smith regarding this
-       legal case or Defendant.
+       legal case or Defendant;
+   (4) Any communications with Defendant DaSean Mitchell
+       regarding the children, financial demands, or messages
+       sent on Plaintiff's behalf, from January 1, 2026
+       through the present;
+   (5) Any communications with Shayla Smith regarding
+       financial demands to be made of Defendant, including
+       the August 16, 2026 request for $160.
 
-   Relevance: If Marquita Smith provides daily after-school
-   care while Plaintiff works full-time, this is directly
-   relevant to the caregiving analysis under MCL 722.23(a)
-   and (b). The delegation of daily care to a grandparent
-   while claiming to be the primary custodial parent is a
-   material factual issue.
+   Relevance: Marquita Smith functions as Plaintiff's primary
+   communication intermediary with Defendant. On August 16,
+   2026, she texted Defendant to demand $160 for the children's
+   hair on Plaintiff's behalf — rather than Plaintiff
+   communicating directly. This is directly relevant to
+   Plaintiff's pattern of indirect communication and the
+   caregiving analysis under MCL 722.23(a) and (b). The
+   delegation of daily care to a grandparent while claiming
+   to be the primary custodial parent is a material factual
+   issue.
 
 D. TUNEZHA CROWDER
    22237 Virginia Ave, Eastpointe, MI 48021
@@ -191,6 +205,7 @@ USPS Tracking No.: ________________________________
 
 
 _________________________________
-DaSean Mitchell
+Kevin Mok, on behalf of DaSean Mitchell
+Designated agent for service
 
 Date: _______________
