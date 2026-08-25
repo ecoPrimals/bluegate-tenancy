@@ -28,7 +28,7 @@ Print this guide. Open each PDF. Type in the fields. Save. Print 3.
 **Section 1 — Children's names and present addresses:**
 
 Child 1:
-- Name: Sahana Sage Mitchell
+- Name: Sahana Saige Mitchell
 - Address: 641 Samantha Ave, Lansing, MI 48910
 
 Child 2:
@@ -37,7 +37,7 @@ Child 2:
 
 **Section 2 — Where children lived last 5 years:**
 
-Sahana Sage Mitchell (DOB 05/07/2017):
+Sahana Saige Mitchell (DOB 05/07/2017):
 - June 13, 2026–present: 641 Samantha Ave, Lansing, MI 48910
   (with Defendant)
 - Feb 2026–June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201
@@ -158,7 +158,7 @@ NOTE: After Bradford apartment loss (Feb 2026), family split:
 
 | Field | Child 1 | Child 2 |
 |-------|---------|---------|
-| 47a Name | Sahana Sage Mitchell | Allanna Star Mitchell |
+| 47a Name | Sahana Saige Mitchell | Allanna Star Mitchell |
 | 47a Sex | F | F |
 | 47b DOB | 05/07/2017 | 01/14/2019 |
 | 47c Age | 9 | 7 |

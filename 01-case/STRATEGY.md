@@ -1,6 +1,6 @@
 # STRATEGY — Case 26-108221-DC
 ## DaSean Mitchell v. Shayla Smith | Wayne County 3rd Circuit | Hon. Regina Triplett
-**Updated: August 16, 2026** | For DaSean + Kevin — internal only
+**Updated: August 20, 2026, 6:30 PM** | For DaSean + Kevin — internal only
 
 ---
 
@@ -8,57 +8,96 @@
 
 ### One-Paragraph Summary
 
-DaSean is the 9-year primary caregiver with a signed lease, enrolled children,
-and documented cooperation. Shayla filed for sole custody within days of returning
-from undisclosed international travel (Senegal), then abandoned her case for 31 days, responded
-only after a default motion forced her hand, and submitted 192 pages of exhibits
-that prove DaSean's active fatherhood while contradicting her own sworn statements.
-Discovery is running. CMC is October 9. The case is DaSean's to lose.
+DaSean is the 9-year primary caregiver with a signed lease, documented
+cooperation, and a growing criminal exposure case against Shayla — built
+entirely from her own exhibits. She committed Medicaid fraud (false address),
+mail fraud (COA to address she didn't live at), perjury (x3), EBT fraud
+(using Deanna's benefits), and evidence tampering — all provable from
+documents she filed with the court. Her family is exposed: Leon (USPS
+mailman, unreported income), Marquita (household fraud), Deanna (EBT
+exploitation). DaSean's first instinct was to protect her. Discovery is
+running. Default withdrawal filed Aug 20. Subpoena motions filing today.
+CMC is October 9. We are 50 days out. The war is won on paper — we just
+need to execute.
 
-### Current Posture
+### Current Posture (Aug 20, 2026)
 
 | Item | Status |
 |------|--------|
-| **CMC** | Oct 9, 2026, 12:00 PM — Zoom — Judge Triplett |
-| **Custody order** | None exists. Status quo = DaSean is custodial parent. |
+| **CMC** | **Oct 9, 2026, 12:00 PM — Zoom — Judge Triplett (50 days)** |
+| **Custody order** | None exists. Status quo = DaSean is custodial parent |
 | **DaSean filed** | Jul 10: Answer + Counterclaim + Temp Order Motion + IV-D |
 | **Shayla filed** | Aug 12-14: Late response (after default forced her) |
-| **Discovery** | Admissions served Aug 14 (28-day clock) — Interrogatories/Production pending |
-| **Motions filed** | Temp Order + Reply Brief, Compel Verified, Non-Party Subpoenas, Interim Support |
-| **Motions ready** | GAL (hold for CMC or escalation) |
-| **Preservation** | Letters served on Shayla, Simone, Leon, Marquita, Crowder (Aug 16) |
-| **School** | Girls enrolling Lansing School District |
-| **Support** | IV-D filed; Motion for Interim Support filed; FOC processing |
+| **Default withdrawal** | **E-FILED Aug 20** (Pleading). Signed PDF. Service copy pending |
+| **Discovery — Admissions** | **SERVED Aug 14** — restricted certified. Arrived Dresden Aug 18. **NOT YET PICKED UP by Shayla.** 28-day clock runs from delivery. Deadline ~Sept 15 |
+| **Discovery — Interrogatories** | Ready (file 09). Serve ~Aug 29 |
+| **Discovery — Production** | Ready (file 08). Serve ~Sept 12 |
+| **Motions filed** | Temp Order + Reply Brief, Compel Verified, Preservation Notice |
+| **Motions filing ~Sept 2-5** | **Non-Party Deposition Subpoenas (15) + Institutional Subpoenas (19)** |
+| **Motions ready** | Compel Admissions (16), Interim Support (17), Financial Subpoenas (20) |
+| **Consent orders** | **VOIDED INTERNALLY Aug 21.** Never served or filed. Files 18 + 18b retained — document good-faith preparation to resolve. She declared contested before they could be offered |
+| **Preservation** | Letters served Aug 15-16. Marquita signed Aug 19. Others: restricted — must pick up at PO. **Shayla confirmed absent from Dresden Aug 17-21.** 4 items redirected to Harper Woods MI 48225 (undisclosed address). Crowder address also unresponsive. Leon (USPS carrier) aware of notices at his own house |
+| **School** | PCA first day Aug 31 (DaSean's week). Back to School Bash Aug 29 — DaSean + Kevin attending |
+| **Support** | IV-D filed; Motion for Interim Support ready (17) |
+| **Criminal exposure** | 8-10 felonies documented (see CRIMINAL_EXPOSURE_RUNDOWN.md) — all from her own exhibits |
+| **SOS** | DaSean updating DL to 641 Samantha TODAY |
+| **DSDT** | Module 1 incomplete. Continuing for free knowledge. LCC spring 2027 plan active |
 
-### DaSean's Advantages (Confirmed Aug 14)
+### DaSean's Advantages (Confirmed through Aug 20)
 
 - 9 years primary caregiver (Factor a, b, i)
 - Signed lease at 641 Samantha + girls' dedicated room (Factor d)
-- Uber + DSDT scholarship (Factor c)
-- Kevin/Heather support network — documented (Factor i)
+- Uber + education path (DSDT → LCC spring 2027 → MSU) (Factor c)
+- Kevin/Heather support network — documented, active, warm (Factor i)
 - Her own exhibits prove he chaperoned field trips at MMSA
 - Her own exhibits prove Kevin was an exemplary communicator
-- Her MDHHS docs prove she lied about his income ("N/A")
+- Her MDHHS docs prove she lied about his income ("N/A") — perjury
 - She conceded sole → joint legal custody (retreat)
 - Three addresses in 16 months vs his stable lease
 - Her framing is ALL provider/decider — never caregiver
 - Complete Verified Statement vs her blank one
+- **Her 192 pages of exhibits contain 8-10 felonies she committed**
+- **He showed up at PCA before she told him it existed**
+- **First day of school is HIS custody week — she set him up to fail**
+- **DaSean's first instinct was still to protect her** — character evidence
+- **Default withdrawn strategically — her late filings are now binding**
+- **Preservation served on every household member — Marquita signed**
+- **USPS tracking (Aug 21): Shayla absent from Dresden entire week. 4 certified items redirected to Harper Woods MI 48225 — undisclosed address. Leon (USPS carrier) has seen notices at his own home. Crowder address also no response. Possible vacation/travel — mirrors Senegal pattern.**
 
 ### Shayla's Vulnerabilities (Confirmed from Her Own Filings)
 
+**Criminal:**
+- Medicaid fraud (Apr 21) — false Bradford address while at Eastpointe (MCL 400.60)
+- Mail fraud — COA to Dresden while at Eastpointe (18 USC 1708)
+- Perjury x3 — comms claims, school claims, "N/A" employment (MCL 750.423)
+- EBT fraud — Deanna's food stamps used, invoices in Shayla's possession
+- Evidence tampering x2 — deleted Messenger message, edited iMessage timestamp
+- Custodial interference — PCA enrollment on DaSean's week without notice
+
+**Custodial:**
 - "N/A" for DaSean's income despite 4 state employment notifications
 - Unilateral school change MMSA → PCA July 22 without DaSean
+- PCA is 67 days old at enrollment — brand new, unproven school
 - Her Temp Order proposal violates rules she already broke
 - "Both parents should be involved" — her own words, her violation
-- Senegal (confirmed abroad Jun 10) → return ~Jun 12 → custody filing Jun 13
-- Three addresses in 16 months (instability)
+- Blocks DaSean's phone, routes through third parties
+- Every exhibit shows communication control — zero show notice given
+- Dental appointments on his time without notice (Jul 31 — found out at pickup)
+- Controls girls' social lives (Cali's party, Ava's party — no DaSean notice)
+
+**Stability:**
+- Senegal (abroad Jun 10) → return ~Jun 12 → custody filing Jun 13
+- Three addresses in 16 months (Bradford → Eastpointe → Dresden)
+- No lease at Dresden; 3BR/1BA; ~9 people; girls in displaced room
 - Monitoring children's devices / spying (admitted, para 13)
 - Only filed after default motion (admits this)
-- No lease at Dresden; 3BR/1BA; ~9 people; girls in displaced room
-- Blocks DaSean's phone, routes through third parties
-- Father's Day ambush: her Exhibit M-12 proves she chose the timing
-- Dental appointments on his time without notice (Exhibits 19-21)
 - Filed HIS info (SSN, employers, income) — nothing about herself
+
+**Financial:**
+- 4+ credit cards across 3 months — financial controller
+- Hotel for birthday while demanding $160 from DaSean for hair
+- EBT exploitation of Deanna — takes credit for using someone else's benefits
+- Leon's USPS income (~$45-65K) unreported to any agency
 
 ### The Core Legal Argument
 
@@ -76,13 +115,17 @@ secondary parenting, not primary custody.
 Serve separately so she commits to positions before the next arrives.
 Each answer constrains the next. Lies become perjury.
 
-| Serve | Document | When | Deadline | If Ignored |
-|-------|----------|------|----------|------------|
-| 1 | Default Motion | DONE Aug 10 | — | Triggered her response |
-| **2** | **Request for Admissions (38 items)** | **SENT Aug 14** | **~Sept 15-16** | **All items deemed admitted (MCR 2.312(D))** |
-| 3 | Interrogatories (35 questions) | ~Aug 29 | ~Sept 29-30 | Motion to Compel → sanctions |
-| 4 | Request for Production (31 categories) | ~Sept 12 | ~Oct 13 | Motion to Compel → sanctions |
-| 5 | Promissory Estoppel (separate civil case) | ~Sept 26 | separate track | Second case pressure |
+| Serve | Document | When | Deadline | Status |
+|-------|----------|------|----------|--------|
+| 1 | Default Motion | DONE Aug 10 | — | Triggered her response. **WITHDRAWN Aug 20** (strategic — locks her filings as binding) |
+| **2** | **Request for Admissions (38 items)** | **SENT Aug 14** | **~Sept 15** | **At Dresden. NOT PICKED UP. Clock ticking.** |
+| 3 | Interrogatories (35 questions) | **Aug 29** | ~Sept 29 | Ready (file 09). Serve at PCA Back to School Bash week |
+| 4 | Request for Production (31 categories) | ~Sept 12 | ~Oct 13 | Ready (file 08). Timed to land before CMC |
+| 5 | **DaSean v. Smiths (Ingham County)** | **Sept 12** | separate track | **COMPLAINT READY (file 25). DaSean v. Shayla + Leon + Marquita. FIVE counts: Promissory Estoppel, Unjust Enrichment (Shayla), Unjust Enrichment (Leon+Marquita), Conversion (documents/safe), Identity Exploitation (MCL 445.65). Full economic coercion pattern documented.** |
+| 6 | **Kevin Mok v. Shayla Smith, Leon A. Smith, Marquita L. Smith (Ingham County)** | **Sept 12** | separate track | **COMPLAINT READY (file 26). 4 counts: Eavesdropping + Privacy (Shayla) + Unjust Enrichment (Shayla — legal work, AI, equipment) + Unjust Enrichment (Leon + Marquita — household subsidy).** |
+| 7 | **Heather Hannon v. Shayla Smith, Leon A. Smith, Marquita L. Smith, Simone Smith (Ingham County)** | **Sept 12** | separate track | **COMPLAINT READY (file 27). 2 counts: Unjust Enrichment (Shayla — housing, food, childcare) + Unjust Enrichment (Leon + Marquita + Simone — property subsidy, reduced burden, Amir's care).** |
+| 8 | **Deanna Mitchell v. Shayla Smith, Simone Smith (Wayne County)** | **Sept 12+** | separate track | **COMPLAINT READY (file 28). 3 counts: Unjust Enrichment (Shayla — years of free childcare), Unjust Enrichment (Simone — childcare for Amir + Journey), Conversion (EBT exploitation). Section 8 grandmother exploited by bank employee.** |
+| 9 | **Sahana + Allanna Mitchell, by DaSean (Wayne County)** | **Sept 12+** | separate track | **COMPLAINT READY (file 29). 3 counts: Conversion of Government Benefits, Identity Exploitation (MCL 445.65), Conversion of Vital Documents. Children's identities used as currency for benefits fraud.** |
 
 **Method**: Restricted certified mail. NOT e-filed (MCR 2.302(H)). 3-5 day
 grace past deadline before Motion to Compel. Timed during her non-parenting
@@ -97,17 +140,18 @@ perjury against her own documents.
 File to court and serve by certified mail. Each creates a docket entry,
 forces a response, and advances specific objectives.
 
-| # | Motion | File | Purpose | If Ignored |
-|---|--------|------|---------|------------|
-| 11 | Reply Brief on Temp Order | Aug 15 | Rebut her late opposition; highlight consent was available | Court rules on original motion |
-| 12 | Preservation Letters + Notice | Aug 15 | Lock documents; establish spoliation framework | Destruction = adverse inference |
-| 13 | Motion for GAL | HOLD → pre-CMC or escalation | Invite independent scrutiny of both homes | Judge likely grants — favors transparent parent |
-| 14 | Motion to Compel Amended FOC 23 | ~Sept 5 | Force her to disclose income/employer on sworn form | Court can impute income or sanction |
-| 15 | Motion for Non-Party Subpoenas (WAVE 1 — Family) | Aug 20-21 | Subpoenas: Simone, Leon, Marquita, Crowder | Court authorizes subpoenas |
-| 19 | Supplemental Motion for Non-Party Subpoenas (WAVE 2 — Institutions) | Same week as #15 | Subpoenas: Lake Trust (employer), MMSA, PCA, MHTCA, Amy Parker DDS, MDHHS (6 targets) | Court authorizes; bypasses Shayla's concealment |
-| 20 | Second Supplemental Motion for Non-Party Subpoenas (WAVE 3 — Financial) | Post-CMC or upon non-compliance | Subpoenas: Lake Trust (bank), MI Treasury, IRS, student loan servicers | Court authorizes; total financial disclosure |
-| 16 | Motion to Compel Admissions | ~Sept 17 | Deem all 38 items admitted if no response | 38 facts become conclusive |
-| 17 | Motion for Interim Support | ~Sept 22 | She's the breadwinner; he has the kids | Court orders interim support |
+| # | Motion | File | Purpose | Status |
+|---|--------|------|---------|--------|
+| 11 | Reply Brief on Temp Order | **FILED Aug 17** | Rebut her late opposition | **DONE** — e-filed + mailed restricted |
+| 12 | Preservation Letters + Notice | **FILED Aug 17** | Lock documents; establish spoliation | **DONE** — e-filed. Letters served Aug 15. Marquita signed Aug 19 |
+| 21 | Default Withdrawal | **FILED Aug 20** | Withdraw default; lock her filings as binding | **DONE** — e-filed today. Service copy pending |
+| 15 | Non-Party Deposition Subpoenas — Family | **~Sept 2-5** (post-MDHHS report) | Simone, Leon (USPS), Marquita, Crowder — **COMPELLED TO APPEAR FOR ORAL DEPOSITION + produce documents** | Ready. **DELAYED: file AFTER DaSean's MDHHS report so subpoenas FOLLOW the report** |
+| 19 | Institutional Subpoenas | **~Sept 2-5** (post-MDHHS report) | Lake Trust, MMSA, PCA, MHTCA, Amy Parker, MDHHS | Ready. **DELAYED: DaSean reports first → cooperating party, not ambush discoverer** |
+| 13 | Motion for GAL | **FILED Aug 20** | Independent scrutiny of both homes + PCA site + identity security | **DONE** — e-filed + certified mail to Shayla |
+| 14 | Compel Amended FOC 23 | ~Sept 5 | Force income/employer disclosure | Ready (file 14) |
+| 16 | Compel Admissions | ~Sept 17 (if no response) | Deem all 38 admitted | Ready (file 16). Automatic if she doesn't respond |
+| 17 | Interim Child Support | ~Sept 22 | She's breadwinner; he has kids | Ready (file 17) |
+| 20 | Financial Subpoenas — Wave 3 | Post-CMC or non-compliance | Lake Trust (bank), MI Treasury, IRS, loans | Ready (file 20). Heavy artillery |
 
 **Pressure arithmetic**: She now has 7+ documents requiring separate responses,
 each with its own deadline. Every filing she ignores either defaults in our
@@ -117,31 +161,56 @@ cross-reference against her prior statements.
 
 ### Forward Calendar
 
-| When | Action | Owner |
-|------|--------|-------|
-| **Aug 15** | DaSean signs preservation letters + Reply Brief | DaSean |
-| **Aug 15** | Mail all preservation letters (restricted certified) | Kevin |
-| **Aug 15** | E-file: Reply Brief + Preservation Notice | Kevin |
-| **This week** | DaSean reviews DASEAN_BRIEF_AUG14.md — flag answers | DaSean |
-| **This week** | File Amended FOC 23 + Updated UCCJEA | DaSean/Kevin |
-| **This week** | Ingham County Health Dept — MCIR immunization records | Kevin |
-| **This week** | Wayne County FOC — confirm IV-D processing | Kevin |
-| **Aug 20-21** | E-file + serve: Motion for Non-Party Subpoenas WAVE 1 (4 family/individuals) | Kevin |
-| **Aug 20-21** | E-file + serve: Supplemental Motion for Non-Party Subpoenas WAVE 2 (6 institutions) — same week as Wave 1 | Kevin |
-| **Late Aug** | Lansing schools open — girls attending | DaSean |
-| **Before Sept** | DL updated to 641 Samantha (Secretary of State) | DaSean |
-| **Before Sept** | MSUFCU account + Uber direct deposit | DaSean/Kevin |
-| **~Aug 29** | SERVE 3: Interrogatories (35 questions) | Kevin |
-| **~Sept 5** | E-file + serve: Motion to Compel Amended FOC 23 | Kevin |
-| **~Sept 12** | SERVE 4: Request for Production (31 categories) | Kevin |
-| **~Sept 15-16** | Admissions deadline — if unanswered, all 38 deemed admitted | Automatic |
-| **~Sept 17** | Motion to Compel Admissions (if no response) | Kevin |
-| **~Sept 22** | Motion for Interim Child Support | Kevin |
-| **~Sept 26** | File promissory estoppel (separate civil case) | Kevin |
-| **Before Oct 9** | CMC binder prepared (all filings + evidence) | Kevin |
-| **Before Oct 9** | VA disability claim (10% for GI Bill) | DaSean |
-| **Before Oct 9** | DaSean practices CMC statement | Both |
-| **Oct 9, 12:00 PM** | **CASE MANAGEMENT CONFERENCE — Zoom** | Both |
+| When | Action | Owner | Status |
+|------|--------|-------|--------|
+| ~~Aug 15~~ | ~~Preservation letters + Reply Brief~~ | ~~Kevin~~ | **DONE** |
+| ~~Aug 17~~ | ~~E-file Reply Brief + Preservation Notice~~ | ~~Kevin~~ | **DONE** |
+| **Aug 20 (TODAY)** | **E-file Default Withdrawal** | Kevin | **DONE** — filed as Pleading |
+| **Aug 20 (TODAY)** | **SOS: DL update to 641 Samantha + Vet ID + voter reg** | DaSean | **IN PROGRESS** |
+| **Aug 20** | **GAL MOTION (13) — E-FILED + certified mail to Shayla** | Kevin | **DONE** |
+| **Aug 20** | Criminal referral docs prepared (CRIMINAL_REFERRAL_STRATEGY.md) | Kevin | **DONE** |
+| **Aug 20** | Mail service copy: Default Withdrawal to Shayla | Kevin | TODAY |
+| **Aug 22** | Navy Federal Lansing branch visit | DaSean/Kevin | Pending |
+| **Aug 20-28** | DaSean confirms 8 Deanna questions (EBT, benefits, MDHHS) — phone | DaSean/Kevin | Gate for referrals |
+| **Aug 29** | **PCA BACK TO SCHOOL BASH — DaSean + Kevin IN PERSON** | Both | Game plan in SCHOOL_DASEAN.md |
+| **Aug 29** | **IN-PERSON: Kevin walks DaSean through criminal referral + Deanna protection** | Both | CRIMINAL_REFERRAL_STRATEGY.md |
+| **Aug 29** | **IN-PERSON: Photograph PCA site (playground, block, structures)** | Both | Timestamped evidence |
+| **~Aug 29** | **SERVE 3: Interrogatories (35 questions)** — restricted certified | Kevin | Ready (file 09) |
+| **Aug 29-31** | **★ DaSean calls MDHHS fraud hotline (1-855-643-7283)** | DaSean | Deanna framed as victim — BEFORE subpoenas |
+| **Aug 29-31** | **★ Kevin files USPS OIG complaint online** — COA fraud + Leon | Kevin | BEFORE subpoenas |
+| **Aug 31** | **PCA FIRST DAY — DaSean's custody week** | DaSean | Prep complete |
+| **~Sept 2-5** | **E-file: Non-Party Subpoenas (15) — Motion** | Kevin | AFTER MDHHS/USPS reports |
+| **~Sept 2-5** | **E-file: Institutional Subpoenas (19) — Motion** | Kevin | AFTER MDHHS/USPS reports |
+| **~Sept 5** | E-file Motion to Compel Amended FOC 23 (14) | Kevin | Ready |
+| **~Sept 12** | **SERVE 4: Request for Production (31 categories)** | Kevin | Ready (file 08) |
+| **~Sept 15-19** | **NON-PARTY DOC PRODUCTION DEADLINE** — 14 days from service | Automatic | Simone, Leon, Marquita, Crowder must produce |
+| **~Sept 22-Oct 3** | **DEPOSITIONS — Simone Smith, Leon A. Smith, Marquita L. Smith, Tunezha Crowder** | DaSean/Kevin | Sworn testimony on ALL claims Shayla made involving them |
+| **~Sept 15** | **ADMISSIONS DEADLINE — 38 items deemed admitted if no response** | Automatic | Clock running from Aug 18 delivery |
+| **~Sept 17** | Motion to Compel Admissions (16) — if no response | Kevin | Ready. File only if needed |
+| **~Sept 22** | Motion for Interim Child Support (17) | Kevin | Ready |
+| **~Sept 29** | Interrogatories deadline | Automatic | |
+| **Before Oct 9** | CMC binder prepared (all filings + evidence + criminal exposure summary) | Kevin | |
+| **Before Oct 9** | DaSean practices CMC statement | Both | |
+| **Before Oct 9** | VA disability claim (10% for GI Bill) | DaSean | |
+| **Oct 9, 12:00 PM** | **CASE MANAGEMENT CONFERENCE — Zoom — Judge Triplett** | Both | **D-DAY** |
+| **~Oct 13** | Production deadline | Automatic | |
+
+### NEW INTELLIGENCE (Aug 19-20) — Changes the Landscape
+
+Since last strategy update, we discovered (all from her own exhibits):
+
+1. **Medicaid fraud**: Obtained coverage Apr 21 at Bradford while living at Eastpointe, COA at Dresden
+2. **Mail fraud**: Filed COA to Dresden ~April while at Eastpointe (18 USC 1708)
+3. **EBT fraud**: Walmart invoices with Deanna's name = she used DaSean's mom's food stamps
+4. **Perjury x3**: Comms claims vs. blocking, school enrollment claims, employment "N/A"
+5. **PCA is 67 days old**: Launch gala May 16. First board meeting Feb 23. Founded by Brian Banks
+6. **4+ credit cards** across 3 months of receipts — financial controller for household network
+7. **Feb 12 Walmart receipt** pins her Eastpointe move date — 2 months before Medicaid renewal
+8. **Leon is USPS mail carrier** (not welder) — federal employee, ~$45-65K unreported
+9. **Dental control chain**: Jul 31 appointment confirmed on DaSean's time — he found out at pickup
+10. **Aug 31 = first day of school, DaSean's custody week** — she never told him
+
+**All 10 findings from documents SHE submitted. She built our case for us.**
 
 ### Automatic Systems (DaSean Does Nothing — Don't Mention)
 
@@ -169,40 +238,59 @@ whether parties attempted resolution, what scheduling needs to happen.
 - Kevin available off-camera (can text DaSean in real time)
 - Test Zoom link day before
 
-### DaSean's Opening Statement
+### DaSean's Opening Statement (UPDATED)
 
 > "Your Honor, I am the primary caregiver for both of my daughters and
 > have been for approximately nine years. They live with me at 641
-> Samantha Ave in Lansing, where they are enrolled in school. I filed
-> an Answer, Counterclaim, and Motion for Temporary Order on July 10.
-> I served Plaintiff by certified mail. She acknowledged receipt and
-> refused my offer to discuss resolution. I have served formal discovery.
-> I am requesting the Court address the pending Temporary Order motion
-> and set this matter for hearing."
+> Samantha Ave in Lansing, where I hold a signed lease. I filed an
+> Answer, Counterclaim, and Motion for Temporary Order on July 10. I
+> served Plaintiff by certified mail. She acknowledged receipt, refused
+> my offer to discuss resolution, and filed her response 31 days later
+> only after I moved for default. I withdrew that default motion in good
+> faith. I have served discovery — Admissions, Interrogatories, and
+> Requests for Production. I have served preservation notices on all
+> relevant parties. I attended the girls' school orientation at Purpose
+> Charter Academy because the Plaintiff never communicated the school
+> name, start date, or requirements. The first day of school fell on my
+> custody week. I have also filed a Motion for Guardian ad Litem asking
+> the Court for an independent investigation of both households, and I
+> have reported concerns about benefits fraud to the appropriate state
+> agencies to protect my mother and my children. I am requesting the
+> Court address the pending Temporary Order motion, appoint the Guardian
+> ad Litem, schedule a hearing, and address the discovery compliance
+> issues."
 
 ### Key Points (If Asked)
 
-- **Cooperation**: Offered to meet July 15 — refused. Counterclaim offers alternating weeks.
-- **Communication**: Blocked phone; third-party routing; Aug 11 protocol in writing.
-- **Documents**: Birth certs, immunization, school records refused; Admissions served Aug 14.
-- **School**: Unilateral July 2026 change; DaSean chaperoned MMSA (her exhibits); enrolled Lansing.
-- **Verified Statement**: "N/A" vs MDHHS employment notifications (her own exhibits prove she knew).
-- **Custody**: She retreated sole → joint legal; her actions show she doesn't facilitate.
+- **Cooperation**: Offered consent order July 15 — refused. Withdrew default in good faith. Filed GAL motion welcoming investigation of his own home.
+- **Communication**: Blocked phone; third-party routing; Aug 11 protocol rejected; zero texts show her giving notice.
+- **Documents**: Birth certs, immunization, school records refused; Admissions served Aug 14 — unreturned. Independently obtained vital records.
+- **School**: Unilateral change to 67-day-old PCA without notice; DaSean chaperoned at MMSA (her exhibits); attended PCA orientation himself.
+- **Verified Statement**: "N/A" for his income despite 4 state employment notifications from her own MDHHS docs.
+- **Custody**: She retreated sole → joint legal; every exhibit shows control, not cooperation.
+- **Address instability**: Three addresses in 16 months (Bradford → undisclosed Eastpointe → parents' house).
+- **Fraud concerns**: Reported to MDHHS and USPS OIG — not as litigation tactic, but to protect his mother's housing stability and his children's identity security.
 
 ### What NOT to Say
 
-- "Perjury," "liar," "criminal" — let the judge draw conclusions
-- Personal attacks — state facts only
+- "Prison," "criminal," "felony" — let the state characterize the conduct
+- "Perjury," "liar" — let the judge draw conclusions from the exhibits
+- Personal attacks on Shayla or her family — state facts only
+- Details of criminal referrals — only say "I have reported my concerns to the appropriate agencies"
 - Kevin's strategic role — "my friend and landlord" if referenced
 - SNAP, FOC investigation, attrition strategy
 - Anything about this document or the case strategy
 
 ### After CMC (Likely Outcomes)
 
-- Judge addresses default status / accepts late response
-- Schedules hearing on Temp Order motion and/or mediation
-- Either party can object to referee recommendations within 21 days
-- If Shayla moves to set aside default: her "good cause" is weak (acknowledged Jul 15, chose silence for 31 days)
+- Default withdrawn — no longer a live issue. Her filings stand as binding admissions.
+- Judge addresses pending Temp Order motion and discovery compliance.
+- Schedules hearing on Temp Order and/or mediation.
+- Non-party deposition subpoena results AND sworn testimony should be complete by CMC (filed ~Sept 2-5; docs due ~Sept 19; depositions ~Sept 22-Oct 3).
+- Institutional subpoena results should be returning by CMC (~5 weeks lead time).
+- If she hasn't responded to Admissions → 38 facts deemed admitted.
+- If she hasn't responded to Interrogatories → Motion to Compel with sanctions.
+- Judge will see: one parent filed everything, withdrew default graciously, served discovery properly, attended school orientation, filed for GAL, and reported fraud concerns to protect his mother and children. Other parent blocked, concealed, used children as messengers, and has not responded to anything.
 
 ---
 
@@ -215,7 +303,7 @@ whether parties attempted resolution, what scheduling needs to happen.
 3. **Every text is a court exhibit.** Ask: "Would I want a judge to read this?"
 4. **Never badmouth Shayla.** Not to the girls, neighbors, family, or social media.
 5. **Never discuss the case with the girls.** "Mom and Dad are working things out. You are safe and loved."
-6. **Keep working.** Uber + DSDT = trajectory.
+6. **Keep working.** Uber + LCC prep = trajectory.
 7. **Keep the house CPS-ready.** Food in fridge, beds made, kids' stuff around.
 8. **Accept help but make decisions.** Kevin builds tools. You decide when to use them.
 9. **No public celebration.** Quiet confidence.
@@ -253,11 +341,11 @@ whether parties attempted resolution, what scheduling needs to happen.
 |--------|--------|--------|
 | **(a)** Love/affection | 9 years daily; milestones documented | Holiday leverage; co-sleeping in displaced room |
 | **(b)** Capacity for guidance | Hands-on daily care | Provider narrative only — never describes caregiving |
-| **(c)** Material needs | Uber + DSDT + stable home | SNAP/FIP/Medicaid while employed; concealed income |
+| **(c)** Material needs | Uber + LCC cybersecurity path + stable home | SNAP/FIP/Medicaid fraud while employed; concealed income; 4+ cards |
 | **(d)** Stability | Signed lease; dedicated room; one address | 3 addresses/16 months; "temporary" at parents'; no lease |
 | **(e)** Permanence | Kevin/Heather network; grandmother backup | Guest at parents'; dependent on their goodwill |
-| **(f)** Moral fitness | Complete Verified Statement | Blank own fields; "N/A" contradicted by MDHHS docs |
-| **(h)** School/community | Enrolling Lansing; chaperoned MMSA field trips | Unilateral school change; won't disclose enrollment |
+| **(f)** Moral fitness | Complete Verified Statement; withdrew default in good faith | 8-10 felonies from own exhibits; blank fields; "N/A" contradicted by MDHHS |
+| **(h)** School/community | Attended PCA orientation uninvited; chaperoned MMSA field trips | Unilateral change to 67-day-old school; won't disclose enrollment |
 | **(i)** Child preference | Girls asked to see mom — he facilitated | Using children as intel intermediaries |
 | **(j)** Facilitate relationship | Met offer; comms protocol; Kevin's texts | Blocked phone; third-party routing; ambush service |
 | **(k)** Domestic violence | Zero charges; she called both times | Financial control; weaponized institutions |
@@ -274,14 +362,35 @@ whether parties attempted resolution, what scheduling needs to happen.
 | MCL 600.1651 | Venue (reserved in Answer) |
 | MCSF | Child support formula — breadwinner to caregiver |
 
-### Promissory Estoppel (Separate Civil Track — ~Sept Filing)
+### Civil Complaints — Six Cases, Every Mitchell Has Standing
 
-**Elements**: Two ceremonies (~2022); "Shayla Mitchell" name usage; DaSean
-relied — stayed home 9 years, gave up career/financial independence.
-She retains 401(k), career, credit. He retains nothing.
+| # | Case | County | Defendants | Counts | File |
+|----|------|--------|------------|--------|------|
+| 1 | DaSean v. Smiths | Ingham | Shayla, Leon, Marquita, Simone | 5 (Estoppel, UE×2, Conversion, Identity) | 25 |
+| 2 | Kevin v. Smiths | Ingham | Shayla, Leon, Marquita, Simone | 4 (Eavesdropping, Privacy, UE×2) | 26 |
+| 3 | Heather v. Smiths | Ingham | Shayla, Leon, Marquita, Simone | 2 (UE×2) | 27 |
+| 4 | Deanna v. Smiths | Wayne | Shayla, Simone | 3 (UE×2, Conversion/EBT) | 28 |
+| 5 | Children v. Shayla | Wayne | Shayla | 3 (Benefits Conversion, Identity, Documents) | 29 |
+| 6 | Custody | Wayne | Shayla (counter-plaintiff: DaSean) | Full custody + support | 01-07 |
 
-**Strength**: Express contract (ceremonies) = Moderate-Strong. SOL ~6 years.
-Filed as separate Wayne/Ingham civil case ($175 fee). NOT in custody case.
+**Total named defendants**: Shayla (in all 6), Leon (3), Marquita (3),
+Simone (4). Every Smith under that roof. Every Mitchell standing up.
+
+### Promissory Estoppel Detail (File 25 — Ingham County)
+
+**Elements**: Two ceremonies (~2022, ~2024); "Shayla Mitchell" name usage;
+DaSean relied — stayed home 9 years, gave up career/financial independence.
+She retains 401(k), career, credit. He retains nothing. Her own custody
+filings (192 pages) provide the evidence — sworn denials of the partnership
+she built with him prove the promise was illusory and the reliance real.
+
+**Counts**: (I) Promissory Estoppel, (II) Unjust Enrichment.
+**Strength**: Express contract (ceremonies) + 9 years reliance = Strong.
+SOL ~6 years. Filed in Ingham County Circuit Court ($175 fee).
+**Filing date**: September 12, 2026 (day after GAL hearing).
+**Complaint drafted**: File 25_ESTOPPEL_COMPLAINT.txt — READY.
+**Evidence**: Her own Case 26-108221-DC filings are public court records,
+authenticated by her submission, usable in any proceeding.
 
 ---
 
@@ -326,20 +435,49 @@ proportional.
 - Interrogatories (~Sept 29): Motion to Compel → sanctions
 - Production (~Oct 13): Motion to Compel → sanctions
 - FOC 23: Motion to Compel → court imputes income
-- Non-Party Subpoenas: Court-authorized; non-compliance = contempt
+- Non-Party Deposition Subpoenas: Court-authorized; document production in 14 days, then oral depositions — non-compliance = contempt of court
 - Her Aug 12 filings = perjury proof if she contradicts on interrogatories
 
 ### She Asks to Settle
 
-**Only response**: "Read the Counterclaim. That's the offer." Consent order
-available if she asks. Terms don't sweeten with time.
+**There is no settlement. There is only surrender.**
+
+Consent orders are VOIDED (Aug 21, 2026). She told the court this is
+contested, denied DaSean as parent and spouse repeatedly, and filed 192
+pages of contested response. She wanted a fight. She got one.
+
+Settlement requires both sides to give something up. DaSean has nothing
+left to give — she took it all. Kevin and Heather have invested months
+and thousands of dollars. The Smiths are defendants in four cases across
+two counties. Criminal referrals are staged. Depositions are scheduled.
+
+**The only acceptable outcome is complete surrender:**
+- Full custody to DaSean
+- Full child support retroactive to February 2026
+- Full production of all vital documents
+- Full financial disclosure
+- Full reimbursement of benefits collected while he bore costs
+- Full satisfaction of all civil judgments (DaSean, Kevin, Heather)
+- Passports surrendered
+- No modification motions for 12 months
+
+If she wants mercy, she asks the court. Not us. We keep pushing until
+the court tells us to stop or she gives up everything. There is no
+middle ground. She burned it.
+
+**If her family asks**: "Talk to Shayla. She started this. She can end
+it by giving DaSean what he's asking for. Every day she doesn't, it
+gets worse. We don't stop."
 
 ### Risks to Manage
 
-- OTH discharge — counter: active VA use, DSDT enrollment
+- OTH discharge — counter: active VA use, LCC enrollment, cybersecurity career path
 - Police call history (Bradford) — zero charges, she called both times
 - Uber rental car — income vehicle + transportation for children
 - Kevin's intensity — stay warm, measured, not aggressive
+- **Leon's USPS position** — he's a federal employee who may divert or intercept restricted mail on Shayla's behalf. Document any delivery anomalies
+- **Criminal exposure** — MDHHS + USPS OIG reports filed proactively (Aug 29-31). At CMC: "I reported concerns to appropriate agencies." No details, no accusations. Let the state investigate. The GAL becomes the court's own investigator. DaSean's posture = cooperative father who observed and reported, not prosecutor
+- **DaSean's protective instinct toward Shayla** — natural and shows character, but must not translate into failing to document or serve. "Protect her by getting this resolved fairly and quickly"
 
 ---
 
@@ -356,21 +494,38 @@ available if she asks. Terms don't sweeten with time.
 
 ### Escalation Ladder (Triggered by Her Resistance Only)
 
-1. Custody hearing — full evidence binder
-2. Discovery clocks (income, retirement, travel, SNAP)
-3. Motion for Interim Child Support (filed — from breadwinner to caregiver)
-4. Motion to Compel Amended Verified Statement (filed — her blank FOC 23)
-5. Non-Party Subpoenas Wave 1 (filed — 4 individuals: family + Crowder)
-6. Non-Party Subpoenas Wave 2 (filed — 4 institutions: Lake Trust, School, Dentist, MDHHS)
-6. GAL appointment (filed — independent investigation of both homes)
-7. Retroactive child support motion (from Jun 13 or Jul 10 forward)
-8. Passport/travel discovery
-9. Signal unjust enrichment to her counsel
-10. File unjust enrichment civil action (post-custody, if DaSean chooses)
-11. NCUA implications (if fraud/perjury adjudicated)
+1. Custody hearing — full evidence binder including criminal exposure summary
+2. Discovery clocks (income, retirement, travel, SNAP, EBT, Medicaid)
+3. Motion for Interim Child Support (READY — from breadwinner to caregiver)
+4. Motion to Compel Amended Verified Statement (READY — her blank FOC 23)
+5. GAL appointment (**FILED Aug 20** — independent investigation of both homes + PCA site + identity security)
+6. **★ MDHHS fraud report (Aug 29-31) — DaSean reports; Deanna framed as victim, not co-conspirator**
+7. **★ USPS OIG complaint (Aug 29-31) — Kevin files; COA fraud + Leon carrier connection**
+8. Non-Party Deposition Subpoenas Wave 1 (**~Sept 2-5** — AFTER reports — family: Simone, Leon, Marquita, Crowder — **ALL COMPELLED TO COURT FOR SWORN TESTIMONY**)
+9. Institutional Subpoenas Wave 2 (**~Sept 2-5** — AFTER reports — institutions: Lake Trust, MMSA, PCA, MHTCA, dentist, MDHHS)
+10. Non-Party Subpoenas Wave 3 (READY — financial: Lake Trust bank, MI Treasury, IRS, loans)
+11. Retroactive child support motion (from Jun 13 or Jul 10 forward)
+12. Passport/travel discovery
+13. Signal criminal exposure through discovery questions (interrogatories)
+14. File unjust enrichment civil action (post-custody, if DaSean chooses)
+15. NCUA / Lake Trust compliance referral (**HOLD until subpoena responses confirm employee-family mortgage access**)
+16. Criminal referral — already in motion via MDHHS + USPS OIG; Lake Trust/NCUA reserved
 
 **Rule**: Each step is a consequence, not an attack. Escalation stops if
 she accepts Counterclaim terms. What's filed stays filed.
+
+**Criminal Referral Sequence** (see CRIMINAL_REFERRAL_STRATEGY.md):
+```
+Aug 29     Kevin walks DaSean through strategy IN PERSON at PCA
+Aug 29-31  DaSean calls MDHHS (1-855-643-7283) — Deanna is victim
+Aug 29-31  Kevin files USPS OIG online — COA fraud + Leon's role
+~Sept 2-5  File deposition subpoenas (15) — family compelled to court
+~Sept 2-5  File institutional subpoenas (19) — Lake Trust, PCA, MDHHS, etc.
+~Sept 15-19 Non-party doc production deadline (14 days from service)
+~Sept 22-Oct 3 DEPOSITIONS — Simone, Leon, Marquita, Crowder under oath
+HOLD       Lake Trust/NCUA — wait for subpoena responses
+Oct 9      CMC — "I reported concerns to appropriate agencies"
+```
 
 ### Parallel Tracks (Not Court-Dependent)
 
@@ -381,13 +536,56 @@ she accepts Counterclaim terms. What's filed stays filed.
 
 ### Pressure Net — What the Judge Sees at CMC (Oct 9)
 
-A plaintiff who filed, abandoned, panic-responded, and submitted exhibits
-that contradict her own sworn statements — vs a defendant who responded
-timely, offered cooperation, established communication in writing, enrolled
-children in school, served discovery, and documented everything.
+A plaintiff who filed, abandoned her case for 31 days, panic-responded
+only after default, and submitted 192 pages of exhibits containing:
+- 8-10 felonies she committed (Medicaid fraud, mail fraud, perjury x3,
+  EBT fraud, evidence tampering x2, custodial interference)
+- Zero texts showing she gave the father notice of anything
+- A dental control chain, a school control chain, and a social life
+  control chain — all exclusionary
+- A three-address benefits scheme with government fraud
+- "N/A" for the father's income despite receiving 4 state notices
+
+Versus a defendant who:
+- Responded in 27 days (she took 57)
+- Filed a counterclaim offering shared custody
+- Offered and signed a consent order (she left her line blank)
+- Withdrew default in good faith when she finally responded
+- Established a written communication protocol (she rejected it)
+- Served discovery on schedule (she hasn't responded)
+- Served preservation notices on every relevant party
+- Subpoenaed and deposed each non-party witness SHE introduced in her own filing
+- Attended the school orientation himself because she never told him the school
+- Got the girls to their first day of school — on his custody week —
+  at a school she enrolled them in without telling him
+- Is pursuing a cybersecurity degree at an NSA-designated program
+- Has a signed lease, a dedicated room for both girls, and a support network
+
+**The case isn't close. It just needs to get to the judge.**
+
+---
+
+## VIII. 50-DAY COUNTDOWN TO CMC
+
+| Days Out | Week Of | Primary Action | Secondary |
+|----------|---------|---------------|-----------|
+| **50** | Aug 20 | Default withdrawal filed. GAL filed. SOS visit. Referral docs prepared. | Criminal exposure documented |
+| **43** | Aug 25 | DaSean confirms Deanna questions. Interrogatories prep. | MSUFCU / Navy Federal |
+| **41** | Aug 29 | **PCA BASH — DaSean + Kevin in person. Walk thru referral strategy. Photo PCA site.** | Serve interrogatories |
+| **40-39** | Aug 29-31 | **★ MDHHS fraud report (DaSean) + USPS OIG (Kevin) — BEFORE subpoenas** | Deanna protection |
+| **39** | Aug 31 | **FIRST DAY OF SCHOOL — DaSean's week** | Document everything |
+| **37-34** | Sept 2-5 | **FILE DEPOSITION SUBPOENAS (15) — family compelled to court. FILE INSTITUTIONAL SUBPOENAS (19).** Compel FOC 23. | DaSean is cooperating reporter. Entire Smith family must appear for sworn depositions |
+| **27** | Sept 12 | Serve Production (31 categories) | |
+| **24** | Sept 15 | **ADMISSIONS DEADLINE — 38 items auto-admitted** | |
+| **22** | Sept 17 | Compel Admissions if needed | |
+| **17** | Sept 22 | Interim Child Support motion | |
+| **10** | Sept 29 | **INTERROGATORIES DEADLINE** | |
+| **8** | Oct 1 | **CMC BINDER PREP** | DaSean practices statement |
+| **0** | **Oct 9** | **CMC — 12:00 PM ZOOM — JUDGE TRIPLETT** | |
 
 ---
 
 *Case 26-108221-DC | Filed July 10, 2026*
 *CMC: October 9, 2026, 12:00 PM — Zoom*
-*References: CROSS_EXAMINATION.md, EXHIBIT_STRATEGY.md, DASEAN_BRIEF_AUG14.md*
+*References: CROSS_EXAMINATION.md, EXHIBIT_STRATEGY.md, DASEAN_BRIEF_AUG14.md,
+CRIMINAL_EXPOSURE_RUNDOWN.md, EXHIBIT_DIG.md*

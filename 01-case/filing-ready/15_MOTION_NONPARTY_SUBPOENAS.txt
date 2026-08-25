@@ -10,23 +10,29 @@ DaSEAN MITCHELL,
     Defendant/Counter-Plaintiff.
 __________________________________________/
 
-DEFENDANT'S MOTION FOR NON-PARTY
-DISCOVERY SUBPOENAS
+DEFENDANT'S MOTION FOR NON-PARTY DISCOVERY
+SUBPOENAS AND DEPOSITIONS
 
     Defendant DaSean Mitchell, appearing pro se, respectfully
-moves this Court pursuant to MCR 2.305(A)(1) to authorize
-issuance of discovery subpoenas to the following non-parties,
-and states as follows:
+moves this Court pursuant to MCR 2.305(A)(1) and MCR 2.306 to
+authorize issuance of discovery subpoenas to the following
+non-parties, compelling both the production of documents AND
+attendance at oral depositions, and states as follows:
 
 BASIS
 
 1. MCR 2.305(A)(1) provides that an unrepresented party may
 move the court for issuance of non-party discovery subpoenas.
+MCR 2.306 authorizes depositions on oral examination, and
+MCR 2.305(A)(2) permits subpoenas compelling both testimony
+and document production.
 
 2. The following non-party individuals possess documents and
 information directly relevant to the contested issues in this
 custody case, including the children's living arrangements,
-caregiving, and the circumstances of service of process.
+caregiving, financial arrangements, the circumstances of
+service of process, and the veracity of Plaintiff's sworn
+statements.
 
 3. Defendant served Preservation of Documents and Communications
 requests on each individual non-party by United States Certified
@@ -34,7 +40,19 @@ Mail, Restricted Delivery on August 16, 2026, notifying each of
 their obligation to preserve relevant materials. (See Notice
 of Service of Preservation Requests, filed August 18, 2026.)
 
+4. Plaintiff's own Answer (Doc 1) and attached exhibits reference
+each of the following non-parties by name or role, making their
+testimony directly relevant to verifying Plaintiff's sworn
+claims.
+
 PROPOSED NON-PARTY SUBPOENAS — INDIVIDUALS
+
+    Each non-party shall be required to: (a) produce the
+documents identified below within fourteen (14) days of
+service; and (b) appear for oral deposition at a date and
+location to be noticed following document production, at
+which they will be examined on the topics identified for
+each witness.
 
 A. SIMONE SMITH
    17370 Dresden St, Detroit, MI 48205
@@ -54,36 +72,105 @@ A. SIMONE SMITH
    (3) Any photographs or recordings taken on June 21, 2026
        at 17370 Dresden St.
 
+   Deposition topics:
+   (i)   The coordination and execution of service on
+         Defendant on Father's Day (June 21, 2026), including
+         who asked her to serve, when she learned of the plan,
+         and what she was told about the case;
+   (ii)  Her knowledge of Defendant's role as caregiver for
+         her own children — Amir and Journey — including
+         whether she has sent Amir to 641 Samantha Ave
+         (Lansing) or to Deanna Mitchell's home (Cornerstone)
+         for Defendant's childcare;
+   (iii) The phone incident involving Amir and Defendant's
+         device — what actually occurred, whether she discussed
+         it with Plaintiff, and whether she has ever expressed
+         concern about Defendant's handling of the situation;
+   (iv)  Whether Plaintiff coached or instructed Simone Smith
+         regarding what to say about Defendant or the case;
+   (v)   Her observations of the children's care, demeanor,
+         and living conditions at 17370 Dresden, including
+         whether Amir was displaced from his room when
+         Plaintiff and the children moved in;
+   (vi)  Her interactions with Kevin Mok on June 12, 2026,
+         at Cornerstone, including Kevin's offer of free
+         summer housing and computer instruction for Amir.
+
    Relevance: Simone Smith was the individual who served
    Defendant with the Complaint and Summons on Father's Day
    while Defendant was present to see his children. Plaintiff's
    own Exhibit M-12 shows Plaintiff selected the time and
-   location. Communications between Plaintiff and Simone Smith
-   regarding this coordination are directly relevant to
-   Plaintiff's intent and credibility (MCL 722.23(j)).
+   location. Simone Smith is also the mother of children
+   Defendant has cared for, making her a direct witness to
+   Defendant's parenting capacity. Her testimony is relevant to
+   Plaintiff's intent, credibility, and the caregiving analysis
+   under MCL 722.23(a), (b), and (j).
 
 B. LEON A. SMITH
    17370 Dresden St, Detroit, MI 48205
    Relationship to case: Plaintiff's father; property owner
    of the residence where Plaintiff and the children reside.
+   Employed as a Mail Carrier by the United States Postal
+   Service (USPS).
 
    Documents sought:
    (1) Any lease, rental agreement, or financial arrangement
        between Leon Smith and Shayla Smith for residence at
        17370 Dresden St;
    (2) Mortgage documents, payment history, or refinancing
-       records for 17370 Dresden St;
+       records for 17370 Dresden St, including the identity of
+       the lending institution and any co-borrowers or guarantors;
    (3) A sworn statement identifying all persons currently
-       residing at 17370 Dresden St;
+       residing at 17370 Dresden St, including names, ages,
+       and relationships;
    (4) Any communications regarding the children's care or
        supervision during Shayla Smith's international travel
-       in June 2026.
+       in June 2026;
+   (5) Pay stubs or income verification from Leon Smith's
+       current employer, the United States Postal Service,
+       for January 1, 2025 through the present.
+
+   Deposition topics:
+   (i)    His employment history with USPS, including current
+          position, annual income, and whether he reported his
+          income to MDHHS for any benefits applications
+          associated with 17370 Dresden or its occupants;
+   (ii)   The total number of persons residing at 17370 Dresden,
+          their names, ages, and relationships, and whether this
+          information was accurately reported on any government
+          benefits applications;
+   (iii)  His knowledge of the Complaint and service plan —
+          whether he knew Plaintiff intended to serve Defendant
+          on Father's Day, and what role he played in
+          coordinating the timing or delivery;
+   (iv)   His role as a USPS mail carrier in relation to
+          certified legal mail received at 17370 Dresden,
+          including whether he signed for any restricted
+          delivery items not addressed to him;
+   (v)    The Lake Trust Credit Union mortgage on 17370 Dresden,
+          including the identity of the borrower(s), current
+          balance, and whether his daughter's employment at Lake
+          Trust CU played any role in obtaining the mortgage;
+   (vi)   His knowledge of Plaintiff's addresses from February
+          through June 2026, including whether he knew she was
+          living at Tunezha Crowder's home in Eastpointe before
+          moving to Dresden;
+   (vii)  His knowledge of Plaintiff's international travel to
+          Senegal in June 2026, including childcare arrangements
+          during her absence.
 
    Relevance: The children's living conditions at 17370 Dresden
    are directly at issue. Plaintiff admits this housing is
    "temporary." The property's financial status, occupancy, and
    whether Plaintiff has any tenancy rights are relevant to the
-   stability inquiry under MCL 722.23(d).
+   stability inquiry under MCL 722.23(d). Leon Smith's USPS
+   employment income is relevant because the household where the
+   children reside during Plaintiff's parenting time receives
+   public assistance benefits. If the household's actual income —
+   including Leon Smith's federal wages — was not reported to
+   MDHHS, the eligibility of those benefits is in question.
+   Leon Smith's role as a federal postal employee is further
+   relevant to the handling of certified legal mail in this case.
 
 C. MARQUITA L. SMITH
    17370 Dresden St, Detroit, MI 48205
@@ -112,16 +199,40 @@ C. MARQUITA L. SMITH
        financial demands to be made of Defendant, including
        the August 16, 2026 request for $160.
 
+   Deposition topics:
+   (i)    Her role as the primary after-school caregiver for
+          the children — how many hours per week she supervises
+          them, whether this arrangement is documented, and
+          whether Defendant was informed;
+   (ii)   The safe removed from the Bradford apartment — what
+          was in it, whether it contained Defendant's personal
+          documents (Social Security card, DD-214, birth
+          certificate), and whether she told Defendant his
+          documents were not there when he asked;
+   (iii)  The $160 hair demand on August 16, 2026 — who asked
+          her to send it, whether she has made other financial
+          demands on Defendant on Plaintiff's behalf, and
+          whether Plaintiff has directed her to communicate
+          with Defendant in lieu of direct contact;
+   (iv)   Her knowledge of Walmart/grocery invoices bearing
+          Deanna Mitchell's name — whether she knows who placed
+          those orders, whether EBT benefits were used, and
+          whether she was aware of the invoices being submitted
+          to this Court;
+   (v)    Whether she was aware that Plaintiff filed a Change
+          of Address to 17370 Dresden while still residing at
+          Tunezha Crowder's Eastpointe address;
+   (vi)   Whether she provided childcare for the children during
+          Plaintiff's Senegal trip in June 2026, and what notice
+          she received about the trip's duration and purpose.
+
    Relevance: Marquita Smith functions as Plaintiff's primary
-   communication intermediary with Defendant. On August 16,
-   2026, she texted Defendant to demand $160 for the children's
-   hair on Plaintiff's behalf — rather than Plaintiff
-   communicating directly. This is directly relevant to
-   Plaintiff's pattern of indirect communication and the
-   caregiving analysis under MCL 722.23(a) and (b). The
-   delegation of daily care to a grandparent while claiming
-   to be the primary custodial parent is a material factual
-   issue.
+   communication intermediary with Defendant and the children's
+   primary after-school caregiver during Plaintiff's work hours.
+   Her testimony is directly relevant to Plaintiff's pattern of
+   indirect communication, the delegation of daily care, the
+   integrity of Defendant's personal documents, and the
+   caregiving analysis under MCL 722.23(a), (b), and (c).
 
 D. TUNEZHA CROWDER
    22237 Virginia Ave, Eastpointe, MI 48021
@@ -144,6 +255,23 @@ D. TUNEZHA CROWDER
    (4) Any communications regarding the children's care or
        supervision during Shayla Smith's international travel
        in June 2026.
+
+   Deposition topics:
+   (i)    The dates Plaintiff and/or the children resided at
+          22237 Virginia Ave, including move-in, move-out, and
+          whether the children attended school from that address;
+   (ii)   Whether Defendant was ever informed the children were
+          living at this address;
+   (iii)  Whether Plaintiff received mail — including government
+          correspondence, MDHHS notices, or court documents —
+          at this address;
+   (iv)   Whether Plaintiff listed this address on any benefits
+          applications or government forms;
+   (v)    The childcare arrangements at this address — who cared
+          for the children during Plaintiff's work hours, and
+          whether Tunezha Crowder provided daily caregiving;
+   (vi)   Whether Plaintiff discussed the custody filing or legal
+          strategy with Tunezha Crowder before or after filing.
 
    Relevance: The children's housing history and stability are
    directly at issue under MCL 722.23(d). Plaintiff relocated
@@ -172,13 +300,21 @@ RELIEF REQUESTED
 
 WHEREFORE, Defendant respectfully requests:
 
-A. That this Court authorize issuance of Subpoenas Duces Tecum
-   to Simone Smith, Leon A. Smith, Marquita L. Smith, and
-   Tunezha Crowder for the documents identified above;
+A. That this Court authorize issuance of Subpoenas to Simone
+   Smith, Leon A. Smith, Marquita L. Smith, and Tunezha Crowder,
+   compelling both: (i) production of the documents identified
+   above within fourteen (14) days of service; and (ii) attendance
+   at oral depositions at dates and locations to be noticed by
+   Defendant following document production, for examination on
+   the topics identified for each witness;
 
-B. That the subpoenas provide fourteen (14) days for compliance;
+B. That each non-party be examined separately and individually;
 
-C. Such other and further relief as this Court deems just and
+C. That depositions be conducted in the county of each
+   non-party's residence, or at such other location as the
+   parties and witness may agree;
+
+D. Such other and further relief as this Court deems just and
    equitable.
 
 Respectfully submitted,

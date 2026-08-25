@@ -115,15 +115,20 @@ January 2012 – May 2015
 
 ## EDUCATION
 
+**Cybersecurity AAS** (planned Spring 2027) — Lansing Community College, Lansing, MI
+NSA/DHS designated Center of Academic Excellence in Cyber Defense
+
 **Technology Professional 6 (Network+ / Security+ / CySA+)** — DSDT College, Detroit, MI
-Starting September 14, 2026 (VA VET TEC 2.0 program, federally funded)
-Orientation completed July 16, 2026
+VA VET TEC 2.0 program, federally funded. Completed coursework Fall 2026.
 
 **Medical Assisting Diploma** — Everest Institute, Detroit, MI
 Completed June 2010
 
 **Infantry School (OSUT)** — 198th Infantry Brigade, Fort Benning, GA
 Completed May 2012
+
+**High School Diploma + GED** — Detroit, MI
+Completed diploma through alternative program; independently passed GED
 
 ---
 

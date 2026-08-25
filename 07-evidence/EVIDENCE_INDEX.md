@@ -474,6 +474,44 @@ These admissions are now locked in. Our staggered discovery exploits them:
 - **Separate case**: Lansing Pride incident photos (IMG_5475+) cataloged in
   `../08-lansingPride/PHOTO_GUIDE.md` — not duplicated here.
 
+### OSINT Screenshots — Saved August 19, 2026
+
+| File | Description | Key Data |
+|------|-------------|----------|
+| `PCA_open_house_flyer_jul22.png` | PCA Instagram flyer: Open House & Enrollment Fair, July 22, 4-6 PM | Shayla enrolled at 10:25 AM — 6 hrs before public event |
+| `PCA_instagram_page_aug19.png` | PCA Instagram page: @purposecharteracademy, 296 followers | "Detroit's newest" — brand new school |
+| `PCA_inaugural_gala_may16_eventbrite.png` | **Eventbrite: "Inaugural Black Tie Gala: Purpose Charter Academy"** May 16, 2026, One Campus Martius. "A Vision Realized: The Launch of Purpose Charter Academy." Hosted by Brian Banks (886 followers, 960 attendees) | School LAUNCHED May 16. Shayla enrolled girls 67 days later |
+| `PCA_board_meeting_prelabor_day_notices.png` | PCA public notices: (1) First Board Organizing Meeting Feb 23, 2026; (2) Pre-Labor Day Start authorization letters Apr 21 with Michigan DOE. Managed by The Purpose Group, authorized by Detroit Public Schools Community District | School so new it's holding its FIRST board meeting and needs DOE calendar authorization |
+| `USPS_marquita_delivery_aug19.png` | USPS tracking: Marquita preservation letter delivered 5:10 PM Aug 19 | "Left with Individual" at Dresden |
+| `shayla_instagram_aug19.png` | Shayla's IG: @__traditiona11y.shay, 9 posts, 238 followers | Only 9 posts = likely scrubbed |
+
+### Kevin Recon — August 24, 2026 (Sunday)
+
+Kevin drove to Detroit on instinct to check locations before
+Monday handoff. Photos taken at all three stops.
+
+| Location | Time | Observation | Photos |
+|----------|------|-------------|--------|
+| Eastpointe (Crowder's) | ~1:00 PM | No car. No Shayla. No Tunezha. | Kevin's phone — needs catalog |
+| 17370 Dresden | ~1:10 PM | Simone's car + Marquita's car present. Leon's car absent. No sign of Shayla. Nice house, patio, pergola. | Kevin's phone — needs catalog |
+| PCA (10101 E Canfield) | ~1:20 PM | Building looks like a prison for kids. Area less dangerous than stats suggested. | Kevin's phone — needs catalog |
+
+**Key finding**: Shayla's car at NONE of her known locations.
+She later claimed she "never left town." The photos timestamp
+her absence from all three addresses at 1:00 PM Sunday.
+
+### Sahana's Reaction — August 24, 2026
+
+At Cornerstone (Deanna's), Sahana was quiet when Kevin entered.
+When she saw DaSean, she burst into tears. She had been told by
+her mother (through the girls' phone, not to DaSean) that pickup
+was Tuesday, not Monday. The tears were relief at seeing her father.
+
+This is the most powerful piece of evidence in the case. No
+filing can manufacture what a 9-year-old spontaneously shows.
+
+---
+
 *Created: June 28, 2026*
-*Updated: August 14, 2026 — added Shayla's response packet analysis*
+*Updated: August 24, 2026 — added Kevin recon photos (Eastpointe, Dresden, PCA) + Sahana reaction*
 *Consolidates: `PHOTO_GUIDE.md`, evidence sections from `PARENTING_JOURNAL.md`*

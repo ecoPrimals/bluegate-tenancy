@@ -34,8 +34,8 @@ curriculum centers on law, public service, and literacy.
 - Hon. Latisha Johnson — Detroit City Council Member
 - Mr. Lamar Moreland — Asst. Attorney General, State of Michigan
 
-**Start date**: DPSCD K-12 starts **Monday, August 24, 2026**. PCA's
-Back to School Bash is August 29. First day likely August 24-September 1.
+**First day of class: August 31, 2026 (confirmed) — DaSean's custody week.**
+PCA Back to School Bash: August 29. DaSean + Kevin attending in person.
 
 ---
 
@@ -89,7 +89,92 @@ DaSean chaperoned field trips. He was an active, known parent there.
 | **Jul 28** | Asks PCA for enrollment confirmation + supply list | Needs proof of enrollment for her court filing. |
 | **Jul 31** | PCA confirms enrollment. Shayla: "Is there a document that verified that. **I just need it for something.**" | The "something" is her August 12 court filing. She needs to tell the judge the girls are in a "current school." |
 | **Aug 12** | Files with court: "children remain enrolled in their current school" | "Current school" = a school that has never opened, where they've attended zero days, enrolled 3 weeks prior. |
-| **Aug 29** | PCA Back to School Bash | Likely on DaSean's parenting time. No communication about it. |
+| **Aug 29** | PCA Back to School Bash | Shayla's custody week — but DaSean + Kevin attending in person to establish presence and get on school records |
+| **Aug 31** | **FIRST DAY OF CLASS** | **DaSean's custody week.** Shayla never communicated start date, uniform, supplies, schedule, or transportation |
+
+---
+
+## The Physical Site — PCA on Google Earth (Aug 20, 2026)
+
+**Kevin reviewed PCA's location on Google Maps/Google Earth. Findings:**
+
+- **No playground.** A K-8 school for 225 children with no visible outdoor
+  play space. Compare to any Lansing school (Forest View has playground
+  playdates in August; Cavanaugh, Lyons, Kendon — all have playgrounds).
+- **Every surrounding building is boarded up.** The 10101 E Canfield block
+  sits in a corridor of vacant, abandoned, and condemned structures.
+  Visible on satellite and street view.
+- **The building itself was vacant.** Previously Detroit Lions Academy —
+  which had zero students, zero teachers in recent reporting before closure.
+- **Shayla enrolled the girls SITE UNSEEN.** She enrolled on July 22 via
+  email. The school hasn't opened yet. There is no evidence she ever
+  visited the campus, toured the building, checked the neighborhood,
+  or assessed the physical environment where her 7-year-old and 9-year-old
+  would spend 7+ hours a day.
+
+**For court**: A mother who claims to be the primary decision-maker
+enrolled her daughters at a school she never visited, in a building
+with no playground, surrounded by boarded-up structures, run by a man
+whose other school ranks #2,941 out of 3,025 in Michigan.
+
+**DaSean + Kevin will document the site conditions in person on Aug 29.**
+Photos of the campus, the block, the surrounding buildings. Timestamped.
+
+## Crime Statistics — PCA Area vs. Lansing (Aug 20, 2026)
+
+**Source**: DoorProfit.com (2026 FBI UCR data), HoodScore.com, Census ACS 2024.
+
+### East Canfield (PCA area) — Safety Grade: C-
+
+| Crime Type | Index | vs National | vs Detroit | Risk |
+|---|---|---|---|---|
+| **Overall** | **160** | **+60%** | **+19%** | **High** |
+| Murder | 123 | +23% | -4% | Moderate |
+| **Assault** | **152** | **+52%** | **+16%** | **High** |
+| Robbery | 120 | +20% | +19% | Moderate |
+| **Burglary** | **189** | **+89%** | **+41%** | **High** |
+| Vehicle Theft | 141 | +41% | +6% | Moderate |
+
+- HoodScore: **"Extremely dangerous"** — persistent criminal activity
+- **43 sex offenders within 1 mile**; 150 within 2 miles; 500 within 5 miles (49 child-involved)
+- **16,806 crime incidents** in last 12 months (2,248 severe)
+- Neighborhood population: 754; median income: $21,103
+- Zip 48213: 38% poverty rate, 17.1% unemployment, median income $34,003
+
+### 641 Samantha Ave (DaSean) — Safety Grade: A-
+
+| Crime Type | Index | vs National | vs Lansing | Risk |
+|---|---|---|---|---|
+| **Overall** | **118** | **+18%** | **-9%** | **Low** |
+| Assault | 122 | +22% | — | Moderate |
+| **Robbery** | **75** | **-25%** | — | **Below avg** |
+| **Burglary** | **107** | **+7%** | — | **Low** |
+| Vehicle Theft | 110 | +10% | — | Low |
+
+- Safer than **75% of Lansing zip codes**
+- Population: 35,735; median household income: **$53,131**
+
+### The Comparison (for GAL / court)
+
+| Factor | PCA (Her Choice) | Lansing (His Neighborhood) |
+|---|---|---|
+| Safety grade | **C-** (High crime) | **A-** (Very low crime) |
+| Overall crime index | 160 (+60%) | 118 (+18%) |
+| Burglary | 189 (+89%) | 107 (+7%) |
+| Assault | 152 (+52%) | 122 (+22%) |
+| Sex offenders ≤1 mi | **43** | Far fewer |
+| Median income | $21,103 | $53,131 |
+| Playground | None | Every school |
+| Buildings | Boarded up | Residential |
+| Mother visited before enrolling | **No** | N/A |
+
+**Best Interest Factors implicated**:
+- Factor (b): capacity to provide — school in high-crime area with no playground
+- Factor (d): stable custodial environment — 3 addresses in 16 months leading to
+  a school in a C- neighborhood vs. A- neighborhood with signed lease
+- Factor (f): moral fitness — enrolling site unseen in dangerous area
+- Factor (j): willingness to facilitate — excluding father from enrollment at a
+  school she never visited, during contested custody
 
 ---
 
@@ -97,7 +182,7 @@ DaSean chaperoned field trips. He was an active, known parent there.
 
 | Location | Address | Relation |
 |----------|---------|----------|
-| PCA | 10101 E Canfield, Detroit 48214 | Girls' new school |
+| PCA | 10101 E Canfield, Detroit 48214 | Girls' new school — no playground, boarded-up surroundings |
 | Dresden (Shayla) | 17370 Dresden St, Detroit 48205 | ~6-7 miles / 12-18 min to PCA |
 | Cornerstone (Deanna) | 3409 Cornerstone Blvd, Detroit | DaSean's Detroit base; girls' bedroom |
 | MMSA (old school) | 28501 Lorraine Ave, Warren 48093 | Where girls were — Macomb County |

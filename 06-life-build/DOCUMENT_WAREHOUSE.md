@@ -19,7 +19,7 @@ Where to get each one, what it's used for, and where to store it.
 |----------|----------------|----------|--------|
 | **Birth certificate** | Michigan vital records or state of birth. Online: michigan.gov/mdhhs or VitalChek. Cost: ~$34. | Everything — ID, custody, VA, employment | ☐ |
 | **Social Security card** | SSA office or ssa.gov (replacement). Free. | Employment, VA, benefits | ☐ |
-| **Michigan driver's license** | Secretary of State office. Need proof of identity + residency. | Driving, Uber, employment, ID | ☐ |
+| **Michigan driver's license** | Secretary of State office. Need proof of identity + residency. | Driving, Uber, employment, ID | **✅ DONE — Temp DL at 641 Samantha (Aug 20, 2026)** |
 | **Passport** (if any) | State Dept. Not required but useful as backup ID. | Secondary ID | ☐ |
 | **Selective Service registration** | sss.gov — confirm registration. | Some employment/benefits require it | ☐ |
 | **Proof of residency** | Lease + USPS change of address + utility bill or bank statement at 641 Samantha | Custody, school enrollment, voter registration, driver's license | ☐ |
@@ -50,14 +50,70 @@ Where to get each one, what it's used for, and where to store it.
 
 **This is the most critical category for custody.**
 
+**Updated August 20, 2026** — DaSean has temp DL at 641 Samantha.
+All of these can now be obtained INDEPENDENTLY of Shayla. A demand
+letter will ALSO be sent to Shayla — her non-response = Factor (j)
+evidence. Getting them independently = Factor (c) evidence. Both matter.
+
 | Document | Where to Get It | Used For | Status |
 |----------|----------------|----------|--------|
-| **Girls' birth certificates** | State vital records where they were born (likely Michigan). michigan.gov/mdhhs or local county clerk. Cost: ~$34 each. | **Paternity proof** — is DaSean listed as father? This is the #1 question. | ☐ |
-| **Affidavit of Parentage** (if signed) | Michigan DHHS. If DaSean signed one at birth, he has legal paternity. Request certified copy. | Establishes legal father status without court order | ☐ |
-| **Children's Social Security cards** | SSA office. | School enrollment, medical, benefits | ☐ |
-| **Immunization records** | Previous pediatrician or Michigan Care Improvement Registry (MCIR). | School enrollment in Lansing requires current immunizations | ☐ |
-| **School records (Warren charter)** | Contact the charter school directly. Request: enrollment verification, attendance records, report cards, IEP/504 if any, teacher contact info. | Custody — documents current school, DaSean's involvement | ☐ |
-| **Medical records** | Previous pediatrician. Request complete records. | Establishes who makes medical decisions, medical history for new provider | ☐ |
+| **Girls' birth certificates** | **Michigan Vital Records, 333 S Grand Ave, Lansing 48933** (corner of Grand & Kalamazoo). In person by appointment (Tue/Thu 10-2). Drop box: M-F 7-5:30. Online: VitalChek. **$34/each.** DaSean is a parent named on the record = eligible. Bring temp DL. | **Paternity proof** — is DaSean listed as father? School enrollment. Everything. | ☐ **GO THIS WEEK** |
+| **Affidavit of Parentage** (if signed) | Same office — 333 S Grand Ave. On file since June 1, 1997. If DaSean signed one at birth, request certified copy. **$34.** | Establishes legal father status without court order | ☐ **SAME TRIP** |
+| **Children's Social Security cards** | **SSA, 5210 Perry Robinson, Lansing 48911.** Appointment required: call (877) 512-5944. Bring: DaSean's DL, proof of relationship (birth certificate — get that first), girls' ID (school records work). **FREE.** | School enrollment, UTMA accounts, medical, benefits | ☐ **AFTER BIRTH CERTS** |
+| **Immunization records** | **THREE options**: (1) **Ingham County Health Dept**, 5303 S Cedar St, Lansing 48911. $5/record. Call: 517-887-4316. (2) **MCIR request form** — email to MDHHS-ImmunizationRecords@michigan.gov with DaSean's DL copy. 14 business days. (3) **MMSA Lorraine** (old school) — call and request transfer of records. | Lansing school enrollment REQUIRES current immunizations | ☐ **THIS WEEK** |
+| **School records (MMSA)** | Contact MMSA Lorraine directly: 28501 Lorraine Ave, Warren. Request: enrollment verification, attendance, report cards, IEP/504 if any, teacher names. DaSean is a parent = entitled. | Proves DaSean was involved. Transfer records to Lansing school. | ☐ |
+| **Medical records** | Previous pediatrician (Amy Parker DDS for dental; primary care TBD). Request complete records. DaSean is a parent = entitled. | Medical history for new Lansing provider. Shows who scheduled what. | ☐ |
+
+### DOCUMENT ACQUISITION — ACTION PLAN (This Week)
+
+**Trip 1: Vital Records** (333 S Grand Ave — corner of Grand & Kalamazoo)
+- Schedule appointment: Tue or Thu, 10 AM - 2 PM
+- OR use drop box: M-F 7-5:30 (sealed envelope with application, check/MO for $34 x 2 = $68, copy of DaSean's temp DL)
+- Request: **Sahana's birth certificate** + **Allanna's birth certificate**
+- Also request: **Affidavit of Parentage** (if one was filed) — $34
+- Payment: check, money order, credit card, or cash (in person)
+- **Total: ~$102 (2 birth certs + 1 AoP)**
+
+**Trip 2: Ingham County Health Dept** (5303 S Cedar St)
+- Walk in or call 517-887-4316
+- Request: immunization records for both girls
+- Bring: DaSean's temp DL
+- Cost: $5/record = **$10**
+- OR email MCIR form to MDHHS-ImmunizationRecords@michigan.gov (free, 14 days)
+
+**Trip 3: SSA** (5210 Perry Robinson) — AFTER birth certificates in hand
+- Call (877) 512-5944 to schedule appointment
+- Bring: DaSean's temp DL + girls' birth certificates + proof of relationship
+- Request: replacement SSN cards for Sahana + Allanna
+- **FREE**
+
+**Phone Call: MMSA Lorraine** (28501 Lorraine Ave, Warren)
+- Call and request school records transfer
+- DaSean identifies as parent, provides birth date info
+- Request: enrollment history, attendance, report cards, teacher info
+
+### DEMAND LETTER TO SHAYLA — SEND ANYWAY
+
+Even though DaSean can get everything independently, send a written
+demand for ALL of the following via text AND certified mail:
+
+- Girls' birth certificates
+- Girls' Social Security cards/numbers
+- Current immunization records
+- PCA enrollment information (school name, address, start date, schedule, uniform, supplies, transportation)
+- Girls' medical records (pediatrician name, dentist name, insurance cards)
+- Current school contact information
+
+**Why send the demand if we're getting our own copies?**
+1. Her non-response is **documented evidence** of non-cooperation (Factor j)
+2. Every day she doesn't respond, the record grows
+3. If she responds — great, we have the documents faster
+4. If she doesn't — we demonstrate to the judge that she controls
+   all information and refuses to share, while DaSean obtained
+   everything independently through his own initiative
+5. The contrast at CMC: "Your Honor, I texted her. I mailed her.
+   She didn't respond. So I went to Vital Records, the Health
+   Department, and Social Security myself."
 | **Dental records** | Previous dentist if any. | Continuity of care documentation | ☐ |
 
 ### Paternity — THE Critical Question

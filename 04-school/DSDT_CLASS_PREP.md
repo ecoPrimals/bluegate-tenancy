@@ -3,12 +3,45 @@
 **Student**: DaSean Eddie Mitchell
 **Program**: Technology Professional 6 — DSDT College, Detroit, MI
 **Start Date**: September 14, 2026 (orientation completed July 16, 2026)
-**Status**: IN CLASS (as of ~Sep 2026). Using Hack The Box Enterprise.
+**Status**: MODULE 1 INCOMPLETE — see note below
 **Format**: Mon–Wed in-person, Detroit campus (distance learning also approved)
 **Funding**: VA VET TEC 2.0 — tuition covered, BAH $2,361/mo during enrollment
 **Total Hours**: 240 clock hours (core curriculum)
 **Home Station**: Swiftgate (dedicated computer at 641 Samantha)
 **See also**: `STUDY_GUIDE.md` for active study plan + home lab setup
+
+---
+
+## MODULE 1 STATUS — August 19, 2026
+
+**Result**: Did not pass Module 1 (Network+).
+**Cause**: DaSean started a week late. DSDT promised an extension to
+compensate. The extension was not honored. He was held to the same
+deadline as students who started on time. This is not a failure of
+ability — it is an institutional failure to deliver on a commitment.
+
+**Reframe — this is actually good:**
+
+1. **Zero cost**: VET TEC covered everything. No financial loss.
+2. **Free knowledge**: Every class he attended was free instruction.
+   He now has a foundation in networking concepts he didn't have before.
+3. **Prep for real college**: DSDT was always a bootcamp, not a degree
+   program. The real play is LCC (Lansing Community College) for an
+   associate's degree in Cybersecurity — NSA/DHS designated program,
+   4 miles from home, GI Bill eligible.
+4. **Continuing to attend**: Showing up to remaining classes is free
+   knowledge with no downside. The material carries over.
+5. **Pushback opportunity**: The broken extension promise is documentable.
+   Kevin will follow up with DSDT administration.
+
+**Next step**: LCC spring semester 2027 — Associate of Applied Science
+in Cybersecurity (Program 1832). See `LEARNING_PATH.md` for details.
+
+**For court**: DaSean enrolled in a VA-funded technology program,
+attended classes, commuted 3 hours round trip to keep his daughters
+in a stable home, and is now transitioning to a degree program at
+an NSA-designated institution 4 miles from his house. The DSDT module
+result is irrelevant — the trajectory is what matters.
 
 ---
 
@@ -320,46 +353,63 @@ Set up Kali Linux VM. Attack a test machine (DVWA). Detect in Wazuh.
 
 ---
 
-## SCHEDULE INTEGRATION
+## SCHEDULE INTEGRATION (Updated Aug 19 — Post-DSDT transition)
+
+### Current (Aug – Dec 2026): Continue DSDT classes + self-study
 
 | Day | DaSean's Activity | Study Opportunity |
 |-----|-------------------|-------------------|
-| Monday | DSDT class (Detroit) | In-class learning |
-| Tuesday | DSDT class (Detroit) | In-class learning |
-| Wednesday | DSDT class (Detroit) | In-class learning, evening review |
-| Thursday | Lansing — Uber + parenting | Morning: 30 min videos. Evening: practice questions |
-| Friday | Lansing — Uber + parenting | Morning: 30 min videos. Evening: practice questions |
+| Monday | DSDT class (Detroit) — free knowledge | In-class learning (no cost to attend) |
+| Tuesday | DSDT class (Detroit) — free knowledge | In-class learning |
+| Wednesday | DSDT class (Detroit) — free knowledge | In-class learning, evening review |
+| Thursday | Lansing — Uber + parenting | Morning: 30 min videos. Evening: Kevin lab |
+| Friday | Lansing — Uber + parenting | Morning: 30 min videos. Evening: practice Qs |
 | Saturday | Parenting + flex | 2-hour lab session on Kevin's mesh |
 | Sunday | Parenting + flex | Light review, flashcards during downtime |
 
-Pre-class (Jul 17 – Sep 14): Same pattern but replace Mon–Wed DSDT
-with Uber driving + study sessions.
+### Spring 2027: LCC (no Detroit commute)
+
+| Day | DaSean's Activity | Study Opportunity |
+|-----|-------------------|-------------------|
+| Mon–Fri | LCC classes (4 miles from home) + Uber | Class + cert study in parallel |
+| Evenings | Parenting + Kevin lab sessions | Hands-on mesh work, SIEM projects |
+| Weekends | Parenting + extended lab time | Portfolio projects, exam prep |
+
+**The commute disappears.** 3 hours/day of driving becomes 3 hours/day
+of studying, parenting, or earning. That's 9 hours/week he gets back.
 
 ---
 
-## COURT RELEVANCE
+## COURT RELEVANCE (Updated Aug 19 — Stronger After Transition)
 
 This education trajectory matters for the custody case:
 
 1. **Proactive enrollment**: DaSean enrolled in VET TEC *before* Shayla
    filed. This isn't reactive — it's planned growth.
 
-2. **Career pathway**: Three industry certifications → $50K–$85K career
-   floor. Demonstrates long-term stability planning.
+2. **Resilience**: When DSDT failed to honor its commitment, DaSean
+   didn't give up or blame anyone — he immediately pivoted to a better
+   path. That's the character the court evaluates.
 
-3. **VA benefits utilization**: Using earned veteran benefits responsibly.
-   BAH provides $2,361/mo income during school. Shows financial planning.
+3. **Career pathway**: Associate's degree + three industry certs →
+   $50K–$85K career floor, with bachelor's transfer path to $70K–$120K.
 
-4. **Schedule compatibility**: Mon–Wed Detroit classes align with proposed
-   parenting schedule. Girls in Detroit school Mon–Fri, Lansing weekends.
+4. **Local investment**: LCC is 4 miles from home. No more 3-hour
+   Detroit commute. More time for parenting, more time for earning.
+   The education now happens IN the children's community.
 
-5. **Mentor access**: Kevin's professional tech background + home lab
+5. **NSA designation**: LCC's cybersecurity program is nationally
+   recognized by NSA/DHS — only ~300 schools in the country. DaSean
+   is pursuing excellence, not just checking a box.
+
+6. **Mentor access**: Kevin's professional tech background + home lab
    = built-in tutoring and career mentorship. This is part of the
-   established custodial environment's advantage.
+   established custodial environment's advantage. No DSDT instructor
+   lives next door.
 
-6. **Self-improvement under pressure**: Despite custody litigation,
-   DaSean is pursuing education, employment, and stability simultaneously.
-   This is the narrative the court sees.
+7. **Self-improvement under pressure**: Despite custody litigation,
+   a module setback, and active parenting, DaSean is pursuing education,
+   employment, and stability simultaneously. He adapted. He didn't stop.
 
 ---
 

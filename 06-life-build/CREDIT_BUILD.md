@@ -63,35 +63,37 @@ could walk into homeownership with near-zero cash out of pocket.
 
 ## Part 1: Banking Architecture
 
-DaSean currently operates on a debit card. No checking in his name at
-his address. No savings. No accounts for his daughters. No financial
-identity separate from Shayla. That changes this week.
+DaSean currently operates on a debit card and a cleared Navy Federal
+account. No local Lansing bank. No savings structure. No accounts for
+the girls. No financial identity separate from Shayla. That changes
+TODAY (August 22, 2026).
 
 ### The Account Structure
 
-Two institutions, two purposes. This is intentional — the local CU
-builds the mortgage relationship, the military CU leverages veteran
-benefits.
+Two institutions, two purposes. The local CU builds the mortgage and
+auto loan relationship. The military CU leverages veteran benefits.
 
-### Primary Bank: Lake Michigan Credit Union (LMCU)
+### Primary Bank: MSUFCU (Michigan State University Federal Credit Union)
 
-**This is where the mortgage comes from in 12 months.**
+**This is the banking relationship that builds everything.**
 
-LMCU is a **top-ranked MSHDA MI Home Loan participating lender** — one
-of the highest-volume DPA lenders in Michigan. Banking here NOW means:
+MSUFCU is a major MSHDA MI Home Loan participating lender with deep
+Lansing/Ingham County roots. Banking here NOW means:
 - 12 months of deposit history when DaSean applies for a mortgage
 - The lender already sees his income, savings growth, and payment
   patterns
+- Auto loan relationship starts immediately (co-sign with Kevin)
 - Mortgage underwriter has access to the full account picture
-- Relationship lending matters at credit unions — they know him
+- LCC students bank here — aligns with DaSean's educational path
 
 | Detail | Spec |
 |--------|------|
-| Lansing branches | Multiple (check lmcu.org for nearest) |
-| Accounts needed | Checking, savings (×3), UTMA custodial (×2) |
+| Lansing branches | Multiple (msufcu.org for nearest) |
+| Accounts to open | Personal checking, child support operating checking, emergency savings, UTMA ×2 |
 | Fees | Free checking, no minimum balance |
 | Online/mobile banking | Full featured |
-| MSHDA participating | **Yes — top lender** |
+| MSHDA participating | **Yes** |
+| Auto loans | **Yes — co-sign eligible** |
 
 ### Military Bank: Navy Federal Credit Union (NFCU)
 
@@ -125,48 +127,52 @@ Or use **Discover it Secured** as originally planned — still excellent.
 
 | Institution | Role | Mortgage Path |
 |-------------|------|--------------|
-| **LMCU** | Primary banking, all accounts, deposit history | MSHDA MI Home Loan + DPA (primary path) |
+| **MSUFCU** | Primary banking, all accounts, deposit history, auto loan | MSHDA MI Home Loan + DPA (primary path) |
 | **NFCU** | Military credit card, secondary savings | VA loan (if discharge upgraded — best-case path) |
 
 If discharge upgrade comes through: DaSean has a relationship at NFCU
-for the VA loan. If it doesn't: LMCU handles the MSHDA/FHA path with
+for the VA loan. If it doesn't: MSUFCU handles the MSHDA/FHA path with
 12 months of banking history. Either way, he's covered.
 
 ```
-DaSean Mitchell — Banking Architecture
-──────────────────────────────────────
+DaSean Mitchell — Banking Architecture (Updated Aug 22, 2026)
+─────────────────────────────────────────────────────────────
 
-┌─────────────────────────────────┐
-│   PRIMARY CHECKING              │  ← Payroll direct deposit lands here
-│   "Operating Account"           │  ← Auto-pay hub for all bills
-│   Target balance: $500 buffer   │  ← Phone, Discover, Self, groceries
-└──────────┬──────────────────────┘
-           │
-           │ Auto-transfer on each payday
-           │
-     ┌─────┴───────┬──────────────┬──────────────┐
-     ▼             ▼              ▼              ▼
-┌──────────┐ ┌──────────┐ ┌──────────┐ ┌──────────┐
-│ EMERGENCY│ │ UTILITY  │ │ SAHANA   │ │ ALANA    │
-│ SAVINGS  │ │ RESERVE  │ │ SAVINGS  │ │ SAVINGS  │
-│          │ │          │ │ (UTMA)   │ │ (UTMA)   │
-│ Target:  │ │ Target:  │ │          │ │          │
-│ $1,500   │ │ 6 months │ │ $25/mo   │ │ $25/mo   │
-│ by Dec   │ │ of bills │ │ start    │ │ start    │
-│ 2026     │ │ by Dec   │ │          │ │          │
-│          │ │ 2026     │ │          │ │          │
-└──────────┘ └──────────┘ └──────────┘ └──────────┘
+PERSONAL INCOME (Uber, wages)       CHILD SUPPORT (court-ordered)
+        │                                    │
+        ▼                                    ▼
+┌─────────────────────┐      ┌──────────────────────────┐
+│  PERSONAL CHECKING  │      │  CHILD SUPPORT OPERATING │
+│  "DaSean's money"   │      │  "The girls' money"      │
+│                     │      │                          │
+│  Uber deposits      │      │  Court-ordered support   │
+│  Phone, gas, food   │      │  deposits here           │
+│  Car payment        │      │                          │
+│  Personal bills     │      │  Draws: rent, groceries, │
+│                     │      │  Deanna, school, medical │
+└────────┬────────────┘      └──────────┬───────────────┘
+         │                              │
+         ▼                              │ Surplus at month-end
+┌─────────────────┐                     │
+│  EMERGENCY      │              ┌──────┴──────┐
+│  SAVINGS        │              ▼             ▼
+│                 │      ┌────────────┐ ┌────────────┐
+│  Target: $1,500 │      │  SAHANA    │ │  ALLANNA   │
+│  by Dec 2026    │      │  UTMA      │ │  UTMA      │
+│                 │      │            │ │            │
+│  DO NOT TOUCH   │      │  Her money │ │  Her money │
+└─────────────────┘      └────────────┘ └────────────┘
 ```
 
 ### Account Details
 
-| Account | Type | Purpose | Opening Balance | Target |
-|---------|------|---------|----------------|--------|
-| **Primary Checking** | Checking | Payroll deposit, auto-pay hub for all bills. This replaces the debit card as command center. | $50 (Kevin) | $500 floor buffer |
-| **Emergency Savings** | Savings | True emergency only. Don't touch it. Proves financial cushion to court and mortgage lender. | $0 | $1,500 by Dec 2026 |
-| **Utility Reserve** | Savings (separate sub-account or labeled transfer) | Pre-fund months 3–6 of utilities BEFORE they're due. When Phase 2 hits (Month 4), DaSean is already covered. | $0 | **$900–$1,500** (6 months × $150–250/mo utilities) |
-| **Sahana's Account** | UTMA Custodial Savings | DaSean is custodian. Even $25/mo shows intentional savings for her future. | $10 | Ongoing |
-| **Allanna's Account** | UTMA Custodial Savings | DaSean is custodian. Same structure. | $10 | Ongoing |
+| # | Account | Type | Purpose | Opening Balance | Target |
+|---|---------|------|---------|----------------|--------|
+| 1 | **Personal Checking** | Checking | Uber direct deposit, personal bills, auto-pay hub. DaSean's earned income. | $50 | $500 floor buffer |
+| 2 | **Child Support Operating** | Checking | DEDICATED for incoming child support. All child expenses draw from here. Fully auditable. | $25 | Flows through to expenses + UTMAs |
+| 3 | **Emergency Savings** | Savings | True emergency only. Don't touch it. Proves financial cushion to court and mortgage lender. | $100 | $1,500 by Dec 2026 |
+| 4 | **Sahana UTMA** | Custodial Savings | DaSean as custodian. Surplus child support accumulates here. Add SSN when obtained. | $10 | Ongoing |
+| 5 | **Allanna UTMA** | Custodial Savings | DaSean as custodian. Same structure. Add SSN when obtained. | $10 | Ongoing |
 
 ### UTMA Accounts for the Girls
 
@@ -174,20 +180,43 @@ Michigan's Uniform Transfers to Minors Act (MCL 554.521) allows a
 custodian (DaSean) to open savings accounts in each daughter's name.
 DaSean controls the accounts until each girl reaches 18.
 
+**How they work with child support:**
+
+In Michigan, child support is the **child's right**, not the parent's
+(*Evink v Evink*, 214 Mich App 172 (1995)). DaSean is the custodian of
+that right. Child support serves two functions:
+
+1. **Stabilization** — housing, food, childcare, school, medical. These
+   current expenses draw from the Child Support Operating Account.
+2. **Accumulation** — surplus flows to the UTMAs. Savings in the
+   children's names. Transparent, auditable, dedicated.
+
+DaSean uses the operating account for legitimate child expenses (rent at
+Samantha, groceries, compensating Deanna for childcare, school supplies,
+medical). The remainder splits evenly into Sahana's and Allanna's UTMAs.
+
+**Paying Deanna from child support is clean.** She provides childcare
+during DaSean's parenting time. That's a documented child-related
+expense. Child support covering childcare costs is textbook.
+
+**Paying Samantha rent from child support is clean.** The children need
+housing. Rent is a child-related housing cost factored into every
+Michigan child support guideline.
+
 **Why this matters for custody**: DaSean is the parent actively saving
-for his children's future. It's documented. It's in their names. It
-shows long-term thinking, not just day-to-day survival. An attorney
-can point to these accounts and say: "This father opened savings
-accounts for each daughter the same month he was served custody papers.
-That's who he is."
+for his children's future while also transparently funding their current
+needs. The contrast: Shayla collected SNAP, Medicaid, and FIP for
+children in DaSean's care and can't produce a single receipt showing the
+money went to them.
 
 **Why this matters for the girls**: When Sahana turns 18, she has a
-savings account her father started when she was 9. Even if it's $3,000
-by then, the lesson is more valuable than the money.
+savings account her father started when she was 9 — the same summer
+her mother tried to take her away from him. Even if it's $3,000 by
+then, the lesson is more valuable than the money.
 
-Start at $10 each. Increase to $25/mo when income stabilizes. Increase
-again when able. The amount doesn't matter at first — the habit and the
-documentation do.
+Start at $10 each. Pre-support, DaSean contributes $10/week from
+personal income. Once support is ordered, surplus flows automatically.
+The amount doesn't matter at first — the habit and the documentation do.
 
 ---
 
@@ -557,16 +586,44 @@ for conventional options.
 | 12 (June 2027) | 650-690 | Mortgage-ready, Self completes |
 
 These projections assume:
-- Zero missed payments (the single most important factor)
+- Zero missed payments going forward
 - Kevin's AU card has 2+ years clean history
 - Utilization stays under 10% on Discover card
-- Starting from zero (no derogatory marks, no collections)
+- **Collections resolved via pay-for-delete** (see below)
 
-`[CONFIRM WITH DASEAN]`: Does he have ANY existing credit history?
-Old car loan? Student loan? Collections? Anything on his report? This
-changes the strategy — if there are collections, they need to be
-addressed. If there's existing history, we might be further along than
-assumed.
+### CONFIRMED: Credit Report Findings (Equifax, Aug 22, 2026)
+
+DaSean's Equifax report was pulled. Key findings:
+
+| Item | Amount | Status | Action |
+|------|--------|--------|--------|
+| **Allstate** (via collection agency) | $347 | Collection | Pay-for-delete — call, offer full amount for deletion from all 3 bureaus |
+| **Portfolio Recovery** | $792 | Collection | Settle-for-delete — offer 50-60% ($400-475) for full deletion |
+
+**Impact**: Two active collections suppress his score. Deleting
+both could boost 30-50+ points. Combined with new tradelines and
+on-time auto loan payments, 640+ by spring 2027 is achievable.
+
+**Total to clear: ~$750-$1,140**
+
+**Rules for collection calls:**
+1. Do NOT acknowledge the debt until they verify
+2. Ask: "If I pay [amount], will you delete from all 3 bureaus?"
+3. Get the agreement IN WRITING before paying
+4. Pay via money order or cashier's check
+5. Follow up 30-45 days later to confirm deletion
+6. If they refuse deletion: dispute through bureaus
+
+### Adjusted Score Projections (With Collections + Auto Loan)
+
+| Month | Score Range | Key Milestone |
+|-------|-----------|---------------|
+| 0 (Aug 2026) | ~500-520 (est. with collections) | Collections dragging score |
+| 2 (Oct 2026) | 540-580 | Collections deleted, auto loan reporting |
+| 4 (Dec 2026) | 580-620 | AU boost + 4 months perfect history |
+| 6 (Feb 2027) | 600-640 | Building momentum |
+| 9 (May 2027) | 630-660 | MSHDA territory |
+| 12 (Aug 2027) | 650-690 | Mortgage-ready |
 
 ---
 
@@ -627,35 +684,36 @@ DaSean walks into a meeting with an MSHDA-participating lender:
 
 ---
 
-## Immediate Actions (This Week)
+## Immediate Actions (August 22, 2026)
 
-### Day 1: Banking Foundation
-
-| # | Action | Who | Notes |
-|---|--------|-----|-------|
-| 1 | **Open LMCU accounts** — Primary Checking + Emergency Savings + Utility Reserve. Use 641 Samantha address. | DaSean + Kevin (drive to LMCU branch) | This is the future mortgage lender. Start the relationship now. |
-| 2 | **Open Sahana UTMA custodial savings** at LMCU | DaSean (as custodian) | $10 opening deposit |
-| 3 | **Open Allanna UTMA custodial savings** at LMCU | DaSean (as custodian) | $10 opening deposit |
-| 4 | Set up LMCU online banking + mobile app | DaSean | Same visit |
-| 5 | **Call Navy Federal** (1-888-842-6328) — confirm membership eligibility with OTH discharge | DaSean | If yes: open membership ($5 savings). If no: skip to USAA or Discover path. |
-
-### Day 2: Credit Tradelines
+### TODAY: Banking Foundation
 
 | # | Action | Who | Notes |
 |---|--------|-----|-------|
-| 6 | If NFCU accepted: apply for **Navy Federal cashRewards Secured** ($200 deposit from Kevin) | DaSean | Military CU secured card |
-| 6b | If NFCU denied: apply for **Discover it Secured** ($200 deposit from Kevin) | DaSean | Use 641 Samantha address |
-| 7 | Sign up for **Self Credit Builder Medium** ($48/mo) at self.inc | DaSean | Link to LMCU checking |
-| 8 | Kevin: identify best AU card and call issuer to add DaSean | Kevin | Oldest card, lowest balance. Pay to $0 if needed before adding. |
+| 1 | **Open MSUFCU accounts** — Personal Checking + Child Support Operating Checking + Emergency Savings | DaSean + Kevin at MSUFCU branch | Use 641 Samantha address. Bring temp license + SSN + lease. |
+| 2 | **Open Sahana UTMA custodial savings** at MSUFCU | DaSean (as custodian) | $10 opening deposit. Add SSN when obtained. |
+| 3 | **Open Allanna UTMA custodial savings** at MSUFCU | DaSean (as custodian) | $10 opening deposit. Add SSN when obtained. |
+| 4 | Set up MSUFCU online banking + mobile app | DaSean | Same visit |
+| 5 | **Ask about auto loan** — co-sign with Kevin (690 FICO) | DaSean + Kevin | Bring Kevin's federal tax return. Target $8K-$12K vehicle. |
+| 6 | Route Uber direct deposit to MSUFCU personal checking | DaSean | Uber Driver app → Settings → Payment → Banking |
 
-### Day 3: Phone + Automation
+### This Weekend: Credit Tradelines + Collections
 
 | # | Action | Who | Notes |
 |---|--------|-----|-------|
-| 8 | **Metro by T-Mobile** — 3 lines, DaSean as primary | DaSean + Kevin at store | Auto-pay from new checking |
-| 9 | Set up **auto-transfers** on payday schedule (see Part 2) | DaSean | Emergency, utility reserve, girls' accounts |
-| 10 | Set up **Experian Boost** — connect new checking | DaSean | Free, immediate |
-| 11 | Set **all bills to auto-pay** from new checking | DaSean | Phone, Self, Discover — never miss a payment |
+| 7 | Apply for secured credit card (NFCU cashRewards or Discover it Secured) | DaSean | $200 deposit from Kevin, link to MSUFCU checking |
+| 8 | Sign up for **Self Credit Builder Medium** ($48/mo) at self.inc | DaSean | Link to MSUFCU personal checking |
+| 9 | Kevin: identify best AU card and call issuer to add DaSean | Kevin | Oldest card, lowest balance. Pay to $0 if needed. |
+| 10 | **Call Allstate collection** — negotiate pay-for-delete ($347) | DaSean | Get deletion agreement IN WRITING before paying |
+| 11 | **Call Portfolio Recovery** — negotiate settle-for-delete ($792) | DaSean | Offer 50-60%, get deletion agreement IN WRITING |
+
+### Next Week: Automation + Phone
+
+| # | Action | Who | Notes |
+|---|--------|-----|-------|
+| 12 | Set up **auto-transfers** on Uber payday schedule (savings + UTMAs) | DaSean | See BANKING_ACTION_PLAN.md for amounts |
+| 13 | Set up **Experian Boost** — connect MSUFCU checking | DaSean | Free, immediate |
+| 14 | Set **all bills to auto-pay** from MSUFCU personal checking | DaSean | Phone, Self, Discover — never miss a payment |
 
 ### Ongoing Rules
 
@@ -691,14 +749,17 @@ Every piece of this financial architecture is evidence a court can see:
 
 **The contrast with Shayla's financial picture:**
 
-| DaSean (documented) | Shayla (opaque) |
+| DaSean (documented, transparent) | Shayla (opaque, non-compliant) |
 |---|---|
-| Five bank accounts, transparent | Swore income "N/A" on court filing |
-| Automated savings for daughters (UTMA) | Requested child support from stay-at-home parent |
-| Credit-building plan with timeline | Employed at Lake Trust — undisclosed |
-| Path to homeownership (Spokane Ave) | Living at parents' house ($68K mortgage) |
-| Phased rent → utilities → market rate | Let prior lease default; girls lost belongings |
-| Every dollar documented | Funded Senegal trip while household was unstable |
+| 5 MSUFCU accounts opened Aug 22, 2026 | Swore income "N/A" on court filing |
+| Child support operating account — every dollar tracked | Collected SNAP/Medicaid/FIP for kids she didn't have |
+| 2 UTMAs in daughters' names — accumulating | Requested child support from primary caregiver |
+| Auto loan co-signed (building credit + reliable transport) | Left DaSean without a car, charged him to use hers |
+| Collections identified and being resolved | Employed at Lake Trust CU — undisclosed financial position |
+| Emergency savings funded | Living at parents' house, benefits flowing to Dresden |
+| Deanna compensated for childcare from operating account | Used Deanna for free childcare, sent EBT groceries to Dresden |
+| Path to homeownership (Spokane Ave, DPA stacked) | Let prior lease default; girls lost belongings |
+| Every dollar documented from day one | Funded Senegal trip while household was unstable |
 
 One parent is hiding their financial life. The other is building one
 from scratch in the open.
@@ -715,6 +776,11 @@ predates the litigation.
 ---
 
 *Created: June 23, 2026*
+*Updated: August 22, 2026 — MSUFCU confirmed as primary bank, child
+support operating account added, UTMAs split to two per child,
+collections identified (Allstate $347 / Portfolio Recovery $792),
+auto loan co-sign strategy with Kevin added, score projections
+adjusted for collections + auto loan tradeline*
 *Target: 641 Spokane Ave acquisition — June/July 2027*
 *Every dollar spent on credit building comes back. The deposit is
 refunded. The Self money is saved. The daughters' accounts grow.

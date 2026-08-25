@@ -18,7 +18,7 @@ each field. Print 1 copy. DaSean signs in blue ink.
 **Section 1 — Children's names and addresses:**
 
 Child 1:
-- Name: Sahana Sage Mitchell - DOB: 05/07/2017
+- Name: Sahana Saige Mitchell - DOB: 05/07/2017
 - Present address: 641 Samantha Ave, Lansing, MI 48910
 
 Child 2:
@@ -27,7 +27,7 @@ Child 2:
 
 **Section 2 — Where children lived last 5 years:**
 
-Sahana Sage Mitchell:
+Sahana Saige Mitchell:
 - June 13, 2026 to present: 641 Samantha Ave, Lansing, MI 48910 (with Defendant)
 - Feb 2026 to June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201 (with Defendant, paternal grandmother's residence)
 - 2020 to Feb 2026: 37055 Bradford Rd Apt 214, Sterling Heights, MI (with both parents)
@@ -139,7 +139,7 @@ Leave unchecked.
 
 | Field | Child 1 | Child 2 |
 |-------|---------|---------|
-| 47a. Name | Sahana Sage Mitchell | Allanna Star Mitchell |
+| 47a. Name | Sahana Saige Mitchell | Allanna Star Mitchell |
 | 47a. Sex | F | F |
 | 47b. Birth date | 05/07/2017 | 01/14/2019 |
 | 47c. Age | 9 | 7 |
@@ -179,7 +179,7 @@ DaSean signs and dates. This is under penalty of perjury.
 **Your relationship:** Father (check Father)
 
 **Children:**
-1. Sahana Sage Mitchell, DOB 05/07/2017
+1. Sahana Saige Mitchell, DOB 05/07/2017
 2. Allanna Star Mitchell, DOB 01/14/2019
 
 **Services requested:** Establishment and enforcement of child support
@@ -212,6 +212,10 @@ DaSean signs and dates. This is under penalty of perjury.
 
 ### Amended FOC 23 — What Changed Since July 10
 
+**STATUS: NOT YET FILED.** Original went with Jul 10 counterclaim.
+Reply Brief + Preservation Notice e-filed Aug 17. Amended FOC 23
+was planned for Aug 18 batch but did not go out. **FILE THIS WEEK.**
+
 File an AMENDED Verified Statement reflecting current info. Changes:
 
 | Field | Original (Jul 10) | Updated (Aug) | Why |
@@ -220,6 +224,20 @@ File an AMENDED Verified Statement reflecting current info. Changes:
 | Employer | Homegrown + DSDT | Uber (self-employed) + DSDT | Homegrown ended; Uber current |
 | Gross weekly income | $280/wk + BAH | ASK DASEAN — Uber avg | Must be current and honest |
 | Shayla public asst | Yes (SNAP) | Yes (SNAP + Medicaid eff 05/01) | Medicaid confirmed via her Doc 6 |
+| Shayla employer | Lake Trust CU | Lake Trust CU | Now confirmed from her own filing ("breadwinner") |
+
+**ADD COVER NOTE**: Defendant's Amended Verified Statement is filed to
+update employment and income information and to correct information
+that was prejudicially provided by Plaintiff. Plaintiff's original
+Verified Statement (FOC 23, filed June 13, 2026) listed Defendant's
+income as "N/A" and employer as "N/A" — while Plaintiff simultaneously
+possessed four (4) MDHHS employment notifications about Defendant
+(Doc 6, pp.4-36). Plaintiff also listed Defendant's mailing address
+with an incorrect zip code (48810, not 48910), and left her own
+employer and income fields entirely blank despite full-time employment
+at Lake Trust Credit Union. Defendant files this Amended Statement
+in the interest of full transparency and respectfully notes that
+Plaintiff has not done the same.
 
 Label it: "DEFENDANT'S AMENDED VERIFIED STATEMENT" at top.
 DaSean signs under oath. No notary needed (FOC 23 = perjury, not notarized).

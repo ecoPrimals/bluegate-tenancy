@@ -945,7 +945,7 @@ division Friday morning for correct process.
 #### DaSean's Kitchen Table Answers
 
 **Children's full names and birth details**:
-- Sahana Sage Mitchell, DOB 05/07/2017, born at Henry Ford West
+- Sahana Saige Mitchell, DOB 05/07/2017, born at Henry Ford West
   Bloomfield Hospital
 - Allanna Star Mitchell, DOB 01/14/2019, born at Henry Ford West
   Bloomfield Hospital
@@ -1596,6 +1596,238 @@ continues as logistics/legal support and strategic advisor.
 
 ---
 
-*Last updated: August 10, 2026*
-*Journal format shift: day-to-day → general arc*
+---
+
+## Sunday, August 24, 2026 — Kevin's Recon + Sahana's Tears
+
+### Kevin's Instinct Run (~11:00 AM → Detroit)
+
+Kevin woke up with a feeling something was off with the
+upcoming handoff. Mentioned it to Heather — she felt it too.
+Kevin got in the truck around 11:00 AM and drove to Detroit
+to check three locations and do the Monday handoff prep.
+
+**Stop 1: Eastpointe (Crowder's) — ~1:00 PM**
+- No car at the house
+- No sign of Shayla. No sign of Tunezha.
+- Photos taken.
+
+**Stop 2: 17370 Dresden — ~1:10 PM**
+- Nice house with patio and pergola.
+- Simone's car present. Marquita's car present.
+- Leon's car ABSENT (family may be at church).
+- NO SIGN OF SHAYLA. Her car is not at Dresden.
+- Photos taken.
+
+**Stop 3: Purpose Charter Academy (10101 E Canfield)**
+- Building looks like a prison for kids.
+- Surrounding area is less dangerous than the crime stats
+  suggested — girls will be physically safe.
+- Educational quality remains a concern — they will fall behind.
+- Photos taken.
+
+**Assessment**: Shayla's car is at none of her three known
+locations (Eastpointe, Dresden, Bradford is vacated). Kevin's
+bet: she is out of state. DaSean has had ZERO contact with
+anyone regarding the Monday handoff.
+
+### At Cornerstone (~afternoon)
+
+Kevin arrives at Deanna's. DaSean and the girls are there.
+
+**Shayla calls the girls' phone** demanding to talk to DaSean.
+Claims he is "bullying her." (No contact has been made by
+DaSean or Kevin to Shayla since the "do not contact me"
+message of August 18.)
+
+Kevin and DaSean talk. Plan the car loan. Walk through the
+house together.
+
+**SAHANA**: When Kevin walked into the house, Sahana was quiet.
+Processing. When she saw her dad, she burst into tears. She
+had been told by her mom that she wasn't being picked up until
+tomorrow (Tuesday). The quiet was a child steeling herself.
+The tears were relief.
+
+**Key evidence**: Sahana's emotional reaction upon seeing her
+father — spontaneous, raw, and uncoached — is the single most
+powerful piece of evidence in this case. No filing can fake
+what a 9-year-old's tears show a judge.
+
+### The Handoff Problem
+
+- Sunday is the current exchange window. Shayla has
+  communicated NOTHING to DaSean about logistics.
+- She told the girls (not DaSean) that pickup is Monday.
+- DaSean found out from his daughters, not from their mother.
+- Pattern: she communicates custody logistics THROUGH THE
+  CHILDREN, not to the co-parent.
+
+### Late Night (~midnight, Sunday into Monday)
+
+Another text arrives. Shayla is calling again via the girls'
+phone. Claims she "never left town." (Her car was at none of
+her three known addresses at 1:00 PM Sunday.)
+
+DaSean decides to stay in Detroit for the Monday handoff and
+to visit his grandfather. Kevin will head to the MSUFCU
+Detroit branch Monday to open accounts.
+
+---
+
+## Monday, August 25, 2026 — Action Day
+
+### Kevin's Plan
+- [ ] MSUFCU Detroit branch — open DaSean's accounts
+      (Personal Checking, Child Support Operating, Emergency
+      Savings, Sahana UTMA, Allanna UTMA)
+- [ ] Pride calls — Lori Hagle (483-6811), Marissa Berry
+      (483-6258), Sgt. Bacigal (483-6847) if needed
+- [ ] FOIA request for Pride assault — submit electronically
+- [ ] Monitor handoff situation
+
+### DaSean's Plan
+- [ ] Stay in Detroit for handoff
+- [ ] Visit grandfather
+- [ ] MSUFCU accounts with Kevin if timing works
+- [ ] Document any handoff communications or lack thereof
+
+---
+
+---
+
+## Monday, August 25, 2026 — The Letter Drops
+
+### Custody Exchange — Shayla Forfeits
+
+Simone Smith texted DaSean attempting to swap custody weeks
+on Shayla's behalf. Simone is still actively relaying and
+blocking for Shayla — acting as intermediary instead of
+Shayla contacting DaSean directly.
+
+DaSean's answer: No. Shayla forfeits this week. Next week
+is his custody week per the alternating schedule. He is not
+rearranging the schedule because Shayla failed to communicate
+or appear for her own exchange.
+
+**Pattern continues**: Shayla routes custody logistics through
+Simone, not directly to DaSean. The same pattern documented
+in the interrogatories, the coversheet, and the intel
+assessment. She will not communicate with the father of her
+children.
+
+### Kevin Delivers the Intro Letter — In Person
+
+DaSean read the intro letter. This was the last straw for
+him. Kevin signed it.
+
+Kevin drove to 17370 Dresden and hand-delivered the letter.
+
+**At the door**: A note on the front door instructs visitors
+to go to the side door and knock hard. Kevin followed the
+instructions. He knocked hard on the side door. Children
+inside began crying. Kevin knocked again. Announced he was
+leaving a letter. Left the letter.
+
+Simone was confirmed inside — she had been texting DaSean
+approximately 10 minutes before Kevin arrived. She did not
+open the door. She did not acknowledge the delivery.
+
+**Delivery method**: Hand-delivered to the residence at
+17370 Dresden St, Detroit, MI 48205. Not a court filing —
+a personal letter from Kevin Mok to the Smith household.
+No formal service required.
+
+**Note**: Kevin followed the posted instructions on the door
+("go to side door and bang hard"). He announced his purpose
+(leaving a letter). He did not enter the home. He left the
+letter and departed.
+
+### Decision: GO on Litigation Packet
+
+DaSean has read and approved the filings. Kevin is preparing
+the Kevin v. Smiths complaint for filing at Ingham County
+Circuit Court. The intro letter is now at Dresden. The
+complaint and coversheet follow.
+
+---
+
+### Monday, August 25, 2026 — Banking Pivot
+
+**MSUFCU rejected DaSean.** Kevin and DaSean stopped at the
+MSUFCU Detroit branch to open accounts. DaSean's credit was
+too low — the two collections ($347 Allstate, $792 Portfolio
+Recovery) and thin file killed it.
+
+**Pivot**: Kevin signed up for Navy Federal Credit Union
+membership the same day. NFCU becomes the primary banking
+hub for DaSean's financial architecture. Kevin's NFCU membership
+enables the co-signed auto loan — the most critical near-term
+need (eliminating the rental car expense).
+
+**What this means for the case**: The MSUFCU rejection is
+actually favorable evidence. It shows DaSean tried to build
+financial infrastructure, was honest about his credit situation,
+and pivoted immediately rather than giving up. The reason his
+credit is damaged? Insurance on Shayla's car and a wedding
+she demanded. Her financial abuse created his credit problem.
+He's fixing it with a veteran brother's help.
+
+**Next steps**:
+- Apply for NFCU auto loan (Kevin co-sign) this week
+- Open NFCU sub-accounts (child support operating, emergency
+  savings, UTMAs)
+- Get the car before PCA Back to School Bash (Aug 29)
+- Call collections (Allstate, Portfolio Recovery) for pay-for-delete
+- Revisit MSUFCU in 6 months with clean credit and NFCU history
+
+### Tuesday, August 26, 2026 — Handoff + Leon Appears + Amir Calls
+
+**The handoff**: Shayla picked up the girls. She stayed in the
+truck. Leon knocked at Cornerstone. DaSean did not interact
+with Shayla directly — once again, she routed the exchange
+through family. This is the same pattern she has used since
+blocking his phone: intermediaries handle what she won't face.
+
+**Leon's first direct involvement**: This is the first documented
+instance of Leon A. Smith personally participating in a custody
+exchange. He is no longer a passive household member — he is an
+active participant in the logistics of this custody case. This
+strengthens Count IV (unjust enrichment) in Kevin's complaint:
+Leon is not a bystander who happened to benefit. He is directly
+involved in the arrangement he profits from.
+
+**Shayla in the truck**: She will not face DaSean. She will not
+speak to him. She hides in a vehicle while her father does the
+handoff. The woman who filed 192 pages of accusations against
+him cannot look at him.
+
+**DaSean asks Kevin to hold**: DaSean asked Kevin to hold the
+civil complaint. He wants to give space and peace. He is
+protecting the Smith family — even now, after everything they
+have done. Kevin agreed to pause, but is not convinced the
+Smiths will reciprocate. The complaint remains ready to file.
+The GO packet is complete. The jury demand is in. DaSean's
+restraint is evidence of his character — and will be presented
+as such if filing becomes necessary.
+
+**Amir calls DaSean**: While Kevin and DaSean were at the bank
+(NFCU), Simone's son Amir called DaSean to talk. Amir is still
+maintaining the relationship with DaSean — the man who babysat
+him, fed him, and cared for him. Shayla decided Kevin and
+DaSean's relationships with the Smith children were worthless.
+The children disagree. Amir's call is evidence that the bonds
+DaSean built are real, enduring, and valued by the children
+themselves — even as the adults around them try to sever them.
+
+**At the beginning**: DaSean had said he'd prefer to deal with
+Leon directly. That was months ago. Leon is finally showing up
+at Cornerstone — but only as a silent courier, not a co-parent
+seeking resolution. Far too little. Far too late. Unless Leon
+acts in the next week, the complaint moves forward.
+
+---
+
+*Last updated: August 26, 2026 (early morning)*
+*Journal format shift: day-to-day → general arc → resumed day-to-day for active period*
 *Kevin to fill in specific dates marked with <!-- KEVIN --> tags*

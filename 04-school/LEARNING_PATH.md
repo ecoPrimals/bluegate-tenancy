@@ -2,9 +2,10 @@
 
 **Starting Point**: Smartphone-native user with a tablet/laptop and
 a Linux machine being built by Kevin.
-**Goal**: Not just passing DSDT certs — becoming Kevin's cybersecurity
+**Goal**: Not just passing certs — becoming Kevin's cybersecurity
 expert who *understands* computation from first principles.
-**Timeline**: Pre-class (Jul 17 – Sep 14) and ongoing
+**Timeline**: Ongoing — LCC Spring 2027 enrollment is the next milestone
+**Updated**: August 19, 2026 — DSDT → LCC transition
 
 ---
 
@@ -55,6 +56,154 @@ DSDT starts. Kevin is available for questions but DaSean works
 through the errors himself first. The struggle is the learning.
 
 Kevin has a physical copy from his MSDS prep. Hand it over.
+
+---
+
+## WHY LCC > DSDT — THE FULL COMPARISON
+
+**Updated August 19, 2026** — DSDT Module 1 incomplete (extension
+promised, not honored). This is not a setback. It's a course correction
+to a better path.
+
+### What DSDT Would Have Given DaSean
+
+| Category | DSDT (Bootcamp) |
+|----------|----------------|
+| **Credential** | 3 CompTIA certs (Network+, Security+, CySA+) — no degree |
+| **Total hours** | 240 clock hours (~10 weeks) |
+| **Pace** | Sprint — one module fails, you're behind with no recovery |
+| **Commute** | 3-hour round trip, Detroit, Mon-Wed |
+| **Academic credit** | None — clock hours don't transfer |
+| **Transfer path** | Dead end — can't build on it |
+| **Exam prep** | Classroom + Hack The Box labs |
+| **Career services** | Detroit-focused employer network |
+| **Cost to DaSean** | $0 (VET TEC) — but BAH stops when enrollment ends |
+| **What went wrong** | Started 1 week late; promised extension not honored |
+
+### What LCC + Kevin Gives DaSean
+
+| Category | LCC (Degree) + Kevin (Mentorship) + Independent Certs |
+|----------|------------------------------------------------------|
+| **Credential** | **Associate of Applied Science in Cybersecurity** — a DEGREE — plus the same 3 CompTIA certs taken independently |
+| **Total credits** | ~60 (full associate's degree) |
+| **Pace** | Semester-based — time to absorb, retake if needed, no bootcamp pressure |
+| **Commute** | 4 miles from home |
+| **Academic credit** | Full transferable credits — LCC → MSU bachelor's is a documented path |
+| **Transfer path** | MSU cybersecurity / CS bachelor's with GI Bill |
+| **Exam prep** | Kevin's home lab (live mesh network) + Professor Messer (free) + hands-on projects. Better than DSDT's classroom. |
+| **Career services** | LCC veteran services + Michigan Works (already registered) + Lansing employers (State of MI, Consumers Energy) |
+| **Cost to DaSean** | Pell Grant covers most/all tuition (regardless of discharge status). GI Bill covers everything if COD/upgrade comes through. |
+| **NSA designation** | LCC is an **NSA/DHS Center of Academic Excellence in Cyber Defense** — only ~300 schools in the country. DSDT has no comparable designation. |
+
+### The Certs Don't Require a School
+
+This is the key insight: **CompTIA exams are open to anyone.** You
+don't need DSDT or any school to register and sit for Network+,
+Security+, or CySA+. The exams are vendor-administered at Pearson VUE
+testing centers. Kevin can prep DaSean better than DSDT did — he has
+the lab, the books, and the professional background.
+
+| Exam | Fee | Study Source | Timeline |
+|------|-----|-------------|----------|
+| **Network+ (N10-009)** | $369 | Kevin's mesh + Professor Messer (free) + DSDT knowledge retained | Spring 2027 (alongside LCC) |
+| **Security+ (SY0-701)** | $404 | Kevin + Professor Messer + LCC coursework overlap | Summer 2027 |
+| **CySA+ (CS0-004)** | $404 | Kevin's Wazuh SIEM lab + LCC AAS coursework | Fall 2027 |
+| **Total exam fees** | **$1,177** | Potentially covered by veteran benefits, CompTIA academic vouchers, or Michigan Works WIOA funding | |
+
+**Cost reduction options:**
+- CompTIA Academic Store: ~40% discount with LCC student ID
+- Michigan Works WIOA: may cover exam vouchers for veterans
+- VET TEC: even though DSDT module failed, existing vouchers may carry
+- VA VR&E (Chapter 31): covers exam fees if enrolled in rehab program
+
+### What LCC Teaches That DSDT Doesn't
+
+LCC's Cybersecurity AAS (Program 1832) includes:
+
+| LCC Course | DSDT Equivalent | The Difference |
+|------------|----------------|---------------|
+| Linux OS | Brief mention in Network+ | Full course — DaSean learns the OS cybersecurity RUNS on |
+| Python Programming | Not covered at DSDT | The language of automation, scripting, and security tools |
+| Ethical Hacking | Not in Tech Pro 6 | Offensive security — understand attacks to defend against them |
+| System Defense | Partly in CySA+ | Dedicated course, deeper than cert coverage |
+| Incident Response | Partly in CySA+ | Full course with methodology, not just exam objectives |
+| Risk Management | Brief in Security+ | Business context — how to communicate risk to leadership |
+| Cloud Security (AWS) | Not covered at DSDT | Where every company is moving. AWS cert-adjacent. |
+| IT Security Foundations | Spread across 3 certs | Unified foundation course before specializing |
+| A+ Prep | Not in Tech Pro 6 | Hardware fundamentals — the physical layer DaSean built with Kevin |
+
+### The MSU Transfer Path
+
+After LCC's AAS, DaSean can transfer to MSU for a bachelor's:
+
+| Step | What | Timeline |
+|------|------|----------|
+| 1 | LCC Cybersecurity AAS | Spring 2027 – Spring 2028 (~4 semesters) |
+| 2 | MSU transfer (Computer Science or Information Technology) | Fall 2028 |
+| 3 | Bachelor's degree | ~2 more years (with transfer credits) |
+| 4 | Career floor with BS + certs + veteran status | $70K–$120K |
+
+MSU is 6 miles from 641 Samantha. DaSean can pursue a bachelor's
+degree while his daughters are in Lansing schools. The entire
+education path — LCC through MSU — happens within 10 miles of home.
+
+**GI Bill at MSU**: If discharge is upgraded to General or Honorable,
+Post-9/11 GI Bill covers MSU in-state tuition + BAH + book stipend.
+Even with the OTH, VET TEC approval is a COD precedent that helps.
+
+### Kevin's Role — The Multiplier DSDT Can't Match
+
+DSDT gave DaSean a classroom. Kevin gives DaSean an apprenticeship.
+
+| What Kevin Provides | Why It's Better Than DSDT |
+|--------------------|--------------------------| 
+| **Live mesh network** | Real traffic, real devices, real configurations. DSDT uses Hack The Box (virtual). Kevin's lab is physical infrastructure DaSean can touch. |
+| **Wazuh SIEM deployment** | DaSean will deploy and operate an actual SIEM on the mesh. Most DSDT students never touch a real SIEM until their first job. |
+| **Hardware curriculum** | DaSean has already built a PC with Kevin. DSDT doesn't teach hardware. |
+| **Python mentorship** | Kevin's MSDS background means Python is native. DaSean learns scripting from a working data scientist, not a cert instructor. |
+| **LPTHW + first principles** | Kevin's teaching method (binary → boolean → gates → CPU → code) gives DaSean understanding that no bootcamp provides. |
+| **Portfolio projects** | Network map, Pi-hole, Wireshark analysis, Linux hardening, Wazuh deployment, simulated IR — 6 portfolio items DSDT doesn't produce. |
+| **Military translation** | Kevin served with DaSean. He translates military concepts (COMSEC → encryption, radio nets → network topology) in a way no civilian instructor can. |
+| **Daily access** | Kevin is next door. Not a 3-hour commute. Not office hours. DaSean walks over with a question and gets hands-on help immediately. |
+
+### The Combined Stack — What DaSean Will Have
+
+By end of 2028 (conservative):
+
+| Credential | Source | What It Proves |
+|-----------|--------|---------------|
+| **High School Diploma** | Alternative program, Detroit | Persistence |
+| **GED** | Independent — passed as insurance | Initiative |
+| **Medical Assisting Diploma** | Everest Institute | Healthcare foundation |
+| **ASVAB scores** | US Army | Cognitive capability (federal standardized test) |
+| **US Army Infantry / RTO** | 25th ID, Schofield Barracks | 3+ years active duty, trusted with commander's comms |
+| **Combat Lifesaver** | Army certification | Medical emergency response |
+| **CompTIA Network+** | Independent exam (Kevin prep) | Networking fundamentals |
+| **CompTIA Security+** | Independent exam (Kevin prep) | Security fundamentals — DoD 8570 IAT Level II |
+| **CompTIA CySA+** | Independent exam (Kevin prep) | Cybersecurity analyst — the job cert |
+| **Cybersecurity AAS** | LCC (NSA/DHS designated) | Associate's degree from a nationally recognized program |
+| **Portfolio** | Kevin's lab projects | 6+ documented projects on live infrastructure |
+| **Bachelor's (if pursued)** | MSU transfer | Four-year degree, veteran preference |
+
+DSDT would have given him items 7-9 and nothing else.
+
+### For Court
+
+The education narrative is stronger now than it was yesterday:
+
+> DaSean enrolled in a VA-funded technology program at DSDT College
+> and commuted 3 hours round trip to keep his daughters in a stable
+> home. When DSDT failed to honor a promised extension, he did not
+> give up — he immediately transitioned to Lansing Community College,
+> an NSA/DHS designated Center of Academic Excellence in Cyber Defense,
+> located 4 miles from the children's residence. He is pursuing an
+> Associate of Applied Science in Cybersecurity with a clear transfer
+> path to Michigan State University. His next-door neighbor and mentor,
+> Kevin Mok — a data scientist and fellow Army veteran — provides
+> daily hands-on instruction using a professional-grade home
+> cybersecurity lab. DaSean's education trajectory demonstrates
+> sustained commitment to self-improvement, financial stability, and
+> building a career that can support his daughters long-term.
 
 ---
 
@@ -353,18 +502,20 @@ independently. Apply for Coursera financial aid (takes ~15 days to
 approve) and the full program is free. Completing it also prepares
 DaSean for A+ if he wants that cert later.
 
-### Tier 2: DSDT Program (Sep 2026 – ~Mar 2027)
+### Tier 2: Independent Certs + LCC (Spring 2027 – Fall 2027)
 
-| Cert | Exam | Covered by VET TEC |
-|------|------|--------------------|
-| **CompTIA Network+** | N10-009 | Yes |
-| **CompTIA Security+** | SY0-701 | Yes |
-| **CompTIA CySA+** | CS0-004 | Yes |
+| Cert | Exam | Prep Source | When |
+|------|------|-----------|------|
+| **CompTIA Network+** | N10-009 | Kevin's mesh + DSDT foundation + Professor Messer | Spring 2027 |
+| **CompTIA Security+** | SY0-701 | Kevin + Professor Messer + LCC coursework | Summer 2027 |
+| **CompTIA CySA+** | CS0-004 | Kevin's Wazuh lab + LCC AAS coursework | Fall 2027 |
 
-These are the program deliverables. VET TEC covers tuition and exam
-vouchers. Security+ alone satisfies DoD 8570 IAT Level II.
+DaSean takes these independently at Pearson VUE. Kevin preps. LCC
+coursework overlaps with 70%+ of the material. Security+ alone
+satisfies DoD 8570 IAT Level II. Exam fees: check CompTIA academic
+discount with LCC student ID (~40% off) or Michigan Works WIOA.
 
-### Tier 3: Post-DSDT Advancement (2027+)
+### Tier 3: Post-AAS Advancement (2028+)
 
 | Cert | What It Opens | Prerequisites |
 |------|--------------|---------------|
@@ -400,13 +551,30 @@ attends. LCC is ~4 miles from 641 Samantha.
 | **Cybersecurity AAS** (1832) | ~60 | Everything above + Ethical Hacking, System Defense, Incident Response, Risk Management, Cloud (AWS) | Associate degree, NSA-validated |
 | **Cybersecurity Advanced CC** (1845) | 13 | Ethical Hacking, System Defense, Incident Response, Risk Management | For working IT professionals |
 
-**Strategy**: After DSDT (or in parallel), DaSean can use remaining
-GI Bill benefits at LCC to stack the AAS degree on top of his DSDT
-certs. An NSA-designated cybersecurity AAS + three CompTIA certs +
-veteran status = extremely competitive candidate.
+**Strategy — ACTIVE PLAN (as of Aug 19, 2026)**: DSDT Module 1
+incomplete (extension promised, not honored — not DaSean's fault).
+DSDT reframed as free prep class. LCC is now the primary degree path.
 
-LCC contact: 517-267-6406 (CIT program)
-Fall 2026 registration is open.
+**Spring 2027 enrollment** — Associate of Applied Science in
+Cybersecurity (Program 1832). ~60 credits. NSA/DHS designated.
+4 miles from 641 Samantha. GI Bill eligible (pending COD/upgrade).
+Pell Grant eligible regardless of discharge status.
+
+An NSA-designated cybersecurity AAS + DSDT networking fundamentals +
+veteran status = extremely competitive candidate. The DSDT coursework
+(even incomplete) gave him a head start on Network+ concepts that
+LCC's curriculum builds on.
+
+**LCC contact**: 517-267-6406 (CIT program)
+**Spring 2027 registration**: typically opens Oct/Nov 2026
+
+**To-do**:
+- [ ] Apply to LCC (free application)
+- [ ] Meet with LCC veterans certifying official
+- [ ] FAFSA application (Pell Grant)
+- [ ] Request DSDT transcript (completed coursework)
+- [ ] Tour campus / meet CIT faculty
+- [ ] Confirm spring start date and class schedule
 
 ### Michigan State University (MSU)
 

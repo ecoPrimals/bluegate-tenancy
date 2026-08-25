@@ -12,7 +12,7 @@
 - **Shayla Smith** (Plaintiff): Black female, DOB 08/17/1995, maiden name Smith. ~5'2", ~180 lbs, brown eyes. Employed at Lake Trust Credit Union (financial institution). Lives at 17370 Dresden, Detroit MI 48205 (her mother's house). Filed pro se custody complaint June 13, 2026. Previously told Heather she "doesn't have a supportive family" — contradicts filing claiming kids live at her mom's house.
 - **Shayla's family**: Mother (owns 17370 Dresden), Simone Smith (sister, mother of Journey + Amir — NOT Shayla's kids).
 - **DaSean's family**: MeeMaw (grandmother figure, owns 3409 Cornerstone Blvd), bio mom (also at Cornerstone), cousin Eric.
-- **Children**: Sahana Sage Mitchell (F, DOB 05/07/2017, age 9) and Allanna Star Mitchell (F, DOB 01/14/2019, age 7). Both born at Henry Ford West Bloomfield Hospital. Currently reside with DaSean at 641 Samantha, Lansing. Have been there continuously since ~June 13, 2026.
+- **Children**: Sahana Saige Mitchell (F, DOB 05/07/2017, age 9) and Allanna Star Mitchell (F, DOB 01/14/2019, age 7). Both born at Henry Ford West Bloomfield Hospital. Currently reside with DaSean at 641 Samantha, Lansing. Have been there continuously since ~June 13, 2026.
 
 ---
 

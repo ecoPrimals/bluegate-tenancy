@@ -23,11 +23,13 @@ BASIS
 1. MCR 2.305(A)(1) provides that an unrepresented party may
 move the court for issuance of non-party discovery subpoenas.
 
-2. On _____________, 2026, this Court authorized issuance of
-discovery subpoenas to four individual non-parties. This
-supplemental motion seeks subpoenas to institutional record
-holders whose documents are directly relevant to contested
-issues that Plaintiff has refused to address in her own filings.
+2. Defendant has concurrently filed a Motion for Non-Party
+Discovery Subpoenas seeking production from four individual
+non-parties (Simone Smith, Leon A. Smith, Marquita L. Smith,
+and Tunezha Crowder). This supplemental motion seeks subpoenas
+to institutional record holders whose documents are directly
+relevant to contested issues that Plaintiff has refused to
+address in her own filings.
 
 3. Plaintiff's Verified Statement (FOC 23) filed June 17, 2026
 leaves her employer, occupation, and gross income fields blank.
@@ -112,7 +114,13 @@ B-2. PURPOSE CHARTER ACADEMY (PCA)
    Relationship to case: School at which Plaintiff unilaterally
    enrolled the minor children on July 22, 2026 without
    Defendant's knowledge or consent. PCA is a new charter school
-   opening for the first time in the 2026-2027 school year.
+   managed by The Purpose Group, authorized by Detroit Public
+   Schools Community District, and founded by Brian Banks. PCA
+   held its inaugural board organizing meeting on February 23,
+   2026, its launch gala on May 16, 2026 ("A Vision Realized:
+   The Launch of Purpose Charter Academy"), and its first open
+   house on July 22, 2026. The school had been in existence for
+   67 days when Plaintiff enrolled the children there.
 
    Documents sought:
    (1) Enrollment records for Sahana Mitchell (DOB 05/07/2017)
@@ -127,7 +135,11 @@ B-2. PURPOSE CHARTER ACADEMY (PCA)
    (5) Any records of contact with Defendant regarding enrollment,
        schedule, or academic progress;
    (6) Any proof of residency or custody documentation submitted
-       at the time of enrollment.
+       at the time of enrollment;
+   (7) PCA's charter authorization documentation from Detroit
+       Public Schools Community District;
+   (8) Any academic accreditation, state assessment results, or
+       school quality metrics available for PCA's inaugural year.
 
    Relevance: Plaintiff enrolled the children at PCA on July 22,
    2026 — eight days after receiving Defendant's Counterclaim —
@@ -135,7 +147,11 @@ B-2. PURPOSE CHARTER ACADEMY (PCA)
    immunization waiver for Sahana without consulting Defendant.
    She told PCA she was "switching school districts" (Plaintiff's
    Doc 4, p.3). Whether Defendant was listed on enrollment forms
-   or excluded is directly relevant to MCL 722.23(j).
+   or excluded is directly relevant to MCL 722.23(j). PCA's
+   authorizing body, management structure, and academic
+   qualifications are relevant to MCL 722.23(d) (length of time
+   and adequacy of the children's present environment) and
+   722.23(c) (capacity to provide education).
 
 B-3. MOST HOLY TRINITY CATHOLIC ACADEMY (MHTCA)
    Custodian of Records
@@ -198,29 +214,104 @@ C. AMY PARKER & ASSOCIATES (Pediatric Dentistry)
    these appointments. This is directly relevant to MCL 722.23(j)
    and the established pattern of unilateral decision-making.
 
-D. MICHIGAN DEPARTMENT OF HEALTH AND HUMAN SERVICES (MDHHS)
+D. ADVANCE HEALTH URGENT CARE
+   Custodian of Records
+   Silvana Xhajaj, NP
+   Groesbeck Hwy, Clinton Township, MI 48035
+   Phone: (586) 519-9116
+
+   Relationship to case: Medical provider to whom Plaintiff
+   unilaterally switched the children for school enrollment
+   physicals on July 1, 2026, without Defendant's knowledge or
+   consent. The children's established pediatric providers were
+   not used. This change was made the same day as a school
+   assessment at Most Holy Trinity Catholic Academy.
+
+   Documents sought:
+   (1) All patient records for Sahana Mitchell (DOB 05/07/2017)
+       and Allanna Mitchell (DOB 01/14/2019), including intake
+       forms, physical examination records, and immunization
+       records from January 1, 2026 through the present;
+   (2) The name and contact information of the parent who
+       scheduled the appointments, signed consent forms, and
+       presented the children for examination;
+   (3) Emergency contact and authorized parent information on
+       file for each child;
+   (4) Any records indicating the purpose of the July 1, 2026
+       visit (e.g., school enrollment, sports physical, or
+       other stated reason);
+   (5) Insurance or payment information used for the visit,
+       including the insurer name, policy number, and
+       subscriber.
+
+   Relevance: Plaintiff switched the children to a new medical
+   provider — an urgent care clinic, not a pediatrician —
+   without Defendant's knowledge, on the same day she pursued
+   a private school assessment. This is directly relevant to
+   MCL 722.23(b) (capacity to provide medical care) and
+   MCL 722.23(j) (willingness to facilitate the other parent's
+   relationship). Insurance records will confirm whether
+   Medicaid — potentially fraudulently obtained — was used.
+
+E. MICHIGAN DEPARTMENT OF HEALTH AND HUMAN SERVICES (MDHHS)
    Custodian of Records — Ingham and/or Wayne County
 
    Relationship to case: Plaintiff submitted Defendant's MDHHS
    wage match records (Doc 6, pp.30-36) but withheld her own
-   corresponding records generated by the same process.
+   corresponding records generated by the same process. Plaintiff
+   controlled all financial and benefits matters during the
+   parties' cohabitation. Defendant has never independently
+   applied for or managed any MDHHS benefits.
 
    Documents sought:
    (1) All wage match records, income verification documents,
        and case notes for BOTH Shayla Smith and DaSean Mitchell
        related to any public assistance case involving the minor
        children, from January 1, 2024 through the present;
-   (2) SNAP/benefits case history for the household including
-       case numbers, dates of eligibility, household composition,
-       and reasons for any denial or termination.
+   (2) Complete case history for Case #118675819, including all
+       household members listed, dates of enrollment and removal,
+       all addresses reported, all benefits paid (type, amount,
+       and date), and all applications, renewals, and
+       recertifications filed;
+   (3) All MDHHS cases — active or closed — in which DaSean
+       Mitchell (DOB 08/08/1991) appears as an applicant,
+       co-applicant, household member, or authorized
+       representative, from January 1, 2020 through the present,
+       including case numbers, addresses, household composition,
+       and benefits received;
+   (4) All MDHHS cases associated with the address 3409
+       Cornerstone Blvd, Detroit, MI 48201 from January 1, 2024
+       through the present, including household composition and
+       benefits received;
+   (5) All MDHHS cases associated with the address 17370 Dresden
+       St, Detroit, MI 48205 from January 1, 2024 through the
+       present, including household composition and benefits
+       received;
+   (6) All address change notifications, reports, or updates
+       submitted by or on behalf of Shayla Smith from January 1,
+       2025 through the present.
 
    Relevance: Plaintiff submitted one-sided MDHHS records
    containing only Defendant's wage data. The MDHHS decision
    she filed (Doc 6) references both parties failing to submit
    required information. Plaintiff's corresponding income records
-   exist and were deliberately excluded from her filing. These
-   records are relevant to income, employment, public assistance
-   history, and credibility.
+   exist and were deliberately excluded from her filing.
+
+   The expanded search is necessary because Plaintiff controlled
+   all financial matters during the parties' cohabitation,
+   including benefits applications, and Defendant is not aware of
+   what applications may have been filed using his identifying
+   information. A search by Defendant's Social Security number
+   across all MDHHS cases will establish whether benefits were
+   applied for or received at addresses where Defendant did not
+   reside — including 17370 Dresden, where Defendant has never
+   lived, and 3409 Cornerstone Blvd (a Section 8 residence
+   belonging to Defendant's mother), where Defendant resided
+   temporarily but did not apply for benefits.
+
+   These records are relevant to income, employment, public
+   assistance history, household composition, address reporting
+   compliance, and credibility.
 
 COMPLIANCE
 
@@ -229,9 +320,10 @@ follows: Lake Trust Credit Union in Livingston County (Brighton);
 MMSA Lorraine in Macomb County (Warren); Purpose Charter Academy
 in Wayne County (Detroit); Most Holy Trinity Catholic Academy in
 Wayne County (Detroit); Amy Parker & Associates in Oakland County
-(Southfield); MDHHS in Wayne and/or Ingham County. Compliance
-would occur through production of records by each custodian of
-records.
+(Southfield); Advance Health Urgent Care in Macomb County
+(Clinton Township); MDHHS in Wayne and/or Ingham County.
+Compliance would occur through production of records by each
+custodian of records.
 
 5. Defendant will provide copies of all documents received to
 Plaintiff upon request and payment of reasonable copying costs,
@@ -257,7 +349,9 @@ A. That this Court authorize issuance of Subpoenas Duces Tecum
        (Custodian of Records);
    (5) Amy Parker & Associates, Southfield, MI
        (Custodian of Records);
-   (6) Michigan Department of Health and Human Services
+   (6) Advance Health Urgent Care, Clinton Township, MI
+       (Custodian of Records);
+   (7) Michigan Department of Health and Human Services
        (Custodian of Records);
 
 B. That the subpoenas provide fourteen (14) days for compliance;

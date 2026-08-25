@@ -40,7 +40,7 @@ address. Venue in Wayne County is improper. A Motion to Change
 Venue is filed simultaneously herewith.
 
 **2.** As to allegations regarding the children's residence:
-**DENIED.** The minor children, Sahana Sage Mitchell and Allanna
+**DENIED.** The minor children, Sahana Saige Mitchell and Allanna
 Star Mitchell, reside with Defendant at 641 Samantha Ave, Lansing,
 MI 48910, Ingham County. They do NOT reside at 17370 Dresden, Detroit, MI
 48205, which is Plaintiff's parents' residence. The children have
@@ -203,7 +203,7 @@ __________________________________________/
 Defendant DaSean Mitchell, appearing in propria persona, files this
 Counterclaim against Plaintiff Shayla Smith and states as follows:
 
-**1.** Defendant is the father of the minor children Sahana Sage Mitchell
+**1.** Defendant is the father of the minor children Sahana Saige Mitchell
 (DOB 05/07/2017) and Allanna Star Mitchell (DOB 01/14/2019). Paternity was
 acknowledged via Affidavit of Parentage for both children. Defendant
 is named on both birth certificates. Defendant chose both children's
@@ -379,7 +379,7 @@ primary physical custody of Defendant, based on the following:
 
 WHEREFORE, Defendant/Counter-Plaintiff respectfully requests:
 
-**A.** Primary physical custody of the minor children, Sahana Sage
+**A.** Primary physical custody of the minor children, Sahana Saige
 Mitchell and Allanna Star Mitchell, with the children's primary residence
 at 641 Samantha Ave, Lansing, MI 48910.
 
@@ -459,7 +459,7 @@ or about June 13, 2026.
 at 641 Samantha Ave, Lansing, MI 48910, Ingham County, Michigan.
 Defendant has a documented residential lease at this address.
 
-**3.** The minor children, Sahana Sage Mitchell and Allanna Star
+**3.** The minor children, Sahana Saige Mitchell and Allanna Star
 Mitchell, do NOT reside in Wayne County. They reside with Defendant at 641
 Samantha Ave, Lansing, MI 48910, Ingham County. They have resided
 there continuously since on or about June 13, 2026.
@@ -680,7 +680,7 @@ Date: _______________
 
 **Children's address history (past 5 years)**:
 
-**Sahana Sage Mitchell (DOB 05/07/2017)**:
+**Sahana Saige Mitchell (DOB 05/07/2017)**:
 - June 13, 2026–present: 641 Samantha Ave, Lansing, MI 48910
   (with Defendant)
 - Feb 2026–June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201
@@ -748,7 +748,7 @@ Date: _______________
   Black/African American, female
 
 **Minor children**:
-- Sahana Sage Mitchell, DOB 05/07/2017, female
+- Sahana Saige Mitchell, DOB 05/07/2017, female
   - SSN: **In sole possession of Plaintiff. Defendant does not
     have access. Defendant requests Court order production.**
   - Residential address: 641 Samantha Ave, Lansing, MI 48910

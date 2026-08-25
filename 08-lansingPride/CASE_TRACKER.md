@@ -106,20 +106,114 @@ Hours: 8:30-12 and 1-4:30 PM weekdays
 
 ---
 
+## Status as of August 23, 2026
+
+**57 DAYS since assault. 37 DAYS since evidence submitted. ZERO response.**
+
+- [x] Email Det. Hamilton — DONE Jul 17 (incident report + photos + packet)
+- [ ] ~~Confirm Hamilton received the email~~ — NO RESPONSE
+- [ ] ~~Ask Hamilton for expected timeline~~ — NO RESPONSE
+- [x] Called back in past 2 weeks — no return call
+- **Case appears STALLED.** No charging decision communicated.
+  No victim notification under MCL 780.751+.
+
+---
+
+## MONDAY AUGUST 25 — ESCALATION DAY
+
+### MORNING CALLS (8:30 AM+)
+
+**Call 1: Lori Hagle (Hamilton's secretary)**
+Phone: (517) 483-6811
+
+Script: "This is Kevin Mok following up on incident 26-0 5409
+from June 27 at Lansing Pride. I submitted my evidence packet
+to Detective Hamilton on July 17th by email. I've called back
+twice since then with no response. I need to know: (1) Did
+Detective Hamilton forward my case to the Ingham County
+Prosecutor? (2) If so, when? (3) If not, why? My number is
+[NUMBER]."
+
+If Lori says Hamilton is unavailable: "I understand. Please
+let him know this is my third follow-up. If I don't hear back
+by end of day, I'll be contacting his supervisors."
+
+**Call 2: Marissa Berry (Victim-Witness Coordinator)**
+Phone: (517) 483-6258
+
+Script: "This is Kevin Mok. I'm the complainant on Lansing PD
+incident 26-0 5409 — a physical assault at Lansing Pride on
+June 27, 2026. I submitted a full evidence packet to Detective
+Hamilton on July 17. It has been 37 days and I have received
+no victim notification, no status update, and no indication of
+a charging decision. Under the Crime Victim's Rights Act, MCL
+780.756, I have a right to be informed of the status of this
+case. I need to know whether charges have been filed, declined,
+or are pending. I also want to formally register for victim
+notification for this case."
+
+### AFTERNOON CALL (if no morning response)
+
+**Call 3: Sgt. Bacigal or Sgt. Spoelma (Hamilton's supervisors)**
+Bacigal: (517) 483-6847
+Spoelma: (517) 483-6882
+
+Script: "This is Kevin Mok. I'm calling about incident 26-0 5409,
+assigned to Detective Hamilton. I was physically assaulted at
+Lansing Pride on June 27 while protecting minor girls from an
+aggressor. I submitted my evidence packet to Detective Hamilton
+on July 17 and have followed up three times with no response.
+It has been 57 days since the assault and I have received no
+victim notification under MCL 780.751. I need to understand
+why this case has not moved forward and when I can expect a
+charging decision. I am a US Army veteran who used zero physical
+force while being struck repeatedly in the face. The aggressor
+walked that day. I expect prosecution."
+
+### ESCALATION IF NEEDED (later this week)
+
+| Day | Action |
+|-----|--------|
+| Mon AM | Lori + Marissa Berry |
+| Mon PM | Sgt. Bacigal / Spoelma |
+| Tue | Lt. Beasinger (517) 483-6684 |
+| Wed | Capt. McNamara (517) 483-4821 |
+| Thu | Ingham County Prosecutor direct (517) 483-6108 |
+| Fri | FOIA request for own police report (517) 483-4681 |
+| Next week | Lansing Mayor's Office if still no response |
+
+---
+
+## CIVIL ACTIONS — PARALLEL TRACK
+
+### A. Civil Complaint Against Aggressor
+File: Ingham County Circuit Court or 54A District Court
+Claims: Assault and Battery (intentional tort)
+Statute of limitations: 2 years (MCL 600.5805(2))
+Filing fee: $175 (Circuit) or $65 (District, if <$25K)
+Status: DRAFTING
+
+### B. Demand Letter / Complaint Against City of Lansing
+Theory: Negligent failure to prosecute; violation of Crime
+Victim's Rights Act (MCL 780.751+); failure to provide safe
+environment at city-permitted event
+Status: RESEARCHING — timing depends on Monday response
+
+---
+
 ## Next actions
 
-- [ ] **Email Det. Hamilton** — send incident report, photos of
-  aggressor (IMG_5475, 5478, 5479), officer's card (IMG_5482),
-  physical condition photos (IMG_5488-5490, 5493-5495)
-- [ ] Confirm Hamilton received the email
-- [ ] Ask Hamilton for expected timeline on prosecutor's charging decision
-- [ ] Confirm Hamilton has the supplemental packet from South Precinct
+- [ ] **Monday AM**: Call Lori Hagle (483-6811) + Marissa Berry (483-6258)
+- [ ] **Monday PM**: Call Sgt. Bacigal (483-6847) or Spoelma (483-6882)
+- [ ] Log all call times, who answered, what was said
+- [ ] If case forwarded to prosecutor: get prosecutor's name + case number
+- [ ] If case NOT forwarded: demand explanation in writing
+- [ ] FOIA own police report if still no response by Friday
+- [ ] Draft civil complaint against aggressor
+- [ ] Research City of Lansing liability for event safety + delayed prosecution
 - [ ] Retrieve biometric data from watch (heart rate spike timestamps)
 - [ ] Check iPhone for location/time data
 - [ ] Check if festival had security cameras in the area
-- [ ] After materials sent, follow up with Hamilton in ~1 week if no word
-- [ ] If case stalls at prosecutor level, contact Victim-Witness Unit
-- [ ] If case stalls at detective level, escalate per ladder below
 
 ---
 

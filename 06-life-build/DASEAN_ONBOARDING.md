@@ -289,47 +289,91 @@ An attorney or Veterans Service Organization (VSO) can help with secondary claim
 
 ---
 
-## 4. EDUCATION — DSDT COLLEGE, DETROIT (CONFIRMED)
+## 4. EDUCATION
 
-### Program: VET TEC 2.0 — CONFIRMED AND ENROLLED
+### DaSean's Education Arc — The Full Story
+
+DaSean's path through education is not a failure story. It's a
+persistence story:
+
+| When | What | Significance |
+|------|------|-------------|
+| ~2006-2008 | **Dropped out of high school** | Circumstances TBD — poverty, survival |
+| ~2008-2010 | **Returned to a special high school** | Allowed him to complete his diploma on an alternative timeline |
+| ~2010 | **Took and PASSED the GED** | His diploma paperwork wasn't going to be ready in time for nursing classes. He didn't wait — he passed the GED as insurance |
+| 06/2010 | **Medical Assisting Diploma** — Everest Institute, Detroit | Completed a healthcare credential |
+| 01/2012 | **US Army Infantry (OSUT)** — Fort Benning, GA | Enlisted, completed 14-week Infantry school |
+| 2012-2015 | **25th Infantry Division** — Schofield Barracks, HI | Selected as RTO (Radio Telephone Operator) for company command. Trusted with the commander's communications link |
+| 2026 | **DSDT VET TEC** — Module 1 incomplete (see below) | Free prep class — extension promised, not honored |
+| **Spring 2027** | **LCC — Associate's Degree in Cybersecurity** | NSA/DHS designated program, 4 miles from home |
+
+**The pattern**: Every time the system failed him or a door closed,
+he found another way through. Dropped out → went back → GED as backup
+→ medical school → Army → cybersecurity. He hasn't been out of school
+for 15 years because he gave up. He's been raising two daughters.
+
+**ASVAB**: DaSean took the ASVAB (Armed Services Vocational Aptitude
+Battery) to enlist. His scores are on file with the Army and can be
+requested. The ASVAB is a standardized test of intellectual capability.
+**Get these scores** — they're objective, third-party evidence of his
+cognitive ability that predates any of this. Useful for:
+- Countering any narrative that he's incapable
+- Supporting the education trajectory argument
+- Court evidence of aptitude and potential
+
+### DSDT College — VET TEC 2.0 (STATUS: MODULE 1 INCOMPLETE)
 
 **School**: DSDT College (Detroit School of Digital Technology)
 **Campus**: 1759 W. 20th Street, Detroit, MI 48216
 **Admissions**: (313) 263-4200
-**Accreditation**: Nationally accredited since 2017
 **Website**: dsdt.edu
 
-**Funding**: VA VET TEC 2.0 (Veteran Employment Through Technology
-Education Courses). Federal program — VA pays tuition + housing
-allowance at Post-9/11 GI Bill BAH rate for school zip code.
+**Program**: Technology Professional 6 (Network+ → Security+ → CySA+)
+**Funding**: VA VET TEC 2.0 — tuition covered, BAH $2,361/mo
+**Orientation**: Completed July 16, 2026
+**Classes started**: ~September 14, 2026
 
-**Classes begin**: Monday, July 20, 2026
-**Mandatory orientation** (must attend one):
-- Monday, July 13, 2026 — 12:00 PM or 3:30 PM
-- Thursday, July 16, 2026 — 12:00 PM or 3:30 PM
+**Module 1 outcome (August 19, 2026)**: Did not pass. DaSean started
+a week late. DSDT promised an extension to compensate. The extension
+was not honored. He was held to the same deadline as students who
+started on time. **Not a failure of ability — institutional failure
+to deliver on a commitment.**
 
-**Specific program**: **Cybersecurity Analyst (CySA+)** — CONFIRMED.
-DaSean chose cybersecurity inspired by Kevin's work (ecoPrimals
-project, home network topology, AI development). Wants to understand
-Kevin's work better and build parallel skills. DSDT offers under
-VET TEC 2.0:
-- AI Prompt Specialist
-- Full Stack Web Development
-- Cybersecurity Analyst (CySA+)
-- Business Information Technology
-- Machine Learning Specialist
-- Technology Professional 2 / 6
+**Reframe**: DSDT was always a bootcamp, not a degree. VET TEC covered
+100% of the cost. Every class he attended was free knowledge. The
+networking fundamentals he learned carry directly into LCC coursework.
+This was a free prep class for real college, and showing up to the
+remaining sessions costs nothing.
 
-**Confirmed details**:
+**COD precedent stands**: The VA approved DaSean for VET TEC, which
+requires "discharge under conditions other than dishonorable." This
+favorable Character of Discharge determination is on record regardless
+of the module outcome.
 
-| Detail | Status |
-|--------|--------|
-| School | **DSDT College** — 1759 W. 20th St, Detroit MI 48216 |
-| Program | **VET TEC 2.0 — Cybersecurity Analyst (CySA+)** |
-| Start date | **July 20, 2026** |
-| Orientation | **July 13 or 16** (recommend July 13 — aligns with Detroit filing trip) |
-| Enrolled | **Yes** — acceptance email received June 25 from Racquel Williams (dsdt@populi.co) |
-| COD implication | **Favorable** — VA already cleared his OTH for VET TEC benefits |
+### LCC — Spring 2027 (THE REAL PLAY)
+
+**School**: Lansing Community College
+**Program**: Cybersecurity AAS (Program 1832) — ~60 credits
+**Designation**: **NSA/DHS Center of Academic Excellence in Cyber Defense**
+**Distance**: ~4 miles from 641 Samantha Ave
+**Funding**: GI Bill (if discharge upgraded) or Pell Grant + MI veteran benefits
+**Contact**: 517-267-6406 (CIT program)
+
+| Advantage | Detail |
+|-----------|--------|
+| **Local** | 4 miles from home — no 3-hour Detroit commute |
+| **Accredited degree** | Associate of Applied Science — real credential |
+| **NSA designated** | Only ~300 schools in the country have this designation |
+| **GI Bill eligible** | Full BAH + tuition if COD/upgrade comes through |
+| **Builds on DSDT** | Network+ concepts from DSDT carry directly into LCC curriculum |
+| **Custody angle** | Father pursuing a degree at a nationally recognized institution 4 miles from his children's home |
+
+**Spring 2027 timeline**:
+- [ ] Apply to LCC (application is free)
+- [ ] Meet with LCC veterans certifying official re: GI Bill / Pell eligibility
+- [ ] Request DSDT transcript (show completed coursework even if module incomplete)
+- [ ] Register for spring classes (registration typically opens Oct/Nov)
+- [ ] Financial aid application (FAFSA)
 
 ### COD Precedent — Critical for VA Claims
 

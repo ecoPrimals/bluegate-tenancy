@@ -23,15 +23,22 @@ BASIS
 1. MCR 2.305(A)(1) provides that an unrepresented party may
 move the court for issuance of non-party discovery subpoenas.
 
-2. Plaintiff's Verified Statement (FOC 23) filed June 17, 2026
+2. Defendant has previously filed two motions for non-party
+discovery subpoenas: one seeking production from four individual
+non-parties and one seeking production from six institutional
+record holders. This second supplemental motion seeks subpoenas
+to financial institutions and government agencies to obtain
+information Plaintiff has deliberately concealed.
+
+3. Plaintiff's Verified Statement (FOC 23) filed June 17, 2026
 leaves her employer, occupation, and gross income fields blank.
 Plaintiff admits in her Answer (Doc 1, Para 10, filed August 12,
-2026) that she is the "breadwinner." Defendant served
-Interrogatories and Requests for Production requiring Plaintiff
-to disclose her financial information. Plaintiff has failed to
-provide this information voluntarily.
+2026) that she is the "breadwinner." Defendant has concurrently
+filed a Motion to Compel Amended Verified Statement and has
+filed his own Amended Verified Statement with updated income
+and employment information. Plaintiff has not amended hers.
 
-3. Plaintiff's income, assets, debts, and financial capacity
+4. Plaintiff's income, assets, debts, and financial capacity
 are directly relevant to:
    (a) Child support calculation under the Michigan Child
        Support Formula;
@@ -44,7 +51,7 @@ are directly relevant to:
        including the stability of Plaintiff's housing and
        financial arrangements.
 
-4. Defendant has pursued financial disclosure through
+5. Defendant has pursued financial disclosure through
 party-to-party discovery (Interrogatories, Requests for
 Production, Request for Admissions). Institutional subpoenas
 are necessary because Plaintiff has demonstrated a pattern of
@@ -134,18 +141,36 @@ C. INTERNAL REVENUE SERVICE (IRS)
 
 D. STUDENT LOAN SERVICER(S) (identity to be determined)
 
+   Plaintiff attended Bowling Green State University (Bowling
+   Green, Ohio) as an out-of-state student and at least one
+   additional institution in Michigan. On information and belief,
+   Plaintiff did not complete a degree at either school and
+   carries federal student loan debt from both enrollments.
+
    Documents sought:
    (1) All student loan account statements for Shayla Smith,
        including original loan amounts, current balances,
        monthly payment amounts, and payment history from
-       January 1, 2024 through the present;
+       January 1, 2020 through the present;
    (2) Any income-driven repayment plan applications submitted
        by Shayla Smith, including the income information
-       provided on those applications.
+       provided on those applications;
+   (3) Payment activity during the COVID-19 payment pause
+       (March 13, 2020 through September 1, 2023), including
+       whether any voluntary payments were made toward principal;
+   (4) Current repayment status and any delinquency or default
+       history since the payment pause ended (October 2023).
 
    Relevance: Plaintiff's total debt obligations are relevant
    to child support calculation and the financial capacity
-   analysis under MCL 722.23(b). If Plaintiff applied for
+   analysis under MCL 722.23(b). Out-of-state tuition at BGSU
+   was approximately $26,000-27,000 per year during the relevant
+   enrollment period. Plaintiff's student loan obligations may
+   explain the financial deterioration of the parties' household
+   after federal loan payments resumed in October 2023 — the
+   same period during which Plaintiff began extracting financial
+   contributions from Defendant (charging Defendant for use of
+   her vehicle, withholding food). If Plaintiff applied for
    income-driven repayment, the income she reported on those
    applications is directly relevant to her credibility —
    particularly if it differs from what she reported (or
@@ -159,18 +184,18 @@ D. STUDENT LOAN SERVICER(S) (identity to be determined)
 
 COMPLIANCE
 
-5. Lake Trust Credit Union maintains its corporate office in
+6. Lake Trust Credit Union maintains its corporate office in
 Livingston County (Brighton, MI). The Michigan Department of
 Treasury maintains offices in Ingham County (Lansing, MI). The
 IRS maintains offices in Wayne County (Detroit, MI). Student
 loan servicer location(s) to be determined. Compliance would
 occur through production of records by each custodian.
 
-6. Defendant will provide copies of all documents received to
+7. Defendant will provide copies of all documents received to
 Plaintiff upon request and payment of reasonable copying costs,
 as required by MCR 2.305(A)(7).
 
-7. Defendant will serve a copy of each subpoena on Plaintiff on
+8. Defendant will serve a copy of each subpoena on Plaintiff on
 the date of issuance, as required by MCR 2.305(A)(5).
 
 RELIEF REQUESTED
