@@ -1,5 +1,5 @@
 STATE OF MICHIGAN
-IN THE CIRCUIT COURT FOR THE COUNTY OF WAYNE
+IN THE CIRCUIT COURT FOR THE COUNTY OF INGHAM
 
 SAHANA SAIGE MITCHELL, a minor,
 and ALLANNA STAR MITCHELL, a minor,
@@ -15,6 +15,8 @@ __________________________________________/
 
 COMPLAINT — CONVERSION OF BENEFITS, IDENTITY EXPLOITATION,
 AND WITHHOLDING OF VITAL DOCUMENTS
+
+JURY TRIAL DEMANDED
 
     Plaintiffs Sahana Saige Mitchell and Allanna Star Mitchell,
 minor children, by and through their father and next friend
@@ -47,42 +49,104 @@ JURISDICTION AND VENUE
 5. This Court has jurisdiction over civil claims pursuant to
    MCL 600.605.
 
-6. Venue is proper in Wayne County because Defendant resides
-   in Wayne County and the events giving rise to this action
-   occurred in Wayne County.
+6. Venue is proper in Ingham County because the minor
+   Plaintiffs currently reside in Ingham County (641 Samantha
+   Ave, Lansing, MI 48910) and the ongoing harm to their
+   identities, benefits, and vital documents affects them at
+   their current residence.
 
 FACTUAL BACKGROUND
 
-The Children's Lives
+The Children
 
 7. Sahana Mitchell is nine years old. Allanna Mitchell is
    seven. They did not choose their parents. They did not
-   choose this conflict. They are children.
+   choose this conflict. They cannot speak for themselves in
+   this proceeding. Their father speaks for them.
 
-8. For substantially all of their lives, Plaintiffs have been
-   cared for primarily by their father, DaSean Mitchell. He
-   woke them. He fed them. He bathed them. He took them to
-   school. He was there when they came home. Their mother,
-   Defendant Shayla Smith, was the household's "breadwinner"
-   — her own word — working at Lake Trust Credit Union while
-   their father provided daily care.
+8. This is a case about what a mother did TO her children. Not
+   for them. Not with them. TO them. She used their names to
+   collect money. She used their Social Security numbers to
+   open government cases. She used their identities on
+   applications filed at addresses where they did not live. She
+   locked their birth certificates in a safe they cannot open.
+   And then she filed all of it — the applications, the
+   approvals, the addresses — as exhibits in a court case, as
+   if documenting her own fraud were proof of her parenting.
 
-9. Plaintiffs also spent significant time with their paternal
-   grandmother, Deanna Mitchell, at her home on Cornerstone
-   Blvd in Detroit. Deanna fed them, cared for them, and
-   loved them. She did this for free.
+9. The Defendant in this case is their mother. That fact makes
+   every allegation in this Complaint worse, not better. A
+   stranger who uses a child's Social Security number commits
+   identity theft. A mother who does it commits something the
+   law does not have a sufficient word for. She is the person
+   charged with protecting these identities. She is the person
+   who chose to exploit them instead.
 
-10. The children are not abstractions. They are not line items
-    on a benefits application. They are not leverage in an
-    adult dispute. They are Sahana, who learned to spell her
-    middle name "Saige" and reminded her mother of the correct
-    spelling. They are Allanna, who learned to ride a bicycle
-    without training wheels in the driveway of 641 Samantha Ave
-    in Lansing this summer, while her mother was in Senegal.
+What Their Father Did for Them
+
+10. For substantially all of their lives, Plaintiffs have been
+    cared for primarily by their father, DaSean Mitchell. He
+    woke them. He fed them. He bathed them. He took them to
+    school. He was there when they came home. Their mother,
+    Defendant Shayla Smith, was the household's "breadwinner"
+    — her own word — working at Lake Trust Credit Union while
+    their father provided daily care.
+
+11. Plaintiffs also spent significant time with their paternal
+    grandmother, Deanna Mitchell, at her home on Cornerstone
+    Blvd in Detroit. Deanna fed them, cared for them, and
+    loved them. She did this for free. She did it with her own
+    food — including food stamps that Defendant later stole
+    and submitted to court as her own provision.
+
+12. On August 22, 2026, their father opened UTMA custodial
+    savings accounts at Michigan State University Federal Credit
+    Union for both children. He did this without their birth
+    certificates or Social Security cards — because their
+    mother has those locked in a safe. He opened the accounts
+    anyway, because building something for his daughters is
+    what he does, even when their mother makes it as hard as
+    possible.
+
+13. Allanna learned to ride a bicycle without training wheels
+    in the driveway of 641 Samantha Ave, Lansing, this summer.
+    Her father was there. Her mother was in Senegal.
+
+14. Sahana learned to spell her middle name — "Saige" — and
+    reminded her mother of the correct spelling. Her mother
+    used her name on benefits applications at addresses where
+    Sahana did not live.
+
+What Their Mother Did to Them
+
+15. While their father fed them breakfast in Lansing, their
+    mother emailed schools in Detroit she could not afford.
+
+    While their father opened savings accounts for their
+    futures, their mother locked their Social Security cards
+    in a safe with a single key.
+
+    While their father taught them to ride bicycles and spell
+    their names, their mother filed their identities on
+    government applications with false addresses and false
+    household compositions.
+
+    While their father asked for their documents so he could
+    enroll them in school, their mother used those same
+    documents to enroll them in a different school — 90 miles
+    away — without telling him.
+
+    While their grandmother fed them with her own food stamps,
+    their mother stole those food stamps and submitted the
+    receipts to court as evidence of her own generosity.
+
+    This is the record. Not argument. Not accusation.
+    Documentation. Every fact comes from Defendant's own
+    sworn exhibits.
 
 What Defendant Did in Their Names
 
-11. Defendant Shayla Smith used the minor Plaintiffs' personal
+16. Defendant Shayla Smith used the minor Plaintiffs' personal
     identifying information — their names, dates of birth, and
     Social Security numbers — to apply for and receive
     government benefits, including:
@@ -106,7 +170,7 @@ What Defendant Did in Their Names
     (d) Any other public benefits obtained in the children's
         names.
 
-12. During significant periods when these benefits were active,
+17. During significant periods when these benefits were active,
     the minor Plaintiffs were not living with Defendant. They
     were living with their father, DaSean Mitchell. From
     approximately February 2026, the children alternated weeks
@@ -114,7 +178,7 @@ What Defendant Did in Their Names
     June 2026, the children have resided primarily with their
     father at 641 Samantha Ave, Lansing.
 
-13. Defendant collected benefits designated for these children
+18. Defendant collected benefits designated for these children
     and used them for herself or the Smith household at 17370
     Dresden. The children — the named beneficiaries — received
     none of the benefit while in their father's care. Their
@@ -124,7 +188,7 @@ What Defendant Did in Their Names
 
 The Identity Problem
 
-14. Throughout human history, the powerful have used the
+19. Throughout human history, the powerful have used the
     identities of the vulnerable as instruments. Colonial
     powers counted conquered peoples as subjects to claim
     resources. Slaveholding societies counted enslaved people
@@ -134,7 +198,7 @@ The Identity Problem
     — the identity of the vulnerable has always been currency
     for the powerful.
 
-15. These children's identities were used as currency.
+20. These children's identities were used as currency.
     Defendant used their Social Security numbers, their dates
     of birth, and their names to apply for government benefits.
     She did not ask their father. She did not need their
@@ -142,7 +206,7 @@ The Identity Problem
     a sponsor uses a worker's passport or a master uses a
     slave's name on a ledger: to extract value for herself.
 
-16. The children's personal identifying information is now tied
+21. The children's personal identifying information is now tied
     to government benefits records that may be fraudulent.
     Medicaid was obtained while Defendant had access to
     employer-sponsored health insurance through Lake Trust
@@ -151,7 +215,7 @@ The Identity Problem
     fraud-adjacent non-compliance. The children's names are on
     these records.
 
-17. The consequences fall on the children:
+22. The consequences fall on the children:
 
     (a) Their medical records show Medicaid as their insurer —
         obtained potentially fraudulently. When their father
@@ -175,14 +239,24 @@ The Identity Problem
         from their father, and inaccessible to the children
         themselves.
 
-18. A child's identity is not a tool. It is not a key to
+23. A child's identity is not a tool. It is not a key to
     government benefits. It is not a bargaining chip in a
     custody dispute. It is THEIRS. Defendant treated it as
     hers.
 
+24. Sahana is nine. Allanna is seven. They do not know what a
+    Social Security number is. They do not know what Medicaid
+    is. They do not know their mother filed applications in
+    their names at addresses where they did not live. They do
+    not know their identities are now tangled in government
+    databases flagged for fraud. They will learn. And when they
+    are old enough to understand what was done in their names
+    — by their own mother — that understanding will be its own
+    harm.
+
 The Documents
 
-19. Defendant Shayla Smith is in sole possession of the
+25. Defendant Shayla Smith is in sole possession of the
     following documents belonging to the minor Plaintiffs:
 
     (a) Certified birth certificates for both children;
@@ -190,12 +264,12 @@ The Documents
     (c) Immunization records for both children;
     (d) Any passports issued for either child.
 
-20. These documents are stored in a safe that Defendant
+26. These documents are stored in a safe that Defendant
     controlled throughout the relationship with a single key.
     DaSean Mitchell never had independent access. He has
     requested these documents. They have not been produced.
 
-21. Without these documents, the children cannot be:
+27. Without these documents, the children cannot be:
     (a) Enrolled in school by their father;
     (b) Added to their father's bank accounts (UTMA custodial
         savings established August 22, 2026, at MSUFCU);
@@ -203,7 +277,7 @@ The Documents
     (d) Registered for activities, sports, or programs;
     (e) Treated by new medical providers without prior records.
 
-22. Defendant has withheld these documents since the separation
+28. Defendant has withheld these documents since the separation
     in approximately February 2026 — over six months. During
     this time, she used them to enroll the children in a school
     (Purpose Charter Academy, Detroit) without their father's
@@ -213,31 +287,56 @@ The Documents
     government benefits. She used their documents for her
     purposes while denying their father the same access.
 
-23. The children's documents are not Defendant's property. They
+29. Separately, while Defendant was traveling internationally
+    in SENEGAL, West Africa, she was actively emailing a
+    different school about enrollment for the children — a
+    school whose tuition she could not afford. She submitted
+    these email exchanges as her own exhibits, documenting
+    her pattern of unilaterally shopping schools for the
+    children from another continent without their father's
+    knowledge or consent. The children were living with their
+    father in Lansing, Michigan while Defendant was overseas
+    emailing schools in Detroit she could not pay for.
+
+    Defendant was not present in the country, not present in
+    the state, and not present in the children's daily lives
+    — but she was using international electronic communications
+    to make custody-level education decisions for children in
+    their father's care, without telling him.
+
+30. The children's documents are not Defendant's property. They
     belong to the children. Withholding them is not a parental
     prerogative — it is control disguised as custody.
 
+31. The Defendant is these children's mother. She named them.
+    She held them. She is supposed to be the person who
+    protects their identities, their records, their futures.
+    Instead, she is the person this Complaint is about. That
+    is the deepest harm — not the money, not the Medicaid, not
+    the documents. The deepest harm is that the person who was
+    supposed to protect them is the person who used them.
+
 COUNT I — CONVERSION OF GOVERNMENT BENEFITS
 
-24. Plaintiffs re-allege and incorporate Paragraphs 1-23.
+32. Plaintiffs re-allege and incorporate Paragraphs 1-31.
 
-25. Government benefits obtained in the minor Plaintiffs' names
+33. Government benefits obtained in the minor Plaintiffs' names
     — SNAP, Medicaid, FIP, and any other public assistance —
     were designated for their care. These benefits represent
     a property interest belonging to the children, administered
     by their custodial parent.
 
-26. During periods when the minor Plaintiffs resided with their
+34. During periods when the minor Plaintiffs resided with their
     father, DaSean Mitchell, Defendant continued to receive and
     use benefits designated for the children. The children
     received none of the benefit. Their father bore their
     expenses without any share of the government assistance
     issued in their names.
 
-27. Defendant converted the children's benefits to her own use
+35. Defendant converted the children's benefits to her own use
     or to the use of the Smith household at 17370 Dresden.
 
-28. Under Michigan law, conversion is any distinct act of
+36. Under Michigan law, conversion is any distinct act of
     dominion wrongfully exerted over another's personal property
     in denial of or inconsistent with the rights therein.
     Foremost Ins. Co. v. Allstate Ins. Co., 439 Mich 378
@@ -249,54 +348,54 @@ COUNT I — CONVERSION OF GOVERNMENT BENEFITS
 COUNT II — UNAUTHORIZED USE OF PERSONAL IDENTIFYING
 INFORMATION (MCL 445.65)
 
-29. Plaintiffs re-allege and incorporate Paragraphs 1-23.
+37. Plaintiffs re-allege and incorporate Paragraphs 1-31.
 
-30. MCL 445.65 provides that a person shall not use another
+38. MCL 445.65 provides that a person shall not use another
     person's personal identifying information to obtain or
     attempt to obtain anything of value.
 
-31. Defendant used the minor Plaintiffs' personal identifying
+39. Defendant used the minor Plaintiffs' personal identifying
     information — including their names, dates of birth, and
     Social Security numbers — to apply for and obtain
     government benefits, including SNAP, Medicaid, and FIP.
 
-32. The children did not consent. They are minors and cannot
+40. The children did not consent. They are minors and cannot
     consent. Their father, DaSean Mitchell, was not informed
     and did not consent.
 
-33. Defendant obtained things of value through the use of the
+41. Defendant obtained things of value through the use of the
     children's information: food assistance, healthcare
     coverage, and cash benefits.
 
-34. The children's identities are now tied to government records
+42. The children's identities are now tied to government records
     that may be fraudulent — records created by Defendant using
     the children's information at addresses where the children
     did not reside, with household compositions that did not
     reflect reality, and with income information that was false.
 
-35. The harm to the children is ongoing: their Social Security
+43. The harm to the children is ongoing: their Social Security
     numbers, their medical records, and their benefits history
     carry the mark of Defendant's fraud. They will carry it
     into adulthood unless it is remedied.
 
 COUNT III — CONVERSION OF VITAL DOCUMENTS
 
-36. Plaintiffs re-allege and incorporate Paragraphs 1-23.
+44. Plaintiffs re-allege and incorporate Paragraphs 1-31.
 
-37. The minor Plaintiffs' birth certificates, Social Security
+45. The minor Plaintiffs' birth certificates, Social Security
     cards, immunization records, and any passports are the
     personal property of the children. They are not Defendant's
     property. They are documents issued by government agencies
     for the benefit of the persons named on them.
 
-38. Defendant has retained sole possession of these documents
+46. Defendant has retained sole possession of these documents
     since approximately February 2026, despite the children
     residing primarily with their father. Defendant has
     withheld them from DaSean Mitchell's access while using
     them for her own purposes (school enrollment, medical
     appointments, benefits applications).
 
-39. Defendant's retention and exclusive use of the children's
+47. Defendant's retention and exclusive use of the children's
     documents — while denying access to their custodial
     father — constitutes conversion.
 
@@ -366,20 +465,27 @@ daseanmitchell1991@gmail.com
 Date: ______________
 
 
+DEMAND FOR JURY TRIAL
+
+The minor Plaintiffs, by their father and next friend, demand a
+trial by jury on all claims and issues triable by jury in this
+action. MCR 2.508.
+
+
 CERTIFICATE OF SERVICE
 
-    I certify that on ________________, 2026, I served a copy
-of this Complaint on Defendant Shayla Smith by United States
-Certified Mail, Return Receipt Requested, at:
+    I certify that on ________________, 2026, I caused a copy
+of this Complaint and Summons to be served on Defendant Shayla
+Smith by a professional process server at:
 
     Shayla Smith
     17370 Dresden St
     Detroit, MI 48205
 
-USPS Tracking No.: ________________________________
+Process Server: ____________________________________
+Date of Service: ____________________________________
 
 ____________________________________
-Kevin Mok, on behalf of DaSean Mitchell
-Designated agent for service
+DaSean Mitchell, Father and Next Friend
 
 Date: _______________
