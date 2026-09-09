@@ -7,7 +7,7 @@ This journal supports documentation of stability, caregiving, and continuity.
 **Cross-references**:
 - Strategic analysis (internal only): `STRATEGY_NOTES.md`
 - Communication timeline: `SHAYLA_COMMS.md`
-- Evidence catalog: `../07-evidence/EVIDENCE_INDEX.md`
+- Evidence catalog: `../02-evidence/EVIDENCE_INDEX_CUSTODY.md`
 
 **Author**: Kevin Mok — third-party witness and neutral intercessor. This
 journal is maintained by Kevin with AI-assisted summarization and
@@ -110,7 +110,7 @@ See **`SHAYLA_COMMS.md`** — full events, message content, and analysis.
 | **June 17** | **Summons issued by Wayne County Clerk** (Claire Oliver). Expiration: 9/16/2026. | IMG_5393 — summons |
 | **June 17** | Same day: Shayla picked up daughters from Lansing at 3 PM. Could have served papers then. Did not. Sent soiled underwear photo that evening accusing neglect. | Texts on DaSean's phone |
 | June 20 | Confirmed "morning" pickup for Father's Day. | Texts |
-| **June 21** | **Served DaSean via her sister at maternal grandmother's residence at ~2:38 PM. Father's Day.** | Physical papers (photographed: `../07-evidence/photos/custody_papers/`) |
+| **June 21** | **Served DaSean via her sister at maternal grandmother's residence at ~2:38 PM. Father's Day.** | Physical papers (photographed: `../02-evidence/photos/custody_papers/`) |
 
 **4-day gap**: She had the summons in hand on June 17, picked up the kids face-to-face that day **in Lansing**, and chose to wait until Father's Day to serve.
 
@@ -147,7 +147,7 @@ they lived at Dresden while knowing they were leaving with Kevin.
 
 **Case**: 26-108221-DC, Wayne County 3rd Judicial Circuit, Hon. Regina Triplett
 **Filed**: Pro se by Shayla Smith (17370 Dresden, Detroit, MI 48205)
-*Evidence catalog for custody papers: see `../07-evidence/EVIDENCE_INDEX.md` — Custody Papers (IMG_5393–IMG_5400).*
+*Evidence catalog for custody papers: see `../02-evidence/EVIDENCE_INDEX_CUSTODY.md` — Custody Papers (IMG_5393–IMG_5400).*
 
 | Item | Detail | Flag |
 |------|--------|------|
@@ -237,7 +237,7 @@ On her **Verified Statement** (signed June 13, 2026, under penalty of perjury):
 
 *Strategic analysis moved to `STRATEGY_NOTES.md` — Employment / Income Discrepancy entry.*
 
-*Evidence preservation instructions: see `../07-evidence/EVIDENCE_INDEX.md` — "How to Preserve Text Evidence".*
+*Evidence preservation instructions: see `../02-evidence/EVIDENCE_INDEX_CUSTODY.md` — "How to Preserve Text Evidence".*
 
 *Strategic analysis moved to `STRATEGY_NOTES.md` — Early–Mid June 2026 entry.*
 
@@ -427,7 +427,7 @@ does), and the childcare plan loses its actual caregiver. Shayla's plan
 depends on DaSean's labor while simultaneously seeking to limit his
 parental rights. The attorney should probe this directly.
 
-*Evidence catalog for June 21–22 property photos: see `../07-evidence/EVIDENCE_INDEX.md` — 641 Samantha Father's Day (IMG_5361–IMG_5389).*
+*Evidence catalog for June 21–22 property photos: see `../02-evidence/EVIDENCE_INDEX_CUSTODY.md` — 641 Samantha Father's Day (IMG_5361–IMG_5389).*
 
 ---
 
@@ -465,7 +465,7 @@ parental rights. The attorney should probe this directly.
 | (Afternoon) | **Kevin had DaSean read the 02-parenting documents** (PARENTING_JOURNAL.md and RELATIONSHIP_TIMELINE.md as they exist). Kevin walked his dogs while DaSean read. Girls practiced riding bikes. |
 | (Late afternoon) | Kevin made a Menards trip. DaSean made snacks for his daughters and Leilani. **Leilani's mother (Taylor?) already has DaSean's number** — neighborhood parents trust him with their children within 48 hours of arrival. |
 
-*Evidence catalog for this date: see `../07-evidence/EVIDENCE_INDEX.md` — Tuesday June 23 (IMG_5407–IMG_5418, farm store selfies, call log).*
+*Evidence catalog for this date: see `../02-evidence/EVIDENCE_INDEX_CUSTODY.md` — Tuesday June 23 (IMG_5407–IMG_5418, farm store selfies, call log).*
 
 *Strategic analysis moved to `STRATEGY_NOTES.md` — June 23, 2026 entry (Lake Trust branch, binder read-through).*
 
@@ -483,7 +483,7 @@ See **`SHAYLA_COMMS.md`** — wrong-number SMS incident (full text, screenshot p
 | (Evening) | Kevin lit a campfire for the girls. Hot dogs again (second night in a row — campfire dinners becoming routine). |
 | | Kevin offered DaSean "adult food" (Kevin eating with Heather). DaSean: "You're good, I'm all set." Self-sufficient. Not dependent. Providing for his kids and their friend. |
 
-*Evidence catalog for this date: see `../07-evidence/EVIDENCE_INDEX.md` — Tuesday June 23 Evening (IMG_5422–IMG_5425, Kendon playground).*
+*Evidence catalog for this date: see `../02-evidence/EVIDENCE_INDEX_CUSTODY.md` — Tuesday June 23 Evening (IMG_5422–IMG_5425, Kendon playground).*
 
 *Strategic analysis moved to `STRATEGY_NOTES.md` — June 23, 2026 entry (Kevin's observation, self-stabilization).*
 
@@ -609,7 +609,7 @@ know he was stepping to the store. Laughed when Kevin mentioned the
 girls took "no" for an answer: **"Yep, just tell 'em no and they
 find something else to do."**
 
-Three bikes in Kevin's driveway. *Photo: IMG_5431 — see `../07-evidence/EVIDENCE_INDEX.md`.*
+Three bikes in Kevin's driveway. *Photo: IMG_5431 — see `../02-evidence/EVIDENCE_INDEX_CUSTODY.md`.*
 
 *Strategic analysis moved to `STRATEGY_NOTES.md` — June 25, 2026 afternoon entry (parenting moment, holiday planning).*
 
@@ -629,7 +629,7 @@ results.
 marked **"Seen"** by Shayla. No response yet. Full message analysis:
 **`SHAYLA_COMMS.md`**.
 
-*Evidence catalog for this date: see `../07-evidence/EVIDENCE_INDEX.md` — Wednesday June 25 (IMG_5431–IMG_5432). Messenger analysis: **`SHAYLA_COMMS.md`**.
+*Evidence catalog for this date: see `../02-evidence/EVIDENCE_INDEX_CUSTODY.md` — Wednesday June 25 (IMG_5431–IMG_5432). Messenger analysis: **`SHAYLA_COMMS.md`**.
 
 **Pending for DaSean**:
 - USPS change of address to 641 Samantha (establishes residency)
@@ -811,7 +811,7 @@ protective, not hostile.
 
 *Strategic analysis moved to `STRATEGY_NOTES.md` — June 26, 2026 entry (Erin incident).*
 
-*Evidence catalog for this date: see `../07-evidence/EVIDENCE_INDEX.md` — Thursday June 26 Afternoon (IMG_5442–IMG_5445, ukuleles photo before Erin confrontation).*
+*Evidence catalog for this date: see `../02-evidence/EVIDENCE_INDEX_CUSTODY.md` — Thursday June 26 Afternoon (IMG_5442–IMG_5445, ukuleles photo before Erin confrontation).*
 
 ---
 
@@ -1216,7 +1216,7 @@ restocked the ice chest with ice.
 ### Friday June 27 — 5:03 PM — Messenger history screenshots
 
 See **`SHAYLA_COMMS.md`** — pre-filing Messenger history and analysis.
-*Evidence catalog: `../07-evidence/EVIDENCE_INDEX.md` — Friday June 27 Messenger History (image0–image2).*
+*Evidence catalog: `../02-evidence/EVIDENCE_INDEX_CUSTODY.md` — Friday June 27 Messenger History (image0–image2).*
 
 ---
 
@@ -1228,7 +1228,7 @@ joined. DaSean with Eli, Allanna, and Leilani visible through
 Kevin's kitchen window. Kevin lit another campfire — the kids enjoy
 cooking hot dogs over the fire.
 
-*Evidence catalog for this date: see `../07-evidence/EVIDENCE_INDEX.md` — Friday June 27 Evening (IMG_5460–IMG_5472, Kendon Park + campfire).*
+*Evidence catalog for this date: see `../02-evidence/EVIDENCE_INDEX_CUSTODY.md` — Friday June 27 Evening (IMG_5460–IMG_5472, Kendon Park + campfire).*
 
 *Strategic analysis moved to `STRATEGY_NOTES.md` — June 27, 2026 entry (Kendon Park case relevance).*
 
@@ -1272,7 +1272,7 @@ and Allanna training-wheels milestone documentation.
 **Parenting milestone** (same day): Allanna (age 7) learned to ride
 without training wheels — Sunday morning at 641 Samantha, taught by
 neighbor Leilani. Video on Kevin's phone.
-*Evidence catalog: `../07-evidence/EVIDENCE_INDEX.md` — Pending.*
+*Evidence catalog: `../02-evidence/EVIDENCE_INDEX_CUSTODY.md` — Pending.*
 
 ---
 
@@ -1831,3 +1831,4 @@ acts in the next week, the complaint moves forward.
 *Last updated: August 26, 2026 (early morning)*
 *Journal format shift: day-to-day → general arc → resumed day-to-day for active period*
 *Kevin to fill in specific dates marked with <!-- KEVIN --> tags*
+

@@ -54,3 +54,4 @@ Evening: Videos + practice questions (45-60 min)
 Weekend: Lab time on Kevin's mesh (2 hrs Saturday)
 
 Questions? Ask Kevin.
+

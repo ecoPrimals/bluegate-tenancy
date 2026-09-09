@@ -126,7 +126,8 @@ bluegate-tenancy/
 │   └── LEASE_641_SAMANTHA_PRINT.tex   # LaTeX lease document
 ├── 06-life-build/
 │   └── DASEAN_ONBOARDING.md           # Life rebuild plan (DSDT, employment, VA, timeline)
-├── 07-evidence/
+├── 02-evidence/
+│   ├── EVIDENCE_INDEX_CUSTODY.md      # Master custody evidence catalog
 │   ├── PHOTO_GUIDE.md                 # Index of all photos with custody relevance
 │   └── photos/                        # Organized by date
 │       ├── custody_papers/            # IMG_5393–5400 (complaint, verified statement, etc.)
@@ -180,3 +181,4 @@ Kevin's role if Shayla shows up: homeowner/observer, NOT party. "This is my home
 ---
 
 *To start a new session: paste this document and say "I'm Kevin. We're continuing DaSean's custody case. Here's where we left off." Then ask your question.*
+

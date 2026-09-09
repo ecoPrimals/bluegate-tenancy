@@ -198,3 +198,4 @@ This is not a community resource — this is the adjacent household.
 *This document is part of the bluegate-tenancy custody preparation portfolio.
 All information should be verified and reviewed by a Michigan family-law
 attorney before use in any filing.*
+

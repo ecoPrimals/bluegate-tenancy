@@ -212,3 +212,4 @@ deliberate upgrade in flexibility, not job-hopping.
 - Post-9/11 GI Bill education benefits recipient
 - Available for veteran hiring preference opportunities
 - Resident of Lansing, MI — available for Mid-Michigan employment
+

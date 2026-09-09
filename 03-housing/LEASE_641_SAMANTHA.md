@@ -336,3 +336,4 @@ of receipts is evidence of legitimate, ongoing tenancy.*
 - DaSean updates address with: bank, Uber account, Michigan Works, VA
 - First monthly receipt: sign today. Sign one on the 1st of every month going forward.
 - Start the photo documentation (children's room, kitchen, yard, safety features)
+

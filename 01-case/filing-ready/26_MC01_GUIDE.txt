@@ -234,3 +234,4 @@ If no response:     Motion for Default Judgment
 If response:        Discovery opens → subpoenas → trial
 
 =========================================================
+

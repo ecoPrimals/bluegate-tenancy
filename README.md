@@ -1,9 +1,9 @@
-# DaSean Mitchell — Custody & Stability Portfolio
+# DaSean Mitchell — Custody & Multi-Front Legal Portfolio
 
-**Case**: 26-108221-DC | Wayne County 3rd Judicial Circuit | Hon. Regina Triplett
-**CMC**: October 9, 2026, 12:00 PM — Zoom
-**Filed by**: Shayla Smith (pro se) — June 13, 2026
-**Responded**: DaSean Mitchell (pro se) — July 10, 2026
+**Custody Case**: 26-108221-DC | Wayne County 3rd Circuit | Hon. Regina Triplett
+**Kevin v. Smith**: 2026-4301-CZ | Ingham County Circuit | Hon. Wanda M. Stokes
+**Kevin v. Banks**: 2026-4349-CZ | Ingham County Circuit | Hon. Wanda M. Stokes
+**Custody Trial**: October 10, 2026
 **Prepared by**: Kevin Mok
 
 ---
@@ -12,13 +12,15 @@
 
 | Question | Document |
 |----------|----------|
-| **What's the plan?** | [01-case/STRATEGY.md](01-case/STRATEGY.md) — 7-section strategy (posture, calendar, CMC prep, rules, legal theory, contingencies, long game) |
-| **What are her contradictions?** | [01-case/CROSS_EXAMINATION.md](01-case/CROSS_EXAMINATION.md) — Claims vs. her own exhibits |
-| **What did she file?** | [01-case/SHAYLA_RESPONSE_ANALYSIS.md](01-case/SHAYLA_RESPONSE_ANALYSIS.md) — Paragraph-by-paragraph review of Aug 14 filings |
-| **What does DaSean need to know?** | [01-case/DASEAN_BRIEF_AUG14.md](01-case/DASEAN_BRIEF_AUG14.md) — Plain-language summary for DaSean |
-| **What happened and when?** | [02-parenting/TIMELINE.md](02-parenting/TIMELINE.md) — Master chronology (2017–Aug 2026) with source citations |
-| **What evidence do we have?** | [07-evidence/EVIDENCE_INDEX.md](07-evidence/EVIDENCE_INDEX.md) — Master catalog of all evidence |
-| **What's happening day-to-day?** | [02-parenting/PARENTING_JOURNAL.md](02-parenting/PARENTING_JOURNAL.md) — Active daily log |
+| **What's the current situation?** | [01-case/WARGAME_SEP4_UPDATE.md](01-case/WARGAME_SEP4_UPDATE.md) — Latest wargame + pressure map |
+| **What's the plan for this week?** | [01-case/WEEK_AHEAD_SEP5_12.md](01-case/WEEK_AHEAD_SEP5_12.md) — Day-by-day action plan |
+| **What do we know about the Smiths?** | [01-case/DEBRIEF_SEP4_EVENING.md](01-case/DEBRIEF_SEP4_EVENING.md) — Full debrief of Sep 4 findings |
+| **DaSean's story (for DaSean)** | [01-case/DASEAN_SMITH_INTEGRATED_TIMELINE.md](01-case/DASEAN_SMITH_INTEGRATED_TIMELINE.md) — How the machine works |
+| **What file is canonical?** | [CANONICAL_FILES.md](CANONICAL_FILES.md) — Single source of truth map |
+| **Master chronology** | [MASTER_TIMELINE.md](MASTER_TIMELINE.md) — All events, all parties |
+| **Network map** | [MASTER_NETWORK_MAP.md](MASTER_NETWORK_MAP.md) — People, entities, connections |
+| **Evidence catalog** | [02-evidence/EVIDENCE_INDEX.md](02-evidence/EVIDENCE_INDEX.md) — Binary evidence index |
+| **PACER documents** | [02-evidence/pacer-docs/INDEX.md](02-evidence/pacer-docs/INDEX.md) — Bankruptcy filings index |
 
 ---
 
@@ -28,84 +30,91 @@
 bluegate-tenancy/
 │
 ├── README.md ...................... You are here
+├── CANONICAL_FILES.md ............. What to trust, what's superseded
+├── MASTER_NETWORK_MAP.md .......... All people/entities/connections
+├── MASTER_TIMELINE.md ............. Unified chronology (1995–present)
 │
-├── 01-case/ ....................... CUSTODY CASE
-│   ├── STRATEGY.md ............... THE strategy document (7 sections)
-│   ├── CROSS_EXAMINATION.md ...... Her claims vs. her own evidence
-│   ├── SHAYLA_RESPONSE_ANALYSIS.md  Full review of her Aug 14 filings
-│   ├── DASEAN_BRIEF_AUG14.md ..... Client brief (hand to DaSean)
-│   ├── DEANNA_BRIEF.md ........... Brief for Deanna (bio mom)
-│   ├── filing-ready/ ............. Court-ready documents (.txt files)
-│   ├── shayla-response-aug14/ .... Her filings (PDFs + page images)
-│   └── archive/ .................. Old drafts, superseded docs
+├── 01-case/ ....................... LEGAL STRATEGY & FILINGS
+│   ├── WARGAME_SEP4_UPDATE.md .... Current situation report
+│   ├── WEEK_AHEAD_SEP5_12.md ..... This week's plan
+│   ├── DEBRIEF_SEP4_EVENING.md ... Full PACER findings debrief
+│   ├── DASEAN_SMITH_INTEGRATED_TIMELINE.md . For DaSean
+│   ├── SMITH_PROFILES_MASTER.md .. All Smith family profiles + SSNs
+│   ├── SMITH_HOUSEHOLD_MAP_SEP4.md Three-address shell game
+│   ├── MARQUITA_PACER_BRIEF_SEP4.md Marquita BK deep dive
+│   ├── SIMONE_PACER_BRIEF_SEP4.md  Simone BK analysis
+│   ├── LEON_SIMONE_PACER_SEARCH_SEP4.md Search results
+│   ├── PACER_SEARCH_MATRIX.md .... Systematic search tracker
+│   ├── filing-ready/ ............. Court-ready documents
+│   │   ├── 40_FIRST_AMENDED_COMPLAINT_BANKS.txt (FILED)
+│   │   ├── 36_FINAL_EMERGENCY_MOTION.txt (FILED)
+│   │   ├── ppo_forms/ ........... PPO petitions (FILED Sep 4)
+│   │   └── subpoenas/ ........... 20 subpoena schedules (DRAFTING)
+│   ├── discord/ .................. Sanitized briefs for external sharing
+│   ├── nolan_clean_drop/ ......... Attorney handoff packet
+│   ├── archive/ .................. Superseded pre-September docs
+│   └── shayla-response-aug14/ .... Her Aug 14 filings
 │
-├── 02-parenting/ .................. PARENTING
-│   ├── TIMELINE.md ............... Master chronology (2017–2026)
-│   ├── PARENTING_JOURNAL.md ...... Active daily log (Jun 20 → ongoing)
+├── 02-evidence/ ................... SINGLE CANONICAL EVIDENCE ROOT
+│   ├── EVIDENCE_INDEX.md ......... Category index (updated Sep 5)
+│   ├── EVIDENCE_INDEX_CUSTODY.md . Detailed custody evidence catalog
+│   ├── PHOTO_GUIDE.md ............ Printable quick-reference
+│   ├── pacer-docs/ ............... PACER bankruptcy filings (organized)
+│   ├── wayne-rod-sep2/ ........... Wayne County ROD PDFs (7 batches)
+│   ├── ring_sep2/ ................ Ring video + frames + analysis
+│   ├── text-screenshots/ ......... DaSean/Shayla text messages
+│   ├── banks-linkedin/ ........... Banks LinkedIn (CANONICAL, 24 PNGs)
+│   ├── court-filings/ ............ DaSean, Shayla, Banks filings
+│   ├── photos/ ................... Date-organized photo evidence
+│   ├── osint-screenshots/ ........ PCA/social media OSINT
+│   ├── social-media/ ............. Smith family social media
+│   ├── comms_aug2026/ ............ August communications
+│   ├── admin-screenshots/ ........ Filing workflow screenshots
+│   └── [other evidence subdirs]
+│
+├── 02-parenting/ .................. PARENTING DOCUMENTATION
+│   ├── TIMELINE.md ............... Master parenting chronology
+│   ├── PARENTING_JOURNAL.md ...... Active daily log
 │   └── CUSTODY_CALENDAR.md ....... Day-by-day custody tracker
 │
-├── 03-housing/ .................... HOUSING — Lease & Property
-│   ├── LEASE_641_SAMANTHA.md ..... Residential lease (phased terms)
-│   └── ROUTES_AND_RESOURCES.md ... Proximity portfolio
-│
-├── 04-school/ ..................... SCHOOL — Comparison & Enrollment
-│   └── SCHOOL_OPTIONS.md ......... Lansing vs. Detroit schools
-│
-├── 05-employment/ ................. EMPLOYMENT — Resume & Records
-│   ├── RESUME_DASEAN_MITCHELL.md . Polished resume
-│   └── RESUME_SOURCE.md .......... Full work history
-│
-├── 06-life-build/ ................. LIFE-BUILD — Onboarding & Planning
-│   ├── DASEAN_ONBOARDING.md ...... Employment, VA, education, vehicle plan
-│   ├── CREDIT_BUILD.md ........... 12-month credit plan
-│   └── DOCUMENT_WAREHOUSE.md ..... Document collection guide
-│
-├── 07-evidence/ ................... EVIDENCE
-│   ├── EVIDENCE_INDEX.md ......... Master catalog
-│   ├── PHOTO_GUIDE.md ............ Printable quick-reference
-│   └── photos/ ................... All photo evidence (organized by date)
-│
+├── 03-housing/ .................... HOUSING
+├── 04-school/ ..................... SCHOOL (Banks/PCA research)
+├── 05-employment/ ................. EMPLOYMENT
+├── 05-community/ .................. COMMUNITY
+├── 06-life-build/ ................. LIFE-BUILD & FINANCIAL PLANNING
 ├── 08-lansingPride/ ............... SEPARATE INCIDENT (isolated)
+├── 09-labor/ ...................... LABOR
+├── 10-long-term/ .................. FUTURE PLANNING
 │
-└── 08-long-term/ .................. FUTURE PLANNING
-    └── SPOKANE_ASSESSMENT.md ..... 641 Spokane acquisition target
+├── records/ ....................... DOCUMENT WAREHOUSE (partial)
+│
+└── tools/ ......................... OSINT TOOLKIT
+    └── osint/
+        ├── runner.py .............. Main OSINT sweep runner
+        ├── pacer_pull.py .......... PACER case tracking + pull guide
+        ├── pacer_rename.py ........ PDF metadata extractor + renamer
+        ├── smith_deep_dive.py ..... Smith family investigation module
+        ├── sources/ ............... 17 OSINT source modules
+        └── results/ ............... Raw sweep outputs (don't edit)
 ```
 
 ---
 
-## Case Summary
+## Active Fronts (as of Sep 5, 2026)
 
-**DaSean Mitchell** is a US Army veteran and the primary caregiver of his
-two daughters — Sahana (9) and Allanna (7) — for approximately nine years.
-Their mother, Shayla Smith, has been the household breadwinner (Lake Trust
-Credit Union) throughout.
-
-On June 13, 2026, three days after returning from undisclosed international
-travel (Senegal), Shayla filed for sole custody. She served DaSean on
-Father's Day (June 21) in front of the children. DaSean responded July 10
-with an Answer, Counterclaim, Motion for Temporary Order, and IV-D filing.
-
-Shayla abandoned her case for 31 days. After DaSean's default motion (Aug 10),
-she panic-filed on Aug 12 — submitting 192 pages of exhibits that contradict
-her own sworn statements and prove DaSean's active fatherhood.
-
-**DaSean's ask**: Joint legal + primary physical custody. Child support
-from Shayla per MCSF. Alternating-week parenting time. Mutual passport
-restriction. Discovery compliance.
-
-**Key facts (confirmed from her own filings)**:
-- "N/A" for DaSean's income despite 4 state employment notifications in her file
-- Unilateral school change (MMSA → PCA) 8 days after receiving Counterclaim
-- 3 addresses in 16 months vs. DaSean's stable lease
-- Senegal trip → custody filing (3 days)
-- She retreated sole → joint legal custody
-- Her exhibits prove he chaperoned field trips and was emergency contact
-- She never disclosed her own income/employer in any filing
-
-**CMC**: October 9, 2026. Discovery running. Status quo favors DaSean.
+| Front | Status | Next Action |
+|-------|--------|------------|
+| **Emergency custody** | Filed Sep 4, before Judge Triplett | Expect response Tue Sep 8 |
+| **PPOs (5)** | Filed Sep 4 at Ingham County | Ex parte review Tue-Wed |
+| **Kevin v. Smith** | Served Aug 27, answer due ~Sep 17 | Default if no answer |
+| **Kevin v. Banks** | Amended complaint served Sep 2, answer due ~Sep 22 | Default if no answer |
+| **Marquita BK fraud** | Trustee notified Sep 4 | Confirmation hearing Sep 14 |
+| **Simone BK** | Schedules due Mon Sep 8 | Monitor PACER |
+| **Subpoenas (20)** | Drafted, ready to mail | Wave 1 mailing Tue Sep 8 |
+| **Banks OSINT** | ROD pulled, PACER searches pending | Weekend deep dive |
 
 ---
 
 *Portfolio started: June 18, 2026*
-*Last updated: August 14, 2026*
+*Last updated: September 5, 2026*
 *Prepared by: Kevin Mok*

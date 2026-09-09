@@ -396,3 +396,4 @@ fixing it himself.
 *Updated: August 25, 2026 — MSUFCU rejected (credit too low),
 pivoted to Navy Federal as primary banking hub, Kevin opened
 NFCU membership for co-sign, auto loan co-sign through NFCU*
+

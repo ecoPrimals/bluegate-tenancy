@@ -516,3 +516,4 @@ apply toward purchase. Check hertzcarssales.com for Lansing inventory.
 
 *Check listings daily. Manual transmission cars in this price range sell fast —
 especially Hondas and Mazdas. When a good one appears, move the same day.*
+

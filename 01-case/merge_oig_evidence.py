@@ -113,3 +113,4 @@ file_size = os.path.getsize(OUTPUT) / (1024 * 1024)
 print(f"Created: {OUTPUT}")
 print(f"Total pages: {total_pages}")
 print(f"File size: {file_size:.1f} MB")
+

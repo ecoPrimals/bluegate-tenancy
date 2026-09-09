@@ -77,7 +77,50 @@ On August 28, 2026, DaSean Mitchell:
 
 ---
 
-## OPTION 2: DETROIT — CORNERSTONE AREA (3409 Cornerstone Blvd, 48201)
+## OPTION 2A: DETROIT — DRESDEN AREA (17370 Dresden St, 48205)
+
+**This is the Smith family home where the girls stay during Shayla's time.**
+
+### DPSCD Public Schools Near Dresden
+
+| School | Type | Grades | Distance | Students | Math | Reading | Rank |
+|--------|------|--------|----------|----------|------|---------|------|
+| **Pulaski Elem-Middle** | DPSCD | K-8 | ~0.8 mi | 296 | **6%** | **10%** | Btm 50% |
+| **Brenda Scott Academy** | DPSCD | PK-8 | ~0.5 mi | 754 | **4%** | **7%** | Btm 50% (#3012/3025) |
+| **Brewer Academy** | DPSCD | PK-8 | ~0.6 mi | 441 | — | — | Btm 50% |
+| **Fisher Magnet Academy** | DPSCD Magnet | PK-8 | ~1.0 mi | 758 | **9%** | **15-19%** | Unranked |
+
+### Charter Schools Near Dresden
+
+| School | Grades | Distance | Students | Math | Reading | Rank |
+|--------|--------|----------|----------|------|---------|------|
+| **Regent Park Scholars** (NHA) | K-8 | ~1.2 mi | 707 | **14%** | **25%** | Btm 50% (MI CAP Grade B) |
+| **Trix Academy** | PK-8 | ~1.5 mi | 302 | **≤5%** | **10-14%** | Btm 50% |
+
+### Harper Woods Schools (adjacent suburb — 17370 Dresden is near border)
+
+| School | Grades | Distance | Students | Math | Reading | Rank |
+|--------|--------|----------|----------|------|---------|------|
+| **Beacon Elementary** | PK-2 | ~1.5 mi | 368 | **40-44%** | **35-39%** | **Top 50%** |
+| **Tyrone Elementary** | 3-5 | ~1.5 mi | 336 | **6%** | **9%** | Btm 50% (#2928/3025) |
+| **Harper Woods Middle** | 6-8 | ~1.5 mi | 353 | — | **17%** | Btm 50% |
+| **Chandler Park Academy** (NHA charter) | PK-5 | ~2 mi | — | — | **14%** | Btm 50% |
+
+### Dresden Area Summary
+
+**48205 zip code average: Math 7% / Reading 12%.** This is the educational
+environment Shayla chose for her children when she moved them to Dresden.
+
+- **Best DPSCD option near Dresden**: Fisher Magnet Academy (9% math, 15-19% reading)
+- **Best charter near Dresden**: Regent Park Scholars (14% math, 25% reading, MI CAP Grade B)
+- **Best overall near Dresden**: Beacon Elementary in Harper Woods (40-44% math, 35-39% reading) — but PK-2 only, Sahana (age 9) is too old
+- **PCA comparison**: PCA has no published scores (year-one school). Even the worst Dresden-area school has a track record you can evaluate. PCA has nothing.
+
+**None of these schools were chosen by Shayla.** She bypassed every option near her own parents' home — including Regent Park Scholars, which outperforms the district average and is 1.2 miles from Dresden — to enroll the girls at PCA, 7 miles away, a brand-new school with zero track record, run by a man with 8 felony convictions.
+
+---
+
+## OPTION 2B: DETROIT — CORNERSTONE AREA (3409 Cornerstone Blvd, 48201)
 
 ### DPSCD Public Schools Near Cornerstone
 
@@ -140,70 +183,40 @@ On August 28, 2026, DaSean Mitchell:
 
 ---
 
-## THE COMPARISON
 
-### Factor (h) — Home, School, and Community Record
+## THE CENTRAL POINT
 
-| Factor | Lansing (DaSean) | Cornerstone (Deanna) | PCA (Shayla) |
-|--------|-----------------|---------------------|-------------|
-| Parent visited school | **Yes — in person, Aug 28** | N/A (future option) | **No** |
-| Children live in district | **Yes** | Would if housed there | **No — 90 mi away** |
-| Transportation | Free bus, gas card, drop-off | DPSCD bus for zoned | Unknown |
-| Free meals | **Yes — breakfast + lunch** | Yes (Title I) | Unknown |
-| Library access | **Walkable** | Available | Unknown |
-| Community ties | Leilani (friend), Kevin (neighbor/landlord) | Deanna (grandmother) | **None documented** |
-| College pipeline | **Lansing Promise** | DPSCD programs | None |
-| Sisters together | **Yes — same bus all grades** | Depends on school | Unknown |
+**Every neighborhood the children actually live in has better options than PCA.**
 
-### Factor (j) — Willingness to Facilitate
+**Near Dresden (Shayla's weeks):** Regent Park Scholars Charter Academy
+is 1.2 miles from 17370 Dresden — NHA network, MI CAP Grade B, 14%
+math / 25% reading. Not great by state standards, but it has a 9-year
+track record of outperforming the local district, 707 students, and
+the Stanford study showing +3.5 months of learning/year. Shayla drove
+past it to get to PCA.
 
-| Parent | Action | Facilitation? |
-|--------|--------|--------------|
-| **DaSean** | Visited schools in person, toured buildings, spoke with administrators, collected enrollment info, researched bus/meals/programs, documented everything | **Full cooperation, informed decision-making** |
-| **Shayla** | Enrolled children at PCA during DaSean's custody week, by email, without visiting, without notifying father, while swearing he was "aware" | **Unilateral exclusion, zero cooperation** |
+**Near Cornerstone (Deanna / paternal grandmother):** Malcolm X Academy
+is rated 5 out of 5, half a mile from Deanna's door. Thirkell
+Elementary, also 5 out of 5, is under 2 miles.
 
-### Factor (d) — Length of Time in Stable Environment
+**In Lansing (DaSean's weeks):** Neighborhood schools with free bus,
+free meals, Lansing Promise college tuition pipeline, and a father
+who walked in and talked to administrators on August 28.
 
-| Location | Time | Stability |
-|----------|------|-----------|
-| 641 Samantha Ave, Lansing | Since ~June 2026, primary residence | Stable — owned by Kevin, furnished bedroom, neighborhood friends |
-| PCA / Detroit | Never resided in PCA area | Children have never been to the school's neighborhood |
-| Cornerstone, Detroit | Visited regularly for years | Grandmother's home — stable family anchor |
+Shayla did not pick any of them. She picked a brand-new charter school
+in its first year of operation, 7 miles from her parents' house and
+90 miles from the children's home, without visiting, without telling
+their father, and without comparing a single alternative.
 
----
+Every DPSCD school near Dresden, every charter near Dresden, every
+school near Cornerstone, and the Lansing School District were all
+available. She chose the one school with no track record, no published
+test scores, and a superintendent with 8 felony fraud convictions
+who is forbidden by his administrator certificate to handle cash.
 
-## WHAT THIS DOCUMENT PROVES
-
-1. **DaSean researched options in person.** He walked into schools,
-   talked to people, evaluated programs, collected materials. He did
-   this on August 28, 2026 — before school started.
-
-2. **Shayla enrolled by email.** She submitted a form for a brand-new
-   charter school 90 miles from the children's home without telling
-   their father, without visiting, during his custody week.
-
-3. **Both cities have strong options.** Lansing has neighborhood
-   schools with free bus, free meals, and the Lansing Promise.
-   Detroit (Cornerstone area) has Malcolm X Academy (5/5) and
-   Thirkell (5/5) within walking distance of their grandmother.
-   The children have excellent options in both places where their
-   family actually lives.
-
-4. **PCA is the worst option by every metric.** It's 90 miles from
-   the children's home. It's a brand-new school in its first year.
-   Neither parent has visited. The father wasn't informed. The only
-   connection is that Shayla chose it — unilaterally, secretly,
-   during the other parent's custody time.
-
-5. **DaSean's enrollment approach is the model of cooperative
-   parenting.** He researched. He documented. He will inform the
-   other parent. He is doing what Shayla swore to the court she
-   believes in — "decisions should involve both parents" (her own
-   Exhibit M-13) — while she does the opposite.
+This is not a parent making the best choice available. This is a
+parent making a choice that serves no one but Brian Banks' enrollment
+numbers.
 
 ---
 
-*Evidence log: Photos and brochures from Aug 28 school visits are
-on DaSean's phone. To be organized and preserved as exhibits.*
-
-*Kevin Mok — August 28, 2026*

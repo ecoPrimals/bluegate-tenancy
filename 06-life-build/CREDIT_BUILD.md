@@ -785,3 +785,4 @@ adjusted for collections + auto loan tradeline*
 *Every dollar spent on credit building comes back. The deposit is
 refunded. The Self money is saved. The daughters' accounts grow.
 The only real cost is discipline — and that's free.*
+

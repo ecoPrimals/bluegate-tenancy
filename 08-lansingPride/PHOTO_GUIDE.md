@@ -89,3 +89,4 @@ assault and police report.
 - **6 face documentation photos** (3 same-day, 3 morning-after) confirming no visible injury
 
 All original filenames preserved. EXIF data on device confirms timestamps and GPS.
+

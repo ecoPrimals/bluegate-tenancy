@@ -41,7 +41,36 @@ for her stability, her Section 8 protection, and the grandchildren.
 - Keep all documentation — this is also evidence for marriage estoppel (Shayla's debts on his report)
 - Score impact: +40-80 points within 30-60 days of deletion
 
-### 1b. Secured Credit Card (September 2026)
+### 1b. Authorized User — Kevin's USAA Card (immediate)
+
+| Detail | Value |
+|--------|-------|
+| Card | USAA credit card (Kevin's) |
+| Limit | $4,000 |
+| APR | **0% promotional** |
+| Current use | DaSean's Progressive insurance |
+| Action | Kevin calls USAA, adds DaSean as authorized user |
+| DaSean gets a card? | **No.** He doesn't need one. The tradeline reports to his credit regardless. |
+| Risk to Kevin | None. $4K limit, no card issued to DaSean, Kevin controls all charges |
+| Cost | $0 |
+
+**What this does for DaSean's credit:**
+
+- Kevin's USAA account history (age, payment record, utilization)
+  starts reporting on DaSean's credit file within 1-2 billing cycles
+- Adds a **positive revolving tradeline** immediately — DaSean doesn't
+  have to wait for his own card
+- Score impact on a thin file: typically **+30-50 points** within 60 days
+- Stacks with the auto loan (installment) for two different account types
+- USAA reports to all three bureaus (Equifax, Experian, TransUnion)
+
+**Timeline:**
+- Kevin adds DaSean this week (call USAA)
+- Next billing cycle: USAA reports AU to bureaus
+- 30-60 days: DaSean's credit file shows the tradeline
+- Collections deletions + AU + auto loan = three positive forces at once
+
+### 1c. Secured Credit Card (September-October 2026)
 
 | Option | Details | Why |
 |--------|---------|-----|
@@ -64,15 +93,16 @@ different account types = thicker credit file = faster score
 growth. By putting car insurance and phone on the card, every
 dollar does double duty — pays a bill AND builds credit.
 
-### 1c. Credit Score Trajectory
+### 1d. Credit Score Trajectory (accelerated with AU)
 
 | Milestone | Est. date | Score range | What it unlocks |
 |-----------|-----------|-------------|-----------------|
-| Collections deleted | Oct 2026 | 580-620 | Secured card approval |
-| 3 months auto + card payments | Dec 2026 | 620-650 | Insurance requote, better rates |
-| 6 months auto + card payments | Feb 2027 | 650-680 | Unsecured card graduation, apartment lease eligibility |
-| 12 months auto + card payments | Aug 2027 | 680-720 | Mortgage pre-approval range |
-| 18 months + clean history | Feb 2028 | 700-740 | Strong mortgage terms with cosigner |
+| USAA AU reports to bureaus | Sep 2026 | +30-50 pts | Immediate tradeline on thin file |
+| Collections deleted | Oct 2026 | 600-640 | Secured card approval (higher starting point) |
+| 3 months auto + AU + card | Dec 2026 | 640-670 | Insurance requote, better rates |
+| 6 months auto + AU + card | Feb 2027 | 660-700 | Unsecured card graduation, lease eligibility |
+| 12 months auto + AU + card | Aug 2027 | 700-730 | Mortgage pre-approval range |
+| 18 months + clean history | Feb 2028 | 720-750 | Strong mortgage terms with cosigner |
 
 ---
 
@@ -268,3 +298,4 @@ rebuild. The asymmetry is the point.**
 
 *Part of the 06-life-build planning series.*
 *Kevin Mok, August 28, 2026*
+

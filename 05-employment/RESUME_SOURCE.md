@@ -373,3 +373,4 @@ post-service record and forward momentum.
 *This is a source document. It stays in `../05-employment/` and gets updated
 as new information comes in. Polished resumes are built FROM this document,
 targeted to specific opportunities.*
+

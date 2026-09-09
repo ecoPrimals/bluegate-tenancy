@@ -238,3 +238,4 @@ during his weeks. Shayla doesn't know this because she never asked.
 *Sources: Plaintiff's Doc 4 (pp.1-6, enrollment emails); PCA website;
 DPSCD announcement; Bridge Detroit; Chalkbeat Detroit; MHTCA public
 records; MMSA website; Case timeline.*
+

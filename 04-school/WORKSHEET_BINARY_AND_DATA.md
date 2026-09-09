@@ -402,3 +402,4 @@ c) 16,777,216, d) two hex digits per channel = clean notation
 
 *Print date: ___________*
 *Score: ____/10 exercises*
+

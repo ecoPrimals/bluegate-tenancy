@@ -364,3 +364,4 @@ an attorney asks for them — have them ready.
 *This is a living document. Check off items as they're obtained. Scan everything.
 Back up everything. If a document exists only on paper, it doesn't exist yet —
 scan it.*
+

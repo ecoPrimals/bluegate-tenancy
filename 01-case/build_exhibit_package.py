@@ -70,3 +70,4 @@ print(f"  Cover sheet: {len(cover_reader.pages)} page(s)")
 print(f"  Exhibit A (eavesdropping): 1 page")
 print(f"  Exhibit B (return receipts): 3 pages")
 print(f"  TOTAL: {total} pages — print this file")
+
