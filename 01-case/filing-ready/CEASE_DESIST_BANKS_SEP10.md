@@ -111,6 +111,47 @@ advocate. You are their landlord. You collect public dollars
 to manage their children's education and deliver failure while
 calling yourself "Dr." at galas.
 
+There is a word for what you do, and it is older than you are.
+Throughout history, in every system of exploitation, there have
+been those who profit from the subjugation of their own people.
+The overseer who came from the same fields. The collaborator who
+wore the master's coat and kept the others in line. The man who
+was given a small authority and used it not to liberate but to
+extract. You run a publicly funded school that fails Black
+children, staffed by unqualified teachers, hemorrhaging money,
+while you collect your title and your salary and tell the
+community you are their champion. You use the language of racial
+justice to shield yourself from accountability while delivering
+the opposite of justice to the children in your care.
+
+This is not service. This is extraction. You have built a
+plantation with a charter school sign on the gate, and you dare
+to invoke the struggle of the very people you exploit to justify
+your position. I invite you to enter this characterization into
+any proceeding you choose. I will prove it with your own school's
+data, your own financial statements, your own teacher rosters,
+and the test scores of the children whose futures you were paid
+to protect.
+
+And you should know what else is coming. I have mapped your
+property network — every deed, every mortgage, every tax
+forfeiture, every name variant across multiple counties. I have
+mapped your political network — every campaign dollar, every
+board seat, every judicial connection. I have mapped your
+financial network — every entity you operate, every entity that
+pays you, every entity that lends you credibility. I have filed
+Freedom of Information Act requests with seven government agencies
+for records relating to your schools, your finances, your
+certifications, and the public officials who govern alongside you.
+I have briefed investigative journalists. I have notified
+bankruptcy trustees. I have alerted the authorizer that chartered
+your school.
+
+These are not threats. They are completed actions. The threads
+are already pulled. What unravels next depends entirely on
+whether you choose to continue the conduct described in this
+letter.
+
 And every verifiable claim in your narrative will be tested.
 
 A 3.97 GPA? I will subpoena your high school transcripts. A
@@ -137,8 +178,8 @@ felon — multiple times before the House, and then as a sitting
 representative — and you received a sentence that allowed you to
 earn a Ph.D., to open schools, to serve on boards, to receive
 fellowships, to be celebrated at galas. Many defendants in Wayne
-County, particularly the African American men your dissertation
-claims to study, do not receive that mercy for far lesser offenses.
+County, particularly the Black men your dissertation claims to
+study, do not receive that mercy for far lesser offenses.
 
 And what did you do with that leniency? You continued to break the
 law. You represented yourself as an attorney — repeatedly, to
