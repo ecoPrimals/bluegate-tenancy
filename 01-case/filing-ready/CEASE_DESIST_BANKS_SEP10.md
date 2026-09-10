@@ -96,7 +96,7 @@ and legislators to catch them when they fell. When they say
 "trouble with the law," they mean the law found them. When you
 say it, you mean you stole from the public and got caught.
 
-You were not raised in Detroit poverty. You were a state
+You were never raised in Detroit poverty. You were a state
 representative with a law degree. Your "trouble with the law"
 was not survival — it was embezzlement of public funds by an
 elected official. You co-opt the language of systemic injustice
@@ -345,7 +345,89 @@ your pattern of deception.
 
 I welcome discovery. I have nothing to hide.
 
-## III. THE FACEBOOK BLOCK — SPOLIATION AND UNINTENDED CONSEQUENCES
+## III. A NOTE ON HARASSMENT — YOURS AND MINE
+
+You have described my conduct as "harassment." Let us be precise
+about what that word means.
+
+**Michigan law defines harassment** under MCL 750.411h as:
+
+> "Conduct directed at a specific individual that includes, but
+> is not limited to, repeated or continuing unconsented contact
+> that would cause a reasonable individual to suffer emotional
+> distress and that actually causes the individual to suffer
+> emotional distress."
+
+Let us compare.
+
+### What YOU have done:
+
+- Told DaSean Mitchell — repeatedly, in person and through
+  intermediaries — that "your friend is not a lawyer," while
+  representing yourself as one (unconsented contact, directed
+  at a specific individual, causing distress)
+- Directed Detroit Police to escort a father away from his
+  children based on your false claim of attorney status
+  (weaponizing state authority against a specific individual)
+- Told police that I was at the school harassing you — a
+  fabricated claim designed to create a false record against me
+- Claimed to possess video evidence of my harassment — either
+  fabricated or nonexistent, circulated to cause reputational
+  harm
+- Told Mr. Mitchell you would sue me — communicated through him
+  as a proxy rather than contacting me, the actual party
+- Blocked my Facebook account in response to pending litigation
+  (retaliatory conduct)
+- Denied a father confirmation of whether his children were
+  present at the school (emotional cruelty directed at a
+  specific individual)
+
+This is a **pattern of conduct directed at specific individuals**
+— Mr. Mitchell and me — through unconsented contact, false
+statements, and the abuse of institutional authority. This meets
+the statutory definition of harassment under MCL 750.411h and
+stalking under MCL 750.411i.
+
+### What I have done:
+
+- Filed a civil complaint in Ingham County Circuit Court — a
+  constitutionally protected right of access to the courts
+- Filed complaints with the Judicial Tenure Commission, the
+  Attorney Grievance Commission, the Michigan Attorney General,
+  and the Michigan Department of Education — constitutionally
+  protected petitioning of government agencies for redress of
+  grievances (U.S. Const. amend. I; Mich. Const. art. I, § 3)
+- Served you with process through a licensed process server —
+  a legally required step in civil litigation
+- Researched public records — property deeds, court filings,
+  campaign finance reports, LARA entity records, school
+  performance data — all of which are published by government
+  agencies for public inspection
+- Viewed publicly accessible social media pages — Facebook
+  profiles and pages that are visible to anyone, including when
+  not logged in
+- Sent FOIA requests to government agencies — a statutory right
+  under MCL 15.231 et seq.
+- Mailed preservation notices to parties with litigation holds —
+  a standard litigation practice
+
+**Not one of these actions constitutes harassment.** Every one is
+a lawful exercise of rights guaranteed by the United States
+Constitution, the Michigan Constitution, and Michigan statute.
+Filing complaints with government agencies is not harassment.
+Serving process is not harassment. Reading public records is not
+harassment. Viewing a public Facebook page is not harassment.
+
+You want to know what harassment looks like? It looks like a
+convicted felon who uses a school as a base of operations to
+deny a father access to his children, lies to police about his
+credentials, fabricates claims of misconduct against private
+citizens, and retaliates against anyone who reports his conduct
+to the authorities.
+
+That is what you have done. I have simply documented it.
+
+## IV. THE FACEBOOK BLOCK — SPOLIATION AND UNINTENDED CONSEQUENCES
 
 I note that you have blocked my personal Facebook account from
 viewing the Purpose Charter Academy page and your personal profile.
@@ -371,7 +453,7 @@ mentioned, tagged, or engaged with you publicly.
 
 Thank you for the assist.
 
-## IV. WHAT A PROFESSIONAL WOULD HAVE DONE
+## V. WHAT A PROFESSIONAL WOULD HAVE DONE
 
 At every turn, you have chosen the path of a man pretending to
 hold credentials he does not possess, rather than the path of a
@@ -385,7 +467,7 @@ man genuinely reformed.
 | Named in civil suit | Told the father "your friend is not a lawyer" while pretending to be one yourself | Retain actual counsel; respond through proper channels |
 | Adverse party conducting research | Blocked on Facebook | Consult counsel about preservation obligations; do not destroy or conceal evidence |
 
-## V. DEMAND
+## VI. DEMAND
 
 I demand that you immediately:
 
@@ -412,7 +494,7 @@ I demand that you immediately:
    conduct — rather than weaponizing a father's visit to his
    children's school as a proxy for your dispute with me.
 
-## VI. CONSEQUENCES
+## VII. CONSEQUENCES
 
 If you do not cease the conduct described above:
 
