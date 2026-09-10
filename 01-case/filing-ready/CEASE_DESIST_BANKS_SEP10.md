@@ -1,0 +1,322 @@
+# CEASE AND DESIST
+## Brian Roderick Banks
+## September 10, 2026
+
+---
+
+**VIA FIRST-CLASS MAIL AND EMAIL**
+
+Kevin Mok
+[Address]
+Lansing, MI [ZIP]
+[Phone]
+[Email]
+
+September 10, 2026
+
+Brian Roderick Banks
+c/o Purpose Charter Academy
+10101 E. Canfield Street
+Detroit, MI 48214
+
+Also via email: bbanks@macdowellprep.com
+
+---
+
+**RE: CEASE AND DESIST — Unauthorized Practice of Law, Harassment,
+Interference with Custody Proceedings, False Statements to Police,
+and Spoliation of Evidence**
+
+---
+
+Dear Mr. Banks:
+
+I write to demand that you immediately cease and desist from the
+conduct described below. This letter serves as formal notice that
+your actions have been documented, reported to the appropriate
+authorities, and will be entered into the record in all pending
+proceedings.
+
+## I. WHO I AM — AND WHO YOU ARE NOT
+
+I am a scientist. I am not an attorney. I do not hold myself out
+as one. I am, however, literate in the law, and I am documenting
+your conduct with the precision my training demands.
+
+You hold a J.D. from Michigan State University College of Law (2010)
+and a Ph.D. from Walden University (2022). You are **not** admitted
+to the State Bar of Michigan. You are **not** a licensed attorney.
+You were convicted of **eight felony counts of embezzlement** of
+public funds as a sitting state representative (Case No. 14-006194-FH,
+Wayne County Circuit Court, 2016).
+
+You are not a lawyer. You are not an educator — you are a school
+administrator who presides over a school where 74% of teachers lack
+proper certification and which lost $778,000 in FY2025. You are not
+a doctor — your Ph.D. is from a for-profit institution that the FTC
+ordered to pay $55.4 million for misleading students.
+
+You are a convicted felon who uses credentials he did not earn and
+titles he is not licensed to hold.
+
+## II. YOUR CONDUCT
+
+The following is a non-exhaustive list of your documented conduct,
+the laws each violates, and how a licensed professional would have
+behaved:
+
+### A. Unauthorized Practice of Law — September 9, 2026
+
+**What you did:** On September 9, 2026, at Purpose Charter Academy,
+you told Detroit Police officers (DPD Report #26-0909-0176, Officer
+M. Maciejewski #2726, Fifth Precinct) that you are **"an attorney."**
+You used that false representation to direct police to escort DaSean
+Mitchell — a father with legal rights to his children — off the
+school premises. You refused to confirm whether his children were
+present at the school.
+
+**What law this violates:**
+- **MCL 600.916** — Unauthorized Practice of Law
+- **MCL 750.411a** — False report or threat of terrorism / making
+  false statements to police officers acting in their official capacity
+- **MCL 750.218** — False pretenses
+
+**How an actual attorney would have behaved:** A licensed attorney
+would have verified the custody order, confirmed the children's
+enrollment status, and facilitated lawful parental access — because
+an actual attorney understands that a parent has a constitutional
+right to the care and custody of his children, and that obstructing
+that right creates liability.
+
+**How an actual school administrator would have behaved:** A
+competent school administrator would have consulted the enrollment
+records, verified both parents' identities, confirmed the custody
+order on file, and contacted the custodial parent — not spoken
+privately to police and impersonated an attorney to override a
+father's rights.
+
+### B. Prior Unauthorized Practice of Law — August 29, 2026
+
+**What you did:** At the Purpose Charter Academy "Back to School
+Bash" on August 29, 2026, you positioned yourself as a legal
+authority regarding custody matters involving DaSean Mitchell's
+children. You advised Shayla Nicole Smith on legal matters. You
+represented yourself to parents and staff as having legal authority
+you do not possess.
+
+**What law this violates:**
+- **MCL 600.916** — Unauthorized Practice of Law
+
+### C. Continued Conduct After Service of Process
+
+On or about September 5, 2026, you were served with a civil
+complaint filed in Ingham County Circuit Court, along with exhibits
+that included a receipt confirming that a complaint had been filed
+with the State Bar of Michigan regarding your unauthorized practice
+of law.
+
+**You were on notice.** You had documentary evidence that your
+conduct had been reported. Despite this, five days later — on
+September 9, 2026 — you told Detroit police officers you were
+an attorney.
+
+This is not ignorance. This is defiance.
+
+### D. Interference with Custody Proceedings
+
+**What you did:** You have inserted yourself into the custody
+dispute between DaSean Mitchell and Shayla Nicole Smith (Wayne
+County Case No. 26-108221-DC) despite having **no legal standing**
+in that proceeding. You are not a party. You are not counsel of
+record. You are not a Guardian ad Litem. You have no authority to
+advise either party, to speak to law enforcement on behalf of
+either party, or to restrict a parent's access to his children.
+
+Mr. Mitchell has no standing in **my** pending matters — the
+Ingham County civil action and the multiple administrative
+complaints I have filed — and yet you have repeatedly discussed
+my actions with him rather than communicating with me directly.
+You have told him, among other things, that "your friend is not
+a lawyer" and that I have been present at the school (false — a
+process server attended on my behalf). You have never contacted me.
+
+**What law this violates:**
+- **MCL 750.350a** — Custodial interference
+- **MCL 750.411h** — Stalking / harassment (pattern of conduct
+  directed at Mr. Mitchell)
+- Tortious interference with parental relationship (common law)
+
+**How an actual school administrator would have behaved:** A school
+administrator who received a process server and a complaint would
+have contacted their attorney, cooperated with lawful service, and
+maintained neutrality in a custody dispute between two parents —
+not weaponized the school's authority to block one parent's access.
+
+### E. False Statements to Law Enforcement
+
+**What you did:** On September 9, 2026, you made the following
+false statements to Detroit Police officers:
+
+1. That you are "an attorney" — **false**
+2. That I (Kevin Mok) had been at the school harassing you —
+   **false** (a licensed process server attended to effectuate
+   service; I was not present)
+3. That you intended to file a lawsuit against me — a statement
+   made to induce police action against Mr. Mitchell under false
+   pretenses
+
+**What law this violates:**
+- **MCL 750.411a** — False report to police
+- **MCL 750.218** — False pretenses
+
+### F. Fabricated Evidence
+
+I am informed that you have made representations to Mr. Mitchell
+and to third parties that you possess video evidence of me at
+Purpose Charter Academy engaged in harassment. I have never been
+to Purpose Charter Academy except as briefly described above (I
+have not). If such video exists, it is fabricated. If it does not
+exist, your claim that it does is itself fraudulent.
+
+**Notice:** Any such purported video evidence, along with all
+communications in which you reference it, will be subject to
+discovery in the Ingham County proceeding and will be forensically
+examined. If the video is fabricated, it will be referred for
+criminal prosecution. If the video does not exist, your false claim
+of its existence will be entered into the record as evidence of
+your pattern of deception.
+
+I welcome discovery. I have nothing to hide.
+
+## III. THE FACEBOOK BLOCK — SPOLIATION AND UNINTENDED CONSEQUENCES
+
+I note that you have blocked my personal Facebook account from
+viewing the Purpose Charter Academy page and your personal profile.
+
+**As a matter of evidence preservation:** Social media content
+related to PCA, your activities, and network communications are
+relevant to pending proceedings. Blocking my access does not
+eliminate this content — it is preserved through other means,
+screenshots, and third-party access. To the extent that content
+is being deleted or modified in response to pending litigation,
+I remind you of your obligation to preserve evidence under both
+federal and state rules. Spoliation of evidence carries severe
+sanctions, including adverse inference instructions.
+
+**As a practical matter:** Your block has had the opposite of its
+intended effect. When logged out, the PCA page remains publicly
+visible. When logged in to my blocked account, Facebook's algorithm
+now surfaces every post, tag, and mention of you and PCA by third
+parties — without your own posts filtering the results. You have
+effectively removed your own noise from my view of your network,
+exposing the full social graph of every person who has ever
+mentioned, tagged, or engaged with you publicly.
+
+Thank you for the assist.
+
+## IV. WHAT A PROFESSIONAL WOULD HAVE DONE
+
+At every turn, you have chosen the path of a man pretending to
+hold credentials he does not possess, rather than the path of a
+man genuinely reformed.
+
+| Situation | What You Did | What a Professional Would Do |
+|-----------|-------------|------------------------------|
+| Process server arrives at school | Told staff to deny access; later told police you're "an attorney" | Accept service professionally; consult actual counsel |
+| Father arrives for his children | Directed police to escort him away; refused to confirm children's location | Verify custody order; facilitate lawful access; contact custodial parent |
+| Received complaint referencing State Bar UPL filing | Continued to represent yourself as an attorney five days later | Immediately stop all conduct that could constitute UPL; consult counsel |
+| Named in civil suit | Told the father "your friend is not a lawyer" while pretending to be one yourself | Retain actual counsel; respond through proper channels |
+| Adverse party conducting research | Blocked on Facebook | Consult counsel about preservation obligations; do not destroy or conceal evidence |
+
+## V. DEMAND
+
+I demand that you immediately:
+
+1. **Cease representing yourself as an attorney** to any person,
+   including but not limited to law enforcement, parents, school
+   staff, and the public.
+
+2. **Cease interfering in the custody proceedings** between DaSean
+   Mitchell and Shayla Nicole Smith. You have no standing, no
+   authority, and no license.
+
+3. **Cease making false statements** about me to Mr. Mitchell, to
+   law enforcement, or to any third party — including the false
+   claim that I have been at the school and the false claim that
+   you possess video evidence of harassment.
+
+4. **Preserve all evidence** — including but not limited to social
+   media content, text messages, emails, phone records, video
+   recordings (real or alleged), and any communications with
+   Shayla Smith, law enforcement, school staff, or third parties
+   regarding me, Mr. Mitchell, or the pending proceedings.
+
+5. **Communicate with me directly** if you have concerns about my
+   conduct — rather than weaponizing a father's visit to his
+   children's school as a proxy for your dispute with me.
+
+## VI. CONSEQUENCES
+
+If you do not cease the conduct described above:
+
+1. The September 9, 2026 police report (DPD #26-0909-0176) will
+   be entered as an exhibit in the Ingham County proceeding, the
+   Wayne County custody proceeding, and all pending administrative
+   complaints.
+
+2. A supplemental complaint will be filed with the State Bar of
+   Michigan documenting your continued UPL after notice.
+
+3. A supplemental filing will be made with the Attorney Grievance
+   Commission, which has received a Request for Investigation
+   regarding bar members who have enabled your unauthorized practice
+   of law.
+
+4. The Judicial Tenure Commission, which received complaints on
+   September 9, 2026 regarding judges who serve on your school
+   board, will receive supplemental filings with the police report.
+
+5. A criminal referral for false statements to police will be
+   submitted to the Wayne County Prosecutor.
+
+6. All fabricated video evidence will be forensically examined in
+   discovery, and any fabrication will be referred for criminal
+   prosecution.
+
+7. All of the above has been documented and shared with
+   investigative journalists who are independently covering your
+   activities and those of your network.
+
+This letter is not a threat. It is a notice. Every statement in
+this letter is documented by public records, court filings, police
+reports, and OSINT. Truth is an absolute defense, and communications
+to government agencies regarding potential violations of law are
+absolutely privileged.
+
+You chose to pretend to be a lawyer. I chose to actually learn
+the law. The difference is that my work product will survive
+scrutiny. Yours will not.
+
+---
+
+Respectfully,
+
+______________________________
+Kevin Mok
+Date: September 10, 2026
+
+---
+
+**CC:**
+- Ingham County Circuit Court (case file)
+- Wayne County Circuit Court, Case No. 26-108221-DC (case file)
+- Attorney Grievance Commission (reference: RFI filed Sep 10, 2026)
+- Michigan Attorney General (reference: letter received Sep 4, 2026)
+- State Bar of Michigan (reference: UPL complaint filed Aug 31, 2026)
+- DaSean Mitchell
+- File
+
+---
+
+**SERVICE:** First class mail + email (bbanks@macdowellprep.com)
+**PROOF:** Include on PS Form 3665 batch mailing
