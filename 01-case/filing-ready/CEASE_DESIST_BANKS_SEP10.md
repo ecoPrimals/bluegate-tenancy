@@ -72,10 +72,66 @@ board now sit — apparently escaped your committee. I will be
 following up with Walden University to request a formal review
 of your dissertation and the circumstances of its approval.
 
+And then there is the matter of your dissertation's subject itself.
+You wrote about sentencing disparities — the leniency or harshness
+with which the Wayne County courts treat defendants. You should
+know: **you are the single greatest beneficiary of that leniency.**
+
+You were a sitting Michigan State Representative when you embezzled
+public funds. You were charged with eight felony counts. You
+received a sentence that allowed you to rebuild — to earn a Ph.D.,
+to open schools, to serve on boards. Many defendants in Wayne
+County, particularly the African American men your dissertation
+claims to study, do not receive that mercy for far lesser offenses.
+
+And what did you do with that leniency? You continued to break the
+law. You represented yourself as an attorney — repeatedly, to
+police, to parents, to the public. You used a law degree you never
+activated to impersonate a professional you never became. You
+inserted yourself into a custody dispute in which you have no
+standing, no license, and no authority. You were served with notice
+that a State Bar complaint had been filed — and five days later,
+you told police you were a lawyer.
+
+The system gave you grace. You repaid it with fraud.
+
+Your dissertation asks why the system is unfair. The answer, in
+your case, is that it was too fair. You were given every chance
+to rebuild honestly. Instead, you built a machine that exploits
+the same community you claim to serve — with uncertified teachers,
+vanishing funds, and a convicted felon at the helm wearing a lab
+coat he never earned.
+
+If you want to study sentencing disparities, Mr. Banks, start with
+your own case. You are the control group and the outlier.
+
+**Citations:**
+- Banks, B. (2022). *Disparities in the Sentencing of African
+  American Men in Wayne County, Michigan.* Walden Dissertations
+  and Doctoral Studies, 12627.
+  https://scholarworks.waldenu.edu/dissertations/12627/
+- *FTC v. Walden University* — FTC ordered $55.4M in refunds
+  (2023) for misrepresenting program costs and timelines.
+- Case No. 14-006194-FH, Wayne County Circuit Court — *People v.
+  Brian Roderick Banks* — Eight felony counts, embezzlement of
+  public funds, conviction 2016.
+- MI School Data, MacDowell Preparatory Academy (Entity Code
+  82747) — Math proficiency: 3% (2024-25); 74% of teachers not
+  certified in assigned subject area.
+- MacDowell Preparatory Academy FY2025 Audited Financial
+  Statements — Net operating loss of $778,423.
+- DPD Report #26-0909-0176, September 9, 2026 — Banks represented
+  himself as "an attorney" to officers of the Detroit Police
+  Department, Fifth Precinct.
+- State Bar of Michigan UPL Complaint — Filed August 31, 2026,
+  re: Brian Roderick Banks.
+- MCL 600.916 — Unauthorized Practice of Law.
+
 You are a convicted felon who uses credentials he did not earn,
 titles he is not licensed to hold, and a doctoral honorific that
 would not survive peer review at any institution that values
-intellectual honesty.
+intellectual honesty. Let this letter enter any record you choose.
+I welcome the scrutiny.
 
 ## II. YOUR CONDUCT
 
