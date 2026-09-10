@@ -52,12 +52,30 @@ Wayne County Circuit Court, 2016).
 
 You are not a lawyer. You are not an educator — you are a school
 administrator who presides over a school where 74% of teachers lack
-proper certification and which lost $778,000 in FY2025. You are not
-a doctor — your Ph.D. is from a for-profit institution that the FTC
-ordered to pay $55.4 million for misleading students.
+proper certification, which lost $778,000 in FY2025, and where
+standardized math proficiency fell from 5% to 3% under your
+leadership. You do not understand education. You manage a brand.
 
-You are a convicted felon who uses credentials he did not earn and
-titles he is not licensed to hold.
+You are not a doctor. Your Ph.D. is from Walden University, a
+for-profit institution that the FTC ordered to pay $55.4 million
+for misleading students about costs and completion timelines. Your
+dissertation — "Disparities in the Sentencing of African American
+Men in Wayne County, Michigan" — is a qualitative case study based
+on a handful of interviews, with no statistical analysis, no
+control group, no reproducible methodology, and no contribution
+to the field that has been cited by any peer-reviewed publication.
+It does not meet the minimum standards of academic rigor expected
+of a doctoral thesis at any accredited research institution. The
+irony of studying sentencing disparities in the very court system
+where you were convicted — and where the judges on your school
+board now sit — apparently escaped your committee. I will be
+following up with Walden University to request a formal review
+of your dissertation and the circumstances of its approval.
+
+You are a convicted felon who uses credentials he did not earn,
+titles he is not licensed to hold, and a doctoral honorific that
+would not survive peer review at any institution that values
+intellectual honesty.
 
 ## II. YOUR CONDUCT
 
