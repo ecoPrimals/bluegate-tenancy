@@ -84,11 +84,37 @@ single-parent household in Detroit."* On your school bio:
 *"Following the judge's advice, Dr. Banks began advocating for
 members of his community."*
 
-This is a carefully constructed narrative. And every verifiable
-claim in it will be tested.
+This is a carefully constructed narrative designed to borrow the
+credibility of a community you did not come from and do not serve.
+
+The phrase "trouble with the law" means something specific in
+Detroit. It means Black men and women ground down by poverty,
+over-policing, underfunded schools, and a system that criminalizes
+survival. It means people who never had the resources you had,
+who never held elected office, who never had a network of judges
+and legislators to catch them when they fell. When they say
+"trouble with the law," they mean the law found them. When you
+say it, you mean you stole from the public and got caught.
+
+You were not raised in Detroit poverty. You were a state
+representative with a law degree. Your "trouble with the law"
+was not survival — it was embezzlement of public funds by an
+elected official. You co-opt the language of systemic injustice
+to describe your own corruption, and in doing so, you diminish
+every person in your community who actually lived what you only
+perform.
+
+The families at your school — the ones with 3% math proficiency
+and 74% uncertified teachers — those are the people who
+experienced real "trouble with the law." You are not their
+advocate. You are their landlord. You collect public dollars
+to manage their children's education and deliver failure while
+calling yourself "Dr." at galas.
+
+And every verifiable claim in your narrative will be tested.
 
 A 3.97 GPA? I will subpoena your high school transcripts. A
-low-income household? I have driven past the address. "Following
+low-income household? I have driven past your childhood address. "Following
 the judge's advice"? Which judge — the one who sentenced you, or
 the ones who now sit on your school board? You never say. You
 never say "embezzlement." You never say "felony." You say "trouble
