@@ -77,10 +77,40 @@ You wrote about sentencing disparities — the leniency or harshness
 with which the Wayne County courts treat defendants. You should
 know: **you are the single greatest beneficiary of that leniency.**
 
-You were a sitting Michigan State Representative when you embezzled
-public funds. You were charged with eight felony counts. You
-received a sentence that allowed you to rebuild — to earn a Ph.D.,
-to open schools, to serve on boards. Many defendants in Wayne
+You tell a story of redemption. On your LinkedIn, you write: *"I
+dropped out of high school in the 11th grade despite having a 3.97
+GPA."* On the Pahara Fellowship page: *"Raised in a low-income,
+single-parent household in Detroit."* On your school bio:
+*"Following the judge's advice, Dr. Banks began advocating for
+members of his community."*
+
+This is a carefully constructed narrative. And every verifiable
+claim in it will be tested.
+
+A 3.97 GPA? I will subpoena your high school transcripts. A
+low-income household? I have driven past the address. "Following
+the judge's advice"? Which judge — the one who sentenced you, or
+the ones who now sit on your school board? You never say. You
+never say "embezzlement." You never say "felony." You say "trouble
+with the law" and "lived experience," as if your conviction for
+embezzling public funds as a sitting state legislator was a
+youthful indiscretion rather than a betrayal of public trust
+committed as an elected official in your thirties.
+
+But your pre-legislative criminal history is not even the point.
+You tell that story openly — the early convictions, the redemption
+arc. What you omit is what came next: your misconduct **in office**
+as a state representative, the embezzlement of public funds that
+ended your legislative career, and your **continued** pattern of
+fraud and misrepresentation after conviction. The redemption
+narrative requires that the crime is in the past. Yours is not.
+It is ongoing. You told police you were an attorney **yesterday.**
+
+The system gave you extraordinary leniency. You were a convicted
+felon — multiple times before the House, and then as a sitting
+representative — and you received a sentence that allowed you to
+earn a Ph.D., to open schools, to serve on boards, to receive
+fellowships, to be celebrated at galas. Many defendants in Wayne
 County, particularly the African American men your dissertation
 claims to study, do not receive that mercy for far lesser offenses.
 
@@ -104,6 +134,33 @@ coat he never earned.
 
 If you want to study sentencing disparities, Mr. Banks, start with
 your own case. You are the control group and the outlier.
+
+**Notice regarding your public claims:** Every biographical claim
+you have made publicly will be verified through discovery and
+subpoena. Your high school transcripts. Your bar examination
+history — did you sit for the exam and fail, or did you never
+attempt it? Your Walden enrollment records and IRB approval for
+interviewing criminal defendants while being a convicted felon
+yourself. Your Pahara Fellowship application — did you disclose
+your conviction? Your DPSCD board approval under MCL 380.1230 —
+did the MacDowell and PCA boards issue written authorization for
+your employment as a convicted felon, as required by law? Every
+document that supports your redemption narrative, and every
+document you omitted, will be part of the record.
+
+You have told this story for years, to fellowship committees, to
+school boards, to journalists, to judges, and to the police. You
+have never been asked to prove it. You are being asked now.
+
+Redemption is not a story you tell. It is a life you live. A
+redeemed man does not tell police he is a lawyer when he is not.
+A redeemed man does not block a father from his children. A
+redeemed man does not threaten lawsuits against people who file
+truthful complaints. A redeemed man does not surround himself
+with enablers who look the other way.
+
+You are not redeemed, Mr. Banks. You are performing redemption.
+And the performance is over.
 
 **Citations:**
 - Banks, B. (2022). *Disparities in the Sentencing of African
