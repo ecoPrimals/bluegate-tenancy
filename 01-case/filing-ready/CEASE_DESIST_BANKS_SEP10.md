@@ -134,18 +134,22 @@ and the test scores of the children whose futures you were paid
 to protect.
 
 And you should know what else is coming. I have mapped your
-property network — every deed, every mortgage, every tax
-forfeiture, every name variant across multiple counties. I have
-mapped your political network — every campaign dollar, every
-board seat, every judicial connection. I have mapped your
-financial network — every entity you operate, every entity that
-pays you, every entity that lends you credibility. I have filed
-Freedom of Information Act requests with seven government agencies
-for records relating to your schools, your finances, your
-certifications, and the public officials who govern alongside you.
-I have briefed investigative journalists. I have notified
-bankruptcy trustees. I have alerted the authorizer that chartered
-your school.
+political network — every campaign dollar, every PAC filing,
+every board seat, every judicial connection. I have mapped your
+entity network — The Purpose Group LLC, Purpose Foundation,
+Banks Strategy & Consultants, MacDowell Preparatory Academy,
+Purpose Charter Academy — every LARA filing, every 990, every
+check register entry. I have mapped the board that governs your
+school — every member, their credentials, their conflicts, and
+their obligations under the Michigan Rules of Professional
+Conduct. I have filed Freedom of Information Act requests with
+seven government agencies for records relating to your schools,
+your finances, your administrator certification, and the public
+officials who govern alongside you. I have briefed investigative
+journalists who are independently verifying this research. I have
+alerted the authorizer that chartered your school. I have
+notified the Attorney Grievance Commission about every bar member
+on your board who failed to report your conduct.
 
 These are not threats. They are completed actions. The threads
 are already pulled. What unravels next depends entirely on
