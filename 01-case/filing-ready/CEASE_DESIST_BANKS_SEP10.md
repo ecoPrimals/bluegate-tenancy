@@ -7,10 +7,10 @@
 **VIA FIRST-CLASS MAIL AND EMAIL**
 
 Kevin Mok
-[Address]
-Lansing, MI [ZIP]
-[Phone]
-[Email]
+4422 Southgate Ave
+Lansing, MI 48910
+(586) 453-7233
+mokkevin@msu.edu
 
 September 10, 2026
 
@@ -588,19 +588,3 @@ Respectfully,
 ______________________________
 Kevin Mok
 Date: September 10, 2026
-
----
-
-**CC:**
-- Ingham County Circuit Court (case file)
-- Wayne County Circuit Court, Case No. 26-108221-DC (case file)
-- Attorney Grievance Commission (reference: RFI filed Sep 10, 2026)
-- Michigan Attorney General (reference: letter received Sep 4, 2026)
-- State Bar of Michigan (reference: UPL complaint filed Aug 31, 2026)
-- DaSean Mitchell
-- File
-
----
-
-**SERVICE:** First class mail + email (bbanks@macdowellprep.com)
-**PROOF:** Include on PS Form 3665 batch mailing
