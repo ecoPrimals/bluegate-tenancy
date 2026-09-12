@@ -2,16 +2,20 @@
 # SEND: Monday Sep 14 or Tuesday Sep 15
 
 **To:** eventsupport@cbcfinc.org
-**CC:** senator@peters.senate.gov; senator@slotkin.senate.gov; info@donavanforcongress.com; press@donavanforcongress.com
+**CC:** senator@peters.senate.gov; senator@slotkin.senate.gov; partyaffairs@michigandems.com; press@michigandems.com; info@donavanforcongress.com; press@donavanforcongress.com
 **From:** mokkevin@msu.edu
 **Subject:** Unauthorized "Michigan CBC" events during ALC — hosted by convicted felon Brian Banks
+
+**⚠️ Rep. Thanedar (MI-13):** No public email — submit separately
+via web form at thanedar.house.gov/contact/email BEFORE sending
+this email, so he has it at the same time.
 
 ---
 
 To the Congressional Black Caucus Foundation Events Team,
 
 CC: Office of Senator Gary Peters, Office of Senator Elissa
-Slotkin, Donavan McKinney for Congress
+Slotkin, Michigan Democratic Party, Donavan McKinney for Congress
 
 I'm writing to bring your attention to four ticketed events being
 promoted on Eventbrite under the "Michigan CBC" name during and
@@ -109,16 +113,18 @@ Kevin Mok
 
 ## NOTES (internal — do not send)
 
-### CC Decisions
-- ✅ Peters & Slotkin — Michigan's senators. Events use "Michigan" branding.
-- ✅ McKinney campaign — already notified separately, CC for continuity
-- ⚠️ Thanedar (MI-13 current rep) — OMITTED for now. McKinney is his
-  primary challenger, so CCing Thanedar on an email about McKinney's event
-  could look like oppo research. Kevin can add him if desired.
-- ❓ Michigan Democratic Party — events claim to celebrate "all Michigan's
-  Democratic nominees." The party might want to know. Consider CC.
-- ❓ Rashida Tlaib (MI-12) — CBC denied her membership. Probably not the
-  right CC for a CBC-specific email.
+### CC Decisions (FINALIZED)
+- ✅ Peters — senator@peters.senate.gov
+- ✅ Slotkin — senator@slotkin.senate.gov
+- ✅ Michigan Democratic Party — partyaffairs@michigandems.com + press@michigandems.com
+  (Chair: Curtis Hertel)
+- ✅ McKinney campaign — already notified Sep 12, CC for continuity
+- ✅ Thanedar (MI-13 current rep) — NO public email. Submit SAME
+  message via thanedar.house.gov/contact/email BEFORE sending main
+  email so he has it simultaneously. We're not picking sides — anyone
+  with standing in the election gets notified. The 2-day lag (McKinney
+  got it Sep 12, this goes Sep 14) gives McKinney first-mover advantage.
+- ❌ Rashida Tlaib (MI-12) — CBC denied her membership. Not right CC.
 
 ### Key point: "Michigan CBC" is misleading
 - Michigan has ZERO CBC members right now
