@@ -27,7 +27,7 @@ Any new document should reference this file before using a name.
 | Short | Full Legal Name | Court | Source |
 |-------|----------------|-------|--------|
 | Miller | **Cylenthia LaToye Miller** | 3rd Circuit, Criminal Division | PACER, Ballotpedia |
-| Yancey | **Tenisha R. Yancey** | 3rd Circuit | Ballotpedia, campaign finance |
+| Yancey | **Tenisha R. Yancey** | 3rd Circuit | Ballotpedia, campaign finance. **Board Chair of MacDowell Prep** (Banks' other school) |
 | A. Sabree | **Adam Sabree** | 36th District Court | Gov appointment, Ballotpedia |
 | Al. Sabree | **Aliyah Sabree** | 3rd Circuit, Family Division—Domestic | Gov appointment, Ballotpedia |
 | S. Perkins | **Sean B. Perkins** | 36th District Court | Gov appointment (May 2021) |

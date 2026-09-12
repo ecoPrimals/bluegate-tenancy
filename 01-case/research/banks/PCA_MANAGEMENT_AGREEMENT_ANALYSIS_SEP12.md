@@ -335,6 +335,138 @@ BRIAN BANKS (convicted felon, not a licensed attorney)
 
 ---
 
+---
+
+## 🔴🔴🔴 THE COPY-PASTE CHAIN — SMOKING GUN
+
+### Discovery: PCA Budget Lists MacDowell's Address
+
+The PCA FY26-27 budget header reads:
+> **Purpose Charter Academy**
+> **4201 W Outer Drive**
+> **Detroit, MI 48221**
+
+But PCA's own website says: **10101 E. Canfield Street, Detroit, MI 48214**
+
+**4201 W Outer Drive is MACDOWELL PREPARATORY ACADEMY's address.**
+
+The budget was COPY-PASTED from MacDowell's template. They changed the school name
+in the header but forgot to change the address.
+
+### Discovery: MacDowell Wellness Policy Copied from Jalen Rose
+
+The MacDowell Wellness Policy (posted on PCA's new files) contains this line (page 2):
+> "provide an ongoing review and evaluation of the **Jalen Rose Leadership**
+> Local Wellness Policy and these local administrative rules."
+
+**Jalen Rose Leadership Academy** is a completely different charter school in Detroit.
+MacDowell copy-pasted their wellness policy from Jalen Rose and forgot to
+find-and-replace the school name.
+
+And now that same MacDowell document is posted on PCA's website — a triple copy-paste
+chain: **Jalen Rose → MacDowell → PCA**
+
+### Discovery: MacDowell Supply Lists on PCA Website
+
+All four supply list PDFs are titled:
+- "1st and 2nd Grade Supply List" (MacDowell branding)
+- "3rd and 4th Grade Supply List" (MacDowell branding)
+- "5th – 8th Grade Supply List" (MacDowell branding)
+- "Kindergarten Supply List" (MacDowell branding)
+
+These are MacDowell documents. PCA posted them as their own.
+This confirms the schools are run as ONE operation by Purpose Group LLC.
+
+### Discovery: PCA Has NO Budget Transparency Page
+
+MacDowell has a full transparency reporting page at
+[macdowellprep.com/school-policies-and-reports/](https://macdowellprep.com/school-policies-and-reports/)
+with 19 sections of required disclosures.
+
+**PCA's equivalent page returns a 404 error.** It doesn't exist.
+
+This violates:
+- **MCL 380.503c** (§18(2) of Public Act 94 of 1979) — requires posting budget
+  transparency on school website within 30 days of adoption
+- **Management Agreement §8.8** — Management Company must provide the Board
+  with §503c compliance data and the Board must post it on the website
+
+The budget was adopted June 22, 2026. It's September 12, 2026 — **82 days late**
+and counting.
+
+### PCA's RFP Page — Still Blank
+
+[purposecharteracademy.com/rfp](https://www.purposecharteracademy.com/rfp) still shows
+nothing. No RFPs posted. For a school spending $1.57M of public money, zero competitive
+bidding documentation is publicly visible.
+
+---
+
+## 🔴🔴🔴 YANCEY ON MACDOWELL'S BOARD
+
+From [macdowellprep.com/board-of-directors/](https://macdowellprep.com/board-of-directors/):
+
+### MacDowell Preparatory Academy Board of Directors
+
+| Name | Role | Title |
+|------|------|-------|
+| Nicole Wells Stallworth | Board Chair | Managing Director, Zero Gravity |
+| **Judge Tenisha Yancey** | **Board Chair** | **Judge, 36th District Court** |
+| Dr. Caryn Reed-Hendon | Board Vice Chair | Manager, Office of D&I, Henry Ford Medical |
+| Verkeydia Hall, Esq | Board Director | Owner, Crump Hall of Justice Law Firm |
+| Dr. Tynisha McGee | Board Treasurer | Wayne County Community College |
+| Artesia Washington | Treasurer | Exec Director, Irvine Neuro Rehabilitation |
+| Ric Preuss | Board Secretary | Business Agent, IBEW Local 58 |
+| Attorney Kristine Longstreet | Board Director | Supervising Atty, Neighborhood Defender Service |
+| Winston Coffee | Board Director | Midnight Golf Program |
+
+**⚠️ Judge Tenisha Yancey is listed as Board Chair of MacDowell.**
+
+This means:
+- **Judge Miller** chairs **PCA's** board
+- **Judge Yancey** chairs **MacDowell's** board
+- **Both schools** are managed by The Purpose Group LLC (Banks)
+- **Both judges** are JTC complaint subjects
+- **Both judges** are sitting on boards of schools run by a convicted felon
+- **Both judges** have MRPC 8.3/8.4 exposure for failing to report Banks' UPL
+
+**Verkeydia Hall, Esq** and **Attorney Kristine Longstreet** — two MORE attorneys on
+Banks' school boards with the same duty-to-report obligations.
+
+**This is a pattern. Banks stacks both school boards with judges and attorneys
+to provide institutional cover, and each one inherits his crimes.**
+
+### The Two-School Judge Pattern
+
+| School | Board Chair | JTC Subject? | Bar Exposure? |
+|--------|------------|-------------|---------------|
+| **PCA** | **Judge Miller** (3rd Circuit) | ✅ Filed | ✅ MRPC 8.3/8.4 |
+| **MacDowell** | **Judge Yancey** (36th District) | ✅ Filed | ✅ MRPC 8.3/8.4 |
+
+Both judges lend their titles to schools run by the same convicted felon
+through the same LLC registered at his home.
+
+---
+
+## ABOUT THE SUPPLY LISTS
+
+The supply lists themselves are standard — parents buying crayons, pencils, tissues, etc.
+"Supplies to Be Collected and Shared in the Classroom" means communal supplies within
+a classroom, which is normal for any K-8 school.
+
+The issue is NOT the supply lists' content. The issue is that **MacDowell's supply lists
+are posted on PCA's website** because the schools are functionally the same operation
+wearing different names. Same management company, same Dean of Operations (Chalcee
+Norwood), same Purpose Group LLC, same copy-pasted documents.
+
+Under §7 of the management agreement, if Purpose Group manages both schools,
+"Management Company shall maintain separate accounts for all reimbursable expenses...
+capable of precise allocation between the Academy and such Institutions." Whether that's
+actually happening with shared staff, shared documents, and shared supply lists is a
+legitimate audit question.
+
+---
+
 ## NEW INTELLIGENCE TARGETS
 
 1. **FOIA to DPSCD**: Management agreement amendments, board meeting minutes re: budget approval, §503c compliance documentation, audit reports
