@@ -174,8 +174,8 @@ PACKET_E = bluegate-tenancy\01-case\filing-ready\exhibits\PACKET_E_BANKS_LAWSUIT
 3. PACKET_E\G1_LARA_PURPOSE_GROUP_LLC.png
 4. PACKET_E\G3_LARA_PURPOSE_FOUNDATION.png
 5. PACKET_E\I_UPL_RECEIPT_AUG31.pdf
-6. Eventbrite screenshots captured Sep 12 (check Desktop or Downloads)
-7. Eventbrite screenshots captured Sep 12 (check Desktop or Downloads)
+6. 02-evidence\web-captures\BANKS_EVENTBRITE_PROFILE_SEP12.png
+7. 02-evidence\web-captures\BANKS_CBC_RECEPTION_SEP18_EVENTBRITE.png
 ```
 
 ### Timing
@@ -185,9 +185,23 @@ PACKET_E = bluegate-tenancy\01-case\filing-ready\exhibits\PACKET_E_BANKS_LAWSUIT
 - This gives CBCF time to react before the Sep 18 event
 - Submit SAME message via Thanedar web form BEFORE hitting send
 
+### Eventbrite Organizer ID (confirmed)
+- URL: https://www.eventbrite.com/o/47714438313?aff=ebdsshcopyurl
+- Organizer ID: 47714438313
+- Profile name: "Brian Banks"
+- 194 followers, 6 events, 3y hosting, 960 total attendees
+
+### Key details from screenshots (Sep 12, 11:33 AM)
+- Sep 13 event: "SOLD OUT! Limited tickets at the Door" — Sales Ended
+- Sep 18 event: ACTIVE — $55.20, "Get tickets" still showing
+- Sep 22 event: "Tickets Available At The Door" — Sales Ended
+- Sep 26 event: "GEN ADMISSION TICKETS Only at Door" — Sales Ended
+- Black Tie Gala: "Sold Out" — $161.90, PCA name in title
+- Monday Night Praise: "Tickets At The Door" — $28.52, at GEI COGIC
+
 ### Revenue question
-- 960+ followers across Banks' Eventbrite events
-- $55-56/ticket × unknown number of actual ticket buyers
+- 960+ total attendees across all events
+- $55-56/ticket × unknown number of actual ticket buyers for CBC events
+- $161.90/ticket for Black Tie Gala (SOLD OUT)
 - Where does this revenue go? Banks personally? Purpose Group LLC? PCA?
-- If using school name (see: Black Tie Gala listed under PCA), possible
-  private inurement / misappropriation
+- Black Tie Gala explicitly uses school name — possible private inurement
