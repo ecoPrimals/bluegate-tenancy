@@ -1,30 +1,46 @@
-# CASH FOR KIDS: The Purpose Group Charter School Siphoning Scheme
+# THE PURPOSE GROUP: How a Convicted Felon Extracts Public Education Money Through a Home-Based LLC
 ## Investigative Briefing for M.L. Elrick & Rita Williams (Clutch Justice)
 ## Prepared by Kevin Mok | September 12, 2026
 
 ---
 
+> **NOTE ON METHODOLOGY:** Every factual claim in this document cites a
+> primary source. Where a claim involves inference or an open question,
+> it is explicitly marked as such. The source documents are on the thumb
+> drive for independent verification. Nothing in this briefing should be
+> published without the reporter's own verification.
+
+---
+
 # EXECUTIVE SUMMARY
 
-**Brian Banks, an eight-time convicted felon, operates a $4.6 million
-publicly funded charter school empire through a private LLC registered
-at his home — the same home where a convicted drug trafficker resides.
-Two sitting Wayne County judges chair the boards. The management
-agreement gives Banks 10% off the top of every dollar of state
-education funding, plus reimbursement for all costs. Every teacher and
-staff member is an employee of his LLC, not the school. The budget he
-pushed through his board violates the contract's own minimum reserve
-requirement by $78,000. Documents are copy-pasted between schools.
-And while school is in session, Banks is in Washington DC throwing
-political parties during Congressional Black Caucus Week.**
+Brian Banks, an eight-time convicted felon (per Elrick, *Free Press*,
+2022; Wayne County court records), operates Purpose Charter Academy — a
+$1.6 million publicly funded charter school — through The Purpose Group,
+LLC, registered at his home address. He also manages MacDowell
+Preparatory Academy (~$5.9M in expenditures per audited financials)
+through the same LLC. Two sitting Wayne County judges serve on the
+respective boards: Judge Cylenthia Miller (3rd Circuit) chairs PCA's
+board; Judge Tenisha Yancey (36th District) appears as Board Chair on
+MacDowell's website.
 
-**The children are the unit of currency. Each enrolled child generates
-~$9,500 in state per-pupil funding. 10% — roughly $1,000 per kid per
-year — flows directly to Banks' LLC as a management fee. The judges
-keep the schools credible. The schools keep the kids enrolled. The
-kids keep the money flowing.**
+The PCA management agreement — signed by Banks as President/CEO of
+The Purpose Group LLC — gives his company a fee equal to **10% of the
+school's net state school aid allocation** (Gross SSA), plus
+reimbursement for all operating costs. Every teacher and staff member
+is an employee of his LLC, not the school.
 
-**This is Kids for Cash, Detroit edition.**
+The FY 2026-27 budget adopted by PCA's board projects a fund balance
+of **$21,936** — despite the management agreement's own §4.3 requiring
+a **$100,000 minimum reserve.** The budget header lists the wrong
+school's address (MacDowell's, not PCA's), and PCA has no budget
+transparency page on its website as required by Michigan law.
+
+The management agreement, the budget, the Eventbrite events, and the
+board composition are all public records. The source documents are
+attached. The questions they raise — about fund flows, board oversight,
+and the use of school-affiliated branding for personal revenue — are
+for reporters and regulators to investigate.
 
 ---
 
@@ -56,13 +72,13 @@ FOIA to DPSCD as charter authorizer. Copy in evidence package.
 The budget line item "General Administration: $125,060" matches this
 calculation almost exactly.
 
-### Stream 2: Grant Fee (§5.1a)
-> "Management Company may also receive as compensation for its services
+### Stream 2: Grant Fee (§5.1a) — Discretionary
+> "Management Company **may also** receive as compensation for its services
 > a fee equal to **ten percent (10%) of grant funds** that it acquires
-> for the Academy"
+> for the Academy **if permitted by the grant and applicable law.**"
 
 - Federal grants to PCA: **$150,000**
-- **Potential additional fee: up to $15,000**
+- **Potential additional fee: up to $15,000** (not guaranteed — depends on grant terms and Board approval)
 
 ### Stream 3: Full Cost Reimbursement (§5.3)
 > "In addition to the fee described in Section 5.1, the Academy shall
@@ -76,13 +92,14 @@ calculation almost exactly.
 Banks gets reimbursed for EVERYTHING he spends "on behalf of" the school —
 on top of the 10% fee.
 
-### Stream 4: Additional Program Revenue (§3.15)
-> "If approved by the Board, **Management Company may retain the full
-> amount of any and all revenue** collected from or for such additional
+### Stream 4: Additional Program Revenue (§3.15) — Board Approval Required
+> "**If approved by the Board**, Management Company may retain the full
+> amount of any and all revenue collected from or for such additional
 > programs"
 
 Additional programs = summer school, pre-kindergarten, academic camps,
-latch-key programs. 100% of that revenue stays with Banks' LLC.
+latch-key programs. If the Board approves, 100% of that revenue stays
+with Banks' LLC. Whether any such programs exist at PCA is unknown.
 
 ### Stream 5: Staff Control (§9.5)
 > "All teaching, support staff, and other non-teaching personnel
@@ -101,7 +118,7 @@ FEDERAL GRANTS ($150,000/yr)
 LOCAL SOURCES ($132,120/yr)
          │
          ▼
-PURPOSE CHARTER ACADEMY (paper entity at 10101 E. Canfield)
+PURPOSE CHARTER ACADEMY (public school academy at 10101 E. Canfield)
          │
          ├── 10% management fee ──────────► THE PURPOSE GROUP LLC
          ├── 10% grant fee ───────────────► THE PURPOSE GROUP LLC
@@ -115,9 +132,10 @@ PURPOSE CHARTER ACADEMY (paper entity at 10101 E. Canfield)
                                           (Banks' home = Holland's residence)
 ```
 
-**Total flowing through Banks' LLC: ~$1,572,184/year** (virtually all expenditures)
-**Explicit cut to Banks' LLC: ~$142,000/year** (fees alone)
-**Left for the school: $21,936** (1.4% of revenue)
+**Total PCA expenditures: $1,572,184/year** — all paid through or reimbursed to Purpose Group LLC per §5.3
+**Explicit management fee to Banks' LLC: ~$125,060/year** (per budget line "General Administration")
+**Grant fee (if applicable): up to ~$15,000/year additional**
+**Projected fund balance: $21,936** (1.4% of revenue; below the $100,000 contractual minimum)
 
 ---
 
@@ -152,8 +170,8 @@ The management agreement (§4.3) states:
 
 The budget projects a fund balance of **$21,936** — a shortfall of **$78,064**.
 
-The Board that Banks effectively controls adopted a budget that
-violates the school's own management agreement.
+The Board adopted a budget that projects a fund balance below the
+school's own contractual minimum reserve requirement.
 
 ## Red Flag Line Items
 
@@ -200,7 +218,7 @@ The PCA budget lists MacDowell's address (4201 W Outer Drive) instead
 of PCA's own address (10101 E Canfield). Template copy-paste, no review.
 
 ## Level 3: MacDowell → PCA (Supply Lists)
-Four supply list PDFs found on PCA's website are all branded as
+Four supply list PDFs found in PCA's new document uploads are all branded as
 **MacDowell** documents:
 - "Kindergarten Supply List" (MacDowell)
 - "1st and 2nd Grade Supply List" (MacDowell)
@@ -233,21 +251,28 @@ their website within 30 days of budget adoption.
 
 ## The Pattern
 
-| School | Revenue | Board Chair | JTC Target? |
-|--------|---------|-------------|-------------|
-| **Purpose Charter Academy** | $1,594,120/yr | **Judge Cylenthia Miller** (3rd Circuit) | ✅ Filed Aug 31 |
-| **MacDowell Preparatory Academy** | ~$3,300,000/yr | **Judge Tenisha Yancey** (36th District) | ✅ Filed Aug 31 |
-| **Both** | **~$4,600,000/yr** | Both managed by **The Purpose Group LLC** (Banks) | |
+| School | Revenue/Expenditure | Judge on Board | JTC Complaint? |
+|--------|---------------------|----------------|---------------|
+| **Purpose Charter Academy** | $1,594,120/yr (budget) | **Judge Cylenthia Miller** — Board Chair | ✅ Filed Aug 31 |
+| **MacDowell Preparatory Academy** | ~$5.9M/yr (audited) | **Judge Tenisha Yancey** — listed as Board Chair* | ✅ Filed Aug 31 |
 
-Banks placed a sitting judge at the top of each school board.
+*Both managed by The Purpose Group LLC (Banks' company).
+*Yancey's current status: see note below — website lists two Board Chairs.
 
 ## Source: MacDowell Board
-From [macdowellprep.com/board-of-directors/](https://macdowellprep.com/board-of-directors/):
+From [macdowellprep.com/board-of-directors/](https://macdowellprep.com/board-of-directors/)
+(captured Sep 12, 2026):
 
 | Name | Role | Title | Bar Exposure |
 |------|------|-------|-------------|
-| **Judge Tenisha Yancey** | Board Chair | 36th District Court | MRPC 8.3/8.4 |
-| Nicole Wells Stallworth | Board Chair (co-/former) | Managing Director, Zero Gravity | — |
+| **Judge Tenisha Yancey** | **Board Chair** | 36th District Court | MRPC 8.3/8.4 |
+| Nicole Wells Stallworth | **Board Chair** | Managing Director, Zero Gravity | — |
+
+⚠️ **NOTE:** The website lists BOTH Yancey and Stallworth as "Board Chair."
+This may indicate a co-chair arrangement, a transition in progress, or a
+website that hasn't been updated to remove one. The prior Elrick briefing
+(Sep 9) listed Stallworth as Chair since 2012. **Reporter should confirm
+current chair status with the school or board members.**
 | **Verkeydia Hall, Esq** | Board Director | Owner, Crump Hall of Justice Law Firm | MRPC 8.3/8.4 |
 | **Attorney Kristine Longstreet** | Board Director | Supervising Atty, Neighborhood Defender Service | MRPC 8.3/8.4 |
 | Dr. Tynisha McGee | Board Treasurer | WCCCD | — |
@@ -266,17 +291,19 @@ From purposecharteracademy.com/boardofdirectors (captured Sep 9):
 | Devin Hutchings | Board Treasurer | DH Strategies | Financial conflict? |
 | Major Clora | Asst. Treasurer | Clora Funeral Home | — |
 
-## What the Judges Provide
+## What the Judges' Presence Provides (Structural Analysis)
 
-1. **Legitimacy** — A judge's name on a school board makes regulators,
-   parents, and donors trust the operation
-2. **Suppression** — Both judges have a legal duty to report Banks' UPL
-   (MRPC 8.3). Neither did. They actively suppressed the information
-   that would end his operation.
-3. **Protection** — Board members are the oversight. When the judges ARE
-   the oversight, there is no oversight.
-4. **Political cover** — Banks uses his school boards as a base for
-   political networking (CBC events, galas)
+1. **Legitimacy** — A sitting judge's name on a school board lends
+   credibility with regulators, parents, and donors
+2. **Reporting gap** — Both judges have a legal duty under MRPC 8.3 to
+   report known attorney misconduct. Neither has reported Banks' UPL
+   to the State Bar (as far as public records show). Whether they knew
+   is the question.
+3. **Oversight question** — Board members have fiduciary oversight duty.
+   The question is whether that oversight is being exercised — given
+   the budget violation, missing transparency page, and copy-paste errors.
+4. **Political networking** — Banks hosts high-profile events (CBC Week,
+   galas). Whether board members benefit from this network is unknown.
 
 ## What Banks Provides the Judges
 
@@ -289,18 +316,28 @@ From purposecharteracademy.com/boardofdirectors (captured Sep 9):
 - **Unknown:** Direct compensation to judges or their families from
   Purpose Group LLC, PCA, or MacDowell?
 
-## The Kids for Cash Parallel
+## Structural Comparison — NOT an Equivalence Claim
 
-| Element | Pennsylvania (Ciavarella) | Detroit (Banks) |
+The Pennsylvania "Kids for Cash" scandal (2008) involved **proven kickbacks**
+— judges received $2.8M for sentencing juveniles to private detention. **We
+are NOT alleging kickbacks or the same crime.** What we ARE noting is a
+structural parallel worth investigating:
+
+| Element | Pennsylvania (Ciavarella) | Detroit (Banks) — Questions |
 |---------|--------------------------|-----------------|
-| **Judges** | 2 judges took kickbacks | 2 judges chair school boards |
+| **Judges** | Took proven kickbacks | Chair school boards — **compensation unknown** |
 | **Private operator** | Juvenile detention facility | Charter school management LLC |
 | **Children** | Sentenced to detention | Enrolled for per-pupil funding |
 | **Public money** | County detention contracts | State per-pupil education funding |
-| **Per-child value** | ~$300/day per juvenile | ~$9,500/year per student |
-| **Financial flow** | Kickbacks ($2.8M total) | Management fees (~$142K/yr PCA alone) |
-| **Suppression** | County facility closed to funnel kids | UPL unreported, no board oversight |
-| **Academic outcomes** | Children incarcerated | 3% math proficiency, 74% uncertified teachers |
+| **Financial flow** | Kickbacks ($2.8M total) | Management fees (~$125K/yr PCA) |
+| **Judicial duty to report** | N/A | MRPC 8.3 — neither judge reported Banks' UPL |
+| **Academic outcomes** | Children incarcerated | MacDowell: 3% math, 74% uncertified teachers* |
+
+*MacDowell data. PCA is too new for academic performance data.
+
+**The question is not whether this IS Kids for Cash. The question is:
+what do the judges get for chairing these boards, and does the Board
+provide meaningful oversight of the financial structure it governs?**
 
 ---
 
@@ -339,12 +376,15 @@ Brian Banks' Eventbrite profile at eventbrite.com — captured Sep 12, 2026
 - A single gala ticket = **0.48% of the median annual household income**
   in the community the school claims to serve
 
-**Question:** Where does the gala revenue go? To Banks personally?
-To Purpose Group LLC? To PCA? Under §3.15 of the management agreement,
-"additional program" revenue can be 100% retained by Management Company.
-Under §6(d), funds received "on behalf of the Academy" are Academy property.
-Using the school's name on a personal Eventbrite account to collect
-ticket revenue is, at minimum, an accounting question.
+**Questions for reporters:**
+- Where does the gala revenue go? To Banks personally? To Purpose Group LLC? To PCA?
+- Under §3.15 of the management agreement, "additional program" revenue
+  can be 100% retained by Management Company (with Board approval).
+- Under §6(d), funds received "on behalf of the Academy" are Academy property.
+- The gala uses PCA's name but is listed under Banks' personal Eventbrite.
+  This creates an accounting question: is it a school event or a personal event?
+- Eventbrite revenue records could resolve this — available via subpoena or
+  by asking Banks/PCA directly.
 
 ## Congressional Black Caucus Week (September 2026)
 
@@ -362,19 +402,22 @@ Democratic nomination in Michigan's 13th Congressional District." Free
 food & open bar (2 hours). Theme: "A Seat at the Table: Celebrating
 Historic Candidacies and Collective Progress."
 
-**This is a convicted felon using his charter school operator status as a
-platform for Democratic political networking in Washington DC — while his
-school is in session, while his budget violates its own contract, and
-while 74% of his teachers may lack valid certification.**
+**Open questions:**
+- Is school in session during these events? (Most Detroit charters start early September)
+- Who is operating the school while Banks hosts events in DC?
+- Are any school funds (e.g., the $70,250 "Community Services" budget line) used
+  for event costs, travel, or political networking?
+- Is there any overlap between CBC event attendees/sponsors and PCA/MacDowell vendors?
 
-### Is Banks in DC Right Now?
+The CBC events do not mention PCA or MacDowell by name. The Black Tie
+Gala does use PCA's name. These are different situations with different
+implications.
 
-The September 13 event is **tomorrow** (Saturday). It's SOLD OUT at the
-Grand Hyatt Washington. Three more DC events follow through September 26.
-Banks would need to be in DC for setup and execution.
+### Banks' Location — Operational Note (Internal)
 
-**This means Holland may be alone at 1968 Severn** — relevant for process
-service timing.
+The September 13 event is tomorrow (Saturday) at the Grand Hyatt
+Washington. It is SOLD OUT. If Banks is hosting, he would likely be
+in DC through at least September 26 (last event).
 
 ---
 
@@ -398,18 +441,25 @@ Banks was served with Kevin's lawsuit at this address on **September 9,
 
 ---
 
-# THE COMBINED EMPIRE
+# THE COMBINED PICTURE
 
-| School | Annual Revenue | Management Fee (~10%) | Board Chair (Judge) | Rank (State) |
-|--------|---------------|----------------------|--------------------|----|
-| MacDowell | ~$3,300,000 | ~$330,000 | Judge Yancey (36th) | **1,443 / 1,488** |
-| PCA | $1,594,120 | ~$127,000 | Judge Miller (3rd Circuit) | Too new to rank |
-| **TOTAL** | **~$4,900,000** | **~$457,000** | | |
+| School | Annual Revenue/Expenditure | Board Chair (Judge) | Rank (State) |
+|--------|--------------------------|--------------------|----|
+| **MacDowell** | **~$5.9M expenditures** (audited FY2025) | Judge Yancey (36th) | **1,443 / 1,488** |
+| **PCA** | **$1,594,120 revenue** (FY26-27 budget) | Judge Miller (3rd Circuit) | Too new to rank |
 
+⚠️ **We have PCA's management agreement (10% fee). We do NOT yet have
+MacDowell's ESP/CMO contract**, which is listed at
+[macdowellprep.com/school-policies-and-reports/](https://macdowellprep.com/school-policies-and-reports/)
+as "MPA ESP/CMO Contract." **We cannot assume the fee structures are
+identical.** MacDowell's contract should be pulled for comparison.
+
+**What we CAN say about PCA alone:**
 Over the 3-year PCA contract term (2026-2029):
-- **~$14.7 million** in public education funds will flow through Banks' home-based LLC
-- **~$1.37 million** in explicit management fees to Banks
-- Plus all cost reimbursements, additional program revenue, and gala proceeds
+- **~$4.8 million** in public funds will flow through PCA's budget
+- **~$375,000** in explicit management fees to Purpose Group LLC (at ~$125K/yr)
+- Plus all cost reimbursements per §5.3
+- Both schools managed by the same LLC at the same address
 
 ### Shared Staff (Confirmed)
 - **Chalcee Norwood** — Dean of Operations at **both** MacDowell AND PCA
@@ -548,18 +598,20 @@ ELRICK_SEP16/
 
 ---
 
-*"Your Honor, Mr. Banks runs a $1.6 million publicly funded charter school
-through a limited liability company registered at his home — the same home
-where a convicted drug trafficker resides. He takes a 10% management fee
-off the top, controls all employees, handles all the money, and then uses the
-school's name to sell $162 tickets to a Black Tie Gala on his personal
-Eventbrite account. While he's being sued for practicing law without a license,
-he's in Washington DC throwing political parties during Congressional Black
-Caucus Week. The budget he pushed through his board violates the contract's
-own minimum reserve requirement by $78,000. And the Board that approved all
-this includes a sitting judge and an Assistant Attorney General — neither of
-whom reported that the man running the school is a convicted felon who
-practices law without a license."*
+**Summary of documented facts:**
+
+- Banks' LLC receives a 10% management fee (~$125K/yr) from PCA's state funding
+- All PCA staff are employees of Banks' LLC, not the school
+- The PCA budget projects a fund balance $78K below the contractual minimum
+- The budget was copy-pasted from MacDowell's template (wrong address)
+- PCA has no budget transparency page (82 days overdue under MCL 380.503c)
+- MacDowell documents appear on PCA's website
+- The Black Tie Gala used PCA's name on Banks' personal Eventbrite
+- Banks is hosting 4 events in Washington DC during the school year
+- Two sitting judges serve as board chairs at Banks' two schools
+- An Assistant Attorney General serves as PCA board vice chair
+- Banks' LLC is registered at his home, where a convicted drug trafficker resides
+- Banks has 8 felony convictions and is not admitted to any bar
 
 ---
 
