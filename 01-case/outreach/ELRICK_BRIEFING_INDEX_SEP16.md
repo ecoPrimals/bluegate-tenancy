@@ -2,7 +2,14 @@
 ## For M.L. Elrick & Rita Williams (Clutch Justice)
 **Prepared by:** Kevin Mok  
 **Delivery date:** Tuesday, September 16, 2026 (thumb drive)  
-**Last updated:** September 9, 2026
+**Last updated:** September 12, 2026
+
+> ⚠️ **NEW: STORY 7 — "CASH FOR KIDS"** added September 12.
+> See `CASH_FOR_KIDS_BRIEFING_SEP12.md` for the management agreement
+> analysis, budget copy-paste chain, Eventbrite political events,
+> and the complete financial blueprint of how Banks extracts public
+> education money through his home-based LLC.
+> New evidence files in `01A_STORY_CASH_FOR_KIDS/` on the thumb drive.
 
 ---
 
