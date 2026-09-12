@@ -99,9 +99,40 @@ information because:
   attendees who may believe these are official CBCF events
 
 All of the above is based on public records and published
-reporting. I am happy to provide supporting documentation,
-including the Detroit Free Press articles, court filings, and
-Eventbrite screenshots.
+reporting. I have attached supporting documentation for your
+review:
+
+**Attachments:**
+
+1. **C1_SBAR_BRIAN_BANKS_ZERO_RESULTS.png** — State Bar of
+   Michigan member directory search showing zero results for
+   "Brian Banks" (searched August 31, 2026)
+
+2. **Elrick_FreePres_July2022.pdf** — M.L. Elrick, Detroit Free
+   Press: "Here's the record Brian Banks doesn't want you to
+   know" (July 3, 2022). Documents 8 felony convictions, FBI
+   wiretap, sexual harassment settlement, campaign finance fraud.
+
+3. **G1_LARA_PURPOSE_GROUP_LLC.png** — Michigan LARA corporate
+   filing for The Purpose Group, LLC. Registered agent: Brian
+   Banks. Address: 1968 Severn Rd., Grosse Pointe Woods, MI.
+
+4. **G3_LARA_PURPOSE_FOUNDATION.png** — Michigan LARA corporate
+   filing for Purpose Foundation. Officers: Brian Banks
+   (President/Director) and Joseph Holland Jr
+   (Secretary/Treasurer) — both at 1968 Severn Rd.
+
+5. **I_UPL_RECEIPT_AUG31.pdf** — Receipt of unauthorized practice
+   of law complaint filed with the State Bar of Michigan /
+   Attorney Grievance Commission (August 31, 2026)
+
+6. **BANKS_EVENTBRITE_PROFILE_SEP12.png** — Banks' Eventbrite
+   profile showing all 4 "Michigan CBC" events and 960+
+   followers
+
+7. **BANKS_CBC_RECEPTION_SEP18_SEP12.png** — Eventbrite listing
+   for the September 18 event honoring "Hon. Donovan McKinney"
+   [sic]
 
 Respectfully,
 
@@ -132,11 +163,27 @@ Kevin Mok
 - Thanedar and Tlaib are NOT CBC members
 - So "Michigan CBC" as a brand is... what exactly? Banks invented it.
 
+### Attachment Source Files (for Kevin to pull)
+All from existing Banks suit exhibits — NO recapture needed:
+
+```
+PACKET_E = bluegate-tenancy\01-case\filing-ready\exhibits\PACKET_E_BANKS_LAWSUIT\
+
+1. PACKET_E\C1_SBAR_BRIAN_BANKS_ZERO_RESULTS.png
+2. Elrick article — print from freep.com or use text in 08_TEXT_EXHIBITS.md (Exhibit D, line ~124)
+3. PACKET_E\G1_LARA_PURPOSE_GROUP_LLC.png
+4. PACKET_E\G3_LARA_PURPOSE_FOUNDATION.png
+5. PACKET_E\I_UPL_RECEIPT_AUG31.pdf
+6. Eventbrite screenshots captured Sep 12 (check Desktop or Downloads)
+7. Eventbrite screenshots captured Sep 12 (check Desktop or Downloads)
+```
+
 ### Timing
-- Send Monday Sep 14 or Tuesday Sep 15
+- Send Monday Sep 14
 - Sep 13 event (tomorrow, Saturday) will have already happened by then
-- Sep 18 event (McKinney) still 3-4 days out from Monday/Tuesday send
+- Sep 18 event (McKinney) still 4 days out from Monday send
 - This gives CBCF time to react before the Sep 18 event
+- Submit SAME message via Thanedar web form BEFORE hitting send
 
 ### Revenue question
 - 960+ followers across Banks' Eventbrite events
