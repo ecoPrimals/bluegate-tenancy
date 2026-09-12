@@ -6,10 +6,10 @@
 ---
 
 Kevin Mok
-[Address]
-Lansing, MI [ZIP]
-[Phone]
-[Email]
+4422 Southgate Ave
+Lansing, MI 48910
+(586) 453-7233
+mokkevin@msu.edu
 
 September 10, 2026
 
@@ -171,6 +171,7 @@ to suppress accountability.
 | DPD Report #26-0909-0176 | Available ~September 16, 2026 ($10, Fifth Precinct) |
 | DaSean Mitchell sworn statement | In preparation |
 | Cease and Desist letter sent to Banks Sep 10, 2026 | Attached |
+| Banks email response to C&D — Sep 10, 2026, 7:13 AM (21 min after receipt). Confirms he filed DPD report. Does not deny claiming attorney status. Characterizes lawful service of process as "harassment and stalking." States "I am represented by an attorney" — no name given. Did not read attachment. | Attached |
 | PCA Board of Directors screenshot | Attached |
 | Banks' LinkedIn / Pahara / MacDowell bios showing "J.D." | Screenshots preserved |
 | MI School Data — MacDowell performance | Available online |

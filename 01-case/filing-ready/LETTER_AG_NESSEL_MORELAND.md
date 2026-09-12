@@ -5,12 +5,12 @@
 ---
 
 Kevin Mok
-[Address]
-Lansing, MI [ZIP]
-[Phone]
-[Email]
+4422 Southgate Ave
+Lansing, MI 48910
+(586) 453-7233
+mokkevin@msu.edu
 
-September [__], 2026
+September 10, 2026
 
 The Honorable Dana Nessel
 Attorney General of the State of Michigan
@@ -178,7 +178,7 @@ Respectfully submitted,
 
 ______________________________
 Kevin Mok
-Date: September [__], 2026
+Date: September 10, 2026
 
 ---
 

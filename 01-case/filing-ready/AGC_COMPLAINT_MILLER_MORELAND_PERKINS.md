@@ -5,10 +5,10 @@ State Bar of Michigan
 ---
 
 **From:** Kevin Mok  
-[Street Address]  
-Lansing, MI [ZIP]  
-[Phone Number]  
-[Email Address]
+4422 Southgate Ave  
+Lansing, MI 48910  
+(586) 453-7233  
+mokkevin@msu.edu
 
 **To:** Attorney Grievance Commission  
 PNC Center  
@@ -243,10 +243,10 @@ Respectfully submitted,
 
 _________________________________  
 Kevin Mok  
-[Street Address]  
-Lansing, MI [ZIP]  
-[Phone Number]  
-[Email Address]
+4422 Southgate Ave  
+Lansing, MI 48910  
+(586) 453-7233  
+mokkevin@msu.edu
 
 **Date:** ____________________
 
@@ -263,6 +263,7 @@ Lansing, MI [ZIP]
 | E | DPD Report #26-0909-0176 — Banks claimed attorney status to police, September 9, 2026 | **Supplemental — expected ~September 16, 2026** |
 | F | Sworn statement of DaSean Mitchell — September 9, 2026 PCA incident | **Supplemental — to be provided** |
 | G | August 29, 2026 incident — Banks stated "I'm a lawyer" at PCA Back to School Bash | **Available — complainant witness statement** |
+| H | Banks email response to Cease and Desist — September 10, 2026, 7:13 AM. Confirms he filed DPD report. Does not deny UPL. Characterizes lawful service of process as "harassment." Responded within 21 minutes without reading attachment. | **Attached** |
 
 ---
 

@@ -5,17 +5,17 @@ State Bar of Michigan
 ---
 
 **From:** Kevin Mok  
-[Street Address]  
-Lansing, MI [ZIP]  
-[Phone Number]  
-[Email Address]
+4422 Southgate Ave  
+Lansing, MI 48910  
+(586) 453-7233  
+mokkevin@msu.edu
 
 **To:** Attorney Grievance Commission  
 PNC Center  
 755 W. Big Beaver Rd., Suite 2100  
 Troy, MI 48084
 
-**Date:** September [__], 2026
+**Date:** September 10, 2026
 
 **Re:** Supplemental Request for Investigation — Six Additional Respondents  
 (Original filing: Miller, Moreland, Perkins — September 10, 2026)
@@ -397,10 +397,10 @@ Respectfully submitted,
 
 _________________________________  
 Kevin Mok  
-[Street Address]  
-Lansing, MI [ZIP]  
-[Phone Number]  
-[Email Address]
+4422 Southgate Ave  
+Lansing, MI 48910  
+(586) 453-7233  
+mokkevin@msu.edu
 
 **Date:** ____________________
 

@@ -1,8 +1,8 @@
 # Supplemental Filing — Pattern of Coordinated Enablement
 
 Kevin Mok  
-[Address]  
-Lansing, MI [ZIP]
+4422 Southgate Ave  
+Lansing, MI 48910
 
 September 10, 2026
 
@@ -65,10 +65,12 @@ I respectfully request that the Attorney Grievance Commission investigate not on
 
 DPD Report #26-0909-0176 will be provided as a supplemental exhibit.
 
+**Note:** On September 10, 2026, at 7:13 AM — 21 minutes after receiving a Cease and Desist letter detailing these allegations — Mr. Banks responded by email without reading the attachment. He confirmed filing DPD Report #26-0909-0176, did not deny claiming attorney status to police, characterized lawful service of process as "harassment and stalking," and stated "I am represented by an attorney" without identifying counsel. This response is attached as an exhibit.
+
 This communication is provided in support of my filings with the Commission. It is notice and factual submission only; it is not legal advice.
 
 Respectfully submitted,
 
 Kevin Mok  
-[Address]  
-Lansing, MI [ZIP]
+4422 Southgate Ave  
+Lansing, MI 48910
