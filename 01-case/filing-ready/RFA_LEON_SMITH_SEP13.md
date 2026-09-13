@@ -29,7 +29,7 @@ These are Requests for Admission under Michigan Court Rule
 2.312. This is a discovery tool — it requires you to respond
 in writing within twenty-eight (28) days.
 
-**YOUR DEADLINE TO RESPOND IS: OCTOBER 14, 2026.**
+**YOUR DEADLINE TO RESPOND IS: OCTOBER 12, 2026.**
 
 For each request below, you must do one of the following
 within 28 days of the date this was mailed:
@@ -40,7 +40,7 @@ within 28 days of the date this was mailed:
       knowledge or information reasonably available to you);
   (c) State IN DETAIL why you cannot truthfully admit or deny.
 
-**IF YOU DO NOT RESPOND BY OCTOBER 14, 2026, EVERY REQUEST
+**IF YOU DO NOT RESPOND BY OCTOBER 12, 2026, EVERY REQUEST
 IS AUTOMATICALLY DEEMED ADMITTED UNDER MCR 2.312(B)(1).**
 This means the Court will treat each statement as true for
 all purposes in this case.
@@ -202,13 +202,13 @@ Kevin Mok, Plaintiff (Pro Se)
 Lansing, MI 48910
 (586) 453-7233 | mokkevin@msu.edu
 
-Date: September 16, 2026
+Date: September 14, 2026
 
 ---
 
 ## CERTIFICATE OF SERVICE
 
-I, Kevin Mok, certify that on September 16, 2026, I served
+I, Kevin Mok, certify that on September 14, 2026, I served
 a true copy of this Plaintiff's First Requests for Admission
 to Defendant Leon Anthony Smith by first class United States
 mail, postage prepaid, addressed to:
@@ -219,4 +219,4 @@ mail, postage prepaid, addressed to:
 
 ______________________________
 Kevin Mok
-Date: September 16, 2026
+Date: September 14, 2026
