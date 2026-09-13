@@ -1,5 +1,5 @@
-# Notification to CBCF — September 12, 2026
-# SEND: Monday Sep 14 or Tuesday Sep 15
+# Notification to CBCF — September 13, 2026
+# SEND: TODAY — Sunday Sep 13 (Banks at Sep 13 Grand Hyatt event NOW)
 
 **To:** eventsupport@cbcfinc.org
 **CC:** senator@peters.senate.gov; senator@slotkin.senate.gov; partyaffairs@michigandems.com; press@michigandems.com; info@donavanforcongress.com; press@donavanforcongress.com
@@ -70,15 +70,41 @@ Detroit Public Schools Community District. MacDowell Preparatory
 Academy ranks 1,443rd out of 1,488 Michigan elementary schools
 (MI School Data/SchoolDigger).
 
-**Active civil litigation.** Mr. Banks is currently being sued in
-Ingham County Circuit Court (Case No. 2026-4349-CZ) for
-unauthorized practice of law, tortious interference, and related
-claims. He was served on September 9, 2026.
+**Active civil litigation.** Mr. Banks is currently a defendant in
+two civil lawsuits I filed in Ingham County Circuit Court:
+
+- **Mok v. Banks et al., Case No. 2026-4349-CZ** — against Banks,
+  The Purpose Group LLC, Purpose Foundation, and Purpose Charter
+  Academy for unauthorized practice of law, tortious interference,
+  civil conspiracy, and related claims. Banks was personally served
+  on September 9, 2026.
+- **Mok v. Smith et al., Case No. 2026-4301-CZ** — against four
+  members of the family Banks advises, for civil conspiracy,
+  assault, custodial interference, and mail theft.
+
+Both cases are assigned to Hon. Wanda Stokes.
+
+**Cease and desist.** On September 10, 2026, I sent Banks a formal
+cease and desist letter via email. He replied within 21 minutes
+without reading the attachment — and reply-all'd to the Michigan
+Attorney General and Department of Education (both were CC'd on
+the original). His response did not deny the UPL allegations,
+did not provide his attorney's name, and characterized lawful
+service of process as "harassment and stalking." I have attached
+the cease and desist and his response.
+
+**UPL complaint + supplement.** The original UPL complaint was
+filed with the State Bar of Michigan on August 31, 2026. A
+supplemental complaint was filed September 10, 2026, documenting
+Banks' continued identification of himself as "an attorney" to
+Detroit Police on September 9 — four days after being served with
+notice that a UPL complaint was pending. Both filings are attached.
 
 **Shared business address.** The Purpose Group, LLC is registered
-to 1968 Severn St., Detroit, MI 48235 — the same residential
-address used by Purpose Driven Life LLC, whose registered agent,
-Dwight Holland, has a federal drug trafficking conviction.
+to 1968 Severn Rd., Grosse Pointe Woods, MI 48236 — the same
+residential address used by Purpose Foundation, whose
+Secretary/Treasurer, Joseph Holland Jr., has a federal drug
+trafficking conviction (MDOC #443789).
 
 ## Why this matters
 
@@ -108,7 +134,7 @@ review:
    Michigan member directory search showing zero results for
    "Brian Banks" (searched August 31, 2026)
 
-2. **Elrick_FreePres_July2022.pdf** — M.L. Elrick, Detroit Free
+2. **Elrick_FreePress_July2022.pdf** — M.L. Elrick, Detroit Free
    Press: "Here's the record Brian Banks doesn't want you to
    know" (July 3, 2022). Documents 8 felony convictions, FBI
    wiretap, sexual harassment settlement, campaign finance fraud.
@@ -126,13 +152,31 @@ review:
    of law complaint filed with the State Bar of Michigan /
    Attorney Grievance Commission (August 31, 2026)
 
-6. **BANKS_EVENTBRITE_PROFILE_SEP12.png** — Banks' Eventbrite
+6. **CEASE_DESIST_BANKS_SEP10.pdf** — Cease and desist letter
+   sent to Banks on September 10, 2026 regarding UPL,
+   harassment, interference with custody proceedings, false
+   statements to police, and spoliation of evidence.
+
+7. **BANKS_REPLY_TO_CD_SEP10.pdf** — Banks' email reply to the
+   C&D (September 10, 7:13 AM — 21 minutes after receipt).
+   Reply-all to Michigan AG and MDE. Does not deny UPL. Does
+   not name his attorney. Characterizes lawful process service
+   as "harassment and stalking."
+
+8. **UPL_SUPPLEMENT_BANKS_SEP10.pdf** — Supplemental UPL
+   complaint filed September 10, 2026, documenting Banks'
+   continued representation as "an attorney" to DPD officers
+   on September 9, four days after being served with notice
+   that a UPL complaint was pending. References DPD Report
+   #26-0909-0176.
+
+9. **BANKS_EVENTBRITE_PROFILE_SEP12.png** — Banks' Eventbrite
    profile showing all 4 "Michigan CBC" events and 960+
    followers
 
-7. **BANKS_CBC_RECEPTION_SEP18_SEP12.png** — Eventbrite listing
-   for the September 18 event honoring "Hon. Donovan McKinney"
-   [sic]
+10. **BANKS_CBC_RECEPTION_SEP18_SEP12.png** — Eventbrite listing
+    for the September 18 event honoring "Hon. Donovan McKinney"
+    [sic]
 
 Respectfully,
 
@@ -164,26 +208,29 @@ Kevin Mok
 - So "Michigan CBC" as a brand is... what exactly? Banks invented it.
 
 ### Attachment Source Files (for Kevin to pull)
-All from existing Banks suit exhibits — NO recapture needed:
 
 ```
 PACKET_E = bluegate-tenancy\01-case\filing-ready\exhibits\PACKET_E_BANKS_LAWSUIT\
 
 1. PACKET_E\C1_SBAR_BRIAN_BANKS_ZERO_RESULTS.png
-2. Elrick article — print from freep.com or use text in 08_TEXT_EXHIBITS.md (Exhibit D, line ~124)
+2. Elrick article — print from freep.com or use text in 08_TEXT_EXHIBITS.md
 3. PACKET_E\G1_LARA_PURPOSE_GROUP_LLC.png
 4. PACKET_E\G3_LARA_PURPOSE_FOUNDATION.png
 5. PACKET_E\I_UPL_RECEIPT_AUG31.pdf
-6. 02-evidence\web-captures\BANKS_EVENTBRITE_PROFILE_SEP12.png
-7. 02-evidence\web-captures\BANKS_CBC_RECEPTION_SEP18_EVENTBRITE.png
+6. bluegate-tenancy\01-case\filing-ready\CEASE_DESIST_BANKS_SEP10.md → convert to PDF
+7. Banks' reply email screenshot (Sep 10, 7:13 AM) → already preserved
+8. bluegate-tenancy\01-case\filing-ready\UPL_SUPPLEMENT_BANKS_SEP10.md → convert to PDF
+9. 02-evidence\web-captures\BANKS_EVENTBRITE_PROFILE_SEP12.png
+10. 02-evidence\web-captures\BANKS_CBC_RECEPTION_SEP18_EVENTBRITE.png
 ```
 
-### Timing
-- Send Monday Sep 14
-- Sep 13 event (tomorrow, Saturday) will have already happened by then
-- Sep 18 event (McKinney) still 4 days out from Monday send
-- This gives CBCF time to react before the Sep 18 event
+### Timing — UPDATED
+- Send TODAY Sunday Sep 13
+- Sep 13 event (Grand Hyatt) is happening RIGHT NOW — Banks is there
+- Sep 18 event (McKinney) is 5 days out — plenty of time for reaction
+- McKinney campaign already notified Sep 12 — they had 24hr head start
 - Submit SAME message via Thanedar web form BEFORE hitting send
+- Donavan's team has had enough warning
 
 ### Eventbrite Organizer ID (confirmed)
 - URL: https://www.eventbrite.com/o/47714438313?aff=ebdsshcopyurl
