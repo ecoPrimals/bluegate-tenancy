@@ -181,6 +181,39 @@ residential address used by Purpose Foundation, whose
 Secretary/Treasurer, Joseph Holland Jr., has a federal drug
 trafficking conviction (MDOC #443789).
 
+## The Michigan CBC Gap — And Banks' Play to Fill It
+
+Michigan currently has **zero Congressional Black Caucus members**
+for the first time since 1955. That 67-year lineage — Charles
+Diggs Jr., John Conyers Jr., Barbara-Rose Collins, Carolyn
+Cheeks Kilpatrick, Brenda Jones, Brenda Lawrence — ended after
+the 2022 redistricting when Shri Thanedar won the newly drawn
+13th District. Thanedar applied for CBC membership and was
+denied. Rashida Tlaib (12th District) was also denied.
+
+On August 4, 2026, **Donavan McKinney** defeated Thanedar in
+the Democratic primary (51.9% to 48.1%), with endorsements from
+CBC members Summer Lee, Steven Horsford, Ayanna Pressley, Ilhan
+Omar, and Lateefah Simon. McKinney is heavily favored in
+November and would restore Detroit's Black voice in Congress and
+in the CBC.
+
+**This is the gap Banks is exploiting.** With no Michigan CBC
+member for four years, there is no official Michigan voice inside
+the Caucus — and no sitting member to call out a convicted felon
+using the "Michigan CBC" name. Banks has created a brand
+("Michigan CBC Party") that positions himself as the political
+connector between Detroit and the Congressional Black Caucus at
+precisely the moment that connection is about to be restored
+through McKinney's election.
+
+The September 18 event — where Banks honors McKinney — is the
+capstone of this positioning. If McKinney attends an event
+organized by an eight-time convicted felon who practices law
+without a license and extracts public school funds through a
+home-based LLC, that association will follow him to Congress.
+McKinney's campaign was separately notified on September 12.
+
 ## Why this matters
 
 I have no information about whether the CBCF has authorized,
