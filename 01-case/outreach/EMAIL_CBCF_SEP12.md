@@ -45,22 +45,97 @@ campaign about this event today.
 ## Who is Brian Banks?
 
 I want to make you aware of publicly available information about
-the person organizing these events:
+the person organizing these events. Mr. Banks characterizes his
+criminal record as youthful check-fraud convictions. The actual
+record tells a different story — one of escalating financial
+misconduct across every phase of his career.
 
-**Criminal history.** Brian Banks has eight felony convictions in
-Wayne County, Michigan, including one conviction for which he
-served a state prison sentence. These convictions are documented
-in Michigan court records and were the subject of investigative
-reporting by M.L. Elrick in the Detroit Free Press (July 2022,
-August 2023).
+### Criminal Record — Not "Youthful Mistakes," But a Career Pattern
 
-**Not a licensed attorney.** Mr. Banks has never been admitted to
-any state bar. Despite this, he holds himself out as "J.D., Ph.D."
-on professional platforms. A complaint for unauthorized practice
-of law was filed with the Michigan Attorney Grievance Commission
-on August 31, 2026. On September 9, 2026, he identified himself
-as an attorney to Detroit Police Department officers — an incident
-documented in DPD Report #26-0909-0176.
+**1998–2004 (Age 22–28): Eight Felony Convictions**
+Credit card fraud and bad checks in Wayne County. Banks served
+a state prison sentence. These are the convictions he acknowledges
+as past mistakes.
+
+**2013 (Age 37): Sexual Harassment — Cotton v. Banks**
+Wayne County Case No. 13-006579-CD. A legislative staffer alleged
+Banks forced oral sex and sent sexual texts. The Michigan House
+of Representatives paid $11,950 in settlement plus $85,622 in
+legal fees to Dickinson Wright. The Michigan Court of Appeals
+ruled that legislative immunity did not apply to Banks' conduct.
+
+**2016 (Age 40): Three More Felonies — As a Sitting State Representative**
+While serving in the Michigan House, Banks was charged with three
+additional felonies and one misdemeanor: falsified pay stubs and
+a fraudulent $7,500 loan. He was **charged as a habitual offender
+and faced life in prison** under Michigan's habitual offender
+statute. This was not a youthful mistake — it was financial fraud
+committed by an elected official 18 years after his first
+convictions.
+
+**2017 (Age 41): Plea Bargain and Resignation**
+Banks pled guilty to a misdemeanor (false statements) and
+resigned from the Michigan House. The habitual offender charge
+was dropped as part of the plea.
+
+**2016: FBI Wiretap Target**
+The FBI intercepted communications between Banks and former
+Rep. Sherry Gay-Dagnogo regarding $15,000. No charges were
+filed against Banks from the wiretap, but the intercepted
+communications were used in Dagnogo's case.
+
+**2026: Campaign Finance Violations**
+Banks' PAC, "Bank on Banks for Michigan" (SOS ID 517977,
+Treasurer: Joseph Holland Jr.), was **referred to the Michigan
+Attorney General by the Secretary of State** in February 2026
+for failure to file required campaign finance reports. The PAC
+has **$14,500 in outstanding fines.**
+
+**The Pattern:** Check fraud → legislative fraud → campaign
+finance fraud → charter school financial extraction → practicing
+law without a license. The crimes evolved; the conduct did not.
+
+### Not a Licensed Attorney — Ongoing Criminal Conduct
+
+Mr. Banks holds a J.D. from Michigan State University College
+of Law (2010) but has **never been admitted to any state bar.**
+Despite this:
+
+- He uses "Brian Banks, J.D., Ph.D." on all professional
+  platforms, websites, and correspondence
+- On **September 9, 2026**, he told Detroit Police officers he
+  was **"an attorney"** — documented in DPD Report #26-0909-0176
+  (5th Precinct, Officer Maciejewski, Badge #2726)
+- He made this false claim **four days after being served** with
+  a civil complaint that included notice of a pending UPL
+  complaint with the State Bar
+- This constitutes **false statements to law enforcement** under
+  MCL 750.411a — a criminal offense
+- A UPL complaint was filed with the State Bar on August 31,
+  2026, and a supplemental complaint was filed September 10
+
+### Charter School Financial Extraction
+
+Mr. Banks operates Purpose Charter Academy through a private
+LLC — **The Purpose Group, LLC** — registered to his home. The
+management agreement (signed by Banks himself) gives his LLC:
+
+- **10% of all state per-pupil funding** (~$127,000/year)
+- **Full reimbursement** for all operating costs
+- **Control of all employees** (every teacher is employed by
+  Banks' LLC, not the school)
+- **Potential 100% retention** of additional program revenue
+
+MacDowell Preparatory Academy (his other school, ~$5.9M/yr)
+ranks **1,443rd out of 1,488 Michigan elementary schools** with
+**3% math proficiency** and **74% of teachers not certified** in
+their subject area.
+
+The PCA Board Chair is **sitting 3rd Circuit Judge Cylenthia
+LaToye Miller.** The Vice Chair is **Assistant Attorney General
+Lamar Moreland.** Neither has reported Banks' unauthorized
+practice of law despite their mandatory reporting obligations
+under MRPC 8.3.
 
 **Charter school operator.** Mr. Banks operates two Detroit charter
 schools — MacDowell Preparatory Academy and Purpose Charter
