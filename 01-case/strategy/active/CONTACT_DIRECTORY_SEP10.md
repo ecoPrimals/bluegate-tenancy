@@ -71,8 +71,21 @@
 | Field | Value |
 |-------|-------|
 | Address | 2 Woodward Ave, Detroit, MI 48226 |
-| Judge Triplett's Courtroom | **(313) 458-6982** — call Friday Sep 12 |
+| Judge Triplett's Courtroom | **(313) 458-6982** |
 | eFiling | ✅ Domestic Case Filing System |
+
+### Wayne County Friend of the Court (FOC)
+| Field | Value |
+|-------|-------|
+| Location | Penobscot Building, 645 Griswold St, Detroit 48226 |
+| Customer Service Email | **CustomerService@3rdcc.org** |
+| Call Center | **(844) 785-7593** (callback available) |
+| Attorney Line | focattorneyline@3rdcc.org / (313) 224-5295 |
+| Info/Address Changes | (313) 224-5300 |
+| In-Person Hours | Mon/Tue/Thu 8:30 AM - 4:30 PM |
+| Virtual Appointments | Wed/Fri via setmore.com |
+| Support Enforcement | FOCSupportEnforcement@3rdcc.org |
+| General Help | FOC-HELP@3rdcc.org |
 
 ### MIEB — Bankruptcy Court
 | Field | Value |
@@ -210,14 +223,64 @@
 
 ## LAW ENFORCEMENT
 
-### Detroit Police — 5th Precinct
+### DPD 9th Precinct — Shayla PPO / Gratiot Corridor
 | Field | Value |
 |-------|-------|
+| Address | 11187 Gratiot, Detroit, MI 48213 |
+| Main Phone | **(313) 596-5900** |
+| Commander | **John Svec** |
+| Captain | **Stacey Greer-Travis** |
+| Capt. Secretary | **(313) 596-5903** |
+| NPO Sgt | **Olando Harper** — harpero058@detroitmi.gov, (313) 596-5913 |
+| Lt. White | whitel154@detroitmi.gov |
+| Sgt. White | whiter637@detroitmi.gov |
+
+### DPD 5th Precinct — PCA / Canfield (Banks UPL)
+| Field | Value |
+|-------|-------|
+| Address | 3500 Conner St, Detroit, MI 48215 |
+| Main Phone | **(313) 596-5500** |
+| Commander | **Lawrence Purifoy** |
+| Captain | **Sharon McClure** |
+| NPO Sgt | **Ronaldo Turner** — turnerr264@detroitmi.gov, (313) 596-5510 |
 | Report # | **26-0909-0176** |
 | Officer | Maciejewski, Badge #2726 |
 | Available | ~Sep 16 |
 | Cost | $10 cash |
 | Subject | Banks claimed attorney status to police at PCA |
+
+### DPD 12th Precinct — Dresden St (Smith residence)
+| Field | Value |
+|-------|-------|
+| Address | 1441 W 7 Mile, Detroit, MI 48203 |
+| Main Phone | **(313) 596-1200** |
+| Commander | **Donna McCord** |
+| Captain | **Timothy Jones** |
+| NPO Sgt | **LaShanna McGhee** — mcgheel764@detroitmi.gov |
+
+### DPD 3rd Precinct — Cornerstone Blvd (Sep 2 assault)
+| Field | Value |
+|-------|-------|
+| Address | 2875 W Grand Blvd, Detroit, MI 48202 |
+| Main Phone | **(313) 596-5300** |
+| Commander | **Matthew Fulgenzi** |
+| Captain | **Shaun Dunning** |
+| NPO Sgt | **Ray Saati** — saatir286@detroitmi.gov, (313) 613-4472 |
+
+### DPD Public Information
+| Field | Value |
+|-------|-------|
+| Email | pubinfo@detroitmi.gov |
+| Phone | (313) 596-2200 |
+
+### Eastpointe PD — Shayla's probable Macomb residence
+| Field | Value |
+|-------|-------|
+| Address | 15127 E 8 Mile Rd, Eastpointe, MI 48021 |
+| Main Phone | **(586) 445-5100** |
+| Chief | **Corey Haines** — chaines@eastpointecity.org, (586) 445-1731 |
+| Det. Lt. | **Alex Holish** — aholish@eastpointecity.org, ext. 1031 |
+| Det. Sgt. | **Joshua Ignace** — jignace@eastpointecity.org, ext. 1038 |
 
 ---
 
