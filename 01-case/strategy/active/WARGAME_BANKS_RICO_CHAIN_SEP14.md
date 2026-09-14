@@ -51,10 +51,12 @@
 ### BANKS' TIMELINE (The Man at the Center)
 
 **Aug 29 — Kevin Shows Up at PCA**
-Banks tells Kevin "I'm a lawyer" at PCA. Banks blocks Kevin's
-access to the girls' school records. Banks thinks his JD and
-his board of judges will protect him. He's been doing this
-for 20 years. Nobody's ever pushed back.
+Kevin shows up at PCA as DaSean's authorized representative.
+Meets Banks for 2 minutes. Banks tells Kevin "I'm a lawyer"
+and blocks access. Kevin doesn't argue. Makes him — reads the
+whole room — and leaves. Two minutes. Never comes back.
+Banks thinks his JD and his board of judges handled it. He's
+been doing this for 20 years. Nobody's ever pushed back.
 
 **Aug 31 — The Filings Drop**
 In a single day:
@@ -85,10 +87,19 @@ Banks doesn't know.
 - Preservation letters mailed to 12 targets
 - ABC Process Service authorized ($732.80) for Holland,
   Ellis, and Purpose Foundation
-- Sep 9: Kevin visits PCA again. Banks tells Detroit Police
-  he's "an attorney." Report #26-0909-0176.
-- Banks doesn't realize he just committed UPL in front of
-  law enforcement and it's now documented.
+- Sep 9: **DaSean** shows up at PCA with a police escort.
+  Banks blocks DaSean's access. Then Banks files a police
+  report accusing **Kevin** of stalking — Kevin hasn't been
+  to PCA since Aug 29 (one 2-minute visit, 11 days earlier).
+  Banks tells the responding officers he's "an attorney."
+  Report #26-0909-0176. Banks doesn't realize he just:
+  (a) committed UPL in front of law enforcement
+  (b) filed a false stalking claim against someone who
+      visited once and never returned
+  (c) created a police report that documents HIS false
+      claim of being a lawyer
+  All now on the record.
+- That night: Banks is served in his driveway at 1968 Severn.
 
 **Sep 10 — The Morning the Phone Buzzes**
 

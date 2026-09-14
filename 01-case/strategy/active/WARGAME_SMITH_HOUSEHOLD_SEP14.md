@@ -32,10 +32,12 @@ an adult sign for it, it's legal." They mock Kevin and DaSean.
 They think this is a bluff. They're laughing.
 
 **Aug 29 — Kevin Goes to PCA**
-Kevin shows up at their children's school as DaSean's authorized
-representative. Banks tells him "I'm a lawyer" and blocks access.
-Kevin doesn't argue. Kevin doesn't yell. Kevin writes everything
-down. The Smiths hear about this from Shayla. They think Banks
+Kevin shows up at the children's school as DaSean's authorized
+representative. Meets Banks for 2 minutes. Banks tells him
+"I'm a lawyer" and blocks access. Kevin doesn't argue. Kevin
+doesn't yell. Kevin makes him — reads the whole situation —
+and leaves. Two minutes. Kevin never goes back.
+The Smiths hear about this from Shayla. They think Banks
 handled it.
 
 **Sep 2 — The Assault**
@@ -77,8 +79,12 @@ know about OSINT. They're still in "custody dispute" mindset.
 - Smith household has NO IDEA this is happening
 
 **Sep 9 — PCA Incident + Banks UPL on Record**
-Kevin visits PCA again. Banks tells Detroit Police he's "an
-attorney." Police document it. Report #26-0909-0176.
+DaSean shows up at PCA with a police escort. Banks blocks
+DaSean's access. Then Banks files a police report accusing
+**Kevin** of stalking — Kevin hasn't been to PCA since Aug 29
+(a single 2-minute visit, 11 days earlier). Banks tells the
+responding officers he's "an attorney." Report #26-0909-0176.
+That night, Banks is served in his driveway at 1968 Severn.
 Shayla and the Smiths think Banks' word carries legal weight.
 They don't know Banks has 8 prior convictions and no bar license.
 
