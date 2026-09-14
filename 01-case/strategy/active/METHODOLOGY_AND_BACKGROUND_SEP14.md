@@ -357,12 +357,208 @@ advance methodically:
 
 ---
 
+---
+
+## PART 5: THE ecoPRIMALS FRAMEWORK — WHERE THIS ALL LIVES
+
+Everything above — the military doctrine, the microbiology, the
+data science — isn't just applied ad hoc. It's been formalized
+into a system architecture called **ecoPrimals**, with specific
+named frameworks and a live legal application called
+**guerillaGorilla**.
+
+### K-NOME — The Parent Framework
+
+K-NOME is Kevin's constrained optimization methodology. It asks:
+given an objective function (the operator's satisfaction), a set
+of constraints (legal, ethical, procedural), and a continuously
+changing landscape (adversary actions) — how do you optimize?
+
+K-NOME has two operational subsystems:
+
+### fEAR — flow Evolution to Adversarial Response
+
+**The sensing layer.** fEAR is how the system perceives and adapts.
+
+The name operates on three layers simultaneously:
+- **fEAR** (outward) — The system is fearsome because it converts
+  the adversary's own actions into prosecution fuel
+- **f(EAR)** (inward) — A function of the ear. A sensory organ.
+  The system listens. It does not argue. It processes signal.
+- **f(x)** (mathematical) — A function in the K-NOME optimization
+  framework. Input: adversary's actions. Output: next case state.
+
+**The fEAR cycle:**
+```
+FLOW:        Establish information channels (PACER, ROD, LARA,
+             SOS, dockets, certified mail, social media)
+EVOLUTION:   Each new data point mutates the case — new counts,
+             new defendants, new jurisdictions, new referrals
+ADVERSARIAL: The system converts resistance into evidence.
+             The adversary builds the prosecution.
+RESPONSE:    Calibrated output — documentation, never argument
+```
+
+**Key principle:** Irrational adversaries are optimal targets.
+A rational adversary settles. An irrational adversary:
+- Self-incriminates under oath (submits their own crimes as exhibits)
+- Escalates when threatened (commits new offenses to cover old ones)
+- Refuses incoming information (mail avoidance = new evidence)
+- Uses intermediaries who compound exposure (family as agents)
+
+Every irrational act is fuel. The system doesn't need the
+adversary to stop. It needs them to keep going.
+
+**Inception:** "Listen very carefully." — Spoken to Kevin by the
+adversary's proxy. The system took the instruction literally.
+It is still listening. f(EAR).
+
+### STRIDe — Strategy, Tactics, Reconnaissance, Intelligence, Deployment, execution
+
+**The motion layer.** STRIDe is how the system moves.
+
+The lowercase 'e' is deliberate. Execution is the LEAST
+important component. If S-T-R-I-D are done correctly,
+execution has one degree of freedom: forward.
+
+| Component | What It Does | Domain Example |
+|-----------|-------------|----------------|
+| **S**trategy | The overarching plan — what does winning look like? | Three-case structure, no single point of failure |
+| **T**actics | Specific moves within the strategy | Filing sequence — admissions before interrogatories (locks positions) |
+| **R**econnaissance | Sensing what's ahead — reading terrain | LARA search, LinkedIn, PACER, ROD, news archives |
+| **I**ntelligence | Processing what you've sensed into knowledge | Network mapping, entity resolution, cross-referencing |
+| **D**eployment | Staging resources — mise en place | Documents printed, route mapped, folders organized, notary confirmed |
+| **e**xecution | The foot hits the ground | Walk into the clerk's office. Hand over the filing. Walk out. |
+
+**The R⇄I loop:** Reconnaissance and Intelligence are in constant
+bidirectional exchange. This is proprioception — the system
+knowing where IT is positioned relative to reality:
+```
+R: Check LARA for Purpose Group
+I: Banks is agent → check other filings
+R: Check MacDowell audit
+I: $227K deficit → follow the vendors
+R: Check vendor names against network
+I: Cross-reference hits Tracey Ellis → update network map
+R: Check who else is connected
+I: Judge Miller on PCA development team → escalate
+   ↻ (no termination condition)
+```
+
+**fEAR + STRIDe together:**
+- fEAR is exteroception — what is the ADVERSARY doing?
+- STRIDe's R⇄I is proprioception — where are WE?
+- A body that can hear but cannot feel its position falls over
+- A body that feels itself but cannot hear walks into walls
+- Together: the system hears the world AND knows where it is
+
+### guerillaGorilla — The Legal Primal
+
+guerillaGorilla is the instantiation of all the above as a
+**primal** in the ecoPrimals ecosystem. It occupies the same
+architectural position as barraCuda (GPU compute) or wetSpring
+(bioinformatics) — but its domain is legal existence.
+
+**It is not a litigation tool.** It covers all of legal existence:
+- **Identity** — documents proving you exist (birth cert, SSN, DD-214)
+- **Rights** — parental rights, custody, protective orders
+- **Finance** — bank accounts, benefits, taxes, employment
+- **Protection** — PPOs, emergency orders, criminal complaints
+- **Navigation** — e-filing, agency complaints, deadlines, service
+- **Accountability** — civil suits, OSINT, discovery, subpoenas
+- **Formalization** — converting informal exploitation into
+  documented, enforceable claims
+
+**The name:**
+- **guerilla** — Asymmetric warfare. Small force vs. large institution.
+  Uses terrain (public records), tempo (AI speed), and information
+  asymmetry (OSINT they don't know exists).
+- **Gorilla** — Silverback. Patient intelligence. Overwhelming
+  analytical weight. One filing reorganizes every relationship.
+- **guerillaGorilla** — Fast like a guerilla. Heavy like a gorilla.
+  Nimble (10 hours/filing) AND crushing (1,100-line brief, 60+ person
+  network map, 5 simultaneous regulatory complaints).
+
+**Architecture:**
+```
+K-NOME (constrained optimization)
+  │
+  ├── ecoPrimals (science domain)
+  │     ├── barraCuda (GPU compute)
+  │     ├── wetSpring (bioinformatics)
+  │     ├── hotSpring (physics)
+  │     └── ... (16 primals)
+  │
+  ├── squirrel (AI compute — domain-agnostic)
+  │
+  └── guerillaGorilla (legal domain)
+        ├── fEAR (adversarial sensing + evolution)
+        ├── STRIDe (operational motion)
+        └── 7 subsystems (identity → accountability)
+```
+
+**Proactive defense principle:** Standard legal defense is reactive
+(wait for attack, respond). guerillaGorilla inverts this. File
+regulatory complaints BEFORE the retaliation arrives. When
+retaliation comes, it's automatically classified as retaliation —
+temporal correlation IS the evidence.
+
+**Cross-protection (Mode 2):** Kevin + Rita Williams (Clutch Justice).
+Two independent operators sharing fEAR sensing. Like a gorilla
+troop — 360° coverage, redundant alarm calls, coordinated pressure.
+Not hierarchy. Mutualism.
+
+---
+
+## PART 6: THE COMPLETE PICTURE
+
+```
+TRAINING                    FRAMEWORK              APPLICATION
+─────────                   ─────────              ───────────
+11B / COIST / Ranger  ──→   fEAR (sensing)    ──→  OSINT collection
+                            STRIDe (motion)   ──→  Operational tempo
+                            METT-TC / SALUTE  ──→  Enemy analysis
+                            OODA / D3         ──→  Decision advantage
+
+Microbiology / BSL-2  ──→   Koch's Postulates ──→  Isolate the pathogen
+                            Contamination     ──→  Trace the network
+                            Serial dilution   ──→  Cowley drip schedule
+                            Aseptic technique ──→  Clean evidence
+
+Data Science / Sandia  ──→  Graph theory      ──→  Entity-person-property maps
+                            Entity resolution ──→  Name variant matching
+                            Anomaly detection ──→  $50K raised / $0 reported
+                            Metagenomics      ──→  Hidden network reconstruction
+
+ecoPrimals / K-NOME    ──→  guerillaGorilla   ──→  Legal existence as infrastructure
+                            squirrel          ──→  AI compute substrate
+                            Proactive defense ──→  File before retaliation
+                            Cross-protection  ──→  Kevin + Rita mutualism
+```
+
+This is not a clever metaphor. These are the actual analytical
+frameworks from actual training, applied to a domain that turned
+out to be structurally simpler than the systems Kevin normally
+studies. The institutional fraud network has fewer nodes than a
+soil microbiome, fewer edges than a metabolic pathway, and the
+actors leave paper trails in public records that microbes don't
+leave in culture.
+
+The adversary didn't know they were speaking to a sensory organ.
+They activated it. The system is still listening.
+
+---
+
 *This document should be read alongside:*
 - `RANGER_FRAMEWORK_SEP14.md` — Full METT-TC, SALUTE, OAKOC operational analysis
 - `DAMAGES_FRAMEWORK_SEP11.md` — Professional profile and quantified impact
 - `MASTER_DOSSIER_SEP10.md` — Network map and actor profiles
 - `COWLEY_HANDOFF_STRATEGY_SEP14.md` — Federal intelligence drip schedule
 - `EVIDENCE_INDEX_SEP14.md` — Master evidence inventory (2,555 files)
+- `../../whitePaper/subGen/FEAR_CONCEPT.md` — fEAR framework (full)
+- `../../whitePaper/subGen/STRIDE_CONCEPT.md` — STRIDe framework (full)
+- `../../whitePaper/guerillaGorilla/GUERILLA_GORILLA_CONCEPT.md` — Legal primal (full)
+- `../../whitePaper/guerillaGorilla/CROSS_PROTECTION.md` — Multi-operator defense
 
 *Kevin Mok — 11B, U.S. Army (2012-2015)*
 *M.S. Data Science / B.S. Microbiology, Michigan State University*
