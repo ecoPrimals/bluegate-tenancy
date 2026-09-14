@@ -272,15 +272,36 @@ roles across every entity Banks controls:
 **Re: Bank on Banks PAC:**
 The Michigan Secretary of State **referred this PAC to the
 Attorney General** on May 12, 2022, for failure to file
-campaign finance reports. SOS records show **$14,500 in
-outstanding fines**. Holland is the listed Treasurer.
+campaign finance reports. SOS records show **21 outstanding
+late filing fees totaling $14,000+**, dating from 2017 to
+2026, with **$0.00 paid** on every assessment. Holland is
+the listed **Treasurer and Record Keeper** — the sole
+individual responsible for all financial reporting.
+
+The PAC's **committee street address** is **21416 Newcastle
+Road, Harper Woods, MI 48225** — the same block as the
+Newcastle property where Holland executed the quit-claim
+deed to create joint tenancy with Banks (21553 Newcastle,
+Instrument #2007402847).
+
+Despite raising at least **$50,180** from two reported
+fundraisers (Bootleggers, GPP, 10/10/2016: $30,105;
+Sinbad's Restaurant, Detroit, 03/06/2017: $20,075),
+every campaign statement on file shows **$0.00 opening
+balance and $0.00 closing balance**. The "Debts &
+Obligations" section reports **none** — despite Banks'
+documented Outfront Media judgment (~$17,000+).
+
+The PAC depository is **Chase Bank, 4810 Moross Road,
+Grosse Pointe, MI 48236**.
 
 Source: MI SOS, Bureau of Elections, committee search,
-ID 517977. The AG referral date (May 12, 2022) and fine
-amount ($14,500) are from M.L. Elrick, "Here's the record
-Brian Banks doesn't want you to know about," *Detroit Free
-Press*, July 3, 2022, and are corroborated by SOS public
-records.
+ID 517977, accessed September 14, 2026. Screenshots of
+all tabs (Committee Information, Members and Addresses,
+Fees, Filings, Fundraisers, Contributions, Expenditures,
+Debts & Obligations) attached. The AG referral date
+(May 12, 2022) per M.L. Elrick, *Detroit Free Press*,
+July 3, 2022.
 
 ---
 
@@ -371,12 +392,19 @@ July 3, 2022; SOS PAC records.
    1st successor trustee. QCD #2024223261 (Aug 12, 2024,
    $0 transfer). OCR'd images.
 
-5. **LARA filing** — Purpose Foundation, ID 803294855.
-   Holland listed as Secretary AND Treasurer.
+5. **LARA filings** — Purpose Foundation, ID 803294855.
+   Articles of Incorporation (12/09/2024), 2025 Annual
+   Report, 2026 Annual Report. Holland listed as
+   Secretary AND Treasurer. Banks as President, Resident
+   Agent, and sole Director. All at 1968 Severn Rd.
 
-6. **MI SOS** — "Bank on Banks for Michigan" PAC, Committee
-   ID 517977. Holland listed as Treasurer. $14,500 in
-   outstanding fines.
+6. **MI SOS screenshots** — "Bank on Banks for Michigan"
+   PAC, Committee ID 517977. 8 screenshots covering all
+   tabs: Committee Information, Members & Addresses, Fees
+   (21 outstanding, $14,000+, $0 paid), Filings ($0/$0
+   balances), Fundraisers ($50,180 raised), Contributions,
+   Expenditures, Debts & Obligations ("none found").
+   Holland listed as Treasurer and Record Keeper.
 
 I have additional Wayne County ROD documents (33 total
 for the Banks/Holland property chain), MDOC records,
