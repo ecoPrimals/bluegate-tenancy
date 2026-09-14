@@ -11,6 +11,15 @@
 > education money through his home-based LLC.
 > New evidence files in `01A_STORY_CASH_FOR_KIDS/` on the thumb drive.
 
+> ⚠️ **NEW: STORY 8 — "THE $0.44 LIE"** added September 14.
+> Regan v. Banks: SOS found Banks violated MCFA using state
+> resources for his re-election campaign. Tim Bowlin (House CFO)
+> valued the mass mailing at $0.44 — **less than a first-class stamp**
+> ($0.47 in 2016). Omitted postage entirely. SOS accepted it: zero
+> fine, zero criminal referral. Meanwhile Banks has $135,000+ in
+> documented campaign finance theft across all entities.
+> See `BANKS_44_CENTS_FRAUD_SEP14.md` for the full breakdown.
+
 ---
 
 # EXECUTIVE SUMMARY

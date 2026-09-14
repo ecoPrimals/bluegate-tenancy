@@ -116,7 +116,7 @@ Todd's firm = Perkins Law Group, PLLC. Sean was a partner there before appointme
 
 | Name | Role | Key Detail | Source |
 |------|------|------------|--------|
-| **Joseph Holland Jr.** | PCA Treasurer, Purpose Foundation Secretary/Treasurer, PAC Treasurer | DOB 07/17/1984, MDOC #443789 (drug trafficking), lives at **1968 Severn Rd, GPW 48236** | MDOC, LARA, Spokeo, trust doc |
+| **Joseph Holland Jr.** (birth name: **WILLIAMS, JOSEPH ANTIONE**) | PCA Treasurer, Purpose Foundation Secretary/Treasurer, PAC Treasurer | DOB 07/17/1984, MDOC #443789, SID 2321035P. ICHAT primary name = WILLIAMS; "Holland" is alias. 6'0", 232 lbs. Drug trafficking + 2× obstructing judiciary (misdemeanor + felony). Lives at **1968 Severn Rd, GPW 48236** | ICHAT 08/31/2026, MDOC, LARA, Spokeo, trust doc |
 | **Tracey D. Ellis** | PCA Treasurer/Financial Officer, d/b/a Yecart Accounting Services LLC | Age 58, lives at **18657 George Washington Dr, Southfield 48075**, works at Children's Center (CFO) | LARA (ID 801438906), property records |
 | **Eric R. Sabree** | Wayne County Treasurer, Adam's father | — | Public records |
 | **Sherry Gay-Dagnogo** | Former state rep, Banks ally | FBI wiretap target, PAC paid Holland $500, Yancey $250 | Campaign finance |

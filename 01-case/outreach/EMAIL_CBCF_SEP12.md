@@ -2,7 +2,7 @@
 # SEND: TODAY — Sunday Sep 13 (Banks at Sep 13 Grand Hyatt event NOW)
 
 **To:** eventsupport@cbcfinc.org
-**CC:** senator@peters.senate.gov; senator@slotkin.senate.gov; partyaffairs@michigandems.com; press@michigandems.com; info@donavanforcongress.com; press@donavanforcongress.com
+**CC:** info.blackcaucus@mail.house.gov; Press.BlackCaucus@mail.house.gov; Jessica.Myers@mail.house.gov; linto.thomas2@mail.house.gov; SummerLeePress@mail.house.gov; Pressley.Press@mail.house.gov; Jacklyn.Rogers@mail.house.gov; lateefahsimonpress@mail.house.gov; Sameen.Jahangir@mail.house.gov; senator@peters.senate.gov; partyaffairs@michigandems.com; press@michigandems.com; info@donavanforcongress.com; press@donavanforcongress.com
 **From:** mokkevin@msu.edu
 **Subject:** Unauthorized "Michigan CBC" events during ALC — hosted by convicted felon Brian Banks
 
@@ -14,8 +14,11 @@ this email, so he has it at the same time.
 
 To the Congressional Black Caucus Foundation Events Team,
 
-CC: Office of Senator Gary Peters, Office of Senator Elissa
-Slotkin, Michigan Democratic Party, Donavan McKinney for Congress
+CC: Congressional Black Caucus (Chair Yvette Clarke), Offices of
+Representatives Summer Lee, Ayanna Pressley, Ilhan Omar, Lateefah
+Simon, and Steven Horsford, Office of Senator Gary Peters, Office
+of Senator Elissa Slotkin, Michigan Democratic Party, Donavan
+McKinney for Congress
 
 I'm writing to bring your attention to four ticketed events being
 promoted on Eventbrite under the "Michigan CBC" name during and
@@ -238,53 +241,38 @@ review:
 
 **Attachments:**
 
-1. **C1_SBAR_BRIAN_BANKS_ZERO_RESULTS.png** — State Bar of
-   Michigan member directory search showing zero results for
-   "Brian Banks" (searched August 31, 2026)
+1. **State Bar search — zero results** — State Bar of Michigan
+   member directory showing no record of "Brian Banks"
 
-2. **Elrick_FreePress_July2022.pdf** — M.L. Elrick, Detroit Free
-   Press: "Here's the record Brian Banks doesn't want you to
-   know" (July 3, 2022). Documents 8 felony convictions, FBI
-   wiretap, sexual harassment settlement, campaign finance fraud.
+2. **First Amended Complaint** — *Mok v. Banks et al.*, Ingham
+   County Circuit Court Case No. 2026-4349-CZ
 
-3. **G1_LARA_PURPOSE_GROUP_LLC.png** — Michigan LARA corporate
-   filing for The Purpose Group, LLC. Registered agent: Brian
-   Banks. Address: 1968 Severn Rd., Grosse Pointe Woods, MI.
+3. **Cease & Desist letter** — sent to Banks September 10, 2026
 
-4. **G3_LARA_PURPOSE_FOUNDATION.png** — Michigan LARA corporate
-   filing for Purpose Foundation. Officers: Brian Banks
-   (President/Director) and Joseph Holland Jr
-   (Secretary/Treasurer) — both at 1968 Severn Rd.
+4. **Banks' reply to the C&D** — replied-all within 21 minutes
+   to the Michigan AG and MDE. Does not deny UPL. Does not name
+   his attorney. Calls lawful service of process "harassment
+   and stalking."
 
-5. **I_UPL_RECEIPT_AUG31.pdf** — Receipt of unauthorized practice
-   of law complaint filed with the State Bar of Michigan /
-   Attorney Grievance Commission (August 31, 2026)
+5. **UPL complaint receipt** — filed with the State Bar / Attorney
+   Grievance Commission, August 31, 2026
 
-6. **CEASE_DESIST_BANKS_SEP10.pdf** — Cease and desist letter
-   sent to Banks on September 10, 2026 regarding UPL,
-   harassment, interference with custody proceedings, false
-   statements to police, and spoliation of evidence.
+6. **UPL supplement** — filed September 10, documenting Banks
+   telling Detroit Police he was "an attorney" on September 9 —
+   four days after being served
 
-7. **BANKS_REPLY_TO_CD_SEP10.pdf** — Banks' email reply to the
-   C&D (September 10, 7:13 AM — 21 minutes after receipt).
-   Reply-all to Michigan AG and MDE. Does not deny UPL. Does
-   not name his attorney. Characterizes lawful process service
-   as "harassment and stalking."
-
-8. **UPL_SUPPLEMENT_BANKS_SEP10.pdf** — Supplemental UPL
-   complaint filed September 10, 2026, documenting Banks'
-   continued representation as "an attorney" to DPD officers
-   on September 9, four days after being served with notice
-   that a UPL complaint was pending. References DPD Report
-   #26-0909-0176.
-
-9. **BANKS_EVENTBRITE_PROFILE_SEP12.png** — Banks' Eventbrite
-   profile showing all 4 "Michigan CBC" events and 960+
+7. **Eventbrite profile** — all 4 "Michigan CBC" events, 960+
    followers
 
-10. **BANKS_CBC_RECEPTION_SEP18_SEP12.png** — Eventbrite listing
-    for the September 18 event honoring "Hon. Donovan McKinney"
-    [sic]
+8. **Sep 18 event listing** — "Michigan CBC Reception & Party"
+   honoring "Hon. Donovan McKinney" [sic], $55.20/ticket
+
+**A note to anyone attending these events:** Take a picture with
+this man at your own risk. He has a documented history of using
+photos with elected officials and public figures to validate his
+claims of legitimacy and political access. Those images end up on
+his social media, event pages, and marketing materials — and they
+will be used to suggest endorsement where none exists.
 
 Respectfully,
 
