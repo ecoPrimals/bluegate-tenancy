@@ -1,8 +1,8 @@
 # INVESTIGATIVE SOURCE PACKAGE — MASTER INDEX
 ## For M.L. Elrick & Rita Williams (Clutch Justice)
 **Prepared by:** Kevin Mok  
-**Delivery date:** Tuesday, September 16, 2026 (thumb drive)  
-**Last updated:** September 12, 2026
+**Delivery date:** Monday, September 15, 2026 (thumb drive)  
+**Last updated:** September 15, 2026
 
 > ⚠️ **NEW: STORY 7 — "CASH FOR KIDS"** added September 12.
 > See `CASH_FOR_KIDS_BRIEFING_SEP12.md` for the management agreement
@@ -422,28 +422,101 @@ Brian Banks sits at the center of a network graph connecting seven clusters: his
 
 ---
 
-# WHAT'S HAPPENING THIS WEEK (Sep 9–17)
+# STORY 9: THE CRIMINAL HISTORY — "ZERO CONSEQUENCES"
 
-| Date | Event | Story | Action |
+## Headline Options
+- *"8 Felonies, 1 Day: How Brian Banks Beat the System for 28 Years"*
+- *"Habitual Offender Faced Life, Got Time Served: The Judge Who Let Him Walk"*
+
+## The Story in One Paragraph
+
+Brian Banks has 8 felony convictions (1998-2004) for credit card fraud and bad checks across Lincoln Park, Troy, Southfield, and Grosse Pointe Woods. In 2016, the AG charged him with 3 MORE felonies (fraudulent loan using falsified pay stubs from IHI Attorneys) — as a HABITUAL OFFENDER facing LIFE. Judge Michael Hathaway (3rd Circuit) accepted a plea to a misdemeanor. Sentence: TIME SERVED — one day. Banks resigned from the MI House as part of the deal, avoiding the constitutional bar on convicted felons holding office. Total time served across all 8+ convictions: approximately one day. He was never committed to MDOC. The system that should have stopped him promoted him.
+
+## Evidence Files
+| File | What It Contains |
+|------|------------------|
+| `10_CRIMINAL_HISTORY/BANKS_CRIMINAL_HISTORY_DEEP_DIVE_SEP13.md` | 663 lines — full criminal timeline, 19 articles indexed, Regan v Banks OCR'd, every source cited |
+
+---
+
+# STORY 10: HOLLAND — THE MAN IN THE HOUSE
+
+## Headline Options
+- *"5 Bankruptcies, a Drug Conviction, and Every Fiduciary Role"*
+- *"The Felon's Felon: How Joseph Holland Controls Banks' Money"*
+
+## The Story in One Paragraph
+
+Joseph Holland Jr. (birth name: Williams, Joseph Antione) lives with Banks at 1968 Severn, GPW. MDOC #443789 — convicted of dangerous drugs felony + 2× obstructing judiciary. Discharged "WITHOUT IMPROVEMENT" May 2024. 5 federal bankruptcies in 9 years (2005-2014), including two Chapter 7s in the SAME year (3 months apart). Despite this record, Holland serves as: PAC treasurer (Bank on Banks, $14.5K in unpaid fines), Purpose Foundation Secretary AND Treasurer, and successor trustee of Banks' Living Trust. Every financial instrument Banks creates has Holland's name on it. ICHAT confirms his primary identity is "Williams" — PACER search under that name may reveal additional filings.
+
+## Evidence Files
+| File | What It Contains |
+|------|------------------|
+| `12_HOLLAND_ICHAT/HOLLAND_ICHAT_TRANSCRIPT_SEP14.md` | Full ICHAT indexing — birth name, physical description, all incidents |
+| `12_HOLLAND_ICHAT/01_HOLLAND_JOSEPH_JR.md` | Complete profile: BK history, entity roles, property chain |
+| `12_HOLLAND_ICHAT/BANKS_HOLLAND_ROD_ANALYSIS.md` | 33 Wayne County ROD records — property interlock analysis |
+
+---
+
+# STORY 11: THE UPL COVER NETWORK
+
+## Headline Options
+- *"Ten Platforms Called Him a Lawyer. None Checked."*
+- *"Open Mike: How a TV Lawyer Gave a Felon His Biggest Credential"*
+
+## The Story in One Paragraph
+
+Banks' false claim of being an attorney is reinforced by at least 10 platforms: Mike Morse's "Open Mike" podcast (ep. 85 — Morse called Banks "an attorney"), Pahara Institute, NAPCS, PCA website, MacDowell website, LinkedIn, Eventbrite, Baker College (adjunct), Rodnick Salon (scrubbed post-Elrick), and Detroit Police (Sep 9, 2026 — Banks told officers he's "an attorney," Report #26-0909-0176). None verified his bar status. The State Bar UPL complaint was filed Aug 31. The police report creates a government record of his false claim.
+
+## Evidence Files
+| File | What It Contains |
+|------|------------------|
+| `13_UPL_COVER_NETWORK/BANKS_APPEARANCES_UPL_COVER.md` | All 10 platforms documented, episode citations, screenshot references |
+
+---
+
+# WHAT'S HAPPENING NOW (Sep 15 → Oct 9)
+
+| Date | Event | Story | Status |
 |------|-------|-------|--------|
-| **Sep 9** (today) | Research package finalized | All | Thumb drive prep begins |
-| **Sep 11** | Marquita Ch.13 proof of claims deadline | Story 3 | Last day to file creditor claims (26-47542) |
-| **Sep 14** | **Marquita Ch.13 confirmation hearing** | Story 3 | 8:00 AM — she testifies under oath on concealed assets |
-| **Sep 14** | Simone Ch.7 active | Story 3 | Monitor PACER for trustee assignment |
-| **Sep 16** | **Thumb drive delivery to Elrick/Williams** | All | This document + evidence files |
-| **Sep 16–17** | **FOIA responses due** | Stories 1, 2, 5 | MDE (2), DPSCD, SOS, Wayne County, Wayne Treasurer, Wayne RESA |
-| **Sep 17** | **Simone Smith 341 meeting** | Story 3 | Ch.7 meeting of creditors (26-49404-lsg) |
-| **Sep ~21** | Mok v. Banks answer deadline | Story 1 | Banks served; 21-day window for response |
-| **Oct 9** | Smith v. Mitchell custody hearing | Story 3 | Wayne County — CMC + hearing |
+| **Sep 11** | Marquita Ch.13 proof of claims deadline | 3 | ✅ Passed |
+| **Sep 14** | Marquita Ch.13 confirmation hearing | 3 | ✅ Happened |
+| **Sep 14** | PPO hearing notices mailed (certified ×4) to all Smiths | 3 | ✅ Done |
+| **Sep 14** | Shayla served PPO notices via Messenger/text/email | 3 | ✅ SEEN immediately |
+| **Sep 14** | Leon texted OIG complaint + PS3665 photos | 3 | ✅ Done |
+| **Sep 14** | Cowley Drop 1 DRAFTED (Holland + Banks) | 10 | Ready to send |
+| **Sep 15** | **THUMB DRIVE DELIVERY TO ELRICK** | All | **TODAY** |
+| **Sep 15-17** | FOIA responses due (7 agencies) | 1, 2, 5 | Pending |
+| **Sep 17** | **Simone Smith 341 meeting** — under federal oath | 3 | Upcoming |
+| **Sep 17-18** | UPL Notification to Morse/Pahara/NAPCS | 11 | After Elrick meeting |
+| **Sep ~21** | Mok v. Banks answer deadline | 1 | 21 days from service |
+| **Sep 22** | Cowley Drop 2: Banks Trust + Outfront (fraudulent conveyance) | 10 | Scheduled |
+| **Sep 26** | Banks returns from DC to 1968 Severn | All | Holland served, mail piled up |
+| **Sep 29** | **PPO HEARINGS — all 4 Smiths, 1:30 PM, Judge Koenig** | 3 | Ingham County |
+| **Oct 9** | **CMC + Motion Hearing — noon, Judge Triplett** | 3 | Wayne County custody |
 
-### Also Active (Not This Week)
+### Active Cases
 
 | Case | Court | Note |
 |------|-------|------|
-| Mok v. Banks, 2026-4349-CZ | Ingham County | Banks served |
+| Mok v. Banks, 2026-4349-CZ | Ingham County | Banks served; amendment pending |
+| Mok v. Smith, 2026-4301-CZ | Ingham County | RFAs sent Sep 14, deadline Oct 12 |
+| Smith v. Mitchell, 26-108221-DC | Wayne County | Custody; CMC Oct 9 |
 | Bryant v. Miller, 2:26-cv-10917 | E.D. Michigan | Federal civil rights; counsel appointed |
+| In re Marquita Smith, 26-47542-mlo | USBC MIEB Ch.13 | Confirmation Sep 14 |
+| In re Simone Smith, 26-49404-lsg | USBC MIEB Ch.7 | 341 meeting Sep 17 |
 | State Bar UPL (Banks) | — | Filed Aug 31, 2026 |
 | Bar complaint (Todd Perkins) | — | Filed Sep 8, 2026 |
+| JTC ×5 judges | — | Filed Aug 31 + Sep 8 |
+| AGC ×9 respondents | — | Filed Sep 10 |
+
+### Federal Interest
+
+| Contact | Agency | Status |
+|---------|--------|--------|
+| **Sean Cowley** | USTP Trial Attorney | ✅ Engaged — gave direct dial (303) 641-3159 |
+| Richard Roble | USTP Trial Attorney | CC'd on all Cowley correspondence |
+| FBI Detroit | FBI | Referral DRAFTED (1,161 lines, 30 evidence items) |
 
 ---
 
@@ -514,10 +587,10 @@ Every claim in this package should trace to a public record. Below: claim → pr
 Recommended organization for the Sep 16 delivery. Paths shown as they appear on the drive root.
 
 ```
-ELRICK_SEP16/
+ELRICK_SEP15/
 │
 ├── 00_READ_ME_FIRST/
-│   ├── ELRICK_BRIEFING_INDEX_SEP16.md          ← THIS DOCUMENT
+│   ├── ELRICK_BRIEFING_INDEX.md                ← THIS DOCUMENT
 │   └── CONTACTS_AND_DEADLINES.txt              ← Kevin's phone/email; FOIA due dates
 │
 ├── 01_STORY_BANKS_AND_SCHOOLS/
@@ -582,11 +655,27 @@ ELRICK_SEP16/
 │   ├── elrick_freepress_2023.pdf               ← if available
 │   └── chalkbeat_pca_2025.html                 ← save article offline
 │
-└── 09_COURT_DOCKETS/                           ← key filings only
-    ├── mok_v_banks_2026-4349/
-    ├── mok_v_smith_2026-4301/
-    ├── bryant_v_miller_2-26-cv-10917/
-    └── smith_bk_26-47542/
+├── 09_COURT_DOCKETS/                           ← key filings only
+│   ├── mok_v_banks_2026-4349/
+│   ├── mok_v_smith_2026-4301/
+│   ├── bryant_v_miller_2-26-cv-10917/
+│   └── smith_bk_26-47542/
+│
+├── 10_CRIMINAL_HISTORY/                        ← NEW: Story 9
+│   └── BANKS_CRIMINAL_HISTORY_DEEP_DIVE_SEP13.md  (663 lines, 19 articles)
+│
+├── 11_RICO_MECHANISM/                          ← NEW: Background
+│   ├── RICO_FULL_MECHANISM_SEP14.md            (3 extraction channels)
+│   ├── RICO_FRAMEWORK.md
+│   └── CIVIL_CRIMINAL_FEEDBACK_LOOP.md
+│
+├── 12_HOLLAND_ICHAT/                           ← NEW: Story 10
+│   ├── HOLLAND_ICHAT_TRANSCRIPT_SEP14.md       (birth name: Williams)
+│   ├── 01_HOLLAND_JOSEPH_JR.md                 (full profile)
+│   └── BANKS_HOLLAND_ROD_ANALYSIS.md           (33 ROD records)
+│
+└── 13_UPL_COVER_NETWORK/                       ← NEW: Story 11
+    └── BANKS_APPEARANCES_UPL_COVER.md          (10 platforms)
 ```
 
 ---
