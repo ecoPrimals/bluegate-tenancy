@@ -212,17 +212,110 @@ Apply this framing to:
 
 ---
 
+## THE GEOGRAPHY OF EXTRACTION
+
+The math tells the story. Map where the children live. Then map
+where the adults who control their schools live.
+
+### Where the children are:
+
+MacDowell Preparatory Academy sits at 4201 W. Outer Drive —
+Detroit's northwest side. Purpose Charter Academy operates from
+10101 E. Canfield — Detroit's east side. Both neighborhoods are
+among the poorest and most underserved in metropolitan Detroit.
+The student population is overwhelmingly Black, drawn from
+families facing generational poverty, housing instability, and
+disinvestment.
+
+These are the children Michigan's per-pupil funding is designed
+to reach. $15,217 per student per year enters the system in
+their names.
+
+### Where the adults are:
+
+| Person | Role | Residence |
+|--------|------|-----------|
+| Brian Banks | Operator, both schools | 1968 Severn Rd, **Grosse Pointe Woods** |
+| Joseph Holland Jr. | PAC Treasurer, Foundation officer | Same Grosse Pointe Woods address |
+| Judge Tenisha Yancey | MacDowell Board Chair | **Harper Woods** (PRE status — confirmed) |
+| Judge Cylenthia Miller | PCA Board Chair | **Flat Rock** (Monroe County) |
+| Judge Denise Langford Morris | Foreword author, mentor | **Oakland County** (retired to JAMS) |
+| Todd Perkins | Banks' attorney | **615 Griswold, Detroit** (office only) |
+| Devin Hutchings | PCA Board Treasurer | To be confirmed |
+| Nicole Wells Stallworth | MacDowell Board / LinkedIn endorser | To be confirmed |
+
+Grosse Pointe Woods. Harper Woods. Flat Rock. Oakland County.
+These are not Detroit neighborhoods. These are the suburbs and
+exurbs of metropolitan Detroit — communities with functioning
+schools, adequate tax bases, and residential stability.
+
+The operator lives in Grosse Pointe Woods and runs a school in
+one of Detroit's poorest neighborhoods. The Board Chair lives in
+Harper Woods and oversees a school her own children would never
+attend. The PCA Board Chair lives in Flat Rock — 30 miles from
+the school — in a different county entirely.
+
+### What this means:
+
+The per-pupil funding follows the children in Detroit. It is
+collected in their names, allocated to their schools, and
+designated for their education. But the management fee flows to
+a Grosse Pointe Woods address. The consulting contracts flow to
+suburban LLCs. The political action committee operates from the
+same Grosse Pointe Woods home. The campaign vendors receive
+checks drawn on funds raised in Detroit's name.
+
+The structure is extraction. Public dollars enter Detroit in the
+name of its poorest children. Private dollars exit to the suburbs
+in the name of the adults who control the schools. The judges,
+attorneys, and political figures who sit on these boards provide
+the institutional legitimacy that keeps the pipeline open.
+
+3% math proficiency is not a failure of the children.
+It is the visible residue of a system designed to move money
+through children, not to them.
+
+### The framing for the Commission:
+
+> The Complainant respectfully asks the Commission to consider
+> not only who filed these complaints, but who cannot.
+>
+> The families served by these schools — predominantly Black,
+> predominantly low-income, in Detroit's most disinvested
+> neighborhoods — do not have the resources to file JTC
+> complaints, retain counsel, or navigate administrative
+> grievance systems. They trust that the judges and attorneys
+> on their children's school boards are acting in their
+> children's interest. That trust was placed in the respondent
+> by virtue of the respondent's judicial office.
+>
+> The respondent resides outside Detroit. The children do not
+> have that option. The respondent's reputation survives
+> regardless of MacDowell's outcomes. The children's futures
+> do not. The equity question before the Commission is not
+> whether this complaint was filed — it is what happens to
+> the community if it wasn't.
+
+---
+
 ## WHAT THIS IS NOT
 
 This is not an argument against racial equity in judicial discipline.
 The ABJM was right to raise the concern. The NCSC findings are real.
 Black judges DO face disproportionate scrutiny in some contexts.
 
+This is not an argument about where anyone lives. People are free
+to live where they choose. It is an observation about where public
+education dollars are collected, where they are spent, and where
+they ultimately arrive — and about the fiduciary duty of those
+who control that journey.
+
 This is an argument that racial equity cannot become racial immunity.
-When judges use their community standing to enable the exploitation
-of that community's children, the equity mandate requires MORE
-scrutiny, not less — because the harm falls disproportionately on
-the community the equity mandate exists to protect.
+When judges use their community standing to enable the extraction
+of resources from that community's most vulnerable members, the
+equity mandate requires MORE scrutiny, not less — because the harm
+falls disproportionately on the community the equity mandate exists
+to protect.
 
 **The children in these schools are the equity interest.**
 **Not the judges on the boards.**
