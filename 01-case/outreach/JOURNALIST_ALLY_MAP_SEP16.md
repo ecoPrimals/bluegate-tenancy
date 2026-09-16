@@ -6,11 +6,16 @@
 
 ## PURPOSE
 
-We found Rita and Elrick by stumbling onto their coverage of Miller
-and Banks. Now we systematically searched every node in our network
-for journalists, investigators, watchdogs, and legal teams who have
-ALREADY been digging into the same people. These are potential allies
-who already have context, sources, and institutional knowledge.
+We found Rita via her Miller coverage and Elrick via his Banks
+coverage — two journalists already investigating separate pieces of
+the same network. Rita (Clutch Justice) has been an active collaborator
+since her first PCA article, which referenced Kevin's JTC complaint
+as a primary source. Elrick met Kevin in person Sep 15 and received
+a thumb drive.
+
+Now we systematically searched every node in our network for MORE
+journalists, investigators, watchdogs, and legal teams who have
+ALREADY been digging into the same people.
 
 **Strategy:** Share information with those already investigating.
 They have platforms, sources, and FOIA expertise we don't.
@@ -27,14 +32,17 @@ We have evidence, testimony, and a unified theory they don't.
 - **Platform:** Detroit Free Press (Gannett), Deadline Detroit
 - **Status:** ACTIVE ALLY. Awaiting follow-up email with Morse link.
 
-### 2. RITA WILLIAMS — Clutch Justice (Already Engaged ✅)
+### 2. RITA WILLIAMS — Clutch Justice (Active Collaborator ✅)
 - **Beat:** Michigan judicial oversight, charter school accountability, institutional forensics
 - **Background:** GS-13/14 federal program manager (DLA), Major Case Unit investigative analyst, MS Criminal Justice, doctoral candidate, MI Supreme Court remand winner (Docket 167549)
-- **Relevant coverage:** MacDowell Preparatory Academy deep dive (Sep 13, 2026) — covered $15,217/student spend, 3% math proficiency, gift card payments, DPSCD authorization of PCA
+- **How we connected:** Found via her coverage of Judge Miller. She covered Miller; Elrick covered Banks. Two separate entry points into the same network.
+- **Relevant coverage:**
+  - Miller judicial misconduct coverage (Clutch Justice)
+  - MacDowell Preparatory Academy deep dive (Sep 13, 2026) — $15,217/student, 3% math proficiency, gift card payments, DPSCD authorization of PCA
+  - **Her PCA article directly references Kevin's JTC complaint as a primary source**
 - **Platform:** clutchjustice.com (independent)
-- **Contact:** Via website
-- **Status:** ACTIVE ALLY. BCC'd on credential collapse letter.
-- **💡 KEY:** She already has the charter school financial records. Her MacDowell piece is the only investigative article that connects Banks' academic failures to his credential fraud. She is building the same case from the financial/accountability angle that we're building from the legal/RICO angle.
+- **Status:** ACTIVE COLLABORATOR since first PCA article. Working relationship established. She sources from our filings; we benefit from her institutional forensics and accountability analysis.
+- **💡 KEY:** Rita is building the same case from the financial/accountability angle that we're building from the legal/RICO angle. Her MacDowell piece is the only investigative article connecting Banks' academic failures to the governance and credential fraud. She has the charter school financial records and the analytical methodology (federal program management background) to tear apart the money flows.
 
 ### 3. ROSS JONES — WXYZ 7 News Detroit ⭐ NEW LEAD
 - **Beat:** Investigative reporter, Wayne County judges
@@ -242,7 +250,7 @@ tax records. Another point for the USAO packet.
 | # | Contact | Method | What to Share |
 |---|---------|--------|---------------|
 | 3 | **Hannah Dellinger** (Chalkbeat) | Email: hdellinger@chalkbeat.org | PCA authorization was given to a convicted felon; MacDowell bottom 3%; board composition |
-| 4 | **Rita Williams** (Clutch) | Email | Connect her MacDowell financial analysis to our legal filings |
+| 4 | **Rita Williams** (Clutch) | Ongoing — already collaborating | Book evidence, expanded network map, federal packet scope. She already has our JTC complaints. |
 
 ### AFTER FEDERAL PACKETS FILED (Sep 22+)
 | # | Contact | Method | What to Share |
