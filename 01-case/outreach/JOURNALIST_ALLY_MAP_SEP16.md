@@ -32,17 +32,23 @@ We have evidence, testimony, and a unified theory they don't.
 - **Platform:** Detroit Free Press (Gannett), Deadline Detroit
 - **Status:** ACTIVE ALLY. Awaiting follow-up email with Morse link.
 
-### 2. RITA WILLIAMS — Clutch Justice (Active Collaborator ✅)
+### 2. RITA WILLIAMS — Clutch Justice (Strategic Partner ✅)
 - **Beat:** Michigan judicial oversight, charter school accountability, institutional forensics
-- **Background:** GS-13/14 federal program manager (DLA), Major Case Unit investigative analyst, MS Criminal Justice, doctoral candidate, MI Supreme Court remand winner (Docket 167549)
+- **Background:** GS-13/14 federal program manager (DLA, 12+ years, 50+ agencies), Major Case Unit investigative analyst (SIU-level), MS Criminal Justice (Purdue), doctoral candidate Human Services (Capella), MI Supreme Court remand winner (Docket 167549), MI Remote Online Notary Public
 - **How we connected:** Found via her coverage of Judge Miller. She covered Miller; Elrick covered Banks. Two separate entry points into the same network.
+- **Trust level: HIGH.** Rita has received:
+  - Kevin's personal transcript, resume, and background materials
+  - BCC on sensitive Cowley bankruptcy trustee email (Drop 1)
+  - All JTC complaints and filings — her PCA article sources Kevin's JTC complaint directly
+  - Ongoing text communication + regular briefing exchanges
+- **Why she gets it:** Rita was in a conceptually identical position — a pro se litigant fighting institutional systems — with a different background (federal program management, criminal justice) and a different outcome (MI Supreme Court remand victory). She understands the position from lived experience, not theory. Her investigative methodology, institutional forensics background, and federal program management lens are perfectly aligned with this case.
 - **Relevant coverage:**
   - Miller judicial misconduct coverage (Clutch Justice)
   - MacDowell Preparatory Academy deep dive (Sep 13, 2026) — $15,217/student, 3% math proficiency, gift card payments, DPSCD authorization of PCA
   - **Her PCA article directly references Kevin's JTC complaint as a primary source**
 - **Platform:** clutchjustice.com (independent)
-- **Status:** ACTIVE COLLABORATOR since first PCA article. Working relationship established. She sources from our filings; we benefit from her institutional forensics and accountability analysis.
-- **💡 KEY:** Rita is building the same case from the financial/accountability angle that we're building from the legal/RICO angle. Her MacDowell piece is the only investigative article connecting Banks' academic failures to the governance and credential fraud. She has the charter school financial records and the analytical methodology (federal program management background) to tear apart the money flows.
+- **Role:** Strategic partner. She sees sensitive materials. She validates analysis. She publishes from the financial/accountability angle while Kevin builds the legal/RICO angle. She is the only external person with near-complete visibility into the case.
+- **💡 KEY:** Rita builds the same case from the institutional forensics side. Her MacDowell piece is the only published investigation connecting Banks' academic failures to the governance and credential fraud. Her federal background (DLA program management across 50+ agencies) means she can read financial structures, organizational charts, and compliance failures the way a forensic accountant reads ledgers.
 
 ### 3. ROSS JONES — WXYZ 7 News Detroit ⭐ NEW LEAD
 - **Beat:** Investigative reporter, Wayne County judges

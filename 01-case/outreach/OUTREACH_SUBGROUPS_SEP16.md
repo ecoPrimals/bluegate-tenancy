@@ -6,17 +6,27 @@
 
 ## EXISTING RELATIONSHIPS
 
-- **Rita Williams** (Clutch Justice): hello@clutchjustice.com — Active collaborator
-- **M.L. Elrick** (Free Press): mlelrick@freepress.com — Active ally, met Sep 15
+- **Rita Williams** (Clutch Justice): hello@clutchjustice.com — **Strategic partner (high trust)**. Has Kevin's transcript, resume, and sensitive materials. BCC'd on Cowley Drop 1. Regular text + briefing exchanges. Conceptually same position as Kevin (pro se vs. institutions) with different background (federal PM, criminal justice) and different result (MI Supreme Court remand). She is the only external person with near-complete case visibility.
+- **M.L. Elrick** (Free Press): mlelrick@freepress.com — Active ally, met Sep 15, thumb drive delivered
 - **Kevin sends from:** mokkevin@msu.edu
 
 Rita and Elrick already receive joint emails (Sep 12 financial
-blueprint email). They know about each other.
+blueprint email). They know about each other. Rita sees more
+than Elrick — she gets the sensitive operational materials too.
 
 ---
 
 ## GROUP A: THE INNER CIRCLE (Rita + Elrick + Kevin)
-**Already established. Continue as-is.**
+**Already established. Two tiers within this group:**
+- **Rita:** Full visibility. Sees strategy, sensitive emails, personal
+  materials. Strategic partner — consult her on outreach decisions,
+  who to contact, timing, and approach. Her institutional forensics
+  background means she can validate whether a filing or outreach
+  is ready before it goes out.
+- **Elrick:** Investigative ally. Sees evidence, filings, and public
+  record materials. Does NOT see strategy docs or sensitive
+  operational materials (Cowley, etc.). He is a journalist first —
+  share what he needs to build his story.
 
 ### Pending Email #1: Elrick Follow-Up (TONIGHT)
 - **To:** mlelrick@freepress.com
@@ -204,26 +214,46 @@ organizations. Approach is different.
 
 ---
 
-## GROUP F: RITA AS HUB (Forward + Introduce)
-**Rita's institutional forensics background makes her the ideal
-connector for certain introductions.**
+## GROUP F: RITA AS STRATEGIC PARTNER (Consult + Validate + Introduce)
+**Rita isn't just a hub — she's a co-strategist.**
 
-Rita can:
-1. **Forward the MacDowell financial analysis** to education
-   reporters (Dellinger/Walker) as a published source — they
-   can cite clutchjustice.com without needing us as a source
-2. **Connect with MacDonald** if Rita already has Wayne County
-   property/governance overlap
-3. **Introduce Kevin to any contacts** she's developed through
-   her Miller coverage
-4. **Validate our filings** through her investigative methodology
-   before we share with new reporters — her GS-13/14 background
+### Consult Rita on:
+1. **Who to contact and when.** She's been doing Michigan judicial
+   oversight since 2022. She may already know these reporters,
+   have relationships with them, or have reasons to avoid them.
+   Run the Ross Jones and education reporter outreach plans by
+   her BEFORE sending.
+2. **What materials are ready.** Her federal PM background means
+   she can assess whether a filing or briefing is production-ready
+   or needs tightening. She knows what institutional reviewers
+   (JTC, AGC, federal agencies) expect to see.
+3. **The MacDonald / Sabree angle.** Rita may already have Wayne
+   County property/governance research that overlaps. She may
+   know MacDonald or have sources in that space.
+4. **Whether Dellinger/Walker are the right education reporters.**
+   Rita published the definitive MacDowell article. She knows
+   who covers what in the Michigan education accountability space.
+
+### Rita can:
+1. **Forward her published MacDowell analysis** to education
+   reporters as an independent source — they can cite
+   clutchjustice.com without needing Kevin as the source
+2. **Introduce Kevin to contacts** from her Miller coverage and
+   Michigan judicial oversight network
+3. **Validate filings and evidence packages** before they go to
+   new reporters or federal agencies — her DLA/SIU methodology
    adds institutional credibility
+4. **Independently publish** as findings develop — she maintains
+   her own editorial independence while building from shared
+   evidence
 
-### Ask Rita: Who else should we talk to?
-She's been doing Michigan judicial oversight since 2022. She
-may already know reporters, advocates, or legal teams we haven't
-identified yet.
+### Ask Rita this week:
+- "I've identified Ross Jones (WXYZ), Hannah Dellinger (Chalkbeat),
+  Micah Walker (BridgeDetroit), Robert Snell (Det News), and
+  Christine MacDonald (Free Press) as potential contacts. Do you
+  know any of them? Do you have other contacts we should consider?
+  What's the right timing and approach?"
+- "The journalist ally map is attached — what am I missing?"
 
 ---
 
@@ -244,22 +274,27 @@ identified yet.
 
 ## ⚠️ RULES OF ENGAGEMENT
 
-1. **Never share strategy documents** with journalists. Share
-   filings, evidence, and public records only.
-2. **Never reveal other journalists' involvement** unless both
-   parties consent. Jones doesn't know about Elrick. Snell
-   doesn't know about Rita. Keep lanes separate.
-3. **Let them ask for more.** Don't dump everything at once.
-   First email = hook + offer. They request specifics.
-4. **Always source from public record.** "Per Banks' published
+1. **Rita sees everything.** Strategy, filings, sensitive materials,
+   outreach plans. She is the only external person at this level.
+2. **Elrick sees evidence and filings.** NOT strategy documents,
+   NOT Cowley materials, NOT outreach plans for other journalists.
+   He's an ally, not a co-strategist.
+3. **New contacts get curated packages only.** First email = hook +
+   offer. They request specifics. Never dump everything at once.
+4. **Never reveal other journalists' involvement** to new contacts
+   unless both parties consent. Jones doesn't know about Elrick.
+   Snell doesn't know about Rita. Keep lanes separate.
+5. **Always source from public record.** "Per Banks' published
    memoir..." "Per the JTC complaint filed September 8..."
    "Per Michigan campaign finance records..."
-5. **Rita and Elrick see everything.** They are the inner circle.
-   New contacts get curated packages.
-6. **Check with Elrick before contacting anyone at the Free Press.**
+6. **Run new outreach by Rita first.** She can flag risks, suggest
+   timing, and identify relationships we don't know about.
+7. **Check with Elrick before contacting anyone at the Free Press.**
    MacDonald is his colleague. He may have opinions.
-7. **Check with Rita before she introduces anyone.** Her
-   credibility is on the line with her contacts.
+8. **Rita's editorial independence is preserved.** She publishes
+   what she chooses. Kevin doesn't direct her coverage. The
+   partnership is bidirectional: shared evidence, independent
+   conclusions.
 
 ---
 
