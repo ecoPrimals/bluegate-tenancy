@@ -103,30 +103,76 @@ the clerk and note the clerk's name and time.
 
 ---
 
-### STOP 4: MacDowell Preparatory Academy
-- **Address:** Need to confirm. Check macdowellprep.com or
-  Google Maps for current address. NW Detroit area.
-  (Likely: 18680 Schoolcraft Rd, Detroit 48223 — VERIFY)
-- **Purpose:** Drive by / document. Photograph the building,
-  signage, any "Brian Banks, J.D., Ph.D." branding visible
-  from the street.
-- **DO NOT enter** or engage with staff. Just photographs from
-  the public right-of-way.
+### STOP 4: MacDowell Preparatory Academy (Drive-By)
+- **Address:** **4201 W. Outer Drive, Detroit, MI 48221**
+  (NW Detroit — near Wyoming & Meyers)
+- **Purpose:** Photograph building, signage, any visible "Brian
+  Banks, J.D., Ph.D." branding from the public street.
+- **DO NOT enter.** Street photos only. Note condition of
+  building, any visible signage with credentials.
+- **OSINT bonus:** Note neighboring businesses, parking lot
+  condition, any banners or promotional material visible.
 
 ---
 
-### STOP 5: PCA (Purpose Charter Academy)
-- **Address:** 10101 E. Canfield, Detroit 48215
-  (5th Precinct area — 3500 Conner)
-- **Purpose:** Drive by only. This is where the Sep 9 incident
-  happened. Don't enter — you may be "banned from campus" per
-  Banks' (baseless) claim to police.
-- **Photograph:** Building, signage, any visible branding
+### STOP 5: 1968 Severn Rd, Grosse Pointe Woods (Drive-By)
+- **Address:** **1968 Severn Rd, Grosse Pointe Woods, MI 48236**
+- **Purpose:** This is Banks' home AND the registered address for:
+  - Banks Strategy & Consultants LLC
+  - Purpose Foundation
+  - Joseph Holland Jr. (uses this as his address)
+- **Photograph:** House, any vehicles (Holland's?), general
+  condition. This is the HQ of the entire enterprise.
+- **DO NOT approach or knock.** Street-level photos only.
 
 ---
 
-### STOP 6: Deanna's Birthday 🎂
-- **When:** Evening
+### STOP 6: 615 Griswold St, Detroit (Drive-By / Walk-By)
+- **Address:** **615 Griswold St, Detroit 48226** (The Ford Building)
+- **Purpose:** This is where BOTH:
+  - **Perkins Law Group PLLC** (Todd Perkins — Banks' attorney, Suite 400)
+  - **Verkeydia Hall Law PLLC** (MacDowell Board member)
+  share building space. Two Banks network attorneys in one building.
+- **Photograph:** Building directory in lobby if accessible, any
+  suite signage. Multi-tenant law building downtown.
+
+---
+
+### STOP 7: Clora Funeral Home (Drive-By)
+- **Main location:** **5801 E. Seven Mile Rd, Detroit, MI 48234**
+  (Also: 18957 W. Warren Ave; 15251 Harper Ave; 1789 Coolidge Hwy, River Rouge)
+- **Purpose:** Major C. Clora Jr. is PCA Board Asst. Treasurer —
+  the one board member NOT in Banks' book. How did he get there?
+  4 locations = significant Detroit institution. Family business.
+- **Photograph:** Main E. Seven Mile location. Note signage,
+  business presence. Just establishing the physical footprint.
+
+---
+
+### STOP 8: Banks' Former Addresses (If Time Permits — Harper Woods)
+Since you'll be at the Harper Woods USPS already (Stop 3):
+- **19239 Berden St, Harper Woods** — Michele Wood (Banks' former
+  landlord who got stiffed on rent, $1K+ unpaid). Possible
+  contact/witness. DO NOT knock — just photograph.
+- **20927 Fleetwood, Harper Woods** — Dan Sylvester (another
+  Banks landlord, $3,751 judgment). Same — photo only.
+- **20307 Lochmoor St, Harper Woods** — Right Turn Project
+  (Banks' dissolved charity) was registered here per LARA.
+
+These are all in Harper Woods — 5 min from each other and
+from the USPS. Quick drive-bys to document.
+
+---
+
+### ❌ NOT VISITING: PCA (10101 E. Canfield)
+- Banks told police you're "banned from campus"
+- No reason to give him anything
+- Skip entirely
+
+---
+
+### STOP 9: Deanna's Birthday 🎂
+- **When:** Afternoon/Evening
 - **Priority:** This is the real reason for the trip. Everything
   above is opportunistic while you're in the area.
 
@@ -145,8 +191,22 @@ the clerk and note the clerk's name and time.
 | **Copy of USPS OIG complaint** | Reference/leave copy | Harper Woods USPS |
 | **Photo ID** | Multiple stops | All |
 | **Notebook + pen** | Names, times, badge numbers | All |
-| **Camera/phone charged** | Building photos | MacDowell + PCA |
+| **Camera/phone charged** | Building photos | All drive-bys |
 | **Case numbers** written down | Reference | All |
+| **Printed address list** (below) | Drive-by route | All |
+
+### 📍 DRIVE-BY ADDRESS CHEAT SHEET (print this)
+
+| # | Address | What/Who | Zip |
+|---|---------|----------|-----|
+| 1 | 615 Griswold St (Ford Bldg) | Perkins Law + Verkeydia Hall Law | 48226 |
+| 2 | 17375 Harper Ave, Harper Woods | USPS — Leon's workplace | 48225 |
+| 3 | 19239 Berden St, Harper Woods | Michele Wood — Banks' ex-landlord | 48225 |
+| 4 | 20927 Fleetwood, Harper Woods | Dan Sylvester — Banks' ex-landlord ($3,751 judgment) | 48225 |
+| 5 | 20307 Lochmoor St, Harper Woods | Right Turn Project (dissolved charity) registered here | 48225 |
+| 6 | 1968 Severn Rd, GPW | Banks home + Holland + all LLCs | 48236 |
+| 7 | 4201 W Outer Dr, Detroit | MacDowell Prep — Banks' school | 48221 |
+| 8 | 5801 E Seven Mile Rd, Detroit | Clora Funeral Home — Major Clora (PCA Board) | 48234 |
 
 ### Case Numbers to Have Ready:
 - DPD Report: **#26-0909-0176** (Sep 9, PCA)
@@ -218,17 +278,21 @@ Enclosure: Copy of USPS OIG complaint (if available)
 
 ## ⏰ SUGGESTED TIMING
 
-| Time | Stop | Duration | Notes |
-|------|------|----------|-------|
-| **9:00 AM** | 3rd Precinct (2875 W Grand Blvd) | 60-90 min | Report pickup + assault filing. Go early — less wait. |
-| **10:30 AM** | Wayne County Court (2 Woodward) | 30-45 min | Check Shayla's PPO filing |
-| **11:30 AM** | Harper Woods USPS (17375 Harper) | 15-20 min | Drop letter + OIG copy to Postmaster |
-| **12:00 PM** | MacDowell drive-by | 10 min | Photos from street |
-| **12:30 PM** | PCA drive-by (10101 E Canfield) | 10 min | Photos from street |
-| **1:00 PM+** | Free for Deanna's birthday prep | — | 🎂 |
+| Time | Stop | Where | Duration | Notes |
+|------|------|-------|----------|-------|
+| **9:00 AM** | 3rd Precinct | 2875 W Grand Blvd | 60-90 min | Report pickup ($10) + assault filing |
+| **10:30 AM** | Wayne County Court | 2 Woodward Ave | 30-45 min | Check Shayla's PPO |
+| **11:15 AM** | 615 Griswold (Ford Bldg) | Downtown — 2 blocks | 10 min | Lobby directory photo (Perkins + Hall) |
+| **11:30 AM** | Harper Woods USPS | 17375 Harper Ave | 15 min | Postmaster letter + OIG copy |
+| **11:50 AM** | Harper Woods drive-bys | Berden / Fleetwood / Lochmoor | 15 min | Banks' former addresses — photos |
+| **12:10 PM** | 1968 Severn Rd, GPW | Grosse Pointe Woods | 5 min | Banks/Holland HQ — street photo |
+| **12:30 PM** | MacDowell drive-by | 4201 W Outer Dr | 10 min | Building + signage photos |
+| **12:45 PM** | Clora Funeral Home | 5801 E Seven Mile | 5 min | PCA Board member's business — photo |
+| **1:00 PM+** | Deanna's birthday 🎂 | — | — | The real mission |
 
-**Total operations time: ~3.5 hours**
-**All stops are within Detroit / Harper Woods — tight geography**
+**Total operations time: ~4 hours**
+**Geography:** Downtown → Harper Woods/GPW → NW Detroit → E Detroit
+All within a 20-mile radius. Efficient loop.
 
 ---
 
