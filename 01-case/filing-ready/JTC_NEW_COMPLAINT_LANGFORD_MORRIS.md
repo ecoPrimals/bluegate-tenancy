@@ -41,9 +41,21 @@ Judge Langford Morris cannot credibly dispute these facts. She
 | Field | Detail |
 |-------|--------|
 | **Name** | Hon. Denise Langford Morris |
-| **Court** | Oakland County Circuit Court (retired) |
-| **Current Role** | JAMS Mediator/Arbitrator |
-| **Relationship to Banks** | Sentencing judge (1999); self-described "mentor" (2000-present); foreword author for Banks' book (2020) |
+| **Court** | Oakland County Circuit Court (January 1992 – May 2022; 30 years) |
+| **Appointed By** | Gov. John Engler (1992) |
+| **Divisions** | Domestic Relations (1992-2000); General Civil (1992-2022); Business Cases (1992-2013); **General Criminal Cases (1992-2022)** |
+| **Historical Significance** | First African American and first female dean of the Oakland County bench (since its 1848 inception); first African American Chief Judge Pro Tempore |
+| **Prior Career** | Assistant U.S. Attorney, E.D. Michigan (Civil Division); Assistant Oakland County Prosecutor (felony trials); private practitioner |
+| **Current Role** | JAMS Mediator/Arbitrator, Detroit Resolution Center (joined 2022) |
+| **Recent Honor** | National Bar Association Fred D. Gray Hall of Fame (inducted July 31, 2025) |
+| **JAMS Profile** | https://www.jamsadr.com/neutrals/langford |
+| **Relationship to Banks** | Sentencing judge (~1999); self-described "mentor" (2000-present); foreword author for "Brian Banks, J.D." book (2020) |
+
+**Note:** As a former Assistant U.S. Attorney and former felony
+prosecutor, Judge Langford Morris has direct expertise in criminal
+law, false representations to law enforcement, and the
+consequences of unauthorized practice of law. Her endorsement of
+Banks' "J.D." credential cannot be attributed to ignorance.
 
 ---
 
@@ -224,7 +236,7 @@ judges" attended suggests this was a coordinated social event
 within the judicial community centered on a former criminal
 defendant.
 
-### Phase 8: Banks Volunteers on Judge's Campaign
+### Phase 8: Banks Volunteers on Judge's Supreme Court Campaign (2010)
 
 > By this time, Judge Langford Morris was pursuing a run for
 > the Michigan Supreme Court. I, without hesitation, volunteered
@@ -234,11 +246,30 @@ defendant.
 > meet new people.
 — Ch. 5, pp. 213-217
 
+**OSINT VERIFICATION:** Judge Langford Morris was the **Democratic
+nominee** for the Michigan Supreme Court in the **November 2, 2010
+general election.** She received **812,485 votes (17.28%)** but
+lost to incumbent Justice Robert P. Young Jr. (1,310,986 votes,
+27.88%). (Source: Wikipedia, 2010 Michigan elections; Ballotpedia;
+MLive, October 2010.)
+
+Banks graduated from MSU College of Law in **spring 2010** and
+the campaign ran through **November 2010** — the timeline is
+perfectly consistent with his claim of volunteering immediately
+after graduation.
+
 **Canon 5 Violation:** A sitting judge accepted volunteer labor
 from a former defendant she had sentenced. Banks — a convicted
 felon with no bar admission — was working on the judicial
 campaign of the judge who sentenced him. This creates an
 appearance that judicial favor is exchanged for political support.
+
+**Additional concern:** At the time Banks volunteered (2010), he
+had just graduated from law school and had NOT been admitted to
+the bar. Judge Langford Morris knew he had felony convictions
+that would complicate Character & Fitness review. By accepting
+his campaign labor, she was embedding a person she knew might
+never be licensed into her political and professional network.
 
 ### Phase 9: "Mentor/Mentee Relationship Which Still Exists"
 
@@ -437,7 +468,32 @@ Langford Morris as Banks' "mentors" in the Acknowledgments:
 Separate JTC complaints have been filed regarding Judge Miller
 and are pending regarding Judge Yancey and others in the network.
 
-### C. The Book Itself
+### C. Banks' Schools Use Langford Morris as Origin Story
+
+Both of Banks' school websites use the Langford Morris
+"Revelation Day" narrative as their institutional origin:
+
+**MacDowell Preparatory Academy** (macdowellprep.com):
+> "Dr. Banks recalls his 'Revelation Day' revisiting a defining
+> moment in his life when he stood before an Oakland County
+> Circuit Court judge who acknowledged that she saw greatness
+> within him and encouraged him to make a positive contribution
+> to his community."
+
+**Purpose Charter Academy** (purposecharteracademy.com):
+> "In his book...Dr. Banks recounts his 'Revelation Day' — a
+> defining moment when he stood before an Oakland County Circuit
+> Court judge who affirmed the greatness she saw within him and
+> challenged him to give back to his community."
+
+Judge Langford Morris is **literally the foundation of Banks'
+institutional credibility.** Her sentencing narrative is the
+selling point for both charter schools. Parents enrolling their
+children are told a story about a wise judge who saw greatness
+in Banks — without being told that Banks is a convicted felon
+who impersonates a lawyer.
+
+### D. The Book Itself
 
 A copy of "It Had 2 Happen: The Agony of Success" (ISBN
 978-1-7357540-3-1) is available commercially for $9.99 (Kindle)
