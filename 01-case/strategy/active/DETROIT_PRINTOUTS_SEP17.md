@@ -8,12 +8,16 @@
 ### From this repo:
 | # | File | Path | Print |
 |---|------|------|-------|
-| 1 | **USPS OIG Complaint (full)** | `01-case\evidence\OIG_COMPLAINT_FULL_PACKAGE.pdf` | 2 copies |
-| 2 | **USPS OIG Complaint (text)** | `01-case\_ARCHIVE\_ARCHIVE_SEPT1\superseded_sep7\31_USPS_OIG_COMPLAINT.txt` | Backup if PDF won't print |
-| 3 | **Postmaster letter** | In this file below (line ~230) AND in `DETROIT_TRIP_SEP17.md` (line ~222) | 2 copies |
-| 4 | **Assault narrative** | In this file below (line ~40) | 2 copies |
-| 5 | **This entire file** | `DETROIT_PRINTOUTS_SEP17.md` | 1 copy (tear off pages per stop) |
-| 6 | **Drive-by address cheat sheet** | In `DETROIT_TRIP_SEP17.md` (line ~200) | 1 copy |
+| 1 | **USPS OIG Complaint (full PDF)** | `01-case\evidence\OIG_COMPLAINT_FULL_PACKAGE.pdf` | 2 copies |
+| 2 | **USPS OIG Complaint (text backup)** | `01-case\_ARCHIVE\_ARCHIVE_SEPT1\superseded_sep7\31_USPS_OIG_COMPLAINT.txt` | 1 copy (backup) |
+| 3 | **Assault Incident Log (full breakdown)** | `01-case\incidents\INCIDENT_LOG_SEP2_CORNERSTONE_ASSAULT.md` | 2 copies |
+| 4 | **PPO Exhibit Package (Group A = Assault)** | `01-case\filing-ready\PPO_EXHIBIT_PACKAGE_INGHAM.md` | 1 copy (reference) |
+| 5 | **Cross-Case Exhibit Breakdown** | `01-case\evidence-analysis\EXHIBIT_PACKAGES_CROSS_CASE.md` | 1 copy (reference) |
+| 6 | **Leon PPO Supplemental Affidavit** | `01-case\filing-ready\PPO_SUPPLEMENTAL_AFFIDAVIT_LEON.md` | 1 copy (reference) |
+| 7 | **Postmaster letter** | In this file below (~line 260) AND in `DETROIT_TRIP_SEP17.md` (~line 222) | 2 copies |
+| 8 | **Assault narrative (one-pager for officer)** | In this file below (~line 80) | 2 copies |
+| 9 | **This entire file** | `DETROIT_PRINTOUTS_SEP17.md` | 1 copy (tear off pages per stop) |
+| 10 | **Drive-by address cheat sheet** | In `DETROIT_TRIP_SEP17.md` (~line 200) | 1 copy |
 
 ### From phone / camera roll:
 | # | Item | Where | Action |
@@ -53,6 +57,45 @@ PPO cases:         4432-PP, 4433-PH, 4434-PH, 4436-PH
 
 3. **Exhibit A-4 reference** — the counter-report already filed
    Sep 13 with Lt. White + Sgt. White at the same precinct
+
+4. **Assault incident log** — FULL breakdown with legal
+   analysis, evidence table, and escalation timeline.
+   File: `01-case\incidents\INCIDENT_LOG_SEP2_CORNERSTONE_ASSAULT.md`
+
+---
+
+### 📋 ASSAULT EXHIBIT BREAKDOWN — GROUP A (from PPO package)
+
+This is the evidence package being assembled for the Sep 29
+PPO hearing (Koenig, Ingham). Today's police report becomes
+**Exhibit A-3** in this chain:
+
+| Exhibit | Description | Status |
+|---------|-------------|--------|
+| **A-1** | Ring doorbell camera footage — Sep 2, 2026, 3409 Cornerstone. Shows Leon assaulting DaSean while Shayla enters home and removes children | ⬜ On DaSean's phone/USB |
+| **A-2** | Ring camera key frames (15 screenshots with timestamps) | ⬜ Extract from A-1 |
+| **A-3** | DPD Incident Report — Sep 2, 2026, 3409 Cornerstone | 🔲 FILING TODAY |
+| **A-4** | Counter-report filed Sep 13 with Lt. White + Sgt. White (Ring video + 15 frames + narrative) | ✅ Filed |
+| **A-5** | Shayla's Sep 3 Emergency Motion in Wayne — OMITS the Sep 2 assault entirely | ✅ On file (26-108221-DC) |
+
+### ⚡ ESCALATION TIMELINE (hand to officer with narrative)
+
+| Date | Event | Actor | Evidence |
+|------|-------|-------|----------|
+| Jun 15 | Custody complaint filed on Father's Day | Shayla | Court record |
+| Aug 18 | 6 certified letters sent to Smith family | Kevin | USPS receipts |
+| Aug 21 | 4 letters intercepted at Harper Woods PO | Marquita | Green cards |
+| Aug 25 | Leon hands phone to Shayla/Marquita: "You guys are not that smart" | Leon+Shayla+Marquita | Text screenshots |
+| Aug 26 | USPS OIG complaint filed (#174517/#202990) | Kevin | OIG confirmation |
+| Aug 27 | Civil suit filed: Mok v. Smith (Ingham 4301) | Kevin | Court stamp |
+| Aug 29 | Banks denies DaSean access at PCA, claims "attorney" | Banks | Kevin's account |
+| Aug 30 | Leon confronts DaSean in person, promises to "talk to Shayla" | Leon | DaSean's account |
+| Sep 1 | Banks served, calls DaSean to threaten | Banks | DaSean's account |
+| **Sep 2** | **LEON ASSAULTS DaSEAN; SHAYLA TAKES CHILDREN** | **Leon+Shayla** | **Ring video, police** |
+| Sep 3 | Shayla files emergency motion — OMITS assault | Shayla | Wayne County |
+| Sep 9 | Second incident at PCA — Banks lies to police | Banks | DPD #26-0909-0176 |
+| Sep 13 | Counter-report filed at 3rd Precinct | Kevin | Lt. White + Sgt. White |
+| Sep 15 | Leon texts "Good luck" + "see you in court" | Leon | Text screenshot |
 
 ---
 
