@@ -126,7 +126,7 @@ async def main():
                             "note": note,
                             **result,
                         })
-                        print(f"  ✓ {name} — filed {filed}, ch.{ch}")
+                        print(f"  OK {name} -- filed {filed}, ch.{ch}")
                     else:
                         f.write(f"| {label} | {case_num} | — | — | — | — | *Not on CL* |\n")
                         all_results.append({
@@ -135,7 +135,7 @@ async def main():
                             "note": note,
                             "source": "NOT_FOUND",
                         })
-                        print(f"  ✗ Not found on CourtListener")
+                        print(f"  -- Not found on CourtListener")
 
                 f.write("\n")
 

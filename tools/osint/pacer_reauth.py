@@ -88,12 +88,24 @@ async def main():
         return
 
     searches = [
-        ("Smith", "Simone", "mieb", "Simone Smith — need BK 26-49404 details"),
-        ("Smith", "Marquita", "mieb", "Marquita Smith — BK 26-47542 + 17-52263"),
-        ("Holland", "Joseph", "mieb", "Joseph Holland — 5 BKs, financial operative"),
-        ("Banks", "Brian", "mieb", "Brian Banks — BK 98-49073, 06-55281"),
-        ("Perkins", "Todd", "", "Todd Perkins — any federal cases"),
-        ("Lancaster", "Kevin", "mieb", "Kevin Lancaster — Lovelife pastor, Harrison Twp"),
+        # HOLLAND FRONT-LOADED — Break Banks through Holland
+        ("Holland", "Joseph", "mieb", "Holland 5 BKs — Schedule A/B: Newcastle/Middlebelt disclosed?"),
+        ("Holland", "Joseph", "", "Holland ALL courts — any civil/criminal beyond BK?"),
+        ("Williams", "Joseph Antione", "", "HOLLAND BIRTH NAME (ICHAT primary) — additional cases?"),
+        ("Williams", "Joseph Antoine", "", "Holland birth name variant — cross-ref"),
+        ("Cudworth", "Lisa", "", "Paid $4,017 Holland taxes while incarcerated. Lincoln Park MI."),
+        # BANKS CORE
+        ("Banks", "Brian", "mieb", "Banks BK 98-49073, 06-55281"),
+        ("Banks", "Brian", "", "Banks ALL courts — civil/criminal"),
+        # ENTITIES
+        ("Purpose Charter Academy", "", "", "PCA — any DOE/DOJ action?"),
+        ("Purpose Foundation", "", "", "Banks nonprofit — any federal case?"),
+        ("Opportunity For All", "", "", "Holland dark money entity — Latisha Johnson mailers"),
+        # SABREE
+        ("Sabree", "Eric", "", "Wayne County Treasurer — 40 known PACER hits"),
+        # KEY ENABLERS
+        ("Perkins", "Todd", "", "Todd Perkins — shared attorney Banks+Miller, 3 BKs"),
+        ("Welch", "Tonesa", "", "BMF Defendant #22, Banks step-aunt. 2:05-cr-80955"),
     ]
 
     timestamp = datetime.now().strftime("%Y%m%d_%H%M")
