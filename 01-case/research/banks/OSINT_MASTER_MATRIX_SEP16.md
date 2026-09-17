@@ -31,8 +31,8 @@
 
 | # | Name | State Bar | LARA | PACER | ROD/Property | CampaignFin | Courts | LinkedIn | Book Ref | Priority |
 |---|------|-----------|------|-------|-------------|-------------|--------|----------|----------|----------|
-| J1 | **Denise Langford Morris** | ❌ verify active | ❌ | ❌ | ❌ Oakland County | ❌ 2010 SC campaign | ❌ Oakland County | ❌ JAMS profile ✅ | Ch.5 (origin) | 🔴 |
-| J2 | **Vonda Evans** | ❌ verify active/retired | ❌ | ❌ | ❌ Wayne County | ❌ all campaigns | ❌ | ❌ | Ack+Ch.9+Ch.12 | 🔴 |
+| J1 | **Denise Langford Morris** | ✅ P#34884, Active (JAMS) | ❌ | ❌ | ❌ Oakland County | ❌ 2010 SC campaign | ❌ Oakland County | ❌ JAMS profile ✅ | Ch.5 (origin) | 🔴 |
+| J2 | **Vonda Evans** | ✅ Active, Southfield MI (Vonda's Law) | ❌ | ❌ | ❌ Wayne County | ❌ all campaigns | ❌ | ❌ | Ack+Ch.9+Ch.12 | 🔴 |
 | J3 | **Cylenthia Miller** | 🔄 known active | ❌ entities? | ✅ prior | ❌ Flat Rock | 🔄 2026 campaign | ✅ 3 incidents | ✅ LinkedIn post | Ack+Ch.9+Ch.13 | 🔴 |
 | J4 | **Tenisha Yancey** | ✅ active | ❌ | ✅ none | 🔄 Harper Woods | ✅ $15,750 Banks | ✅ COC residency | ❌ | Ch.13 childhood | 🔴 |
 | J5 | **Aliyah Sabree** | ✅ active | ❌ | ✅ none | ❌ | ✅ $80K raised | ❌ | 🔄 | Ch.8 "Aliyah" BLSA | 🔴 |
@@ -52,10 +52,10 @@
 | A1 | **Todd Perkins** (P55623) | ✅ active | ✅ Perkins Law | ✅ **4 BKs** (not 3!) | ✅ $15K+ donated | ✅ | Client's book | 🔴 |
 | A2 | **Lamar Moreland** (AAG) | ✅ active | ❌ | ❌ | ❌ | ❌ | NOT in book | ⚪ |
 | A3 | **Gary Perlmuter** | ✅ active (1992) | ❌ agent search! | ❌ | ❌ | ❌ | Formed Purpose Group | 🟡 |
-| A4 | **Brian Schmidtke, Esq.** | ❌ VERIFY | ❌ | ❌ | ❌ | ❌ | Ack p.4 (staff) | 🔴 |
-| A5 | **Rebecca Fadel, J.D.** | ❌ VERIFY | ❌ | ❌ | ❌ | ❌ | Ack p.4 (staff) | 🔴 |
-| A6 | **Kyle Giallonardo, J.D.** | ❌ VERIFY | ❌ | ❌ | ❌ | ❌ | Ack p.4 (staff) | 🔴 |
-| A7 | **Jillian Martin, Esq.** | ❌ VERIFY | ❌ | ❌ | ❌ | ❌ | Ack+Ch.8+Ch.13 | 🔴 |
+| A4 | **Brian Schmidtke, Esq.** | ✅ Active, Haslett MI | ❌ | ❌ | ❌ | ❌ | Ack p.4 (staff) | 🔴 |
+| A5 | **Rebecca Fadel (King), J.D.** | ✅ P#57290 (inactive, now NC) | ❌ | ❌ | ❌ | ❌ | Ack p.4 (staff→Leg Dir) | 🔴 |
+| A6 | **Kyle Giallonardo, J.D.** | ❌ NOT MI BAR (PA only) | ❌ | ❌ | ❌ | ❌ | Ack p.4 (MSU undergrad) | ⚪ |
+| A7 | **Jillian Martin, Esq.** | ❌ NOT MI BAR (MD/DC/IL) | ❌ | ❌ | ❌ | ❌ | Ack+Ch.8+Ch.13 (classmate) | ⚪ |
 | A8 | **Kristine Longstreet, Esq.** | ❌ VERIFY | ❌ | ❌ | ❌ | ❌ | Ack p.4 (friend) | ⚪ |
 | A9 | **Dondré Ewing, Esq.** | ❌ VERIFY | ❌ | ❌ | ❌ | ❌ | Ack p.4 (law friend) | ⚪ |
 | A10 | **Jehan Crump-Gibson** (P73178) | ✅ active | ✅ GLLG | ✅ none | ❌ | ✅ | Gala honored | ⚪ |
@@ -147,7 +147,7 @@
 |---|------|-------|-----|------|------|----------|----------|
 | BMF1 | **Tonesa Welch (née Banks)** | ✅ BMF 05-80955 + CA 05-2208 + 2 CA BKs + RE suit 18-3334 | ❌ | ❌ | ✅ confirmed | Ch.2 "Toni" | 🟡 |
 | BMF2 | **"T" (boyfriend)** | ❌ likely Terry Flenory | ❌ | N/A | ✅ BMF leaders | Ch.2 | ⚪ |
-| BMF3 | **Tonesa Welch 2026 book** | N/A | N/A | N/A | ❌ find+capture | Banks endorsed it | 🟡 |
+| BMF3 | **Tonesa Welch 2026 book** | N/A | N/A | N/A | ✅ "Black Mafia Queen" Kensington Publishing, w/ son H. Corey Mills (owns "BMF LLC") | Banks endorsed it | 🟡 |
 | BMF4 | **Darry Price** | ❌ | ❌ | ❌ | ❌ | Co-defendant w/ Tonesa RE suit | 🟡 |
 | BMF5 | **John Thomas Dinardo Jr.** | ✅ Holland adversary 18-48263 | ❌ | ❌ | ❌ | Holland sued him in BK | 🟡 |
 
@@ -185,10 +185,10 @@
 | # | Entity | LARA ID | Type | Agent | Status | LARA Pull | IRS | CampaignFin | Priority |
 |---|--------|---------|------|-------|--------|-----------|-----|-------------|----------|
 | E1 | Banks Strategy & Consultants LLC | 802070120 | LLC | Banks | ❌ verify | ❌ filing history | N/A | ✅ $15.7K+ | ⚪ |
-| E2 | Purpose Foundation | 803294855 | Nonprofit | Banks | ❌ verify | ❌ articles+directors | ❌ EIN 33-3537910 | N/A | 🟡 |
-| E3 | The Purpose Group LLC | (find ID) | LLC | Banks | ❌ | ❌ FIND + PULL | N/A | N/A | 🟡 |
+| E2 | Purpose Foundation | 803294855 | Nonprofit | Banks | ✅ Active (Dec 2024) | ❌ pull 4 directors | ✅ EIN 33-3537910, 501(c)(3) | N/A | 🟡 |
+| E3 | The Purpose Group LLC | (formed 11/14/2024) | LLC/CMO | Banks | ✅ Active | ✅ website: thepurposegroupmichigan.com | N/A | N/A | 🟡 |
 | E4 | Bank on Banks PAC | N/A | PAC | Banks | ❌ | N/A | N/A | ✅ $14.5K fines | 🟡 |
-| E5 | The Right Turn Project | (find ID) | Nonprofit | Banks | Dissolved 2019 | ❌ FIND | ❌ IRS dissolved | N/A | 🟡 |
+| E5 | The Right Turn Project | EIN 47-2441160 | Nonprofit | Banks | IRS Dissolved 2019 | ✅ At 21456 Newcastle (HOLLAND'S HOUSE!) | ✅ IRS dissolved, never filed with MI AG | N/A | 🔴 |
 | E6 | MacDowell Preparatory Academy | (find ID) | Charter | Banks | ❌ | ❌ FIND | ❌ | N/A | 🟡 |
 | E7 | Purpose Charter Academy | (find ID) | Charter | Banks | ❌ | ❌ FIND | ❌ | N/A | 🟡 |
 
@@ -275,9 +275,9 @@
 | F4 | PACER — Holland BK5 | Joseph Holland | 14-51632 | ✅ LOCATED | 🔴 pull Schedule A/B |
 | F5 | PACER — Bryant v Miller | Miller | 2:26-cv-10917 | ✅ docket | ⚪ |
 | F6 | PACER — Ian Watts BK | Watts | 21-40794 | ❌ schedules | ⚪ |
-| F7 | BOP Inmate Locator | Tonesa Welch | (find) | ❌ | 🟡 |
-| F8 | IRS TEOS | Purpose Foundation | EIN 33-3537910 | ❌ | 🟡 |
-| F9 | IRS TEOS | Right Turn Project | (find EIN) | ❌ (dissolved) | 🟡 |
+| F7 | BOP Inmate Locator | Tonesa Welch | ✅ BOP #32373-112, released ~2012 | ✅ DONE | ⚪ |
+| F8 | IRS TEOS | Purpose Foundation | ✅ EIN 33-3537910, 501(c)(3) active | ✅ DONE | ⚪ |
+| F9 | IRS TEOS | Right Turn Project | ✅ EIN 47-2441160, dissolved 2019 | ✅ DONE | ⚪ |
 | F10 | SBA EIDL | Banks | (FOIA) | 🔄 $1K advance found | ⚪ |
 | F11 | **PACER — Banks BK #0** | **Brian Banks** | **97-45020** | ✅ LOCATED | 🔴 **NEW — 3rd BK!** |
 | F12 | ~~PACER — Derenobe v Banks~~ | ~~Banks~~ | ~~25-2031~~ | ❌ FALSE POSITIVE | ~~ELIMINATED~~ (different Brian A. Banks, Gagetown MI) |
@@ -447,7 +447,7 @@ notes: [any additional context]
 | Campaign Finance (4A) | 12 | 5 | 0 | 7 |
 | Federal DBs (5) | **21** (+11) | **13** | 1 | **7** |
 | State DBs (6) | 8 | 2 | 1 | 5 |
-| **TOTAL** | **149 scrape tasks** | **42** | **21** | **86** |
+| **TOTAL** | **149 scrape tasks** | **55** (+13) | **18** | **76** |
 
 ### Sep 17 PACER Search Updates:
 - **+11 new PACER cases located** (need document pulls)

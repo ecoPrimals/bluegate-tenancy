@@ -32,6 +32,8 @@
 | AGC — Racketeering Pattern | AGC | All 9 respondents — coordinated enablement | `AGC_RACKETEERING_PATTERN_SEP10.md` | FILED |
 | Bar Notices (9 letters) | Individual notice | Miller, Moreland, Perkins, Yancey, A.Sabree, Ad.Sabree, S.Perkins, Crump-Gibson, Perlmuter | `BAR_NOTICES_INDIVIDUAL_SEP10.md` | FILED |
 | AG — UPL Prosecution | MI AG | Brian Banks — MCL 450.681 prosecution + campaign finance | `36E_AG_UPL_PROSECUTION.md` | FILED |
+| USPS OIG | USPS Office of Inspector General | Leon Smith — mail theft, forgery of PS Form 3811, retaliation assault | `OIG_COMPLAINT_FULL_PACKAGE.pdf` | FILED — #174517/#202990 |
+| USPS OIG Supplement | USPS Office of Inspector General | Forger ID'd (Leon Smith), signature comparison proof, "Good luck" text, Ring assault | `OIG_SUPPLEMENT_FORGERY_SEP17.md` | FILED 9/17/26 — #208322 |
 | DOE OIG | Dept of Education | Banks — federal education fund fraud | `DOE_OIG_COMPLAINT.md` | FILED |
 | FBI Referral | FBI Detroit + USAO | Enterprise — RICO, wire fraud, public corruption | `FBI_REFERRAL_BANKS_ENTERPRISE_SEP13.md` | DRAFTED |
 
