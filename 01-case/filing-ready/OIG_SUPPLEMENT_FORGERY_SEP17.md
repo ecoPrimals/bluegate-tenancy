@@ -55,22 +55,40 @@ bankruptcy petitions:
 | **Marquita L. Smith** | Warranty Deed, 10344 West Point St (Wayne ROD Doc# 2026190555) | May 27, 2026 | Wet ink, notarized |
 | **Simone R. Smith** | Wayne County ROD mortgage documents (multiple) | 2005–2021 | Wet ink, notarized |
 
-**Findings from comparison:**
+**Findings from comparison (see Exhibits B-1 through B-3):**
 
-1. The "S" in "Smith" on ALL FOUR green cards tails in the SAME
-   direction — consistent with a SINGLE writer, not three different people.
+1. All five green card signatures share the **same flowing "Smith"
+   formation** — identical pen pressure, identical "S" tail direction,
+   identical "th" ending stroke. This is unmistakably one person
+   writing "Smith" five times while pretending to be different people.
 
-2. Leon A. Smith and Marquita L. Smith write the "S" in "Smith" with
-   the tail going in **different directions** — a distinctive and easily
-   observable difference.
+2. The Lake Trust Credit Union mortgage (Doc# 2025201292, June 24, 2025)
+   is the definitive baseline: **Leon and Marquita both signed the same
+   document on the same day before a notary.** Their handwriting is
+   visibly and distinctly different:
+   - Leon signs with a **flowing, forward-leaning cursive** with
+     distinctive looping letter formations.
+   - Marquita signs with a **more angular, compact style** with a
+     completely different "S" tail direction.
 
-3. The green card signatures are consistent with **Leon's** handwriting
-   pattern, not Marquita's.
+3. The green card signatures **do not match Marquita's** authentic
+   writing style in any characteristic — letter formation, slant,
+   pressure, or "S" tail direction.
 
-4. This means Leon A. Smith, the USPS mail carrier assigned to the
-   very facility where the mail was intercepted, forged the signatures
-   on return receipts for mail addressed to his wife, his daughter,
-   and his sister-in-law — all while employed as a federal postal worker.
+4. The green card signatures **are consistent with Leon's** flowing
+   cursive style, forward slant, and distinctive "S" formation.
+
+5. Simone R. Smith's authentic signatures from multiple Wayne County
+   ROD mortgage documents (spanning 2005-2021) show a consistent
+   personal style that bears **no resemblance** to the green card
+   "S Smith" scrawl attributed to her.
+
+6. **Conclusion:** Leon A. Smith, the USPS mail carrier assigned to
+   the very facility through which these letters were routed, forged
+   the signatures on return receipts for mail addressed to his wife
+   (Marquita), his daughter (Shayla ×2), his sister-in-law (Simone),
+   and himself — all while employed as a federal postal worker with
+   facility access.
 
 ### B. Leon's Access and Motive
 
@@ -152,7 +170,9 @@ that the intercepted letters contained.
 | Exhibit | Description |
 |---------|-------------|
 | **A** | Text message exchange: Kevin Mok ↔ Leon Smith (Sep 16-17, 2026) — 3 screenshots |
-| **B** | Signature comparison: Green card "S Smith" signatures vs. authentic Leon/Marquita/Simone signatures (to be attached when cropping is complete) |
+| **B-1** | Green card signatures — all 5 cards side by side (same hand visible) |
+| **B-2** | Leon & Marquita authentic signatures (Lake Trust mortgage, notarized Jun 24, 2025) next to green cards addressed to Marquita and Leon — Marquita's writing does NOT match; Leon's IS consistent |
+| **B-3** | Simone authentic signatures (Wayne ROD mortgages 2005-2021) next to green card addressed to Simone — no resemblance |
 | **C** | Wayne County ROD: QCD Doc# 2025200597 — Leon A. Smith authentic signature |
 | **D** | Wayne County ROD: Lake Trust Mortgage Doc# 2025201292 — Leon AND Marquita authentic signatures |
 | **E** | Wayne County ROD: Warranty Deed Doc# 2026190555 — Marquita authentic signature (May 2026) |
