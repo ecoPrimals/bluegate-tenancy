@@ -233,38 +233,73 @@ Harper Woods Station
 17375 Harper Ave
 Harper Woods, MI 48225
 
-RE: Notice Regarding Employee Leon A. Smith — Misconduct
-    Involving Restricted Delivery Certified Mail
+RE: Notice Regarding Employee Leon A. Smith — Mail Interception,
+    Signature Forgery, and Retaliation
+    USPS OIG Case #174517 and #202990
 
 Dear Postmaster:
 
-I am writing to provide notice that one of your employees,
+I am writing to provide notice that one of your mail carriers,
 Leon A. Smith, is a named defendant in a civil lawsuit
 currently pending in Ingham County Circuit Court (Mok v.
-Smith et al., Case No. 2026-4301-CZ).
+Smith et al., Case No. 2026-4301-CZ), and is the subject
+of two USPS OIG complaints (#174517 and #202990) for mail
+interception and forgery of official postal documents.
 
-On August 21, 2026, USPS tracking records confirm that
-three pieces of certified mail addressed to defendants at
-17370 Dresden St, Detroit — Mr. Smith's home address and
-the address from which he commutes to this station — were
-picked up at this post office within a one-minute window
-(5:03-5:04 PM). Mr. Smith, as a USPS employee at this
-station, coordinated the pickup of restricted legal
-process mail at his own workplace.
+WHAT HAPPENED:
 
-A complaint regarding this conduct has been filed with
-the USPS Office of Inspector General (references #174517
-and #202990).
+On August 18, 2026, I mailed six (6) certified letters from
+Lansing, MI to members of Mr. Smith's family at 17370 Dresden
+St, Detroit — his home address. On August 21, 2026, four of
+those letters were intercepted at this post office. Return
+receipts (PS Form 3811) were signed with forged signatures.
 
-Additionally, Mr. Smith is documented on Ring doorbell
-camera physically assaulting DaSean Mitchell (the father
-of his grandchildren) on September 2, 2026, at 3409
-Cornerstone Blvd, Detroit. A police report is being
-filed with the Detroit Police Department.
+NEW EVIDENCE — LEON SMITH IS THE FORGER:
 
-I am providing this notice to ensure the station is aware
-that an employee may be using his position to obstruct
-legal process. No response is required.
+I have now obtained notarized signature exemplars for each
+addressee from Wayne County Register of Deeds records and
+compared them to the green card signatures:
+
+- ALL FIVE green card signatures were written by the SAME
+  PERSON — identical pen pressure, "S" formation, and slant.
+- The green cards do NOT match his wife Marquita L. Smith's
+  authentic notarized signature (Lake Trust CU mortgage,
+  Doc# 2025201292, June 24, 2025).
+- The green cards do NOT match Simone R. Smith's authentic
+  signatures (multiple Wayne County ROD mortgage documents,
+  2005-2021).
+- The green cards ARE CONSISTENT with Leon A. Smith's own
+  authenticated handwriting from the same mortgage document.
+
+Mr. Smith forged signatures on official USPS documents while
+employed as a mail carrier at the very facility where the
+mail was intercepted — a federal crime under 18 U.S.C. §§ 1702,
+1708, 1341, and 1001.
+
+RETALIATION:
+
+Twelve days after the mail interception, on September 2, 2026,
+Leon A. Smith is documented on Ring doorbell camera physically
+assaulting DaSean Mitchell (the father of his grandchildren)
+at 3409 Cornerstone Blvd, Detroit. A police report (#26-0909-0176)
+exists for related events, and a new report is being filed today.
+
+LEON'S RESPONSE WHEN CONFRONTED:
+
+On September 16, 2026, I sent Mr. Smith the OIG complaint
+and signature comparison findings via text message. On
+September 17, 2026, his response was: "Good luck."
+
+He did not deny intercepting the mail. He did not deny
+forging the signatures. He taunted me.
+
+I am providing a copy of the OIG complaint with this letter.
+A supplemental filing with the signature comparison evidence
+is being submitted to the OIG today.
+
+I respectfully request that this station review Mr. Smith's
+access to mail handling facilities while this matter is under
+investigation.
 
 Respectfully,
 
@@ -272,7 +307,10 @@ Kevin Mok
 (586) 453-7233
 mokkevin@msu.edu
 
-Enclosure: Copy of USPS OIG complaint (if available)
+Enclosures:
+1. Copy of USPS OIG complaint (original)
+2. Signature comparison exhibit (green cards vs. authentic)
+3. Text message screenshots (Leon's "Good luck" response)
 ```
 
 ---
