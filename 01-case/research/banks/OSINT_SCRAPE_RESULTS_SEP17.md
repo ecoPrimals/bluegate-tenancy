@@ -277,5 +277,88 @@ Dec 2024 │ Purpose Foundation — Nonprofit at 1968 Severn (Banks home)
 
 ---
 
+---
+
+## 9. CAMPAIGN FINANCE INTELLIGENCE (Batch 1B)
+
+### BANK ON BANKS FOR MICHIGAN — Committee 517977
+- **Treasurer:** Joseph Holland Jr. — PO Box 36416, Grosse Pointe MI 48236
+- **Total Contributions:** $22,225
+- **Total Expenditures:** $26,644
+- **Top Contributor:** Michigan Regional Council of Carpenters PAC — $10,000
+- **Other Contributors:** Operating Engineers PAC ($2,500), MI Assn Health Plans PAC ($1,000), MI Assn for Justice Justice PAC ($500)
+- **🔴 $14,500 in FINES** for failure to file campaign finance reports (Elrick 2022)
+- **🔴🔴 REFERRED TO AG — TWICE:**
+  - October 2023 AG Failure to File referral
+  - April 2025 AG Failure to File referral
+  - **STILL not compliant as of 2025!**
+- **Banks' Response (2022):** "I have no campaign accounts that are registered to me with anything owed or outstanding" — LIE: Holland is his treasurer, same PO Box, same address
+
+### BANK ON WAYNE COUNTY — Committee 520370
+- **Treasurer:** Brian Banks — 1968 Severn Road, GPW MI 48236
+- **🔴 REFERRED TO AG:** 2023 AG Failure to File referral
+- **This is Banks' Wayne County Commissioner campaign committee**
+- **He is PERSONALLY the treasurer this time — can't blame Holland**
+
+### SHERRY GAY-DAGNOGO COMMITTEE — 515680
+- **Committee:** Sherry Gay Dagnogo For Jobs And Edu
+- **Treasurer:** Crystal Gant Mitchell — PO Box 231141, Detroit MI 48223
+- **🔴 REFERRED TO AG:** 2023 AG Failure to File referral
+- **Significance:** Dagnogo authorized PCA then resigned to become Detroit Ombudsman
+  Her campaign finance committee is ALSO noncompliant
+
+### THOMAS STALLWORTH III — MSU BOARD CAMPAIGN
+- **Committee:** Committee To Elect Thomas Stallworth For MSU Board Of Trustees
+- **Committee ID:** 521764
+- **Treasurer:** Heather Ricketts — 251 N Rose St #243, Kalamazoo MI 49007
+- **Total Contributions (2024):** $26,710
+- **🔴 REFERRED TO AG:** October Failure to File referral
+- **Prior House campaigns:** $63,665 total (2006-2012)
+- **Career:** MI House District 7/8 (2010-2014), mentor to Banks per book
+
+### ERIC SABREE — WAYNE COUNTY TREASURER
+- **Campaign:** Eric Sabree Campaign
+- **Total Contributions (2020):** $3,250 (small — institutional support)
+- **Won 2024 reelection:** 96.2% (virtually unopposed)
+- **Current term:** Through January 1, 2029
+- **Endorsers (2024):** AFSCME Local 925, IBEW Local 58, UAW, Arab American PAC, Black Slate Inc., Grosse Pointe Democratic Club
+- **Career:** Wayne County Treasurer since April 2016; Chairman Wayne County Land Bank; former Deputy Treasurer, Chief Deputy Treasurer, Chief Asst Corp Counsel
+- **🔴 LEGAL NOTE:** Former law practice → check if he's still MI bar active
+- **🔴 KEY ROLE:** Chairs Land Bank (which handles tax-foreclosed properties)
+  This is the mechanism Bowles v. Sabree exposed as unconstitutional
+
+### LANGFORD MORRIS 2010 SUPREME COURT RACE
+- **Race:** MI Supreme Court vs. incumbent Robert P. Young Jr. (LOST)
+- **Campaign raised:** ~$250K (amended after underreporting)
+- **🔴 Amended campaign reports** — initially underreported by ~$250K
+- **Independent spending against her:** ~$800K (Law Enforcement Alliance of America, NRA-linked)
+- **Democratic Party support:** $43,507
+- **Total race spending:** $9.2M (MI topped nation in SC campaign spending)
+- **Significance for our case:** Shows Langford Morris at the INTERSECTION of
+  dark-money politics and judicial campaigns — same ecosystem Banks operates in
+
+---
+
+## 10. AG FAILURE-TO-FILE NETWORK MAP
+
+**Three Banks-network committees referred to AG for campaign finance violations:**
+
+| Committee | ID | Treasurer | AG Referral(s) |
+|-----------|-----|-----------|----------------|
+| Bank on Banks for Michigan | 517977 | Joseph Holland Jr. | Oct 2023, Apr 2025 |
+| Bank on Wayne County | 520370 | Brian Banks | Oct 2023 |
+| Sherry Gay Dagnogo For Jobs And Edu | 515680 | Crystal Gant Mitchell | Oct 2023 |
+| Committee To Elect Stallworth For MSU | 521764 | Heather Ricketts | Oct 2025 |
+
+**Pattern:** Every political entity connected to Banks is noncompliant.
+Holland as treasurer = perpetual noncompliance.
+Dagnogo (who authorized PCA) also noncompliant.
+Stallworth (Banks' mentor) also noncompliant.
+
+**This is a network-wide pattern of campaign finance evasion.**
+
+---
+
 *Kevin Mok — September 17, 2026*
 *"A sitting legislator ran a dark-money charity from his convicted felon partner's house."*
+*"Every political entity connected to Banks is noncompliant."*
