@@ -3,6 +3,37 @@
 
 ---
 
+## 🖨️ FILE LOCATIONS — OPEN AND PRINT THESE NOW
+
+### From this repo:
+| # | File | Path | Print |
+|---|------|------|-------|
+| 1 | **USPS OIG Complaint (full)** | `01-case\evidence\OIG_COMPLAINT_FULL_PACKAGE.pdf` | 2 copies |
+| 2 | **USPS OIG Complaint (text)** | `01-case\_ARCHIVE\_ARCHIVE_SEPT1\superseded_sep7\31_USPS_OIG_COMPLAINT.txt` | Backup if PDF won't print |
+| 3 | **Postmaster letter** | In this file below (line ~230) AND in `DETROIT_TRIP_SEP17.md` (line ~222) | 2 copies |
+| 4 | **Assault narrative** | In this file below (line ~40) | 2 copies |
+| 5 | **This entire file** | `DETROIT_PRINTOUTS_SEP17.md` | 1 copy (tear off pages per stop) |
+| 6 | **Drive-by address cheat sheet** | In `DETROIT_TRIP_SEP17.md` (line ~200) | 1 copy |
+
+### From phone / camera roll:
+| # | Item | Where | Action |
+|---|------|-------|--------|
+| 7 | Ring video (Sep 2 assault) | Phone camera roll / Ring app | Load on USB drive + keep on phone |
+| 8 | 15 key frame screenshots | Phone camera roll | Print 2 sets at home or UPS Store |
+| 9 | Leon "Good luck" / "see you in court" texts | Phone messages | Screenshot if not already saved |
+
+### Reference numbers to write on a card:
+```
+DPD Report:        #26-0909-0176
+USPS OIG:          #174517 AND #202990
+Ingham 4301:       Mok v. Smith et al.
+Ingham 4349:       Mok v. Banks et al.
+Wayne custody:     26-108221-DC
+PPO cases:         4432-PP, 4433-PH, 4434-PH, 4436-PH
+```
+
+---
+
 ## 📄 STOP 1: 3RD PRECINCT — WHAT TO PRINT
 
 ### A. For the REPORT PICKUP (26-0909-0176):
@@ -122,9 +153,11 @@ RELATED CASE NUMBERS:
 
 2. **Updated Postmaster letter** with the additional context below
 
-3. **Copy of OIG complaint** (if you have a saved copy —
-   reference #174517). If you don't have a printed copy,
-   reference the number verbally.
+3. **Copy of OIG complaint** — FOUND. Print from either:
+   - **Full package PDF:** `01-case\evidence\OIG_COMPLAINT_FULL_PACKAGE.pdf`
+   - **Text version:** `01-case\_ARCHIVE\_ARCHIVE_SEPT1\superseded_sep7\31_USPS_OIG_COMPLAINT.txt`
+   - **OIG Reference Numbers:** #174517 AND/OR #202990
+     (you may have two — one from portal, one from confirmation)
 
 ---
 
@@ -149,7 +182,7 @@ sequence is:
 
   Aug 21, 2026 — Coordinated mail pickup at this station
                   (5:03-5:04 PM, three pieces, one minute)
-  Aug 26, 2026 — USPS OIG complaint filed (#174517)
+  Aug 26, 2026 — USPS OIG complaint filed (#174517 / #202990)
   Sep 2, 2026  — Leon Smith physically assaults DaSean Mitchell
   Sep 9, 2026  — Second retaliatory incident at PCA (DPD #26-0909-0176)
 
@@ -199,8 +232,9 @@ integrity of legal mail service.
 1. "I have a written complaint for the Postmaster regarding
    an employee, Leon Smith."
 
-2. "An OIG complaint has already been filed — reference number
-   174517. This letter provides additional notice to the station."
+2. "An OIG complaint has already been filed — reference numbers
+   174517 and 202990. This letter provides additional notice
+   to the station."
 
 3. "I'm also reporting that certified mail sent to Mr. Smith's
    home address may be subject to interference, given his access
