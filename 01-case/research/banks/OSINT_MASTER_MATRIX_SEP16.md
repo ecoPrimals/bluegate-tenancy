@@ -49,7 +49,7 @@
 
 | # | Name | Bar # / Status | LARA | PACER | CampaignFin | LinkedIn | Book Ref | Priority |
 |---|------|---------------|------|-------|-------------|----------|----------|----------|
-| A1 | **Todd Perkins** (P55623) | ✅ active | ✅ Perkins Law | ✅ 3 BKs | ✅ $15K+ donated | ✅ | Client's book | 🔴 |
+| A1 | **Todd Perkins** (P55623) | ✅ active | ✅ Perkins Law | ✅ **4 BKs** (not 3!) | ✅ $15K+ donated | ✅ | Client's book | 🔴 |
 | A2 | **Lamar Moreland** (AAG) | ✅ active | ❌ | ❌ | ❌ | ❌ | NOT in book | ⚪ |
 | A3 | **Gary Perlmuter** | ✅ active (1992) | ❌ agent search! | ❌ | ❌ | ❌ | Formed Purpose Group | 🟡 |
 | A4 | **Brian Schmidtke, Esq.** | ❌ VERIFY | ❌ | ❌ | ❌ | ❌ | Ack p.4 (staff) | 🔴 |
@@ -70,9 +70,9 @@
 
 | # | Name | PACER | LARA | ROD/Property | MDOC/OTIS | CampaignFin | LinkedIn | Book Ref | Priority |
 |---|------|-------|------|-------------|-----------|-------------|----------|----------|----------|
-| IC1 | **Brian Banks** | ✅ | ✅ 5 entities | 🔄 Severn | N/A | ✅ $167K+ | ✅ | All chapters | ⚪ (known) |
-| IC2 | **Joseph Holland Jr** | ✅ | ✅ | ❌ PULL Middlebelt+Newcastle | ✅ MDOC 443789 | ✅ PAC treas | ✅ | Ack+Ch.7+12+13 | 🟡 |
-| IC3 | **Tonesa Welch (née Banks)** | ❌ PACER 2:05-cr-80955 | ❌ | ❌ | ❌ BOP? | ❌ | ❌ | Ch.2 "Toni"/BMF | 🟡 |
+| IC1 | **Brian Banks** | ✅ **3 BKs** (not 2!) — 97-45020 NEW | ✅ 5 entities | 🔄 Severn | N/A | ✅ $167K+ | ✅ | All chapters | 🟡 |
+| IC2 | **Joseph Holland Jr** | ✅ 5 BKs + 2 Dinardo | ✅ | ❌ PULL Middlebelt+Newcastle | ✅ MDOC 443789 | ✅ PAC treas | ✅ | Ack+Ch.7+12+13 | 🟡 |
+| IC3 | **Tonesa Welch (née Banks)** | ✅ BMF + 2 CA BKs + RE case | ❌ | ❌ | ❌ BOP? | ❌ | ❌ | Ch.2 "Toni"/BMF | 🟡 |
 | IC4 | **Justin Banks** (brother) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | Ch.12 (considered for HD-1) | ⚪ |
 | IC5 | **Joyce Banks** (mother) | ❌ | ❌ | ❌ | ❌ | ❌ | N/A | Various | ⚪ |
 | IC6 | **O.D. Banks** (grandfather, deceased) | N/A | ❌ | ❌ guardianship records | N/A | N/A | N/A | Ch.9 death | ⚪ |
@@ -87,7 +87,7 @@
 |---|------|-------|------|-------------|----------|----------|----------|
 | P1 | **Thomas Stallworth IV** | ❌ | ❌ | ❌ FULL PULL | ❌ | Ack (mentor); Ch.12-13 | 🟡 |
 | P2 | **Thomas Stallworth III** | ❌ | ❌ | ❌ FULL PULL | ❌ | Father of IV | 🟡 |
-| P3 | **Eric Sabree** | ✅ 5 cases | ✅ US Dev Svc | ✅ | 🔄 | Endorsed Banks+Miller | 🟡 |
+| P3 | **Eric Sabree** | ✅ **40+ cases** (Bowles class action, Fakhreddine active) | ✅ US Dev Svc | ✅ | 🔄 | Endorsed Banks+Miller | 🟡 |
 | P4 | **Sherry Gay-Dagnogo** | ✅ | ✅ | ✅ $473K | ✅ | Ack+Ch.12+Ch.13 | ⚪ (known) |
 | P5 | **Mike Duggan** | ❌ | ❌ | ❌ cross-ref Banks | ❌ | Ch.5 "the mayor" | 🟡 |
 | P6 | **Warren Evans** (Co Exec) | ❌ | ❌ | ❌ | ❌ | Endorsed Banks+Miller | ⚪ |
@@ -145,9 +145,11 @@
 
 | # | Name | PACER | BOP | LARA | News | Book Ref | Priority |
 |---|------|-------|-----|------|------|----------|----------|
-| BMF1 | **Tonesa Welch (née Banks)** | ❌ 2:05-cr-80955 D-22 | ❌ | ❌ | ✅ confirmed | Ch.2 "Toni" | 🟡 |
+| BMF1 | **Tonesa Welch (née Banks)** | ✅ BMF 05-80955 + CA 05-2208 + 2 CA BKs + RE suit 18-3334 | ❌ | ❌ | ✅ confirmed | Ch.2 "Toni" | 🟡 |
 | BMF2 | **"T" (boyfriend)** | ❌ likely Terry Flenory | ❌ | N/A | ✅ BMF leaders | Ch.2 | ⚪ |
 | BMF3 | **Tonesa Welch 2026 book** | N/A | N/A | N/A | ❌ find+capture | Banks endorsed it | 🟡 |
+| BMF4 | **Darry Price** | ❌ | ❌ | ❌ | ❌ | Co-defendant w/ Tonesa RE suit | 🟡 |
+| BMF5 | **John Thomas Dinardo Jr.** | ✅ Holland adversary 18-48263 | ❌ | ❌ | ❌ | Holland sued him in BK | 🟡 |
 
 ---
 
@@ -267,16 +269,27 @@
 
 | # | Database | Target | Case/ID | Status | Priority |
 |---|----------|--------|---------|--------|----------|
-| F1 | PACER — BMF | Tonesa Welch | 2:05-cr-80955 (D-22) | ❌ | 🟡 |
-| F2 | PACER — Holland BK1 | Joseph Holland | 09-46072 | ❌ schedules | 🟡 |
-| F3 | PACER — Holland BK2 | Joseph Holland | 14-46410 | ❌ schedules | 🟡 |
-| F4 | PACER — Holland BK3 | Joseph Holland | 14-51632 | ❌ schedules | 🟡 |
+| F1 | PACER — BMF | Tonesa Welch | 2:05-cr-80955 (D-22) + CA 05-2208 | ✅ LOCATED | 🔴 pull docket |
+| F2 | PACER — Holland BK3 | Joseph Holland | 09-46072 | ✅ LOCATED | 🔴 pull Schedule A/B |
+| F3 | PACER — Holland BK4 | Joseph Holland | 14-46410 | ✅ LOCATED | 🔴 pull Schedule A/B |
+| F4 | PACER — Holland BK5 | Joseph Holland | 14-51632 | ✅ LOCATED | 🔴 pull Schedule A/B |
 | F5 | PACER — Bryant v Miller | Miller | 2:26-cv-10917 | ✅ docket | ⚪ |
 | F6 | PACER — Ian Watts BK | Watts | 21-40794 | ❌ schedules | ⚪ |
 | F7 | BOP Inmate Locator | Tonesa Welch | (find) | ❌ | 🟡 |
 | F8 | IRS TEOS | Purpose Foundation | EIN 33-3537910 | ❌ | 🟡 |
 | F9 | IRS TEOS | Right Turn Project | (find EIN) | ❌ (dissolved) | 🟡 |
 | F10 | SBA EIDL | Banks | (FOIA) | 🔄 $1K advance found | ⚪ |
+| F11 | **PACER — Banks BK #0** | **Brian Banks** | **97-45020** | ✅ LOCATED | 🔴 **NEW — 3rd BK!** |
+| F12 | ~~PACER — Derenobe v Banks~~ | ~~Banks~~ | ~~25-2031~~ | ❌ FALSE POSITIVE | ~~ELIMINATED~~ (different Brian A. Banks, Gagetown MI) |
+| F13 | **PACER — Holland v Dinardo** | **Holland (plaintiff)** | **18-4413** | ✅ LOCATED | 🟡 who is Dinardo? |
+| F14 | **PACER — Tonesa CA BK#1** | **Tonesa Welch** | **08-16922 (cacbk)** | ✅ LOCATED | 🟡 post-BMF assets |
+| F15 | **PACER — Tonesa CA BK#2** | **Tonesa Welch** | **09-13518 (cacbk)** | ✅ LOCATED | 🟡 post-BMF assets |
+| F16 | **PACER — Tonesa RE suit** | **Tonesa Welch** | **18-3334 (cacdc)** | ✅ LOCATED | 🟡 RE activity post-prison |
+| F17 | **PACER — Perkins BK #3** | **Todd Perkins** | **14-44292** | ✅ LOCATED | 🟡 **4th BK discovered** |
+| F18 | **PACER — Holland BK1** | **Joseph Holland** | **05-81655** | ✅ LOCATED | ⚪ pre-Newcastle |
+| F19 | **PACER — Holland BK2** | **Joseph Holland** | **08-65982** | ✅ LOCATED | 🟡 1st post-Newcastle |
+| F20 | **PACER — Bowles v Sabree** | **Eric Sabree** | **23-10973** | ✅ LOCATED | 🟡 class action |
+| F21 | **PACER — Belle v Wayne** | **Eric Sabree** | **26-11509** | ✅ LOCATED | 🟡 May 2026 filing |
 
 ---
 
@@ -297,38 +310,53 @@
 
 ## SECTION 7: SCRAPING PRIORITY QUEUE
 
-### BATCH 1 — TODAY/TOMORROW (Filing Dependencies)
+### BATCH 1 — TODAY Sep 17 (Filing Dependencies)
 ```
 🔴 State Bar directory: Schmidtke, Fadel, Giallonardo, Martin
 🔴 State Bar directory: Langford Morris (active?)
 🔴 State Bar directory: Vonda Evans (active?)
 🔴 TransparencyUSA: Langford Morris 2010 SC campaign
 🔴 Wayback Machine: Archive ALL credential URLs before letter
+✅ PACER Party Search: Holland, Banks, Sabree, Welch, Perkins — DONE Sep 17
 ```
 
-### BATCH 2 — THURSDAY-FRIDAY (Federal Packet Prep)
+### BATCH 2 — THURSDAY-FRIDAY Sep 18-19 (Federal Packet Prep — PACER DOCUMENT PULLS)
 ```
-🟡 PACER: Tonesa Welch full docket (2:05-cr-80955)
-🟡 PACER: Holland BK schedules (3 cases — Middlebelt/Newcastle)
+🔴 PACER PULL: Holland BK Schedule A/B — 09-46072 (Newcastle/Middlebelt?)
+🔴 PACER PULL: Holland BK Schedule A/B — 14-46410 (filed from prison)
+🔴 PACER PULL: Holland BK Schedule A/B — 14-51632 (filed from prison)
+🔴 PACER PULL: Banks BK — 97-45020 (NEWLY DISCOVERED 3rd BK)
+🔴 PACER PULL: Derenobe v Banks — 25-2031 (ACTIVE adversary — who is suing Banks?)
+🔴 PACER PULL: BMF docket — 05-80955 (Tonesa Welch sentencing docs)
+🟡 PACER PULL: Holland BK — 08-65982 (1st post-Newcastle BK)
+🟡 PACER PULL: Perkins BK — 14-44292 (NEWLY DISCOVERED 4th BK)
+🟡 PACER PULL: Perkins BK — 22-45209 (BK during Banks representation)
+🟡 PACER PULL: Tonesa RE case — 18-3334 (post-prison real estate activity)
+🟡 PACER PULL: Holland v Dinardo — 18-4413 (who is Dinardo?)
 🟡 LARA: Purpose Group LLC (find ID + pull)
 🟡 LARA: Perlmuter agent search (all entities he organized)
 🟡 LARA: Right Turn Project (dissolved — get filing history)
-🟡 IRS TEOS: Purpose Foundation + Right Turn Project
+🟡 LARA: Opportunities For All Michigan
+🟡 IRS TEOS: Purpose Foundation + Right Turn Project + 87-2342269
+🟡 BOP Inmate Locator: Tonesa Welch (released? supervised release?)
+```
+
+### BATCH 3 — WEEKEND Sep 20-21 (Deep Investigation + Federal Packet Assembly)
+```
 🟡 TransparencyUSA: Stallworth III + IV all campaigns
 🟡 TransparencyUSA: Eric Sabree all campaigns
 🟡 TransparencyUSA: Miller 2026 re-election
 🟡 TransparencyUSA: Cross-ref all payees across committees
-```
-
-### BATCH 3 — WEEKEND (Deep Investigation)
-```
-🟡 Wayne ROD: Holland Middlebelt + Newcastle
+🟡 Wayne ROD: Holland Middlebelt + Newcastle (current status)
+🟡 Wayne ROD: Lisa Cudworth — any other properties?
 🟡 Wayne ROD: SABREE all variants (900+ target)
 🟡 Wayne ROD: 10101 E. Canfield (PCA building chain of title)
 🟡 Wayne ROD: MacDowell building
 🟡 Oakland County: Banks ~1999 case number
 🟡 MI SOS: Banks candidate filing addresses (all races)
 🟡 LARA: All 23 entities in Section 2B
+🟡 PACER PULL: Bowles v Sabree — 23-10973 (class action complaint)
+🟡 PACER PULL: Belle v Wayne — 26-11509 (May 2026 class action)
 ```
 
 ### BATCH 4 — ONGOING (Background)
@@ -336,9 +364,15 @@
 ⚪ LinkedIn: All new book names (Schmidtke, Fadel, etc.)
 ⚪ LARA: Nine Thirty Marketing, DG Creative Studios
 ⚪ PACER: Ian Watts BK schedules
+⚪ PACER: Tonesa Welch CA BKs (08-16922, 09-13518) — asset concealment?
 ⚪ News archives: Langford Morris, Evans, Stallworth
 ⚪ BoardDocs: DPSCD July 2025 PCA vote
 ⚪ MacDowell budgets: Download all public docs
+⚪ OSINT: John Thomas Dinardo Jr. — Holland adversary
+⚪ OSINT: "Derenobe" — who is suing Banks in 25-2031?
+⚪ OSINT: Darry Price — co-defendant with Tonesa in RE case
+⚪ OSINT: Tonya Bowles — 5+ years fighting Sabree (potential ally?)
+⚪ OSINT: Fadi Fakhreddine — active 6th Cir appellant vs Sabree
 ```
 
 ---
@@ -399,21 +433,31 @@ notes: [any additional context]
 | Category | Targets | Done | Partial | Not Started |
 |----------|---------|------|---------|-------------|
 | Judges (1A) | 9 | 0 | 4 | 5 |
-| Attorneys (1B) | 12 | 3 | 0 | 9 |
-| Inner Circle (1C) | 6 | 2 | 1 | 3 |
-| Politicians (1D) | 12 | 3 | 1 | 8 |
+| Attorneys (1B) | 12 | 3 | 1 | 8 |
+| Inner Circle (1C) | 6 | 2 | 3 | 1 |
+| Politicians (1D) | 12 | 3 | 2 | 7 |
 | Board/Staff (1E) | 8 | 1 | 0 | 7 |
 | Vendors (1F) | 7 | 2 | 1 | 4 |
 | Law School (1G) | 5 | 0 | 0 | 5 |
-| BMF (1H) | 3 | 0 | 0 | 3 |
+| BMF (1H) | 5 (+2) | 1 | 1 | 3 |
 | Endorsers (1I) | 7 | 4 | 1 | 2 |
 | Smith Family (1J) | 4 | 2 | 1 | 1 |
 | Entities (2A+2B) | 23 | 3 | 3 | 17 |
 | Properties (3) | 10 | 1 | 2 | 7 |
 | Campaign Finance (4A) | 12 | 5 | 0 | 7 |
-| Federal DBs (5) | 10 | 2 | 1 | 7 |
+| Federal DBs (5) | **21** (+11) | **13** | 1 | **7** |
 | State DBs (6) | 8 | 2 | 1 | 5 |
-| **TOTAL** | **136 scrape tasks** | **30** | **16** | **90** |
+| **TOTAL** | **149 scrape tasks** | **42** | **21** | **86** |
+
+### Sep 17 PACER Search Updates:
+- **+11 new PACER cases located** (need document pulls)
+- **Banks: 3 BKs** (was 2) — new 97-45020 discovered
+- **Perkins: 4 BKs** (was 3) — new 14-44292 discovered  
+- **Tonesa Welch: 5 federal cases** (BMF MI + BMF CA + 2 CA BKs + RE suit)
+- **Sabree: 40+ cases** — massive litigation footprint mapped
+- **Holland: 7 MIEB cases** (5 BKs + 2 Dinardo adversary)
+- **New names: Dinardo, Derenobe, Darry Price, Tonya Bowles, Fakhreddine**
+- Full sorted analysis: `SUBGRAPH_PACER_INTELLIGENCE_SEP17.md`
 
 ---
 

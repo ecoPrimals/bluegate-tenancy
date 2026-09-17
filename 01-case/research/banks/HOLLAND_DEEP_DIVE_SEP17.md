@@ -111,11 +111,23 @@ Holland doesn't donate money. He **receives** it.
 
 | # | Case | Filed | Chapter | Name Used | Court | Schedules Pulled? |
 |---|------|-------|---------|-----------|-------|-------------------|
-| 1 | **05-81655** | 2005 | Ch. 7 | Joseph Holland | E.D. Mich. | ❌ NEED |
-| 2 | **08-65982** | 2008 | Ch. 7 | Joseph Holland | E.D. Mich. | ❌ NEED |
-| 3 | **09-46072** | 2009 | Ch. 7 | Joseph Holland | E.D. Mich. | ❌ **CRITICAL** |
-| 4 | **14-46410** | 2014 | Ch. 7 | Joseph Holland, Jr. | E.D. Mich. | ❌ **CRITICAL** |
-| 5 | **14-51632** | 2014 | Ch. 7 | Joseph Holland, Jr. | E.D. Mich. | ❌ **CRITICAL** |
+| 1 | **05-81655** | 2005-10-13 | Ch. 7 | Joseph Holland, Jr. | E.D. Mich. | ❌ NEED (pre-Newcastle) |
+| 2 | **08-65982** | 2008-10-24 | Ch. 7 | Joseph Holland | E.D. Mich. | ❌ NEED (1st post-Newcastle) |
+| 3 | **09-46072** | 2009-03-03 | Ch. 7 | Joseph Holland, Jr. | E.D. Mich. | ❌ **CRITICAL** (post-arrest) |
+| 4 | **14-46410** | 2014-04-13 | Ch. 7 | Joseph Holland, Jr. | E.D. Mich. | ❌ **CRITICAL** (filed from prison) |
+| 5 | **14-51632** | 2014-07-15 | Ch. 7 | Joseph Holland, Jr. | E.D. Mich. | ❌ **CRITICAL** (filed from prison) |
+| 6 | **18-48263** | 2018-06-07 | — | John Thomas Dinardo, Jr. | E.D. Mich. | — Holland = interested party |
+| 7 | **18-4413** | 2018-09-10 | — | Holland and Dinardo, Jr. | E.D. Mich. | — Holland = plaintiff (adversary) |
+
+**NEW FINDING: Dinardo Adversary Proceedings**
+Holland was an **interested party** in Dinardo's BK (18-48263) and then
+**sued Dinardo** (18-4413) — suggesting Dinardo owed Holland money.
+**Question:** If Holland had assets/debts owed to him, why 5 BKs?
+**WHO IS JOHN THOMAS DINARDO JR.?** → OSINT target.
+
+**BIRTH NAME SEARCH: ZERO RESULTS**
+"Williams, Joseph Antione" and "Williams, Joseph Antoine" returned
+no PACER results. Holland filed all cases under Holland name only.
 
 ### THE BANKRUPTCY FRAUD QUESTION
 
