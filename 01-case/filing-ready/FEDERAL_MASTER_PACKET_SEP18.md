@@ -8,11 +8,32 @@
 
 > **THE NAME:** In 2008, two Pennsylvania judges were convicted of taking $2.6 million
 > in kickbacks to send children to private detention facilities — "Kids for Cash."
-> This is the same structure applied to public education in Detroit. Sitting judges
-> chair the boards of charter schools that funnel $4.3 million per year through a
-> convicted felon's private LLC, while 362 children — 99.2% Black, 90.9% free lunch —
-> achieve 3% math proficiency. The children are the product. The per-pupil funding
-> is the cash. The judges are the protection. The plantation is the school.
+> Detroit is the same structure at city scale, applied to every institution that
+> touches residents' lives.
+>
+> **The schools:** Sitting judges chair charter school boards that funnel $4.3M/year
+> through a convicted felon's private LLC. 362 children — 99.2% Black, 90.9% free
+> lunch — get 3% math proficiency. The per-pupil funding is the cash. The children
+> are captive.
+>
+> **The courts:** Wayne County's 50,000+ case backlog means functionally nobody gets
+> a trial. Residents plead out or accept detrimental deals because the alternative
+> is indefinite waiting in a system where the judges are the network. Six judges
+> documented in this packet have undisclosed ties to the same enterprise.
+>
+> **The housing:** The County Treasurer's office forecloses on tax-delinquent homes,
+> seizes surplus equity the Supreme Court ruled unconstitutional to keep, and the
+> Treasurer's own family buys properties at auctions he administers. His son — now
+> a judge — was previously in-house counsel for a company facing RICO allegations
+> for flipping those same foreclosed homes to foreign investors at 80x markup.
+>
+> **The extraction:** Every dollar flows the same direction — OUT of Detroit into the
+> wealthy surrounding ring. Banks lives in Grosse Pointe Woods. Holland's properties
+> are in Harper Woods. Adam Sabree's firm is in Birmingham. Metro Property Group
+> operated from Dearborn. Evans practices from Southfield. Detroit is the extraction
+> zone. Its institutions don't serve residents — they capture them.
+>
+> The plantation is not a school. The plantation is the city.
 
 > **WHY YOU ARE ALL RECEIVING THE SAME PACKET:**
 > Each of your agencies has jurisdiction over a different piece of this network.
@@ -45,6 +66,20 @@
 
 ## 1. EXECUTIVE SUMMARY — THE NETWORK IN ONE PAGE
 
+This packet documents a pattern of institutional capture across Detroit's schools,
+courts, treasury, and oversight bodies. At the center is a convicted felon running
+two charter schools. Around him: six sitting judges with undisclosed ties, a county
+treasurer whose family exploits the foreclosure pipeline he administers, a city
+council member elected with dark money from a drug trafficker's nonprofit, and an
+ombudsman who authorized a school and then moved into the office that handles
+complaints about it. The common thread is extraction: public resources — per-pupil
+funding, tax foreclosure surplus, court access, oversight authority — are captured
+by network members and converted to private benefit. The value flows out of Detroit
+(99.2% Black, median income $31K) into the surrounding suburbs where the
+beneficiaries reside.
+
+### The Principal:
+
 Brian Roderick Banks is a convicted felon (false statements, 2017) who:
 
 - **Served 4 years** in the Michigan House of Representatives using fabricated credentials (claimed J.D. from MSU Law — never admitted to any bar)
@@ -60,6 +95,12 @@ Brian Roderick Banks is a convicted felon (false statements, 2017) who:
 **The network includes sitting judges, a county treasurer under active FBI scrutiny for self-dealing, a city council member elected with dark money from a convicted drug trafficker's nonprofit, state legislators, and entities already under active federal litigation including a class action (Bowles v. Sabree, 20-cv-12838) challenging the same foreclosure pipeline the Sabree family exploited.**
 
 **One network judge (Adam Sabree) was previously in-house counsel for Metro Property Group, LLC — a company facing RICO-level fraud allegations in your court (Llewellyn-Jones v. Metro Property Group, 2:13-cv-11977) for defrauding foreign investors through the same Detroit foreclosure pipeline his father administers as Wayne County Treasurer.**
+
+**This is not one bad actor running one school. This is a capture pattern across
+every institution residents depend on: the schools that educate their children,
+the courts where they seek justice, the treasurer who holds power over their
+homes, and the ombudsman who is supposed to hear their complaints. Every
+extraction point feeds the same network. Every exit leads to the same suburbs.**
 
 ---
 
