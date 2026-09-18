@@ -1,9 +1,18 @@
-# FEDERAL MASTER PACKET — FULL NETWORK INTELLIGENCE
+# CASH FOR KIDS 2: OPERATION DETROIT PLANTATION
+# Federal Intelligence Packet — Full Network Map
 ## To: FBI Detroit, DEA Detroit, IRS CI Detroit, DOE OIG, USAO E.D. Mich., FinCEN, MI AG, USTP
 ## From: Kevin Mok | (517) 420-8938
-## Date: September 18, 2026
+## Date: September 22, 2026
 
 ---
+
+> **THE NAME:** In 2008, two Pennsylvania judges were convicted of taking $2.6 million
+> in kickbacks to send children to private detention facilities — "Kids for Cash."
+> This is the same structure applied to public education in Detroit. Sitting judges
+> chair the boards of charter schools that funnel $4.3 million per year through a
+> convicted felon's private LLC, while 362 children — 99.2% Black, 90.9% free lunch —
+> achieve 3% math proficiency. The children are the product. The per-pupil funding
+> is the cash. The judges are the protection. The plantation is the school.
 
 > **WHY YOU ARE ALL RECEIVING THE SAME PACKET:**
 > Each of your agencies has jurisdiction over a different piece of this network.
@@ -48,7 +57,9 @@ Brian Roderick Banks is a convicted felon (false statements, 2017) who:
 - **Has $14,500 in unpaid campaign finance fines** — referred to the MI AG for failure to file in both Oct 2023 and Apr 2025
 - **His mail carrier** (Leon A. Smith, USPS) intercepted certified legal mail, forged green card signatures, then physically assaulted the complainant's family — USPS OIG Cases #174517, #202990, #208322
 
-**The network includes sitting judges, a county treasurer, a city council member, state legislators, and at least two entities already under active federal litigation.**
+**The network includes sitting judges, a county treasurer under active FBI scrutiny for self-dealing, a city council member elected with dark money from a convicted drug trafficker's nonprofit, state legislators, and entities already under active federal litigation including a class action (Bowles v. Sabree, 20-cv-12838) challenging the same foreclosure pipeline the Sabree family exploited.**
+
+**One network judge (Adam Sabree) was previously in-house counsel for Metro Property Group, LLC — a company facing RICO-level fraud allegations in your court (Llewellyn-Jones v. Metro Property Group, 2:13-cv-11977) for defrauding foreign investors through the same Detroit foreclosure pipeline his father administers as Wayne County Treasurer.**
 
 ---
 
@@ -144,11 +155,12 @@ litigation, or prosecution.** This packet connects them.
 
 | Case | Parties | Court | Status | Connection to Banks Network |
 |------|---------|-------|--------|---------------------------|
-| **Bowles v. Sabree** (23-10973) | Bowles → Eric Sabree | MIEDC | Class action, 6th Cir affirmed liability | Sabree endorsed Banks. Sabree dynasty includes 2 judges in network. |
+| **Bowles v. Sabree** (20-cv-12838) | Bowles → Wayne County / Sabree | MIEDC | Active. 6th Cir vacated class cert Nov 2024, remanded. Dist ct denied MTD Jul 2026. | Sabree endorsed Banks. Dynasty includes 2 judges in network. Adam Sabree managed litigation for Treasurer's office = now a defendant. |
+| **Llewellyn-Jones v. Metro Property Group** (2:13-cv-11977) | Foreign investors → Metro Property Group LLC | MIEDC (Judge Lawson) | RICO-level fraud allegations. Forged leases, fake Section 8, foreign investor fraud. | **Adam Sabree was in-house counsel for Metro Property Group before becoming a judge.** Same foreclosure pipeline his father administers. |
 | **Fakhreddine v. Sabree** (26-1680, 26-1780) | Fakhreddine → Sabree | 6th Cir | Active appeals Sep 2026 | Same treasurer, same unconstitutional conduct |
 | **Belle v. Wayne** (26-11509) | Belle et al → Wayne County | MIEDC | Filed May 2026 | Sabree/Land Bank mechanism |
 | **USA v. Flenory et al** (05-80955) | USA → BMF (Tonesa Welch D-22) | MIEDC | Convicted 2008 | Banks' step-aunt. Her son owns "Black Mafia Family LLC." Banks endorsed her 2026 book. |
-| **Metro T. Properties v. Wayne** (23-11457) | Metro T. → Wayne County | MIEDC | Active | Possible Adam Sabree entity — investigate |
+| **Metro T. Properties v. Wayne** (23-11457) | Metro T. → Wayne County | MIEDC | Active | Possible Sabree entity — investigate |
 
 ### ALREADY REFERRED TO MICHIGAN AG:
 
@@ -279,11 +291,46 @@ Holland filed BK in 2009 and twice in 2014 (from prison). He held Newcastle as J
 > "This case is not about whether Wayne County violated the law. It did."
 > — Judge Nalbandian, 6th Circuit
 
+### 🔴🔴 FBI INVESTIGATION (2019):
+- Detroit News (Mar 15, 2019): "The FBI is looking into land deals by the family
+  of Wayne County Treasurer Eric Sabree"
+- Sabree formed **U.S. Development Services LLC** (2002) — wife bought 3 Harper Woods
+  homes at 2011 tax auction while Sabree was deputy treasurer RUNNING the auction
+- County rules BANNED family members from bidding
+- 10 family properties owed $29,000 in delinquent taxes — paid off 10 DAYS after
+  Detroit News inquired
+- Son **Adam Sabree** listed as auction bidder in 2017
+- FBI investigated allegation that interest/penalties WAIVED on son's delinquent properties
+- Ethics board dismissed complaint 5-1 — chair dissented over missing documents
+
+### 🔴🔴🔴 METRO PROPERTY GROUP — ADAM SABREE WAS IN-HOUSE COUNSEL:
+**Before becoming a judge, Adam Sabree was in-house counsel for Metro Property Group, LLC**
+(per votesabree.com: "My legal career began as in-house counsel for a real estate company").
+
+Metro Property Group faces RICO-level fraud allegations in YOUR COURT:
+**Llewellyn-Jones v. Metro Property Group, LLC, Case No. 2:13-cv-11977 (E.D. Mich., Judge Lawson)**
+
+The alleged scheme:
+- Purchased thousands of Detroit foreclosed homes for $500-$5,000
+- Sold to foreign investors (UK, Yemen, Australia) for $40,000-$50,000
+- Represented homes as "refurbished," "turnkey," "Section 8 approved" — they were uninhabitable
+- **Forged lease documents** for non-existent tenants
+- **Fabricated Section 8 approvals** and post-dated audits
+- Charged investors for "evictions" of fictional tenants
+- 371-paragraph, 116-page complaint with 13 counts including fraud, RICO, and consumer protection
+
+**The pipeline:** Adam Sabree went from lawyering for a company accused of exploiting the
+Detroit foreclosure pipeline → to managing litigation for his father's Treasurer office that
+RUNS that pipeline → to managing litigation for the Wayne County Land Bank → to sitting
+on the bench as a judge. At every step, the same foreclosure mechanism. At every step,
+more institutional power.
+
 ### Connection to Banks Network:
 - Banks and Sabree share campaign donors and endorsement networks
-- Sabree's Land Bank handles tax-foreclosed properties — same mechanism used in Bowles
+- Sabree's Land Bank handles tax-foreclosed properties — same mechanism in Bowles (active class action)
 - Judge Aliyah Sabree (3rd Circuit, Wayne County) is Eric Sabree's daughter
-- Judge Adam Sabree (Inkster 22nd District) is related — also connected to Woodward Property Group and Metro Property Group
+- Judge Adam Sabree (Inkster 22nd District) — in-house counsel for RICO-accused fraud operation, then managed litigation for father's office, now a judge
+- **Bowles v. Sabree plaintiffs are harmed parties in this network**
 
 ---
 
