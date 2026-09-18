@@ -180,13 +180,18 @@ Dec 2024 │ Purpose Foundation — Nonprofit at 1968 Severn (Banks home)
 
 ## 5. NEW BOMBSHELL FINDINGS
 
-### 🔴🔴 BANKS LINKEDIN: "Brian Banks, J.D., Ph.D."
-- He is now claiming BOTH a Juris Doctor AND a Ph.D.
-- He was never admitted to any bar
-- NCSC25 (National Charter Schools Conference) bio says
-  "Juris Doctor degree with concentration in Criminal Law"
-- The "Ph.D." is new — what institution? When conferred?
-- **ACTION:** Archive LinkedIn page immediately, add to credential collapse letter
+### 🔴🔴🔴 BANKS' PH.D. IS REAL — BUT HIS DISSERTATION CONTAINS CREDENTIAL FRAUD
+- **Ph.D.:** Walden University, Public Policy and Administration, May 2022
+- **Dissertation:** "Disparities in the Sentencing of African American Men in Wayne County, Michigan"
+- **Walden Dissertations #12627:** scholarworks.waldenu.edu/dissertations/12627/
+- **🔴🔴🔴 ON THE DISSERTATION COVER PAGE, BANKS LISTS:**
+  **"JD, Michigan State University College of Law, 2010"**
+  He claimed a degree he NEVER EARNED on an official ACADEMIC DOCUMENT.
+  This is not just a LinkedIn fib — this is ACADEMIC FRAUD embedded in a published doctoral work.
+- **Also on dissertation:** BS, Wayne State University, 2004; MA, Wayne State University, 2006
+- **PCA website (purposecharteracademy.com/ourfounder):** Lists "Juris Doctor from Michigan State University College of Law" — credential fraud on an ACTIVE SCHOOL WEBSITE
+- **MacDowell website (macdowellprep.com/meet-our-superintendent/):** Same — "Juris Doctorate with a Concentration in Criminal Law from Michigan State University College of Law"
+- **ACTION:** Download dissertation PDF, archive both school websites, report to Walden University
 
 ### 🔴🔴 RIGHT TURN PROJECT AT HOLLAND'S ADDRESS
 - Banks registered his "charity" at 21456 Newcastle Rd — Holland's property
@@ -359,6 +364,99 @@ Stallworth (Banks' mentor) also noncompliant.
 
 ---
 
-*Kevin Mok — September 17, 2026*
-*"A sitting legislator ran a dark-money charity from his convicted felon partner's house."*
+---
+
+## 11. BANKS ADDRESS / RESIDENCY FRAUD
+
+### LEGISLATIVE RECORD CONFIRMS GROSSE POINTE RESIDENCE
+From MI DOE Legislator Details (mdoe.state.mi.us):
+
+| Legislature | Term | City of Residence | District |
+|------------|------|-------------------|----------|
+| 97th (2013-2014) | Elected 11/6/2012 | **Detroit** | HD-1 (Wayne) |
+| 98th (2015-2016) | Elected 11/4/2014 | **Grosse Pointe** | HD-1 (Wayne) |
+| 99th (2017-2018) | Elected 11/8/2016 | **Detroit** | HD-1 (Wayne) |
+
+**🔴 HD-1 REQUIRES DETROIT RESIDENCY.** Banks listed "Grosse Pointe" for 2015-2016.
+He was representing a Detroit district while officially residing in Grosse Pointe.
+
+- 2022 Wayne County Commissioner race: Listed **PO Box in Grosse Pointe** (WC District 1 = Detroit)
+- Wikipedia: "the Grosse Pointe Democrats refused to endorse Banks" in 2012
+- Elrick 2022: Banks used PO Box, not street address
+- **His only known street address: 1968 Severn Rd, Grosse Pointe Woods**
+- **Book bio claims: "Raised in Detroit"** — Morse ep85 says "Denby High School"
+
+**SIGNIFICANCE:** If Banks never lived in Detroit while representing HD-1,
+every vote he cast, every committee he sat on, was under false pretenses.
+This is a potential election fraud / false filing issue.
+
+---
+
+## 12. INNER LINK GRAPHICS — COMPLETE CLOSED LOOP
+
+**TransparencyUSA confirms $98,291 paid to Inner Link Graphics across 7 committees:**
+
+| Committee | Amount | Connection |
+|-----------|--------|-----------|
+| Brian Banks for Senate | $39,315 | Banks' campaign |
+| MI Deserves Better Auto Insurance (SuperPAC) | $37,151 | Hutchings chairs; gave $20K to Right Turn Project |
+| Bank on Banks for Michigan | $10,600 | Holland treasurer; $14.5K fines |
+| Committee to Elect Tenisha Yancey | $8,025 | Banks' successor in HD-1 |
+| Bank on Wayne County | $2,000 | Banks treasurer; AG failure-to-file |
+| Committee to Elect Latisha Johnson | $850 | PCA Board Secretary; OFA dark money |
+| Voices of Women to Win | $350 | Unknown connection — investigate |
+| **TOTAL** | **$98,291** | **7 committees, all Banks network** |
+
+**THE LOOP:**
+1. MI Deserves Better SuperPAC (Hutchings) gives $20K to Right Turn Project (Banks/Holland)
+2. MI Deserves Better ALSO pays Inner Link Graphics $37K
+3. Banks' campaigns pay Inner Link Graphics $52K
+4. Yancey's campaign pays Inner Link Graphics $8K
+5. Latisha Johnson's campaign pays Inner Link Graphics $850
+6. **All money flows through the same vendor to the same network**
+
+---
+
+## 13. DEVIN HUTCHINGS — THE DARK MONEY BRIDGE
+
+- **Firm:** DB Strategies LLC (Ypsilanti MI), NOT "DH Strategies" as previously noted
+- **Roles:**
+  - Chair, Michigan Deserves Better SuperPAC (gave $20K to Right Turn Project + $37K to ILG)
+  - President, CPAN (Coalition Protecting Auto No-Fault)
+  - Former President & COO, Eisenhower Center (brain injury rehab)
+  - Champion of Change Award, Congressional Black Caucus 2019
+- **Nonprofit connections (siviq.co):**
+  - Michigan Head Injury Providers Council (Director, 2014-2021)
+  - Coalition Protecting Auto No-Fault (President, 2020-2022)
+  - Adult Comfort Living Housing Foundation (President/Treasurer, 2013-2014)
+- **Banks connection:** Book Ack + Ch.13 — "first client." Also Kevin McKinney.
+- **Auto insurance connection:** Banks sat on House Insurance Committee while
+  Hutchings' SuperPAC was funneling money to Banks' charity and vendor
+- **🔴 THIS IS THE QUID PRO QUO PIPELINE:**
+  Hutchings' auto insurance lobby → MI Deserves Better → Right Turn Project (Banks)
+  Hutchings' SuperPAC → Inner Link Graphics → campaign materials for Banks network
+
+---
+
+## 14. LATISHA JOHNSON — FULL NETWORK MAP
+
+- **Current:** Detroit City Council, District 4 (since Jan 2022, term through 2030)
+- **Won Nov 2021** general election defeating **ML Elrick** (investigative reporter!)
+- **Dark money support:**
+  - Detroit Leaders: funded mailers and yard signs
+  - **Opportunity For All Michigan: sent mailers on her behalf**
+    (OFA Michigan officer = Joseph Holland Jr., convicted felon)
+- **PCA Board:** Secretary of Purpose Charter Academy board
+- **MECCA Corp:** Founder of MECCA Development Corporation
+- **Campaign paid Inner Link Graphics:** $850
+- **🔴 SIGNIFICANCE:** A sitting Detroit City Council member had her election
+  supported by dark-money mailers from a nonprofit run by a convicted drug
+  trafficker (Holland), while she simultaneously serves on the board of
+  Banks' charter school. She defeated an investigative journalist (Elrick)
+  who was covering Banks/network corruption.
+
+---
+
+*Kevin Mok — September 18, 2026*
+*"He listed a fake J.D. on his doctoral dissertation. The fraud is in the permanent academic record."*
 *"Every political entity connected to Banks is noncompliant."*
