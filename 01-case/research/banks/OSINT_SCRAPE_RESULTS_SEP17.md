@@ -1535,5 +1535,137 @@ same investigative journalist covering both, same pattern of public fund misuse.
 🔴 **ALSO LISTED ON TRANSPARENCY PAGE BUT NOT YET DOWNLOADED:**
 - 2025-26 Board Approved Budget
 - 2024-2025 Check Register (NEWER than the 2023-24 one)
-- Superintendent Compensation Package 2024-25
+- ~~Superintendent Compensation Package 2024-25~~ ✅ PULLED
 - DPSCD Amendment Contract 2025-2027
+
+---
+
+## 46. 🔴 BANKS' SALARY: $150K BASE + THE SHELL GAME
+
+**Superintendent Compensation Package 2024-2025:**
+| Component | Amount |
+|-----------|--------|
+| Base Salary | **$150,000** |
+| Employer FICA | $11,475 |
+| Employer Health Care | $2,595 |
+| **Total Compensation** | **$164,070** |
+
+**⚠️ CRITICAL NOTE:** "*All staff members are employees of a Third Party HR/Payroll Company*"
+
+### THE FULL MONEY PICTURE:
+| Source | Amount | What It Really Is |
+|--------|--------|------------------|
+| Banks' salary (via Purpose Group) | $164,070 | Reported compensation |
+| Purpose Group LLC "purchased services" | $4,285,201 | 72.67% of ALL school spending |
+| ESP expenditure report (staff costs) | $3,936,712 | What Purpose Group reports paying |
+| **GAP** | **$348,489** | Purpose Group takes $4.28M, reports paying $3.94M in staff costs |
+
+🔴 **WHERE DOES THE $348,489 GO?** That's the difference between what the school
+pays Purpose Group and what Purpose Group reports spending on staff. That's the
+management fee — and it's not broken out or audited separately.
+
+---
+
+## 47. ESP TRANSPARENCY REPORTS — PURPOSE GROUP EXPENDITURE BREAKDOWN
+
+### ESP Expenditure Report (what Purpose Group says it spends):
+| Category | Amount | % |
+|----------|--------|---|
+| Salaries | $3,656,134 | 92.87% |
+| Employee Benefits | $279,940 | 7.11% |
+| Purchased Services | $638 | 0.02% |
+| **Total ESP Expenditures** | **$3,936,712** | **100%** |
+
+### ESP Operating Expenditure Report (by function):
+| Function | Amount | % |
+|----------|--------|---|
+| Instruction | $2,097,807 | 53.29% |
+| Pupil Support | $467,058 | 11.86% |
+| Instructional Staff Support | $402,104 | 10.21% |
+| School Administration | $596,461 | 15.15% |
+| Business Services | $25,831 | 0.66% |
+| Operations & Maintenance | $131,324 | 3.34% |
+| Transportation | $79,174 | 2.01% |
+| Central & Other Support | $66,913 | 1.70% |
+| **Total Operating** | **$3,866,672** | **98.22%** |
+
+---
+
+## 48. MILLER SCANDALS — COMPLETE DOCUMENTATION
+
+### Scandal 1: Gun at DTW Airport (June 8, 2024)
+- Loaded .380 S&W found in purse by TSA
+- Round chambered, gun "not artfully concealed"
+- Gun was **unregistered**
+- Told police she got it "from her brother" in Ohio
+- **Her attorney Todd Perkins** later acknowledged the man was NOT a relative but a "lifelong friend"
+- **JTC flagged the false statement** about the "brother"
+- Pled no contest Sep 2024 to checkpoint violation
+- 90 days probation, $1,400 fines
+- Case could be removed from record (effectively a slap on wrist)
+- **Prosecutor Kym Worthy recused** — sent to Monroe County
+- **Covered by Ross Jones, WXYZ/7 News Detroit**
+
+### Scandal 2: Dismissed Infant Murder Case (2025)
+- Dismissed charges against **Charles Evans** (killed 9-month-old daughter Kinsley, 2023)
+- Body camera evidence not turned over to defense
+- **Worthy's office** said Miller showed **bias throughout trial**
+- Worthy said Miller should have **recused herself** — she was once represented by an attorney who works with the defense lawyer
+- Appeal pending
+- **Covered by Ross Jones, WXYZ**
+
+### Scandal 3: OWI Courtroom Appearance
+- Appeared **virtually** in East Lansing **54-B District Court** for a young woman she had "once been guardian of"
+- Said she was appearing "as an attorney for a limited purpose"
+- Wanted to speak with the prosecutor
+- Judge **Molly Hennessey Greenwalt** stopped it, called it **"wholly improper"**
+- Said it raised "the appearance of a sitting judge using the office to reach a prosecutor in a loved one's criminal case"
+- **Covered by Ross Jones, WXYZ + Rita Williams, Clutch Justice**
+
+### Governor Whitmer Appointment (July 10, 2025):
+- Miller **resigned** from state commission
+- Replaced by Elizabeth Rios-Jones
+
+### JTC Outcome (per Clutch Justice/Rita Williams identification):
+- **"Dismissed with an admonition"** to take precautions before travel and "ensure the veracity of future statements to police"
+- Rita confirmed Miller's identity in the anonymized JTC report
+
+---
+
+## 49. LAMAR MORELAND — ASSISTANT ATTORNEY GENERAL ON PCA TEAM
+
+| Field | Detail |
+|-------|--------|
+| Name | Lamar Moreland |
+| Current | **Assistant Michigan Attorney General** |
+| Previous | Assistant Wayne County Prosecuting Attorney (under Mike Duggan as prosecutor) |
+| PCA Role | Development team member (per Chalkbeat, named by Dagnogo) |
+| Judicial Candidate | Ran for 32A District Court, Harper Woods |
+| Cases | Prosecuted People v. Akins (felony murder, 2004), People v. Lowery (2003) |
+
+🔴 **This is the "one assistant attorney general" Clutch Justice mentioned.**
+An AAG on a charter school board run by a convicted felon claiming false credentials.
+
+---
+
+## 50. COMPLETE MACDOWELL FINANCIAL DOCUMENT INDEX
+
+| # | Document | URL | Status |
+|---|----------|-----|--------|
+| 1 | Audited Financial Statements 2024-25 | /uploads/2026/02/Audited-Financial-Statements-2024-2025.pdf | ✅ Downloaded |
+| 2 | Check Detail 2023-24 | /uploads/2025/02/CheckDetail-2023-24.pdf | ✅ Downloaded |
+| 3 | Amended Budget 2024-25 | /uploads/2025/11/AMENDED-BOARD-APPROVED-BUDGET-24-25.pdf | ✅ Downloaded |
+| 4 | Personnel Expenditure Report 24-25 | /uploads/2025/11/BudgetTransPersonnelRpt-24-25.pdf | ✅ Downloaded |
+| 5 | Superintendent Compensation 24-25 | /uploads/2025/11/Superintendent-Employee-Compensation-2024-2025.pdf | ✅ Downloaded |
+| 6 | ESP Transparency Expenditure Report | /uploads/2025/11/ESPTransExpenditureRpt-24-25.pdf | ✅ Downloaded |
+| 7 | ESP Operating Expenditure Report | /uploads/2025/11/ESPTransOperationaExpenditureRpt-24-25.pdf | ✅ Downloaded |
+| 8 | Amended Budget 2025-26 | /uploads/2026/01/2025-2026-Fiscal-Year-Amended-Budget-Revised.pdf | ✅ Downloaded |
+| 9 | 2024-2025 Check Register | Listed on transparency page | 📸 Kevin needs to screenshot |
+| 10 | ESP/CMO Contract | Listed on transparency page | 📸 Kevin needs to download |
+| 11 | Deficit Elimination Plan 24-25 | Listed on transparency page | 📸 Kevin download |
+| 12 | Credit Card Info FY 24-25 | Listed on transparency page | 📸 Kevin download |
+| 13 | Lobbying Costs FY25 | Listed on transparency page | 📸 Kevin download |
+| 14 | Travel Info FY 24-25 | Listed on transparency page | 📸 Kevin download |
+| 15 | DPSCD Contract Amendment 2025-27 | Board of Directors page | 📸 Kevin download |
+
+All base URL: https://macdowellprep.com/wp-content/uploads/
