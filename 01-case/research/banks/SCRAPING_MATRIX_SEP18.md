@@ -210,17 +210,23 @@
 ## EXECUTION MATRIX — WHO DOES WHAT
 
 ### 🤖 CURSOR CAN DO NOW (agentic scraping):
-- [ ] 1D: Promise Schools final 990 (ProPublica)
-- [ ] 2A: TransparencyUSA — Langford Morris 2010
-- [ ] 2B: Ramsey family cross-reference
-- [ ] 2C: Wells Stallworth background
-- [ ] 3B: Stallworth/Duggan/Sabree campaign finance
-- [ ] 3D: LARA entity searches (3 entities)
-- [ ] 3F: MacDowell budget PDFs
-- [ ] 3G: IRS TEOS — OFA Michigan status
-- [ ] 3H: Yancey ROD analysis
-- [ ] 4A: Worthy/Miller clash history
-- [ ] 4F: Inner Link Graphics owner
+- [x] 1D: Promise Schools final 990 (ProPublica) ✅ BATCH 9 — full data extracted, $1.2M tax liability flag
+- [x] 2A: TransparencyUSA — Langford Morris 2010 ✅ BATCH 1B
+- [x] 2B: Ramsey family cross-reference ✅ BATCH 9 — Legal News confirms Alexis = Judge Kelly's daughter
+- [x] 2C: Wells Stallworth background ✅ BATCH 9 — TCC CEO <1yr, political operative, $140K
+- [x] 3B: Stallworth/Duggan/Sabree campaign finance ✅ BATCH 9 — FBI investigated Sabree deals
+- [x] 3D: LARA entity searches — Woodward Law Group ✅ BATCH 9 — Agent: James Murray III, 135 N Old Woodward Birmingham
+- [x] 3D: LARA entity searches — U.S. Development Services ✅ BATCH 9 — FBI investigated, Sabree self-dealing
+- [x] 3D: LARA entity searches — Metro Property Group ✅ BATCH 9 — RICO fraud, Adam Sabree was in-house counsel
+- [ ] 3F: MacDowell budget PDFs — REMAINING (Kevin download from transparency page)
+- [x] 3G: IRS TEOS — OFA Michigan status ✅ BATCH 6 — not yet revoked but no filings since 2021
+- [ ] 3H: Yancey ROD analysis — STILL PENDING (21 records already pulled)
+- [x] 4A: Worthy/Miller clash history ✅ BATCH 9 — full timeline documented
+- [x] 4F: Inner Link Graphics owner ✅ BATCH 6 — Larry Thomas Jr.
+- [x] NEW: Tim Bowlin current position ✅ BATCH 9 — Director MI Senate Business Office
+- [x] NEW: Erica Robertson profile ✅ BATCH 9 — legitimate exec, potential witness not target
+- [ ] NEW: Gregory Terrell & Company CPA — is this also MacDowell's auditor? Cross-reference needed
+- [ ] NEW: Promise Schools formal dissolution — did MI AG approve? Check LARA status
 
 ### 📸 KEVIN DOES (screenshots + logins):
 - [ ] 1A: LARA Purpose Foundation directors (screenshot portal)
