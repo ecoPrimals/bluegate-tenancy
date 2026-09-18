@@ -227,7 +227,7 @@ Banks sits on House Insurance Committee
 - **Function:** Charter Management Organization — manages both MacDowell and PCA
 - **ESP Revenue:** $3,936,712 (92.87% = salaries)
 
-### MacDowell Preparatory Academy
+### MacDowell Preparatory Academy — HOW BANKS GOT THE SCHOOL
 - **Address:** 4201 W. Outer Drive, Detroit MI 48221
 - **Authorizer:** DPSCD (3% fee = ~$113K)
 - **Enrollment:** ~350-362 students (K-8)
@@ -235,6 +235,28 @@ Banks sits on House Insurance Committee
 - **Building Loan:** $1M from Credit Union ONE, $719,737 balloon due June 2026
 - **Academic Performance:** **3% of students at grade-level math** (Clutch Justice, Sep 13, 2026)
 - **Per-Pupil Spending:** $15,217
+
+**Banks did not build this school. He inherited it.**
+
+| Year | Operator | What Happened |
+|------|----------|---------------|
+| 2012 | SABIS Educational Systems | Charter first authorized by DPS. Named "International Preparatory Academy - MacDowell Campus." SABIS calls it "a Takeover School" — 400 students. |
+| ~2017 | American Promise Schools | Doug Ross (former MI state senator, Clinton Asst. Sec. of Labor) takes over management through his nonprofit CMO. |
+| 2019 | Promise Schools (same org) | HP Board President Alexis Ramsey "strongly suggests on more than one occasion" that Promise Schools hire Banks. CEO Melissa Hamann hires him for <$10K. Says she'd "consider hiring Banks again." |
+| 2019 | DPSCD | DPSCD independently rejects Banks: his background was **"untenable."** |
+| Jan 2021 | — | Melissa Hamann leaves Promise Schools. |
+| Jul 2022 | Self-managed | MacDowell board drops Promise Schools. Goes "self-managed." |
+| Aug 2022 | — | JRLA (the other Promise Schools school) joins Phalen Leadership Academies — a legitimate national operator. |
+| Sep 1, 2022 | Brian Banks | Banks applies for administrator permit **3 DAYS AFTER school started.** Granted NEXT DAY. Board voted unanimously to hire him. |
+| Nov 2024 | Purpose Group LLC | Banks forms his own CMO. Now takes $3.9M of $4.9M revenue. |
+| Jul 2025 | DPSCD authorizes PCA | Same DPSCD that called Banks "untenable" now authorizes his SECOND school. |
+
+**Promise Schools (EIN 46-4341453) — no longer on IRS tax-exempt list.
+It dissolved the same year Banks took MacDowell.**
+
+**The sign in front of MacDowell still says "American Promise School."**
+That was Doug Ross's brand. Banks kept the sign. He kept the building.
+He kept the enrollment. He replaced the management with himself.
 
 ### Purpose Charter Academy
 - **Authorizer:** DPSCD (approved July 2025)

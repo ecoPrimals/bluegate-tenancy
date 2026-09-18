@@ -545,7 +545,336 @@ MSU Law's records should show he attended but was NOT conferred a JD
 
 ---
 
+## ═══════════════════════════════════════════════════
+## BATCH 4: MACDOWELL TAKEOVER TIMELINE — September 18, 2026
+## "How a Convicted Felon Inherited a Functioning School"
+## ═══════════════════════════════════════════════════
+
+## 19. THE COMPLETE MACDDOWELL TAKEOVER TIMELINE
+
+### Phase 1: SABIS Era (2012-~2017)
+
+**2012:** MacDowell first authorized as charter by Detroit Public Schools (pre-DPSCD).
+- Originally named: **"International Preparatory Academy - MacDowell Campus" (IPA)**
+- Building: 4201 W. Outer Drive, Detroit MI 48221 (established 1924)
+- Managed by: **SABIS Educational Systems, Inc.** — major international charter operator
+- SABIS described it as: **"a Takeover School"** — meaning they took over an existing DPS building
+- Contact: Mr. Christopher Lindsay (clindsay@sabis.net)
+- Enrollment: ~400 students (K-8)
+- Phone: (313) 494-8141 — **SAME PHONE NUMBER as today**
+
+**Source:** SABIS U.S. Schools Annual Report 2014-2015 (sabis.net)
+**Source:** MI DOE PSA/ESP/Authorizer list (michigan.gov, 2015-16)
+
+🔴 **OBSERVATION:** That sign Kevin saw yesterday — "American Promise School" — 
+was the NEXT operator's brand. The building, enrollment, and charter contract 
+existed BEFORE Banks. He inherited a functioning school.
+
+---
+
+### Phase 2: American Promise Schools Era (~2017-2022)
+
+**April 2013:** **American Promise Schools (APS)** formed by **Doug Ross**.
+- EIN: 46-4341453 (later filed as "Promise Schools")
+- Address: 15000 Trojan, Detroit MI 48235
+- Website: www.americanpromiseschools.org
+- Mission: "Make urban schools great"
+- 7 voting board members
+
+**WHO IS DOUG ROSS:**
+- Former Michigan State Senator
+- Former U.S. Assistant Secretary of Labor (Clinton Administration)
+- Senior Advisor for Michigan Prosperity to Governor Whitmer
+- Michigan Director of Commerce
+- Founder/CEO of New Urban Learning → University Preparatory Academy
+  (widely considered Detroit's most successful charter school system)
+- Founder/CEO of American Promise Schools
+- Chief Innovation Officer, Detroit Public Schools
+- Education: BA University of Michigan, MA Princeton (Woodrow Wilson School)
+- Now: Advisor to Griot Initiative; Co-founder Diploma Equity Project
+
+**APS NETWORK SCHOOLS:**
+1. **Jalen Rose Leadership Academy (JRLA)** — APS managed starting July 1, 2013
+   - Authorizer: Central Michigan University
+   - Founded by NBA legend Jalen Rose (Fab Five)
+   - At time: 94% graduation rate, #3 Detroit HS per US News
+2. **MacDowell Preparatory Academy** — APS took over from SABIS (~2016-17)
+   - Authorizer: DPSCD
+3. **Voyageur Academy** — added 2014-15
+   - Authorizer: Ferris State University
+4. **Consortium College Preparatory Academy**
+
+**Brian McMillan** = Director of New Schools for American Promise Schools
+(mentioned in TV20 article about MacDowell tutoring)
+
+**June 30, 2017:** Doug Ross leaves APS leadership.
+- Free Press (Jul 10, 2017): Ross "until June 30 headed American Promise Schools,
+  a nonprofit that manages four charter schools in the city."
+
+**CEO transition:** **Melissa Hamann** becomes President, CEO, and Co-Founder.
+- LinkedIn: Apr 2013 – Jan 2021 (7 years 9 months)
+- Prior: Chief Operating Officer, Detroit Rising Schools (DPS), Feb 2012 – Feb 2013
+
+---
+
+### Phase 3: Banks Infiltrates Through Alexis Ramsey (2018-2019)
+
+**2018:** Highland Park School District freed from state emergency management.
+- **Alexis Ramsey** becomes Highland Park school board president.
+- Ramsey pushes to replace Leona Group (for-profit charter operator).
+- Quotes: "Change is uncomfortable, but sometimes change makes things better."
+- "We want to move away from that for-profit model."
+
+**May 17, 2019:** HP PSA board selects Promise Schools to manage Highland Park.
+- Promise Schools now manages: MacDowell + JRLA + Highland Park
+- Mackinac Center report confirms: "Promise Schools currently manages two charters,
+  MacDowell Preparatory Academy (K-8) and Jalen Rose Leadership Academy (a high school),
+  both in nearby northwest Detroit."
+
+**Summer 2019: 🔴 THE PIVOT MOMENT**
+- Alexis Ramsey **"strongly suggested on more than one occasion"** that Promise Schools
+  hire Brian Banks to recruit students for Highland Park.
+- Ramsey claims she "merely mentioned" Banks. Board members disagree.
+- HP Board member **Eban Morales**: "I contacted Promise Schools and said to them,
+  'How did he come about?' And the head person said: 'Alexis Ramsey strongly suggested
+  on more than one occasion that we needed to hire him.' And I'm like: 'Do you know
+  his history?' And they're like, 'Yeah, well, she said we should hire him and that
+  he was the best person for the job.'"
+- **Melissa Hamann** hired Banks. Contract: 2 months, less than $10K, ended Aug 30, 2019.
+- **Hamann: "Promise Schools would consider hiring Banks again."**
+- Ramsey claims 75 → 315 students enrolled thanks to Banks.
+
+**Source:** FOX 2 Detroit (2019): "8-time felon and former state rep Brian Banks
+paid to recruit students for Highland Park"
+
+**SIMULTANEOUSLY:** DPSCD independently declined Banks:
+- Banks pitched consulting services to DPSCD.
+- Was the lowest bidder.
+- Asst. Superintendent **Chrystal Wilson**: "The District proceeded to its contract
+  due diligence phase... more detailed information regarding Mr. Banks's background
+  was realized that made it **untenable** for the district to move forward with a
+  formal contract. Since that time, the District has not engaged in business with
+  Mr. Banks and at this point does not intend to."
+
+🔴🔴 **BOMBSHELL:** DPSCD said Banks was "untenable" in 2019.
+By 2025, DPSCD is the authorizer of TWO schools Banks runs.
+
+---
+
+### Phase 4: Promise Schools Collapses, Banks Takes Over (2021-2022)
+
+**January 2021:** Melissa Hamann leaves Promise Schools (per LinkedIn).
+- Goes on to co-found Diploma Equity Project with Doug Ross + Danielle North.
+- Detroit News (Jul 2022): "affiliated with Promise Schools, an organization that
+  managed three charter schools that were struggling at the time"
+
+**August 2022:** JRLA joins **Phalen Leadership Academies** network — leaves Promise Schools.
+
+**July 1, 2022:** MacDowell goes "self-managed" — board drops Promise Schools.
+- Board President **Nicole Wells Stallworth**: "we decided to make a change and go to
+  self-management, which turned out to be the better option for MacDowell because
+  that allowed us to look for a superintendent who was completely aligned to the
+  vision of ensuring that our student scholars could succeed."
+
+**Promise Schools final status:**
+- Last 990 filed: FY ending June 30, 2022 (filed April 4, 2023)
+- ProPublica: "This organization is not listed in the IRS's most recent list of
+  tax exempt organizations"
+- **Promise Schools effectively dissolved the same year Banks took MacDowell.**
+
+---
+
+### Phase 5: Banks Installs Himself (Aug-Sep 2022)
+
+**August 29, 2022:** First day of school at MacDowell.
+
+**September 1, 2022:** Banks applies for school administrator permit — **THREE DAYS
+after school already started.** He was running the school WITHOUT a permit.
+
+**September 2, 2022:** Permit granted the **NEXT DAY.** (AD0000048782)
+
+**The board voted UNANIMOUSLY to hire him.** Nicole Wells Stallworth (board president)
+justified: "his commitment to being fully transparent about his background and
+overcoming it is a prime example of how someone can turn their life around."
+
+🔴 **NOTE:** Banks was running the school for 3 days before even applying for his
+administrator certificate. Who arranged this? The board hired him KNOWING he
+didn't have the certificate yet.
+
+---
+
+### Phase 6: The CMO Flip (Nov 2024)
+
+**November 14, 2024:** Banks forms "The Purpose Group LLC" — his own CMO.
+- Now takes $3.9M of the $4.9M school revenue (92.87% = salaries)
+- Banks is sole agent and superintendent of both schools
+- Holland is officer of associated nonprofit
+
+**December 9, 2024:** Banks forms "Purpose Foundation" (501(c)(3)) at his home address.
+
+**July 2025:** DPSCD authorizes PCA — Banks' SECOND school.
+- Same DPSCD that called him "untenable" in 2019.
+- Board member Dagnogo approved PCA, then resigned to become Detroit Ombudsman.
+
+---
+
+## 20. THE RAMSEY CLUSTER AT MACDOWELL
+
+### Three Ramseys at MacDowell:
+| Name | Role | Start Date |
+|------|------|-----------|
+| Carl Ramsey | 7th Grade Teacher | Unknown |
+| Tarajah Ramsey | External Relations Officer | June 2021 (BEFORE Banks) |
+| (Alexis Ramsey) | Not at MacDowell — but pushed Banks to Promise Schools | 2019 |
+
+### Tarajah Ramsey Details:
+- LinkedIn: External Relations Officer, "International Preparatory Academy - MacDowell Campus"
+  (still using SABIS-era corporate name)
+- Start: June 2021 — a year BEFORE Banks became superintendent
+- Also works at: **Lambert** (a major Detroit PR/communications firm) since Oct 2019
+- Prior: Recruiter, The Greening of Detroit (May 2018 - Jan 2019)
+- **She was at MacDowell during Promise Schools era AND stayed through Banks transition**
+
+### 🔴 Judge Kelly A. Ramsey — Wayne County 3rd Circuit Court
+- Elected: November 2016
+- Assignment: Criminal Division
+- Born/raised: Detroit, Livonia
+- Prior: 23+ years referee in Wayne County Circuit Court - Family Division/Juvenile
+- Prior: 5+ years Wayne County assistant prosecuting attorney
+- Co-founder: **"For The Seventh Generation"** — predecessor of **We Care Foster Care**
+- **Member:** Governor's Task Force on Child Abuse & Neglect
+- **Phone:** (313) 224-0391, Room 703
+
+### 🔴🔴 THE CONNECTION:
+Alexis Ramsey is **Judge Kelly Ramsey's daughter**.
+- Legal News article confirms: Alexis's "enthusiasm for education was inherited from
+  her mother, who was first elected to the Wayne County Circuit bench in 2016 after
+  spending 23 years as a referee for the Family Division of the court."
+- Alexis Ramsey is now Executive Director of **We Care Foster Care** — the successor
+  to Judge Ramsey's "For The Seventh Generation."
+
+**So: A Wayne County Circuit judge's daughter "strongly recommended" that an
+8-time felon get hired by the charter school management company — which eventually
+led to that felon taking over the school.**
+
+### 🟡 INVESTIGATE:
+- Are Carl Ramsey and Tarajah Ramsey related to Alexis/Judge Kelly Ramsey?
+- If so, did Alexis place family members at MacDowell before/during Banks' takeover?
+- Is Judge Kelly Ramsey aware of Banks' history and her daughter's role in his rise?
+- Does Judge Ramsey sit on any cases involving Banks network members?
+
+---
+
+## 21. NICOLE WELLS STALLWORTH — MACDOWELL BOARD PRESIDENT
+
+| Field | Detail |
+|-------|--------|
+| Name | Nicole Wells Stallworth |
+| Title | Board President, MacDowell Preparatory Academy |
+| Day Job | CEO, The Children's Center, Detroit |
+| Board Tenure | 11 years (since ~2012-13 — ENTIRE charter history) |
+| Key Action | Unanimous board vote to hire Banks (2022) |
+| Public Statements | Bridge Michigan op-ed June 2023 ("fiscal accountability" ×8) |
+| | Refused to discuss Banks with Elrick (Aug 2023) |
+| MAPSA Podcast | Episode 13 (June 2023) — "Charter School Board Member Tells All" |
+
+**🔴 CRITICAL:** Wells Stallworth has been on the MacDowell board since ~2012.
+She was there for:
+- SABIS management (2012-~2017)
+- American Promise Schools management (~2017-2022)
+- The decision to drop Promise Schools and go "self-managed" (2022)
+- The unanimous vote to hire Banks (2022)
+- The creation of Purpose Group LLC as new CMO (2024)
+- The $967K operating deficit
+- The $719K balloon payment
+- The 3% math proficiency rate
+
+She published an op-ed about "financial accountability" in June 2023 — two months
+before Elrick exposed Banks in the same newspaper.
+
+---
+
+## 22. THE "UNTENABLE" → AUTHORIZER PARADOX
+
+**2019:** DPSCD Asst. Superintendent Chrystal Wilson:
+> "More detailed information regarding Mr. Banks's background was realized that
+> made it **untenable** for the district to move forward with a formal contract."
+
+**2022:** DPSCD response when Banks became MacDowell superintendent:
+> "The District does not select, hire or determine who should lead authorized
+> charter schools. This is the role of the charter's board or management company,
+> not the charter authorizer."
+
+**2025:** DPSCD Board of Trustees authorizes PCA — Banks' SECOND school.
+
+**Translation:** DPSCD rejected Banks personally in 2019, washed their hands when
+he became superintendent of one of their authorized schools in 2022, and then
+authorized him to open a SECOND school in 2025. They collect 3% (~$113K/yr per
+school) from both.
+
+---
+
+## 23. JRLA → PHALEN: WHERE THE GOOD SCHOOL WENT
+
+When Promise Schools collapsed:
+- **MacDowell** → Banks took it (self-managed → Purpose Group CMO)
+- **JRLA** → Joined **Phalen Leadership Academies** network (Aug 2022)
+  - Phalen is a national CMO serving 10,000+ students
+  - JRLA kept Jalen Rose as board president
+  - Capital campaign: $8.5M expansion
+  - JRLA appears to be performing well post-Promise Schools
+
+**Contrast:** JRLA went to a legitimate national operator.
+MacDowell went to an 8-time felon. Same moment. Same collapsed CMO.
+
+---
+
+## BATCH 4 SUMMARY — KEY FINDINGS
+
+### 1. Banks didn't BUILD a school. He INHERITED one.
+MacDowell was a functioning K-8 charter with 400 students, a building, a charter
+contract, and state funding — all built by SABIS and then Promise Schools over a
+decade. Banks walked into a turnkey operation.
+
+### 2. The entry point was Alexis Ramsey.
+A Wayne County Circuit judge's daughter "strongly recommended" that Promise Schools
+hire Banks. Within 3 years, Banks was running the school.
+
+### 3. Promise Schools dissolved at the exact moment Banks took over.
+Hamann left Jan 2021. JRLA left for Phalen Aug 2022. MacDowell went "self-managed"
+July 2022. Last 990 filed April 2023 for FY ending June 2022. Gone.
+
+### 4. DPSCD said he was "untenable" then authorized his second school.
+The same district that rejected Banks in 2019 is now the authorizer of TWO
+schools he runs, collecting 3% from each (~$226K/yr total).
+
+### 5. The sign still says "American Promise School."
+Because that was the brand of the legitimate CMO that built the school. Banks
+kept the sign. He kept the building. He kept the enrollment. He kept the charter
+contract. He just replaced the management with himself.
+
+### 6. Three Ramseys at MacDowell.
+Carl (teacher), Tarajah (External Relations since 2021), and Alexis pushed Banks
+to Promise Schools. Alexis is Judge Kelly Ramsey's daughter.
+
+---
+
+### IMMEDIATE ACTIONS:
+- 🔴 Add Ramsey cluster to FEDERAL MASTER PACKET (Section 8)
+- 🔴 Add MacDowell takeover timeline to federal packet (shows how Banks
+  acquired public assets through network)
+- 🔴 Investigate Ramsey family relationships (Carl, Tarajah, Alexis, Judge Kelly)
+- 🔴 FOIA to DPSCD: MacDowell charter renewal records 2022 (who signed off?)
+- 🔴 Add Wells Stallworth to enabler network (Tier C or D)
+- 🔴 Check LARA for any Wells Stallworth or Children's Center connections to Banks entities
+- 🔴 Pull Promise Schools final 990 from ProPublica (FY 2022) — who was on the board
+  when it dissolved? Did Banks network members infiltrate?
+
+---
+
 *Kevin Mok — September 18, 2026*
 *"He listed a fake J.D. on his doctoral dissertation. The fraud is in the permanent academic record."*
 *"Three percent of his students can do grade-level math while he spends $15K per pupil."*
 *"Every political entity connected to Banks is noncompliant."*
+*"DPSCD called him 'untenable' in 2019. By 2025 they authorized his second school."*
+*"He didn't build the school. He inherited it. The sign out front still says someone else's name."*
