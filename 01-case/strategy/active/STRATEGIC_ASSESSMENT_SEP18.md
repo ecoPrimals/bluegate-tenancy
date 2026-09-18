@@ -621,8 +621,8 @@ This gives us 48-72 hours of operational freedom.
 
 | # | Gap | How to Fill | Priority |
 |---|-----|------------|----------|
-| G1 | LARA: Purpose Foundation 4 directors | Kevin manual screenshot (LARA site errored for agent) | RED |
-| G2 | LARA: Purpose Group LLC details | Kevin manual screenshot | RED |
+| G1 | LARA: Purpose Foundation 4 directors | Kevin manual screenshot — micompanyregistry.com confirms 4 directors, ALL at 1968 Severn (Banks' home), names not public. LARA ID 803294855 | RED |
+| G2 | LARA: Purpose Group LLC details | Kevin manual screenshot — registered as "The Purpose Group Michigan LLC" (Nov 14, 2024), Banks sole agent. LARA entity search needed for members/managers. | RED |
 | G3 | Wayback Machine: 8 URLs archived | Kevin manual submission (web.archive.org/save/) | RED |
 | G4 | DPD Report #26-0909-0176 pickup | Kevin: 3rd Precinct, $10 cash | RED |
 
