@@ -17,19 +17,20 @@
 ## TABLE OF CONTENTS
 
 1. Executive Summary — The Network in One Page
-2. The Principal: Brian Roderick Banks
-3. Subgraph A: Holland/Banks Financial Core
-4. Subgraph B: Sabree/Treasurer Axis (Active Federal Litigation)
-5. Subgraph C: BMF/Drug Nexus (Your Own Case, USAO)
-6. Subgraph D: Judicial Enabler Network
-7. Subgraph E: Dark Money Pipeline
-8. Subgraph F: Charter School Enterprise
-9. Subgraph G: Mail Fraud & Obstruction (USPS OIG)
-10. Entity Map — All Known Entities
-11. Money Flow — Inner Link Graphics Closed Loop
-12. Existing Investigations & Allies Already in the System
-13. Evidence Index & Exhibits
-14. Recommendations by Agency
+2. **⚡ POWER MAP: Who Has Institutional Power to Protect This Enterprise**
+3. **⚡ ALREADY IN YOUR SYSTEMS: Active Investigations & Prosecutions**
+4. The Operational Core: Banks + Holland as One Cash-Handling Unit
+5. The Sabree Dynasty (Active Federal Litigation)
+6. BMF/Drug Nexus (Your Own Case, USAO)
+7. The Bench: Judges Who Knew and Didn't Report
+8. The Ombudsman Problem: Dagnogo's Exit
+9. Dark Money Pipeline
+10. Charter School Enterprise — How Banks Inherited a Functioning School
+11. Mail Fraud & Obstruction (USPS OIG)
+12. Entity Map — All Known Entities
+13. Money Flow — Inner Link Graphics Closed Loop
+14. Evidence Index & Exhibits
+15. Recommendations by Agency
 
 ---
 
@@ -51,7 +52,156 @@ Brian Roderick Banks is a convicted felon (false statements, 2017) who:
 
 ---
 
-## 2. THE PRINCIPAL: BRIAN RODERICK BANKS
+## 2. ⚡ POWER MAP — WHO HAS INSTITUTIONAL POWER TO PROTECT THIS ENTERPRISE
+
+Federal investigators: this is not just a con man running a school. This is
+a network where **people in current positions of governmental power** have
+the ability — and motive — to shield the enterprise from accountability.
+
+### TIER 1: CURRENT PUBLIC OFFICIALS WITH INSTITUTIONAL POWER
+
+| Name | Position | Power | Network Role | Already Under Scrutiny? |
+|------|----------|-------|-------------|------------------------|
+| **Eric R. Sabree** | Wayne County Treasurer (since 2016) | Controls $2.2B+ in tax collections, chairs Land Bank, handles foreclosures | Endorsed Banks (2022), campaign donor overlap, dynasty below | **YES — 40+ federal cases as defendant. 6th Cir: "Wayne County violated the law. It did."** |
+| **Latisha Johnson** | Detroit City Council District 4 | Votes on city contracts, land use, ordinances | PCA Board Secretary, OFA dark money mailers (Holland's nonprofit), campaign paid Inner Link Graphics | No federal scrutiny known |
+| **Angelique Peterson-Mayberry** | DPSCD Board President | Authorized PCA (Banks' 2nd school, July 2025). Oversees all DPSCD charters. | Approved Banks' expansion despite DPSCD calling him "untenable" in 2019 | No |
+| **Victoria Dagnogo** | Detroit Ombudsman (10-year term through 2035) | Investigates citizen complaints against ALL city departments. Cannot be easily removed. | Was ON DPSCD board when PCA was voted in (Jul 2025), then RESIGNED → Ombudsman. Her campaign committee was AG-referred for failure-to-file. | AG referral (Oct 2023) |
+
+### TIER 2: JUDGES — SITTING ON THE BENCH, CURRENT JURISDICTION
+
+| Judge | Court | Current Power | Network Connection |
+|-------|-------|--------------|-------------------|
+| **Cylenthia LaToye Miller** | Wayne County 3rd Circuit | Hears civil, criminal, family cases in Wayne County | "Mentor," "big sister," deathbed with Banks, law school mentorship. MacDowell board connection. Book acknowledgments. |
+| **Tenisha Yancey** | Wayne County 3rd Circuit | Same | Grew up same street as Banks, recruited as HD-1 successor. Sister Chalena = PCA School Leader. $8K campaign → Inner Link. |
+| **Aliyah Sabree** | Wayne County 3rd Circuit | Family Division — hears custody cases involving Detroit children | Eric Sabree's daughter. BLSA chapter with Banks at MSU Law. $80K campaign. Father endorsed Banks. |
+| **Adam Sabree** | Inkster 22nd District Court | District court jurisdiction | Eric Sabree's family. Connected to Woodward Property Group, Metro Property Group. |
+| **Sean Perkins** | Inkster 22nd District Court | District court jurisdiction | Brother of Todd Perkins (Banks' attorney, 4 bankruptcies). |
+| **Kelly A. Ramsey** | Wayne County 3rd Circuit (Criminal Div) | Hears criminal cases | Daughter Alexis "strongly recommended" Banks to Promise Schools, leading to his takeover of MacDowell. |
+
+**All Wayne County 3rd Circuit judges above could potentially hear cases involving
+Banks network members, DPSCD disputes, or related matters. None has recused.**
+
+### TIER 3: THE OPERATIONAL CORE — BANKS + HOLLAND
+
+Banks and Holland operate as a **single financial unit** to bypass cash-handling rules:
+
+```
+    BANKS (the face)                    HOLLAND (the money)
+    ─────────────────                   ──────────────────
+    Superintendent, both schools        Purpose Foundation: Director
+    Agent, Purpose Group LLC            Bank on Banks PAC: Treasurer
+    Agent, Purpose Foundation           OFA Michigan: Officer
+    Agent, Banks Strategy LLC           Banks Living Trust: Successor Trustee
+    Agent, Right Turn Project           Right Turn Project: Property (Newcastle)
+    
+    Banks creates entities.             Holland handles cash.
+    Banks signs documents.              Holland signs checks.
+    Banks is the public face.           Holland is the financial officer.
+    
+    Banks has 3 bankruptcies.           Holland has 5 bankruptcies.
+    Banks has a fraud conviction.       Holland has a drug conviction.
+    Banks was discharged 2017.          Holland was discharged May 2024
+                                        "WITHOUT IMPROVEMENT."
+    
+    They hold property together (Newcastle Rd, JTWRS since 2007).
+    They share PO boxes in Grosse Pointe.
+    Every entity Banks creates, Holland gets a financial role.
+    Holland was IN PRISON (2010-2024) while serving as PAC treasurer.
+```
+
+**WHY THIS MATTERS:** No bank or fiduciary would let either of these individuals
+handle money independently. Together, they circumvent the controls that would
+normally flag their histories. Banks provides the "Dr. Brian Banks, J.D., Ph.D."
+credentialed front. Holland provides the hands-on cash management from behind
+the curtain — as PAC treasurer, nonprofit officer, and trust successor.
+
+**Current cash flow through their hands:**
+- $4.9M/yr MacDowell (state aid)
+- $3.9M/yr Purpose Group LLC (ESP fees)  
+- Unknown PCA revenue (new school, state aid pending)
+- Purpose Foundation donations (unaudited)
+- OFA Michigan donations (no filing 2022-2024)
+
+### TIER 4: THE ATTORNEY — PERKINS LAW GROUP
+
+| Name | Position | Network Role |
+|------|----------|-------------|
+| **Todd Perkins** (P55623) | Attorney, Perkins Law Group PLLC | Banks' personal attorney. Filed civil suits for Banks. 4 personal bankruptcies. Brother is Judge Sean Perkins (Inkster 22nd). |
+
+**Office address:** 615 Griswold St, Ste 1300, Detroit MI 48226
+- **Same building** as Verkeydia Hall Law PLLC (MacDowell board member)
+- Todd files lawsuits for Banks. Sean sits on the bench. Same family, both sides.
+
+---
+
+## 3. ⚡ ALREADY IN YOUR SYSTEMS — ACTIVE INVESTIGATIONS & PROSECUTIONS
+
+Federal investigators: you don't need to build these cases from scratch.
+Several threads of this network are **already under active investigation,
+litigation, or prosecution.** This packet connects them.
+
+### CURRENTLY IN FEDERAL COURTS:
+
+| Case | Parties | Court | Status | Connection to Banks Network |
+|------|---------|-------|--------|---------------------------|
+| **Bowles v. Sabree** (23-10973) | Bowles → Eric Sabree | MIEDC | Class action, 6th Cir affirmed liability | Sabree endorsed Banks. Sabree dynasty includes 2 judges in network. |
+| **Fakhreddine v. Sabree** (26-1680, 26-1780) | Fakhreddine → Sabree | 6th Cir | Active appeals Sep 2026 | Same treasurer, same unconstitutional conduct |
+| **Belle v. Wayne** (26-11509) | Belle et al → Wayne County | MIEDC | Filed May 2026 | Sabree/Land Bank mechanism |
+| **USA v. Flenory et al** (05-80955) | USA → BMF (Tonesa Welch D-22) | MIEDC | Convicted 2008 | Banks' step-aunt. Her son owns "Black Mafia Family LLC." Banks endorsed her 2026 book. |
+| **Metro T. Properties v. Wayne** (23-11457) | Metro T. → Wayne County | MIEDC | Active | Possible Adam Sabree entity — investigate |
+
+### ALREADY REFERRED TO MICHIGAN AG:
+
+| Entity | Treasurer | AG Referral | Connection |
+|--------|-----------|-------------|-----------|
+| Bank on Banks for Michigan | **Holland** (drug trafficker) | Oct 2023, Apr 2025 | Banks' PAC, $14.5K fines |
+| Bank on Wayne County | **Banks** (8-time felon) | Oct 2023 | Banks' WC Commissioner campaign |
+| Dagnogo For Jobs And Edu | Crystal Gant Mitchell | Oct 2023 | Dagnogo = current Detroit Ombudsman |
+| Stallworth For MSU Board | Heather Ricketts | Oct 2025 | Network orbit |
+
+### UNDER USPS OIG INVESTIGATION:
+
+| Case # | Subject | Status |
+|--------|---------|--------|
+| #174517 | Leon Smith — mail interception | Filed, open |
+| #202990 | Leon Smith — initial reference | Assigned |
+| #208322 | Leon Smith — forgery supplement with signature evidence | Filed Sep 17, 2026 |
+
+### ACTIVE JTC (Judicial Tenure Commission) COMPLAINTS:
+
+| Judge | # of Filings | Key Issue |
+|-------|-------------|-----------|
+| Cylenthia Miller | 3 (original + consolidated + book supplement) | Mentor, MacDowell board connection, deathbed |
+| Tenisha Yancey | 3 (original + consolidated + book supplement) | Same street, HD-1 successor, sister at PCA |
+| Aliyah Sabree | 2 (new + book supplement) | BLSA chapter, father endorsed Banks |
+| Adam Sabree | 1 | Father's endorsements, family dynasty |
+| Sean Perkins | 1 | Brother = Banks' attorney |
+| Denise Langford Morris | 1 (drafted) | Wrote foreword for "Brian Banks, J.D." |
+| Vonda Evans | 1 (drafted) | 21-year mentor relationship, 2022 endorsement |
+
+### ACTIVE BAR/AGC COMPLAINTS:
+
+| Attorney | # of Filings | Key Issue |
+|----------|-------------|-----------|
+| Todd Perkins (P55623) | 2 | Conflicts, UPL facilitation, 4 BKs |
+| Langford Morris (P34884) | 1 (drafted) | MRPC 8.3 failure + foreword endorsement |
+| Vonda Evans | 1 (drafted) | MRPC 8.3 — knew, didn't report |
+| Lamar Moreland (AAG) | 1 | AGC respondent — racketeering pattern |
+| 4 legislative staff | 4 (drafted) | MRPC 8.3 — worked under Banks |
+
+### INVESTIGATIVE JOURNALISTS ACTIVELY COVERING:
+
+| Reporter | Outlet | What They've Published |
+|----------|--------|----------------------|
+| **ML Elrick** | Detroit Free Press | 2012 exposé, 2022 full criminal history, 2023 "Back to Fool" (MacDowell), ongoing coverage |
+| **Rita Williams** | Clutch Justice | Sep 13, 2026: MacDowell financials — 3% math, $967K deficit, $15K per pupil |
+
+**Elrick has been covering Banks for 14 years. He can corroborate virtually
+everything in this packet.** He has received a full evidence thumb drive.
+
+---
+
+## 4. THE PRINCIPAL: BRIAN RODERICK BANKS
 
 | Field | Detail |
 |-------|--------|
@@ -172,12 +322,47 @@ while employing a convicted drug trafficker as his financial officer.
 | **Tenisha Yancey** | Wayne 3rd CC | Grew up on same street, recruited as successor in HD-1 | Book Ch.13, campaign finance |
 | **Aliyah Sabree** | Wayne 3rd CC | "Aliyah" in BLSA chapter, $80K campaign | Book Ch.8 |
 | **Sean Perkins** | Inkster 22nd Dist | Brother of Banks' attorney Todd Perkins (4 BKs) | Family connection |
+| **Kelly A. Ramsey** | Wayne 3rd CC (Criminal Div) | Daughter Alexis "strongly recommended" Banks to Promise Schools | Daughter is exec dir of org judge co-founded |
+
+### Judges with documented knowledge + judges whose family members advanced Banks:
+
+**Miller, Yancey, Evans, Langford Morris** = knew Banks was not a lawyer, documented in his own book.
+**Aliyah Sabree** = BLSA chapter with Banks at MSU Law, father endorsed Banks.
+**Sean Perkins** = brother is Banks' attorney who facilitates his legal filings.
+**Kelly Ramsey** = daughter Alexis was the entry point for Banks into the charter school pipeline.
+
+**All judges above sit in Wayne County courts or Inkster 22nd District.
+Any case involving Banks, his schools, his entities, or his network members
+could land before one of these judges. None has recused.**
 
 **All have active JTC complaints or supplements filed or drafted.**
 
 ---
 
-## 7. SUBGRAPH E: DARK MONEY PIPELINE
+## 8. THE OMBUDSMAN PROBLEM: DAGNOGO'S GOLDEN PARACHUTE
+
+### Victoria Dagnogo — Detroit Ombudsman (10-year term through 2035)
+
+**The Timeline:**
+1. Dagnogo was a DPSCD Board Member when PCA was authorized (July 2025)
+2. She described the PCA development team to Chalkbeat
+3. She then RESIGNED from DPSCD Board → appointed Detroit Ombudsman
+4. The Ombudsman position is a **10-year term** — she is protected through 2035
+5. As Ombudsman, she investigates citizen complaints against ALL city departments
+6. Her campaign committee "Dagnogo For Jobs And Edu" was **referred to the MI AG
+   for failure to file** (Oct 2023) — same non-compliance pattern as Banks' PACs
+
+**Why This Matters for Federal Investigators:**
+- A person who helped authorize a school for a convicted felon
+  now sits in the office that handles citizen complaints about city government
+- She cannot easily be removed (10-year appointment)
+- If Detroit residents complain about DPSCD's authorization of Banks' schools,
+  the complaint routes through Dagnogo's office
+- Her own campaign finance non-compliance matches Banks' network pattern
+
+---
+
+## 9. SUBGRAPH E: DARK MONEY PIPELINE
 
 ### Inner Link Graphics — $98,291 Closed Loop (7 Committees)
 
