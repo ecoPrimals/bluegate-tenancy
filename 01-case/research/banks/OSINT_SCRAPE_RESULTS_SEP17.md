@@ -1055,6 +1055,162 @@ a pattern across multiple independent complainants.
 
 ---
 
+## ═══════════════════════════════════════════════════
+## BATCH 6: PROMISE SCHOOLS 990 + NETWORK SCRAPES — September 18, 2026
+## ═══════════════════════════════════════════════════
+
+## 29. PROMISE SCHOOLS — COMPLETE BOARD EVOLUTION (ProPublica/Siviq)
+
+### Earliest Filing (~2015):
+| Name | Title | Compensation |
+|------|-------|-------------|
+| Doug Ross | President | $177,875 → $48,977 |
+| Melissa Hamann | CEO | $150,000 |
+| Kirk Lewis | Chair | $0 |
+| Peter Walters | Treasurer | $0 |
+| Michelle White | Secretary | $0 |
+| Saul Green | Director | $0 |
+| Lawrence Jackier | Director | $0 |
+| Bob Walters | Director | $0 |
+| Tiffany Williams | Director | $0 |
+
+### Middle Filing (~2019-2020):
+| Name | Title | Compensation |
+|------|-------|-------------|
+| Melisa Hamann | CEO | $134,689 |
+| Joseph Tenbusch | Chief Schools Officer | $123,915 |
+| Jeffrey Maxwell | Principal | $123,923 |
+| Jeremy Linne | Chief Academic Officer | $117,969 |
+| Dari Tajhrid | CFO | $110,885 |
+| Bob Walters | Chair | $0 |
+| Lawrence Jackier | Secretary | $0 |
+| Peter Walters | Treasurer | $0 |
+| Saul Green | Member | $0 |
+| Geneva Williams | Member | $0 |
+| Andrew Colom | Member | $0 |
+
+### FINAL Filing (FY ending June 2022 — the dissolution year):
+| Name | Title | Compensation |
+|------|-------|-------------|
+| **Erica Robertson** | CEO | **$245,417** |
+| Wendie Tijuan Lewis | School Principal | $110,135 |
+| Tyrone Davenport | Chair | $0 |
+| Bruno Olvera | Member | $0 |
+| George Watson | Member | $0 |
+| Jesus Hernandez | Member | $0 |
+| Quan Neloms | Member | $0 |
+| Rico Razo | Member | $0 |
+| **Saul Green** | Treasurer | $0 |
+
+### KEY OBSERVATIONS:
+
+1. **SAUL GREEN** = ONLY person on the board from founding through dissolution.
+   - **Former U.S. Attorney for the Eastern District of Michigan** (1994-2001, Clinton appointee)
+   - First African American in that position in Michigan history
+   - Former Detroit Deputy Mayor (2008-2011, Cockrel/Bing administrations)
+   - Currently Senior Counsel, Miller Canfield law firm
+   - U-M Law '72, U-M '69
+   - Former Wayne County Corporation Counsel
+   - Former president of Wolverine Bar Association
+   - **He watched Promise Schools go from Doug Ross to dissolution. He was there the whole time.**
+
+2. **ERICA ROBERTSON** replaced Hamann as CEO — $245,417 salary in the FINAL YEAR.
+   - Navy veteran, Vanderbilt EdD, Michigan MBA
+   - Previously Deputy Director at Detroit Children's Fund
+   - Now CEO of Adventures Publishing House + "Education at Scale" nonprofit
+   - RTA Board of Directors (Southeast Michigan)
+   - **She was making $245K running a dissolving org with 6 employees.**
+
+3. **The ENTIRE board turned over** between middle and final filings. All Ross/Hamann-era
+   directors (Lewis, Jackier, the Walters, Williams) were replaced. Only Saul Green remained.
+
+4. **NO BANKS NETWORK MEMBERS on the Promise Schools board.** The takeover happened at
+   the MacDowell school board level (Wells Stallworth), not at Promise Schools itself.
+
+---
+
+## 30. INNER LINK GRAPHICS — OWNER IDENTIFIED
+
+| Field | Detail |
+|-------|--------|
+| Owner | **Larry Thomas Jr.** |
+| Entity | The Inner Link, LLC |
+| Location | Detroit/Greater Detroit Area |
+| Operating Since | February 2004 (22 years) |
+| LinkedIn | linkedin.com/in/larrythomasjr |
+| Specialties | Graphic/web/logo design, printing, promotions |
+| Core Market | Small business, nonprofits, faith-based organizations |
+| Also Runs | "The Larry Thomas Group, LLC" — Certified Professional Coach (since 2013) |
+| NAAAHR | Connected to NAAAHR (Janelle D. Thomas PHR = likely family) |
+| Banks Connection | **Not confirmed** — no direct link found. May be a legitimate vendor. |
+| Total from Network | **$98,291 from 7 Banks-connected committees** (TransparencyUSA) |
+
+### The $98K Breakdown (TransparencyUSA confirmed):
+| Amount | Committee |
+|--------|----------|
+| $39,315 | Brian Banks for Senate |
+| $37,151 | Michigan Deserves Better Auto Insurance (SuperPAC) |
+| $10,600 | Bank on Banks for Michigan |
+| $8,025 | Committee to Elect Tenisha Yancey |
+| $2,000 | Bank on Wayne County |
+| $850 | Committee to Elect Latisha Johnson |
+| $350 | Voices of Women to Win |
+
+🟡 **NOTE:** Thomas may be a legitimate vendor who does printing for multiple
+political clients. The question is: did he give fair-market-value services, or
+was this a pass-through? Compare his rates to standard printing costs.
+
+---
+
+## 31. STALLWORTH → DUGGAN → BANKS: THE ENDORSEMENT CHAIN
+
+**August 2025:** Mike Duggan (running for Governor as Independent) held bipartisan
+endorsement event at Michigan Central Station. 200+ endorsers including:
+
+| Endorser | Title | Connection |
+|----------|-------|-----------|
+| **Brian Banks** | Former State Representative | The principal |
+| **Thomas Stallworth III** | Former State Representative | Banks network orbit |
+| **Keith B. Stallworth** | Former State Representative | Banks network orbit |
+| **Marshall Bullock II** | Former State Senator, now State Board of Education | Endorsed alongside Banks |
+
+**Also donated to Duggan:** Brian Banks (per Lansing City Pulse — "Former Reps.
+Brian Banks, Lisa Howze and Keith Stallworth all represented Detroit in the state
+Capitol. They all donated to Duggan.")
+
+🔴 **SIGNIFICANCE:** Banks is STILL politically active in 2025. He endorsed and
+donated to the leading gubernatorial candidate. He's at campaign events alongside
+other former legislators. His network treats him as a legitimate political actor
+despite his conviction, fake credentials, and ongoing fraud.
+
+**Duggan's campaign also received $10,000 from Miller Canfield PAC** —
+the same firm where **Saul Green** (Promise Schools board) is Senior Counsel.
+
+---
+
+## 32. OFA MICHIGAN (HOLLAND) — STATUS CHECK
+
+| Field | Detail |
+|-------|--------|
+| EIN | 87-2342269 |
+| Name | Opportunities For All Michigan |
+| Officer | **Joseph Holland Jr.** |
+| Address | PO Box 361183, Grosse Pointe MI 48236 |
+| Tax Year | 2021 (most recent filing) |
+| Gross Receipts | Under $25,000 |
+| Filing Requirement | 990-N (e-Postcard) only |
+| Terminated | **FALSE** (per eintaxid.com) |
+| 🔴 Status | NOT yet auto-revoked — but if no 990-N filed for 2022, 2023, 2024, |
+|  | auto-revocation would trigger after 3 consecutive years of non-filing. |
+|  | **Check IRS Auto-Revocation List directly.** |
+
+### 🔴 DARK MONEY ALERT:
+Holland's OFA Michigan sent mailers for Latisha Johnson's 2021 city council race.
+A convicted drug trafficker using a nonprofit to send political mailers for a
+candidate who is now on Banks' school board. And the org hasn't filed since 2021.
+
+---
+
 *Kevin Mok — September 18, 2026*
 *"He listed a fake J.D. on his doctoral dissertation. The fraud is in the permanent academic record."*
 *"Three percent of his students can do grade-level math while he spends $15K per pupil."*
