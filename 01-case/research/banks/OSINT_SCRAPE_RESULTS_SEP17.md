@@ -457,6 +457,95 @@ This is a potential election fraud / false filing issue.
 
 ---
 
+---
+
+## 15. MACDOWELL FINANCIALS — PUBLIC AUDIT CONFIRMS CRISIS
+
+### Source: macdowellprep.com/wp-content/uploads/2026/02/Audited-Financial-Statements-2024-2025.pdf
+
+**FY 2024-25 Operating Deficit: -$967,964**
+- Revenue: $4,928,954
+- Expenditures: $5,896,918
+- Fund balance drawn down: $3,250,878 → $2,282,914
+
+**$719,737 BALLOON PAYMENT DUE JUNE 2026**
+- Credit Union One loan: $1,000,000 original (2023) to purchase school building
+- Interest rate: 2.25%
+- Monthly payments: $9,593 × 25 months
+- **Final lump sum balloon: due June 2026**
+- Original maturity was June 2024 — already renewed once
+- **DID THEY PAY IT? It was due 3 months ago.**
+
+**FY 2025-26 Amended Budget:**
+- Revenue projected: $5,071,524
+- Expenditures projected: $4,848,132
+- Debt service: $124,000
+- Projected year-end fund balance: $2,289,018
+- **Building address: 4201 W. Outer Drive, Detroit MI 48221**
+
+**ESP (Educational Service Provider) Report:**
+- Total ESP expenditures: $3,936,712
+- Salaries: $3,656,134 (92.87%)
+- Benefits: $279,940 (7.11%)
+- **The Purpose Group LLC is the ESP** — it takes $3.9M of the $4.9M revenue
+
+### 🔴🔴 CLUTCH JUSTICE ARTICLE — SEPTEMBER 13, 2026
+**"MacDowell Preparatory Academy Spends $15,217 a Student. Three Percent Can Do Grade-Level Math."**
+- URL: clutchjustice.com/2026/09/13/macdowell-preparatory-academy-academic-financial-record/
+- **Rita's already covering this!**
+- Key findings from article:
+  - $15,217 per-pupil spending
+  - **3% of students at grade level in math**
+  - $967,964 operating deficit
+  - DPSCD collects 3% authorizer fee (~$113K)
+  - Same fee structure planned for PCA
+
+---
+
+## 16. VERKEYDIA HALL — MACDDOWELL BOARD DEEP DIVE
+- **Current:** Attorney at Scarfone & Geen, P.C. (Madison Heights MI) + Assistant Defender at SADO (Detroit)
+- **Education:** University of Detroit Mercy School of Law (JD, 2015-2018)
+- **MacDowell Board Title:** Director — listed as "Owner and Managing Attorney, Crump Hall of Justice Law firm"
+- **Other Activity:** VP + legal counsel for "Detroit Power" (transitional housing — faced eviction/zoning issues)
+- **BLSA President** at UDM Law — activist background
+- **Phone:** (248) 270-6262 (public per LinkedIn)
+- **🟡 NOTE:** Claimed firm "Crump Hall of Justice" — check if same as "Crump" in Jehan Crump-Gibson (Great Lakes Legal Group). Is there a family connection?
+
+---
+
+## 17. MARTEZ WILLIAMS — MACDOWELL VP
+- **Current:** Vice Principal/Dean of Students + Culture at MacDowell (since Jul 2022)
+- **Prior:** Financial Program Analyst, City of Detroit
+  - Developed FY 2017-2019 Fire Department budgets
+  - "$5M contract management" = his PRIOR City role, not a personal contract
+  - Managed purchasing, requisitions, invoices
+- **🟡 NOTE:** Government financial background before joining Banks' school
+  May have insider knowledge of city procurement processes
+
+---
+
+## 18. WALDEN UNIVERSITY — CREDENTIAL FRAUD REPORTING
+
+**Walden Policy (Student Conduct and Responsibilities, Section 3):**
+> "Misrepresentation of Credentials: Statements made and documents supplied by
+> Walden applicants and students must be complete and accurate. The university
+> will not tolerate any misrepresentation by a student or applicant of past or
+> current academic programs, degrees, or professional accomplishments."
+
+**Banks listed "JD, Michigan State University College of Law, 2010" on his
+doctoral dissertation cover page.** He was never admitted to any bar.
+MSU Law's records should show he attended but was NOT conferred a JD
+(he pled guilty to false statements and was forced to resign from the legislature).
+
+**ACTION:** Report to Walden University:
+- Academic Integrity complaint
+- His dissertation (#12627) contains misrepresented credentials
+- Request investigation and potential degree revocation
+- Contact: Walden academic integrity office or provost
+
+---
+
 *Kevin Mok — September 18, 2026*
 *"He listed a fake J.D. on his doctoral dissertation. The fraud is in the permanent academic record."*
+*"Three percent of his students can do grade-level math while he spends $15K per pupil."*
 *"Every political entity connected to Banks is noncompliant."*
