@@ -318,9 +318,9 @@ while employing a convicted drug trafficker as his financial officer.
 |-------|-------|-----------|----------|
 | **Denise Langford Morris** | Oakland CC (ret) → JAMS | Wrote foreword to Banks' book calling him "Brian Banks, J.D." | Book published evidence |
 | **Vonda Evans** | Wayne 3rd CC (ret) → Vonda's Law | Mentor, deathbed visits, graduation dinner, 2022 endorsement | Book Ch.9, Ch.12 |
-| **Cylenthia Miller** | Wayne 3rd CC | "Mentor," "big sister," deathbed, law school mentorship | Book Ack, Ch.9, Ch.13 |
-| **Tenisha Yancey** | Wayne 3rd CC | Grew up on same street, recruited as successor in HD-1 | Book Ch.13, campaign finance |
-| **Aliyah Sabree** | Wayne 3rd CC | "Aliyah" in BLSA chapter, $80K campaign | Book Ch.8 |
+| **Cylenthia Miller** | Wayne 3rd CC | "Mentor," "big sister," deathbed, law school mentorship. **ON BALLOT NOV 3, 2026.** Gun at DTW (2024), dismissed infant murder (2025, Worthy appealed), practiced law while judge (2026, referred to Bar). **Her attorney on the gun case: TODD PERKINS — Banks' attorney.** | Book Ack, Ch.9, Ch.13; WXYZ reporting |
+| **Tenisha Yancey** | 36th District Court | Grew up on same street, recruited as successor in HD-1. **In 2024, her ONLY campaign expenditure was $383.82 to "Banks Strategy and Consultants" — Banks' LLC.** Sister Chalena = PCA School Leader. | Book Ch.13, TransparencyUSA |
+| **Aliyah Sabree** | Wayne 3rd CC (Family Div) | "Aliyah" in BLSA chapter, $80K campaign. **ALSO ON BALLOT NOV 3, 2026 (special election).** Father Eric = most-sued county official. | Book Ch.8 |
 | **Sean Perkins** | Inkster 22nd Dist | Brother of Banks' attorney Todd Perkins (4 BKs) | Family connection |
 | **Kelly A. Ramsey** | Wayne 3rd CC (Criminal Div) | Daughter Alexis "strongly recommended" Banks to Promise Schools | Daughter is exec dir of org judge co-founded |
 

@@ -861,14 +861,197 @@ to Promise Schools. Alexis is Judge Kelly Ramsey's daughter.
 
 ### IMMEDIATE ACTIONS:
 - 🔴 Add Ramsey cluster to FEDERAL MASTER PACKET (Section 8)
-- 🔴 Add MacDowell takeover timeline to federal packet (shows how Banks
-  acquired public assets through network)
+- 🔴 Add MacDowell takeover timeline to federal packet
 - 🔴 Investigate Ramsey family relationships (Carl, Tarajah, Alexis, Judge Kelly)
 - 🔴 FOIA to DPSCD: MacDowell charter renewal records 2022 (who signed off?)
 - 🔴 Add Wells Stallworth to enabler network (Tier C or D)
-- 🔴 Check LARA for any Wells Stallworth or Children's Center connections to Banks entities
-- 🔴 Pull Promise Schools final 990 from ProPublica (FY 2022) — who was on the board
-  when it dissolved? Did Banks network members infiltrate?
+- 🔴 Check LARA for any Wells Stallworth or Children's Center connections
+- 🔴 Pull Promise Schools final 990 from ProPublica (FY 2022)
+
+---
+
+## ═══════════════════════════════════════════════════
+## BATCH 5: MILLER ELECTION VULNERABILITY — September 18, 2026
+## "46 Days to Election. Three Active Scandals. Todd Perkins as Attorney."
+## ═══════════════════════════════════════════════════
+
+## 24. MILLER IS ON THE BALLOT — NOVEMBER 3, 2026
+
+### Election Details:
+| Field | Detail |
+|-------|--------|
+| Election | November 3, 2026 General Election |
+| Race | Wayne County 3rd Circuit Court (16 seats) |
+| Status | Incumbent seeking 6-year term (current term ends Jan 1, 2027) |
+| Primary | August 4, 2026 — **CANCELED** (not enough candidates to trigger) |
+| Appointed | July 24, 2019 by Gov. Whitmer (replaced Judge Daniel Hathaway) |
+| First elected | November 2020 (245,117 votes) |
+
+### Also on the ballot: **ALIYAH SABREE** — special election for partial term.
+Two network judges on the SAME ballot.
+
+---
+
+## 25. MILLER'S THREE ACTIVE SCANDALS
+
+### SCANDAL 1: Loaded Unregistered Gun at DTW (June 2024)
+- TSA found .380 caliber Smith & Wesson in her purse at Detroit Metro Airport
+- Gun was NOT REGISTERED — she told police she got it "from her brother" in Ohio
+- Charged: checkpoint violation (misdemeanor)
+- Second warrant request: unregistered firearm charge (June 20, 2024)
+- Wayne County Prosecutor Kym Worthy **recused** — cited conflict of interest
+- Case sent to Monroe County Prosecutor Jeffery Yorkey
+- **Outcome:** Pled no contest, 90 days probation, $1,400 fines
+- **Eligible to have case removed from her record**
+- **🔴🔴 HER ATTORNEY ON THE GUN CASE: TODD PERKINS** — BANKS' ATTORNEY
+  - Same Todd Perkins who is under AGC complaint for UPL facilitation
+  - Same Todd Perkins with 4 personal bankruptcies
+  - Same Todd Perkins whose brother Sean is a judge
+
+**Source:** WXYZ 7 News Detroit (Ross Jones reporting)
+
+### SCANDAL 2: Dismissed Infant Murder Case (2025)
+- Miller dismissed homicide + child abuse charges against Charles Evans
+  (accused of killing his 9-month-old daughter Kinsley in 2023)
+- Reason: body camera evidence not turned over to defense by prosecutors
+- **Prosecutor Kym Worthy**: "It is outrageous that the judge would blame the
+  outcome of the case on the prosecution. In all of my years of practice I have
+  never seen a judge behave like this."
+- Worthy vowed appeal. Said Miller "displayed a bias throughout the trial."
+- Worthy also said **Miller should have recused** because she was once represented
+  by an attorney who works with the defense lawyer.
+- **That's the same conflict pattern** — Perkins represents Miller AND Banks.
+  Cases that touch Banks' network could land before Miller, unrecused.
+
+**Source:** WXYZ 7 News Detroit (Ross Jones reporting)
+
+### SCANDAL 3: Tried to Practice Law While a Judge (June 2026)
+- Miller appeared at 54-B District Court in East Lansing to represent
+  a young woman she once was guardian of (described as "like my daughter")
+- The woman was charged with operating while impaired (OWI) + other offenses
+- **Judge Amy Greenwalt** called Miller's actions **"wholly improper"**
+- Greenwalt: "It could raise the appearance of impropriety, you using our office
+  to speak with the prosecuting attorney."
+- Greenwalt refused to let Miller proceed and said: **"I'm sorry to say, I have
+  a duty now to report this to the (Michigan) State Bar."**
+- It is unclear if Greenwalt's referral to Bar or JTC was actually filed
+
+**Source:** WXYZ 7 News Detroit (Ross Jones reporting)
+
+### THE PATTERN:
+1. Gun case → uses Perkins as attorney (Banks' network)
+2. Murder dismissal → Worthy says should have recused over attorney conflict
+3. OWI appearance → another judge says "wholly improper," refers to Bar
+4. All while JTC complaints are pending from Kevin Mok
+5. All while she's on the November 2026 ballot
+
+---
+
+## 26. 🔴🔴 BOMBSHELL: YANCEY STILL PAYING BANKS IN 2024
+
+### TransparencyUSA — Committee to Elect Tenisha Renee Yancey for District Court Judge
+
+**2024 Election Cycle Data:**
+- Total Contributions: $384
+- Total Expenditures: $384
+- **SOLE EXPENDITURE: $383.82 to "Banks Strategy and Consultants" (ENTITY)**
+- **SOLE CONTRIBUTION: $383.82 from Tenisha Yancey (INDIVIDUAL)**
+
+**Translation:** In 2024, Yancey's ONLY campaign financial activity was paying
+Banks' LLC $383.82 for "consulting." Yancey put her own money in and sent it
+straight to Banks. This is AFTER:
+- Banks' 2017 felony conviction
+- Banks' 2022 exposé by Elrick
+- Banks' 2023 "Back to Fool" exposé
+- Banks' known JTC/Bar complaints (filed Aug-Sep 2026)
+
+**This is documented, public campaign finance proof that Yancey maintained a
+financial relationship with Banks through 2024 — 7 years after his conviction.**
+
+Yancey's term: 36th District Court, expires Jan 1, 2029. NOT up in 2026.
+
+---
+
+## 27. ELECTION MAP — NOVEMBER 3, 2026
+
+### Network Judges on the November 2026 Ballot:
+
+| Judge | Race | Type | Vulnerability |
+|-------|------|------|---------------|
+| **Cylenthia Miller** | 3rd Circuit (16 seats) | Re-election, 6-year term | 🔴 HIGHEST — gun case, murder dismissal, OWI impropriety, JTC complaints, Perkins as attorney |
+| **Aliyah Sabree** | 3rd Circuit (partial term) | Special election | 🔴 HIGH — father Eric (40+ federal cases), BLSA chapter with Banks, JTC complaint |
+
+### Network Judges NOT on the 2026 Ballot:
+
+| Judge | Court | Term Ends | Next Election |
+|-------|-------|-----------|--------------|
+| Tenisha Yancey | 36th District | Jan 1, 2029 | Nov 2028 |
+| Adam Sabree | Inkster 22nd District | ? | TBD |
+| Sean Perkins | Inkster 22nd District | ? | TBD |
+| Kelly Ramsey | 3rd Circuit | ? | TBD |
+
+### STRATEGY: Miller Is the Entry Point
+
+Miller is the **easiest to break** because:
+1. She's on the ballot in 46 days (Nov 3, 2026)
+2. She has three public scandals already covered by WXYZ
+3. Her OWN attorney (Perkins) is under AGC complaint
+4. Prosecutor Kym Worthy has already publicly clashed with her
+5. Another judge (Greenwalt) has already referred her to the Bar
+6. She is the most documented Banks enabler in the book
+7. Judicial elections are low-information races — voters follow the news
+
+**Once Miller's network connections become public, investigators and voters
+naturally follow the threads to Yancey, Sabree, Perkins, and the rest.**
+
+---
+
+## 28. OTHER LITIGANTS DESERVE TO KNOW
+
+### The Principle:
+If these judges are a network that protects Banks, then OTHER people who've had
+cases before these judges may have been harmed by undisclosed conflicts.
+
+### Potential Affected Populations:
+
+**Before Judge Miller (3rd Circuit, Family Division/Juvenile):**
+- Parents in custody cases where Miller's connections weren't disclosed
+- Defendants in criminal cases (like the dismissed murder case)
+- Any case where Perkins Law Group appeared before Miller (automatic conflict)
+- Juvenile cases — Miller presides over Family Division Juvenile Section
+
+**Before Judge Yancey (36th District Court):**
+- Criminal defendants, traffic cases, landlord-tenant
+- Anyone where Banks Strategy & Consultants had a stake
+- Sister Chalena runs PCA — any case involving PCA families
+
+**Before Judge Aliyah Sabree (3rd Circuit, Family Division):**
+- Custody cases in Wayne County
+- Father is Treasurer — any case involving tax foreclosures, Land Bank
+- Any case where Eric Sabree is a party (40+ federal suits)
+
+**Before Judge Adam Sabree (Inkster 22nd District):**
+- Cases in Inkster — connected to Metro Property Group?
+- Woodward Property Group connections
+
+**Before Judge Sean Perkins (Inkster 22nd District):**
+- Any case where brother Todd appeared as attorney (automatic conflict)
+- Any case involving Banks entities
+
+### HOW TO REACH OTHER LITIGANTS:
+1. **Bowles v. Sabree plaintiffs** — already fighting Sabree, represented by Kavanaugh
+2. **Fakhreddine v. Sabree** — active 6th Circuit appellant
+3. **Prosecutor Kym Worthy** — already clashed with Miller publicly, twice
+4. **WXYZ investigative team (Ross Jones)** — already covering Miller's scandals
+5. **ML Elrick** — already covering Banks, has full evidence package
+6. **Rita Williams / Clutch Justice** — already covering MacDowell finances
+7. **Court-appointed defense attorneys** who've appeared before Miller/Yancey/Sabree
+8. **Wayne County Family Court litigants** — Miller and Aliyah Sabree both in Family Division
+
+### THE MULTIPLIER EFFECT:
+Every litigant who files a recusal motion or judicial misconduct complaint
+adds another data point to the JTC investigation. The JTC can't ignore
+a pattern across multiple independent complainants.
 
 ---
 
