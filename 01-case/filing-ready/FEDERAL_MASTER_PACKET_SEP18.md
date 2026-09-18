@@ -47,20 +47,23 @@
 ## TABLE OF CONTENTS
 
 1. Executive Summary — The Network in One Page
-2. **⚡ POWER MAP: Who Has Institutional Power to Protect This Enterprise**
-3. **⚡ ALREADY IN YOUR SYSTEMS: Active Investigations & Prosecutions**
-4. The Operational Core: Banks + Holland as One Cash-Handling Unit
-5. The Sabree Dynasty (Active Federal Litigation)
-6. BMF/Drug Nexus (Your Own Case, USAO)
-7. The Bench: Judges Who Knew and Didn't Report
-8. The Ombudsman Problem: Dagnogo's Exit
-9. Dark Money Pipeline
-10. Charter School Enterprise — How Banks Inherited a Functioning School
-11. Mail Fraud & Obstruction (USPS OIG)
-12. Entity Map — All Known Entities
-13. Money Flow — Inner Link Graphics Closed Loop
-14. Evidence Index & Exhibits
-15. Recommendations by Agency
+2. **⚡ HOW SILOING ENABLED THIS — Why You Need One Packet, Not Eight**
+3. **⚡ POWER MAP — Who Has Institutional Power to Protect This Enterprise**
+4. **⚡ ALREADY IN YOUR SYSTEMS — Active Investigations & Prosecutions**
+5. The Principal: Brian Roderick Banks + Operational Core (Banks/Holland Unit)
+6. The Sabree Dynasty (Active Federal Litigation + FBI Scrutiny)
+7. BMF/Drug Nexus (Your Own Case, USAO)
+8. The Bench: Judges Who Knew and Didn't Report
+9. Court Capture: How a 50,000-Case Backlog Becomes a Weapon
+10. The Ombudsman Problem: Dagnogo's Golden Parachute
+11. Dark Money Pipeline
+12. Charter School Enterprise — How Banks Inherited a Functioning School
+13. The Extraction Geography — Every Dollar Leaves Detroit
+14. Mail Fraud & Obstruction (USPS OIG)
+15. Entity Map — All Known Entities
+16. Money Flow Diagram + Existing Investigations & Allies
+17. Evidence Index & Exhibits
+18. Recommendations by Agency
 
 ---
 
@@ -104,7 +107,69 @@ extraction point feeds the same network. Every exit leads to the same suburbs.**
 
 ---
 
-## 2. ⚡ POWER MAP — WHO HAS INSTITUTIONAL POWER TO PROTECT THIS ENTERPRISE
+## 2. ⚡ HOW SILOING ENABLED THIS — WHY YOU NEED ONE PACKET, NOT EIGHT
+
+This network did not succeed because its members were sophisticated. It
+succeeded because your agencies don't talk to each other, and the network
+learned to operate in the gaps between your jurisdictions.
+
+### What Each Agency Sees In Isolation:
+
+| Agency | What You See | What You Don't See |
+|--------|-------------|-------------------|
+| **DOE OIG** | A charter school superintendent with bad test scores | That he's an 8-time felon with a fake J.D., that his financial officer is a convicted drug trafficker, that 3 sitting judges chair his school boards, and that the same CPA firm appears across network entities |
+| **FBI Detroit** | An old wiretap intercept from Operation Northern Hook | That the man on the wiretap now runs two schools worth $7M/yr in public funds, employs a BMF-connected drug trafficker, and has 6 judges providing institutional cover |
+| **DEA Detroit** | A closed BMF case (Tonesa Welch, D-22) from 2008 | That her step-nephew is running federally funded schools with her convicted-trafficker in-law as financial officer, and endorsed her book while receiving Title I funds |
+| **IRS CI** | A dissolved charity (Right Turn Project) that never filed | That the same operator now controls a $5M charter school CMO, a new 501(c)(3), and a dark-money nonprofit — all registered at two addresses he shares with a convicted felon |
+| **USAO** | Multiple Sabree foreclosure cases in your docket | That the Treasurer's son was in-house counsel for a RICO-accused fraud operation exploiting the same pipeline, then managed litigation for dad's office, and is now a judge |
+| **FinCEN** | SARs (if filed) from banks handling Banks/Holland accounts | That the underlying money flows through a charter school → private LLC → trust → HELOC pipeline, with a nominee felon handling cash across every entity |
+| **MI AG** | Campaign finance non-compliance referrals (PAC fines) | That the same network of noncompliant committees shares a vendor (Inner Link, $98K), a treasurer (Holland), and is run by a man who also controls two charter schools and a nonprofit |
+| **USTP** | Holland's serial bankruptcies | That he may have hidden a jointly-held property (Newcastle Rd JTWRS with Banks since 2007) across three bankruptcy filings — federal bankruptcy fraud — while serving as PAC treasurer from prison |
+| **JTC** | Individual judicial misconduct complaints | That the complaints describe a NETWORK of 7 judges who all connect to the same convicted felon, and that the pattern is institutional capture, not individual bad acts |
+
+### How the Network Exploits the Silos:
+
+**1. Different agencies, different databases, no cross-reference.**
+Banks' IRS problems live at IRS. His school problems live at DOE OIG.
+His judges live at JTC. His campaign finance problems live at MI AG.
+His drug-trafficker employee lives at DEA. His mail fraud lives at USPS OIG.
+No single agency sees the full enterprise. That is by design — not
+Banks' design, but a structural feature of federal enforcement that
+he has benefited from for 14 years.
+
+**2. Each agency sees a minor or mid-level violation in their silo.**
+A dissolved charity that didn't file? Low priority for IRS. Campaign finance
+fines? State-level, AG queue. A school superintendent with bad credentials?
+DOE OIG referral, might take years. A mail carrier forging signatures? One
+of thousands of OIG cases. Individually, none of these triggers an emergency
+response. **Together, they describe a RICO enterprise operating across every
+institution that touches Detroit residents' lives.**
+
+**3. The network installed its own people in oversight positions.**
+- **Courts:** 6 judges with undisclosed ties — they ARE the justice system
+- **Schools:** An ombudsman (Dagnogo) who authorized the school then moved
+  to the office that handles complaints about it
+- **Treasury:** The Treasurer's family buys properties at his own auctions;
+  his son went from lawyering for a fraud operation to sitting on the bench
+- **State AG:** An Assistant AG (Moreland) sits on the PCA development team —
+  the same AG office that received the campaign finance noncompliance referrals
+- **Elections:** Miller and Aliyah Sabree are on the November 2026 ballot.
+  If they win, they're protected for 6 more years.
+
+**4. The cross-reference reveals the RICO pattern.**
+When you see that the same convicted felon (Banks) connects to the same
+drug trafficker (Holland), the same judges (Miller, Yancey, Sabree), the
+same vendor (Inner Link, $98K), the same CPA pattern, the same campaign
+finance noncompliance, the same foreclosure pipeline, and the same
+geographic extraction from Detroit to the suburbs — the individual
+violations become predicate acts in an ongoing criminal enterprise.
+
+**This packet exists because no single agency would ever see this pattern.
+The network depends on that. This document breaks the silo.**
+
+---
+
+## 3. ⚡ POWER MAP — WHO HAS INSTITUTIONAL POWER TO PROTECT THIS ENTERPRISE
 
 Federal investigators: this is not just a con man running a school. This is
 a network where **people in current positions of governmental power** have
@@ -186,7 +251,7 @@ the curtain — as PAC treasurer, nonprofit officer, and trust successor.
 
 ---
 
-## 3. ⚡ ALREADY IN YOUR SYSTEMS — ACTIVE INVESTIGATIONS & PROSECUTIONS
+## 4. ⚡ ALREADY IN YOUR SYSTEMS — ACTIVE INVESTIGATIONS & PROSECUTIONS
 
 Federal investigators: you don't need to build these cases from scratch.
 Several threads of this network are **already under active investigation,
@@ -254,7 +319,7 @@ everything in this packet.** He has received a full evidence thumb drive.
 
 ---
 
-## 4. THE PRINCIPAL: BRIAN RODERICK BANKS
+## 5. THE PRINCIPAL: BRIAN RODERICK BANKS
 
 | Field | Detail |
 |-------|--------|
@@ -282,7 +347,7 @@ everything in this packet.** He has received a full evidence thumb drive.
 
 ---
 
-## 3. SUBGRAPH A: HOLLAND/BANKS FINANCIAL CORE
+## 5A. OPERATIONAL CORE: HOLLAND/BANKS FINANCIAL UNIT
 
 ### Joseph Holland Jr.
 | Field | Detail |
@@ -312,7 +377,7 @@ Holland filed BK in 2009 and twice in 2014 (from prison). He held Newcastle as J
 
 ---
 
-## 4. SUBGRAPH B: SABREE/TREASURER AXIS
+## 6. THE SABREE DYNASTY (Active Federal Litigation + FBI Scrutiny)
 
 ### Eric R. Sabree — Wayne County Treasurer (since Apr 2016)
 - Also: Chairman, Wayne County Land Bank
@@ -375,7 +440,7 @@ more institutional power.
 
 ---
 
-## 5. SUBGRAPH C: BMF/DRUG NEXUS
+## 7. BMF/DRUG NEXUS (Your Own Case, USAO)
 
 ### Tonesa Welch (née Banks) — Banks' Step-Aunt
 | Field | Detail |
@@ -398,7 +463,7 @@ while employing a convicted drug trafficker as his financial officer.
 
 ---
 
-## 6. SUBGRAPH D: JUDICIAL ENABLER NETWORK
+## 8. THE BENCH: Judges Who Knew and Didn't Report
 
 ### Judges with documented knowledge of Banks' fraud who failed to report:
 
@@ -427,7 +492,60 @@ could land before one of these judges. None has recused.**
 
 ---
 
-## 8. THE OMBUDSMAN PROBLEM: DAGNOGO'S GOLDEN PARACHUTE
+## 9. COURT CAPTURE — HOW A 50,000-CASE BACKLOG BECOMES A WEAPON
+
+Wayne County's 3rd Circuit Court has one of the largest caseloads in the
+nation. At any given time, tens of thousands of cases are pending. For
+most residents — overwhelmingly Black, overwhelmingly low-income — this
+means functionally that they will never get a trial.
+
+### The Mechanism:
+
+**Step 1: The backlog forces pleas and settlements.**
+When a defendant or litigant faces years of waiting before a hearing,
+the rational choice is to accept whatever deal is offered — even if it's
+detrimental. A parent in a custody dispute accepts unfavorable terms rather
+than wait 18 months. A criminal defendant pleads to a lesser charge rather
+than sit in jail awaiting trial. A homeowner accepts foreclosure rather
+than fight the county for years. The backlog IS the punishment.
+
+**Step 2: The judges control who waits and who moves.**
+Judicial scheduling discretion means that a judge can accelerate cases
+for connected parties and bury cases for everyone else. When the judge
+is part of the network, the network's cases move. Everyone else waits.
+
+**Step 3: The judges are the network.**
+This packet documents 6 sitting judges with undisclosed connections to
+the Banks enterprise. They sit in the courts where:
+- **Custody cases** involving Detroit children are heard (Aliyah Sabree, Family Division)
+- **Criminal cases** are tried (Kelly Ramsey, Criminal Division)
+- **Civil cases** including foreclosure disputes are adjudicated
+- **Any case** involving Banks, his schools, his entities, or his network could be assigned
+
+None has filed a recusal. None has disclosed the connections documented here.
+
+**Step 4: The alternative to the courts is the Ombudsman.**
+A resident who wants to complain about the system goes to the Detroit
+Ombudsman. That office is now held by Victoria Dagnogo — who authorized
+Banks' second school before taking the position. Her term runs through 2035.
+
+### The Result:
+Detroit residents are captive to a system where:
+- The schools extract per-pupil funding through a felon's LLC (3% math proficiency)
+- The courts are staffed with network judges and paralyzed by backlog (forced pleas)
+- The treasury seizes their homes and lets the Treasurer's family buy them (FBI investigated)
+- The complaints office is run by someone who helped create the problem (10-year term)
+- Every institution that should protect them instead captures them
+
+**This is not corruption in the traditional sense of individual bad acts.
+This is institutional capture — the installation of network members at
+every chokepoint where a resident might seek accountability.
+The system doesn't fail these residents. The system works exactly as
+the network designed it to work.**
+
+---
+
+## 10. THE OMBUDSMAN PROBLEM: DAGNOGO'S GOLDEN PARACHUTE
 
 ### Victoria Dagnogo — Detroit Ombudsman (10-year term through 2035)
 
@@ -450,7 +568,7 @@ could land before one of these judges. None has recused.**
 
 ---
 
-## 9. SUBGRAPH E: DARK MONEY PIPELINE
+## 11. DARK MONEY PIPELINE
 
 ### Inner Link Graphics — $98,291 Closed Loop (7 Committees)
 
@@ -490,7 +608,7 @@ Banks sits on House Insurance Committee
 
 ---
 
-## 8. SUBGRAPH F: CHARTER SCHOOL ENTERPRISE
+## 12. CHARTER SCHOOL ENTERPRISE — How Banks Inherited a Functioning School
 
 ### The Purpose Group LLC (CMO)
 - **Formed:** November 14, 2024
@@ -555,7 +673,77 @@ He kept the enrollment. He replaced the management with himself.
 
 ---
 
-## 9. SUBGRAPH G: MAIL FRAUD & OBSTRUCTION (USPS OIG)
+## 13. THE EXTRACTION GEOGRAPHY — EVERY DOLLAR LEAVES DETROIT
+
+This is not a Detroit corruption scandal. This is a **suburban extraction
+operation** that uses Detroit's institutions as the mechanism.
+
+### Where the Network Lives vs. Where They Operate:
+
+| Person | Role | Operates In | Lives/Based In |
+|--------|------|------------|---------------|
+| **Brian Banks** | School superintendent, charter operator | Detroit (MacDowell, PCA) | **Grosse Pointe Woods** (1968 Severn Rd) |
+| **Joseph Holland** | PAC treasurer, nonprofit officer, trust successor | Detroit entities | **Harper Woods** (21456 Newcastle Rd) |
+| **Todd Perkins** | Banks' attorney | Detroit (615 Griswold) | Birmingham-area practice |
+| **Vonda Evans** | Retired judge, 2022 endorser | Wayne 3rd Circuit (retired) | **Southfield** (Vonda's Law PLLC) |
+| **Adam Sabree** | Judge, former Metro PG in-house counsel | Inkster 22nd District | Previously **Birmingham** (Metro Property Group) |
+| **Metro Property Group** | RICO-accused fraud operation | Detroit foreclosed homes | **Dearborn** (offices) |
+
+### The Dollar Flow:
+
+```
+    DETROIT (99.2% Black, $31K median income)
+    ═══════════════════════════════════════════
+    
+    MacDowell students (362 children):
+    State aid  →  $4.9M  →  Purpose Group LLC  →  $3.9M  →  Banks (GPW)
+    
+    Tax-delinquent homeowners:
+    Home  →  Foreclosure  →  Tax auction  →  Sabree family purchase  →  Flip
+                                              (while dad RUNS the auction)
+    
+    Foreign investors (Metro Property Group):
+    $40K-$50K per home  →  Metro PG (Dearborn)  →  Uninhabitable $500 homes
+                            Adam Sabree, in-house counsel
+    
+    Campaign donors:
+    Donations  →  Inner Link Graphics ($98K)  →  ???
+                  (owner unknown, address unknown)
+    
+    Right Turn Project donors + auto insurance lobby:
+    $20K+  →  Right Turn Project  →  Holland's property  →  $0 reported
+    
+    ═══════════════════════════════════════════
+    GROSSE POINTE / HARPER WOODS / SOUTHFIELD / BIRMINGHAM / DEARBORN
+    (wealthy, majority-white surrounding ring)
+```
+
+### The Pattern:
+Every extraction point in this network takes value FROM Detroit residents
+and moves it TO the suburban ring:
+
+- **Per-pupil funding** for 362 Black children → Banks' Grosse Pointe home
+  via his private LLC (children get 3% math proficiency in return)
+- **Tax-foreclosed homes** from Detroit's poorest neighborhoods → Sabree
+  family members who buy at dad's auctions (FBI investigated 2019)
+- **Foreign investor capital** → Metro Property Group in Dearborn, where
+  Adam Sabree lawyered for a company flipping $500 houses for $50,000
+- **Charitable donations** → Right Turn Project at Holland's Harper Woods
+  property ($0 reported to IRS)
+- **Campaign funds** → Inner Link Graphics (owner unknown — investigate)
+
+**Detroit is the plantation. Its residents — students, homeowners, litigants,
+taxpayers — are the captured population. The value of their schools, homes,
+legal rights, and tax dollars flows outward to the network members who live
+in the affluent surrounding communities.**
+
+**The children are not failing at MacDowell (3% math). They are being
+warehoused. Their per-pupil funding is the crop. The LLC is the gin.
+The suburbs are the manor house.**
+
+---
+
+## 14. MAIL FRAUD & OBSTRUCTION (USPS OIG)
 
 ### Leon A. Smith — USPS Mail Carrier, Harper Woods PO
 - **OIG Cases:** #174517, #202990, #208322
@@ -574,7 +762,7 @@ He kept the enrollment. He replaced the management with himself.
 
 ---
 
-## 10. ENTITY MAP
+## 15. ENTITY MAP
 
 | # | Entity | Type | Agent/Officer | Status | Key Fact |
 |---|--------|------|---------------|--------|----------|
@@ -593,7 +781,7 @@ He kept the enrollment. He replaced the management with himself.
 
 ---
 
-## 11. MONEY FLOW DIAGRAM
+## 16. MONEY FLOW DIAGRAM
 
 ```
                     AUTO INSURANCE LOBBY
@@ -637,7 +825,7 @@ He kept the enrollment. He replaced the management with himself.
 
 ---
 
-## 12. EXISTING INVESTIGATIONS & ALLIES IN THE SYSTEM
+## 16A. EXISTING INVESTIGATIONS & ALLIES IN THE SYSTEM
 
 ### Active Federal Cases Touching This Network:
 | Case | Parties | Agency | Status |
@@ -662,7 +850,7 @@ He kept the enrollment. He replaced the management with himself.
 
 ---
 
-## 13. EVIDENCE INDEX
+## 17. EVIDENCE INDEX
 
 ### Documents Available on Request:
 | # | Document | Source | Status |
@@ -687,7 +875,23 @@ He kept the enrollment. He replaced the management with himself.
 
 ---
 
-## 14. RECOMMENDATIONS BY AGENCY
+## 18. RECOMMENDATIONS BY AGENCY
+
+> **A NOTE ON CROSS-REFERENCING:** Every agency below is receiving the same
+> packet. This is intentional. The network survived for 14 years because
+> each agency processed its piece in isolation. FBI had the wiretap. DOE OIG
+> had the school complaint. IRS had the dissolved charity. AG had the campaign
+> fines. JTC had the individual judicial complaints. DEA had the closed BMF
+> case. None of you cross-referenced because you are not designed to.
+>
+> I am asking each of you to do one thing before deciding this is someone
+> else's problem: **check your own systems for the names in this packet.**
+> Search for Banks, Holland, Sabree, Welch, Perkins, Inner Link Graphics,
+> Right Turn Project, Purpose Group, Metro Property Group. If you find hits,
+> you already have a piece of this. This packet gives you the rest.
+>
+> If you coordinate with even ONE other agency on this list, the pattern
+> becomes undeniable. That is why every agency gets the same document.
 
 ### FBI Detroit (Existing referral — supplement)
 - RICO predicate acts: UPL (continuing), mail fraud, wire fraud, bankruptcy fraud
@@ -742,6 +946,23 @@ He kept the enrollment. He replaced the management with himself.
 - Banks 97-45020: Previously unknown 3rd BK
 - Perkins: 4 BKs while practicing law as Banks' attorney
 - Network-wide pattern: 28 bankruptcies across 7 individuals
+
+### ⚠️ TIME-SENSITIVE: ELECTION DEADLINES
+
+Two network judges are on the ballot **November 3, 2026**:
+
+| Judge | Election | What Happens If They Win |
+|-------|----------|-------------------------|
+| **Cylenthia Miller** | Wayne 3rd Circuit retention | 6 more years on the bench. Current scandals: gun at DTW (2024), dismissed infant murder case (Worthy appealed, 2025), practicing law while serving as judge (2026, referred to Bar). Her defense attorney on the gun case was Todd Perkins — Banks' attorney. |
+| **Aliyah Sabree** | Wayne 3rd Circuit special election | Family Division — hears custody cases involving Detroit children. Father is the most-sued county official in Michigan. She is the third Sabree in institutional power (father = Treasurer, brother = judge, she = judge). |
+
+**If either wins before this network is exposed, they are protected for another
+6-year term.** The JTC process is slow. The election is 46 days away.
+
+Any action your agency takes before November 3 has a different impact than
+any action taken after. The voters of Wayne County deserve to know before
+they vote. Elrick (Free Press) can publish. But your agencies control whether
+this reaches the level of formal investigation that triggers accountability.
 
 ---
 
