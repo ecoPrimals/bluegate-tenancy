@@ -194,10 +194,16 @@
 - Wayne ROD search, PACER, social media
 - Banks' proxy? Holland's family member?
 
-### 4F. Inner Link Graphics — LARA + Owner ID
-- Who owns Inner Link Graphics?
-- Is it a Banks network member?
-- $98K from 7 committees to one vendor = who's at the other end?
+### 4F. Inner Link Graphics — ✅ OWNER IDENTIFIED
+- **Owner: Larry Thomas Jr.** — "The Inner Link, LLC"
+- Based in Detroit, operating since 2004
+- LinkedIn: linkedin.com/in/larrythomasjr
+- Specialties: printing, graphic design, promotions for small businesses, nonprofits, faith-based orgs
+- Also works with NAAAHR (National Association of African Americans in Human Resources)
+- The poster is Janelle D. Thomas (PHR) — likely family member (same surname)
+- $98,291 from 7 Banks-network committees (2017-now, TransparencyUSA confirmed)
+- 🔴 NEXT: LARA search for "The Inner Link LLC" — get formation date, registered agent
+- 🔴 NEXT: Is Larry Thomas connected to Banks personally? Social media cross-ref
 
 ---
 
