@@ -46,9 +46,9 @@ I only pulled the blanket over my head tighter, hoping it would be a silent sign
 
 My head only throbbed more. Thoughts swirled, my stomach twisted into knots, the sensation of feeling closed in only grew more foreboding. I began to feel hot, whipping the covers away.
 
-"I gotta get out!" seemed to fly from my mouth on their own; and in total disregard to her [...] jumped up.
+"I gotta get out!" seemed to fly from my mouth on their own; and in total disregard to her warnings, I jumped up.
 
-Alarmed, Maria looked on, with a quizzical expression across her face. "You can't go any[...]" blurted out, as if I had forgotten I was in federal prison, and this wasn't some camp or rehab t[...] leave at free will.
+Alarmed, Maria looked on, with a quizzical expression across her face. "You can't go anywhere," she blurted out, as if I had forgotten I was in federal prison, and this wasn't some camp or rehab that you could leave at free will.
 
 "Yeah, you don't want to go out there," Angie replied.
 
@@ -80,7 +80,7 @@ Victorville Federal Camp didn't have any two gates or any guard towers. The deso
 
 I've always hated math and can't live without a calculator, but I couldn't help but try to figure out how many days were left. Fifty-six months, twelve months in a year, how many times could twelve divide evenly into fifty-six? My brain seemed to jump from number to number, without any real sense or correlation. There were 365 days in a year, so for at least a thousand-something nights, I would have to return to that bunk. These were my thoughts as the sand caressed my face. With a deep breath, I took one last look at my surroundings before retreating.
 
-The following day, I finally awoke in a calm mental state to find myself alone. My fellow l[...] had already awoken and headed out on their daily routines, leaving me behind to find my ow[...] at my feet, I found someone had left a small tube of toothpaste, a toothbrush, and soap. T[...] someone knew that the first thing I would want to do is wash the taste of yesterday from m[...] gums. I found my way down to the showers, and in one of the small stalls, I quickly washe[...]
+The following day, I finally awoke in a calm mental state to find myself alone. My fellow inmates had already awoken and headed out on their daily routines, leaving me behind to find my own way. Looking down at my feet, I found someone had left a small tube of toothpaste, a toothbrush, and soap. To think that someone knew that the first thing I would want to do is wash the taste of yesterday from my gums. I found my way down to the showers, and in one of the small stalls, I quickly washed
 
 <!-- page003 -->
 
@@ -144,11 +144,11 @@ I shook my head as I bit into the dry sandwich, washing it down with the apple-c
 
 "I'll be fine," I said aloud, without giving Blackie or anyone else the impression that I was worried or scared of the implications of ending up in the warehouse or any other dreadful job assignment no one wanted. I quickly finished the bitter-tasting apple and scarfed down the rest of my sandwich before getting up from the table and trotting away.
 
-I found my way down the courtyard into one of the administrative buildings, where I [...] coordinator Malcolm Joe tucked away in his office. He was grappling with a stack of paperwor[...] his desk. I knocked on the door and he quickly ushered me in.
+I found my way down the courtyard into one of the administrative buildings, where I found the job coordinator Malcolm Joe tucked away in his office. He was grappling with a stack of paperwork on his desk. I knocked on the door and he quickly ushered me in.
 
 "New here?"
 
-"Yes," I replied shyly as I moved closer. He waved toward the two chairs facing opposite [...] desk.
+"Yes," I replied shyly as I moved closer. He waved toward the two chairs facing opposite his desk.
 
 "Here, have a seat. Name?"
 
@@ -204,7 +204,7 @@ My transformation that came about during my fifty-seven months in prison—partl
 
 My statement that Terry and Meech "got me into this life" was bullshit. A part of me knew it, but mopping those floors, instead of cleaning up the goods on the showroom floor of Louis Vuitton with my wads of cash, and sleeping in a cot in a prison dorm, instead of a king-sized bed in my Mulholland Drive mansion, had me looking for someone to blame.
 
-Over many months, Sam got me to see that I had no one to blame but myself. "You we[...] cocaine for decades before you got tangled up with the Flenory brothers," Sam pointed ou[...] was easy to bullshit myself, it was hard to bullshit a guy who had access to detailed court r[...] confessions from my guilty plea. Sam's main gift to me was that he held a mirror up to t[...] coming out of my mouth. I had no choice but to look at myself straight in the mirror.
+Over many months, Sam got me to see that I had no one to blame but myself. "You were selling cocaine for decades before you got tangled up with the Flenory brothers," Sam pointed out. It was easy to bullshit myself, it was hard to bullshit a guy who had access to detailed court records and confessions from my guilty plea. Sam's main gift to me was that he held a mirror up to the truth coming out of my mouth. I had no choice but to look at myself straight in the mirror.
 
 <!-- page006 -->
 
@@ -238,11 +238,11 @@ Now as I started my bid, I would be sent to a place that I had partially lost fa
 
 "Come, let me pray for you." He had led me to kneel just before the cross in the front of the room and quietly prayed for me, almost as if in a whisper only he, God, and I could hear.
 
-"I just need you to tidy up around here and make sure you sweep and polish the floors. O[...] done, I won't make much of a fuss," he whispered.
+"I just need you to tidy up around here and make sure you sweep and polish the floors. Once you're done, I won't make much of a fuss," he whispered.
 
 "I can do that," I replied.
 
-"Good, I'm sure if God chose for you to be here, it was for a good reason." He had smirked away, leaving me to look at the room, which had a few pews, while the walls were lined with qu[...] faith and bulletins about how to manage anger and depression.
+"Good, I'm sure if God chose for you to be here, it was for a good reason." He had smirked away, leaving me to look at the room, which had a few pews, while the walls were lined with quotes of faith and bulletins about how to manage anger and depression.
 
 <!-- page007 -->
 
@@ -348,7 +348,7 @@ It's like a light bulb went off in my head the second after Robin said it. "So w
 
 She paused as if the idea had never occurred to her before adding, "Hell yeah! We should do it. We can go in, split up, and act like we're browsing. That way, they can't watch us both."
 
-A part of me wants to say it was a joke, but here she was helping me plot this grand heist. Realistically, I knew it wouldn't make us any real money, but it was a start. From there, we would spend some weekends going to different stores and picking up a few extra items that didn't make it to the register, always buying some random item here and there to throw the salesgirl off. Sometimes we'd wear the [...]
+A part of me wants to say it was a joke, but here she was helping me plot this grand heist. Realistically, I knew it wouldn't make us any real money, but it was a start. From there, we would spend some weekends going to different stores and picking up a few extra items that didn't make it to the register, always buying some random item here and there to throw the salesgirl off. Sometimes we'd wear the
 
 <!-- page011 -->
 
@@ -448,13 +448,13 @@ While he headed down the road, I reached into my purse and pulled out a small ba
 
 Crack was just starting to hit in the 1980s and it was everywhere. Up until meeting Harold, I had never done any drugs outside of alcohol. Soon after having met him, he introduced me to his world. He would bring rolled-up joints of marijuana; he'd teach me how to break down lines of coke. This opened me up to experiment with whatever other drug I could get my hands on. He would bring one thing, and I would go out and find something stronger.
 
-Despite our apparent penchant for doing drugs and partying, Harold and I also shared a common interest in making money and wearing designer clothes. He would eventually buy me some of my first designer bags and shoes. While he spent his day out on the streets hustling, I would head to[...] return home to care for Marlon, but that didn't stop me from wanting to be involved.
+Despite our apparent penchant for doing drugs and partying, Harold and I also shared a common interest in making money and wearing designer clothes. He would eventually buy me some of my first designer bags and shoes. While he spent his day out on the streets hustling, I would head to work and return home to care for Marlon, but that didn't stop me from wanting to be involved.
 
 "I know some guys interested in getting some of that stuff you have."
 
-He would sit quietly as I pitched him on a potential customer he could connect w[...] reluctantly replying, "Yeah, all right. Yeah."
+He would sit quietly as I pitched him on a potential customer he could connect with, reluctantly replying, "Yeah, all right. Yeah."
 
-To avoid an argument or debate, he'd get up and head out the door with me. Just like with R[...] always itching to be involved in something to make a few extra dollars. Doubt or fear never[...]
+To avoid an argument or debate, he'd get up and head out the door with me. Just like with Robin, I was always itching to be involved in something to make a few extra dollars. Doubt or fear never stopped me.
 
 <!-- page014 -->
 
@@ -482,7 +482,7 @@ Harold had driven me all the way over to his house that night and I was ready to
 
 "I just want to go ..."
 
-Right before I could finish, he swung his fist and began shoving me out the door. Harold [...] detached second floor, which could only be accessed by a steep flight of stairs around back in [...] of his family home. As he pushed me out the door while punching me, I tried to hold on, fr[...] plummet down the staircase. The whole time, I was hoping his mother would do more or com[...] but she must have been just as scared of him as I was. Her call was just enough to make him sto[...] I shot down the stairs and ran.
+Right before I could finish, he swung his fist and began shoving me out the door. Harold's apartment was on the detached second floor, which could only be accessed by a steep flight of stairs around back in a corner of his family home. As he pushed me out the door while punching me, I tried to hold on, frightened I would plummet down the staircase. The whole time, I was hoping his mother would do more or come out, but she must have been just as scared of him as I was. Her call was just enough to make him stop as I shot down the stairs and ran.
 
 <!-- page015 -->
 
@@ -532,13 +532,13 @@ Since Alphonso was older, he had his shit together, and was much calmer and down
 
 "Yeah, girl ... Alphonso!"
 
-Of course, I knew who the father was. At that point, I hadn't seen Harold in over a year, and Alphonso was the only other man I'd been sleeping with. Almost dumbfounded, I just didn't expect it, I [...] have wanted it to happen the way it did. Shit, even still, I hardly knew Alphonso. Just to be s[...] Carol to grab a pregnancy test kit before returning from the store.
+Of course, I knew who the father was. At that point, I hadn't seen Harold in over a year, and Alphonso was the only other man I'd been sleeping with. Almost dumbfounded, I just didn't expect it, nor would I have wanted it to happen the way it did. Shit, even still, I hardly knew Alphonso. Just to be sure, I asked Carol to grab a pregnancy test kit before returning from the store.
 
-With the pregnancy kit in hand, she frowned as she came through the doorway. I coul[...] wasn't pleased I was possibly pregnant by Alphonso. She never trusted and hardly liked hir[...] one, always having the suspicion he was hiding something. She would have preferred I date [...]
+With the pregnancy kit in hand, she frowned as she came through the doorway. I could tell she wasn't pleased I was possibly pregnant by Alphonso. She never trusted and hardly liked him, for one, always having the suspicion he was hiding something. She would have preferred I date
 
 <!-- page016 -->
 
-[...] else more my speed and age. Regardless, she still had my back and supported whatever dumb situation I got myself in.
+Someone else more my speed and age. Regardless, she still had my back and supported whatever dumb situation I got myself in.
 
 Squatting over the toilet, with all the trepidation in the world, I released onto the small device that would decide my fate. It seemed that the more anticipation I felt, the longer it took for the little white stick to give out a positive or negative reading. Dread filled my body at the thought of having to tell Alphonso that I was pregnant by him. I sat and imagined what his reaction would be, his steely demeanor and piercing eyes staring back at me, emotionless.
 
@@ -580,9 +580,9 @@ Even with Harold gone, the habits he left me stuck. We stayed up all hours of th
 
 Sometime after moving back home, and Darry totaling my car, I'd call Jazz for a ride to work. I would never make it to work that day after Jazz explained she needed to run back to her house to grab something. It was like she set me up to get high. We ended up back at her place, where Calvin was already high and waiting.
 
-"Come on, stop being scared. It ain't gonna hurt you!" Amused, Calvin would shove the pi[...] hand.
+"Come on, stop being scared. It ain't gonna hurt you!" Amused, Calvin would shove the pipe in my hand.
 
-Once again, I would fall back in with my old crew. Jazz, Calvin, and Ms. Barbara, another gi[...] neighborhood, and I would all meet up and get high. We sometimes would go into the park [...] knew there would be no interruptions, and go escape reality. We'd just get high and look up [...] Slowly I would begin to slip away, becoming more dependent on the drug. Day in and day ou[...] become a necessity to perform even the simplest of tasks. I just couldn't stop.
+Once again, I would fall back in with my old crew. Jazz, Calvin, and Ms. Barbara, another girl from the neighborhood, and I would all meet up and get high. We sometimes would go into the park where we knew there would be no interruptions, and go escape reality. We'd just get high and look up at the sky. Slowly I would begin to slip away, becoming more dependent on the drug. Day in and day out it had become a necessity to perform even the simplest of tasks. I just couldn't stop.
 
 <!-- page017 -->
 
@@ -650,11 +650,11 @@ As I got out, I noticed what appeared to be a gold Buick in the driveway. Four y
 
 "Hey, how you doin'?" He reached out his hand toward me, with a big smile across his face
 
-Despite both of them looking like young boys, they were total opposites. In contrast to D[...] fair skin, Terry was brown-skinned, his eyes were bright, and his demeanor seemed more cheerful. He looked deep into my eyes and seemed to pause.
+Despite both of them looking like young boys, they were total opposites. In contrast to Demetrius's fair skin, Terry was brown-skinned, his eyes were bright, and his demeanor seemed more cheerful. He looked deep into my eyes and seemed to pause.
 
 "Nice meeting you two!" Keeping it short, I smiled and headed toward the house.
 
-"Come on, what we drinking?" I yelled to Jazz and the girls, leaving Harold to talk with the [...]
+"Come on, what we drinking?" I yelled to Jazz and the girls, leaving Harold to talk with the brothers.
 
 <!-- page019 -->
 
@@ -676,7 +676,7 @@ The danger did not stop Terry from trying. He would begin popping up at the hous
 
 "Hey, I'm trying to reach Harold," he'd say, or, "Hey, H told me I could come pick that up from you."
 
-Whatever it was, he'd find a way to get over to the house and linger a little longer than needed. It would all come to a head when he began showing up at my place of work. Terry showed up one day at the [...] travel agency, without any warning, to purchase tickets to St. Louis, and there I was with two black eyes. A total mess I tried to cover up with makeup and eye shadow, but even Stevie Wonder would have been able to see those bruises.
+Whatever it was, he'd find a way to get over to the house and linger a little longer than needed. It would all come to a head when he began showing up at my place of work. Terry showed up one day at the travel agency, without any warning, to purchase tickets to St. Louis, and there I was with two black eyes. A total mess I tried to cover up with makeup and eye shadow, but even Stevie Wonder would have been able to see those bruises.
 
 Horrified, Terry came around my desk and caressed my face.
 

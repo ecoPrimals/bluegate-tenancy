@@ -24,9 +24,9 @@ Even with him being there, Terry didn't comfort me the way I expected. Actually,
 
 I had my ideas about his philandering ways, but I wasn't sure just how low he would go until things became heated down in Dallas. Marlon came charging into our home with a loaded pistol, fuming and shouting at Terry.
 
-"I'm gone kill you!" Tears streamed from his eyes, and he trembled as he held the gun up, [...] Terry. Terry's once-chipper mood quickly evaporated as Pig, Big Way, and I looked on, stunne[...]
+"I'm gone kill you!" Tears streamed from his eyes, and he trembled as he held the gun up, pointing it at Terry. Terry's once-chipper mood quickly evaporated as Pig, Big Way, and I looked on, stunned.
 
-My mind raced at the thought of Marlon pulling the trigger and my firstborn spending the [...] life in prison, before ever grasping the idea that in an instant the man I loved would also win[...] didn't try to find the reason for this seemingly out-of-nowhere rage; instead, I jumped in bet[...] and attempted to reach for the gun.
+My mind raced at the thought of Marlon pulling the trigger and my firstborn spending the rest of his life in prison, before ever grasping the idea that in an instant the man I loved would also wind up dead. I didn't try to find the reason for this seemingly out-of-nowhere rage; instead, I jumped in between them and attempted to reach for the gun.
 
 <!-- page002 -->
 
@@ -70,9 +70,9 @@ I waited until he left the room and reached under the mattress and retrieved the
 
 He was in a good reception area and the service did not go in and out, like a standard connection issue. However, the consistent static noise in the background raised my suspicion. My inclination was to direct him to get rid of what might have been a hot phone. This was an obvious clue that our conversation was not private—and besides this one, many other calls Terry made weren't, either.
 
-Still, I was concerned our every move was being tracked—via the cell phone Tee refused to throw away—by Agent Sarkozy, of the IRS, who was constantly on our tail, probably following th[...] recognized him in different places, even outside a Dior store in Hawaii. Only reluctantly did [...] believe me. Fake telephone engineers climbing poles, where there were no cables; people get [...] over after leaving our Mulholland home—I could feel the noose tightening ... while still shak[...] concerns that I was in trouble.
+Still, I was concerned our every move was being tracked—via the cell phone Tee refused to throw away—by Agent Sarkozy, of the IRS, who was constantly on our tail, probably following us; I recognized him in different places, even outside a Dior store in Hawaii. Only reluctantly did Terry believe me. Fake telephone engineers climbing poles, where there were no cables; people getting pulled over after leaving our Mulholland home—I could feel the noose tightening ... while still shaking off my concerns that I was in trouble.
 
-The only problem, as far as I could see, was me having agreed to sign for the house. Th[...] hole that had tormented me many nights and kept me from sleeping. It was just as the psych[...]
+The only problem, as far as I could see, was me having agreed to sign for the house. The hole that had tormented me many nights and kept me from sleeping. It was just as the psychologist
 
 <!-- page003 -->
 
@@ -106,11 +106,11 @@ Our fighting would get worse as my drug and alcohol intake intensified. Shots of
 
 A week before Tee's capture at his St. Louis home, Meech had been busted at a rented million-dollar mansion, just outside of Dallas. Figuring my place was about to be raided, I got rid of certain items. What I didn't expect was to get arrested.
 
-When the day arrived, Agent Sarkozy called my phone, and as soon as I opened the [...] snatched me, spun me around, put me in cuffs, and read me my rights. It was like a whirlwin[...]
+When the day arrived, Agent Sarkozy called my phone, and as soon as I opened the door, he snatched me, spun me around, put me in cuffs, and read me my rights. It was like a whirlwind.
 
 *This can't be happening. I didn't sell no drugs, I kept telling myself.*
 
-Countless armed agents swarmed the house and began to search. "Corey, Jason, it's the [...] come out!" I yelled, hoping they could hear me.
+Countless armed agents swarmed the house and began to search. "Corey, Jason, it's the police, come out!" I yelled, hoping they could hear me.
 
 <!-- page004 -->
 
@@ -158,9 +158,9 @@ Stacy began to weep. "I love you and Corey. I don't want anything to happen to y
 
 "Everything's okay, girl. I know me and Tee go through it, but I love him. I'm not ready to give up on us."
 
-Stacy stared back at me with a blank face. She either didn't hear what I said or was convi[...] delusional, but she couldn't say it. She then held her arms open for an embrace, and we hugge[...] seemed like an eternity as she cried on my shoulder.
+Stacy stared back at me with a blank face. She either didn't hear what I said or was convinced I was delusional, but she couldn't say it. She then held her arms open for an embrace, and we hugged for what seemed like an eternity as she cried on my shoulder.
 
-"Everything's going to be okay." I attempted to console her, even though everything wasn[...] boyfriend had already been indicted on a separate case, and it wouldn't be long before Terry a[...] join him.
+"Everything's going to be okay." I attempted to console her, even though everything wasn't okay. My boyfriend had already been indicted on a separate case, and it wouldn't be long before Terry and I would join him.
 
 <!-- page005 -->
 
@@ -200,13 +200,13 @@ It made no sense to move boulders no more than ten feet and I refused to do it, 
 
 Federal prison in California is very segregated: Black people hang with each other; Caucasians and Hispanics do the same. But I was never that kind of person. I could get along with anybody and had no interest in cliquing up. Still, I was really kind of private. Most of the girls would try to figure out me; and although I'd talk to a few of them, it would only be for long enough not to make trouble. I never told any of them what I'd done to end up behind bars.
 
-As I mentioned earlier in the book, everyone predicted I'd be working in the warehouse, the worst job in the compound. My counselor confirmed it when I visited his office, and my h[...] admit, I felt so sorry for myself; I was such a loser ... until, as I was about to walk out the door, I [...] say, "Miss Welch, you're going to work in the chapel."
+As I mentioned earlier in the book, everyone predicted I'd be working in the warehouse, the worst job in the compound. My counselor confirmed it when I visited his office, and my heart sank. I must admit, I felt so sorry for myself; I was such a loser ... until, as I was about to walk out the door, I heard him say, "Miss Welch, you're going to work in the chapel."
 
-Whoa, okay. I really couldn't get that encounter out of my head. For days, I wasn't quite sur[...] meant for the journey ahead, but it gave me a slight glimpse of hope and reassurance that [...]
+Whoa, okay. I really couldn't get that encounter out of my head. For days, I wasn't quite sure what it meant for the journey ahead, but it gave me a slight glimpse of hope and reassurance that everything would be okay.
 
 <!-- page007 -->
 
-[...] completely abandoned me. In fact, it was quite the opposite. I had been placed in a position to study and finally think straight. My mind was becoming clearer and less convoluted, improving from the years of abuse that my own boozing and my sheer avoidance of reality brought on. I also was now freed from the manipulation of the man I once trusted and believed was my best friend.
+God hadn't completely abandoned me. In fact, it was quite the opposite. I had been placed in a position to study and finally think straight. My mind was becoming clearer and less convoluted, improving from the years of abuse that my own boozing and my sheer avoidance of reality brought on. I also was now freed from the manipulation of the man I once trusted and believed was my best friend.
 
 Up until then, I'd never realized how many religions there are. Now I was reading all about them—and talking with the psychologist who worked next door to the chapel.
 
@@ -248,11 +248,11 @@ As Corey arrived and was guided into the small visiting room, along with several
 
 Crossing over the courtyard into a smaller room, I stopped where the same female guard did a routine strip search before I started my visit. I undressed and she looked me over before commanding I bend over so she could get a good glance of my cavities. *Clear!* She waited for me to replace my clothes, then crossed over to another heavy iron door and unlocked it with a single key from her large set of keys, which were connected to her waist.
 
-"That's the bitch that's always making me strip," I whispered to Corey after rushing over to give him a huge hug before sitting at the table in a corner with him. He tried to steal a glance, unsure if she was looking our way as she hid her eyes behind a hideous pair of dark shades. "She probably just l[...] my coochie," I quipped. "A lot of the female guards and other inmates are like that here," I con[...]
+"That's the bitch that's always making me strip," I whispered to Corey after rushing over to give him a huge hug before sitting at the table in a corner with him. He tried to steal a glance, unsure if she was looking our way as she hid her eyes behind a hideous pair of dark shades. "She probably just likes my coochie," I quipped. "A lot of the female guards and other inmates are like that here," I continued.
 
 Astounded, Corey asked, "Is it like they say?"
 
-"No, people don't just get raped. These girls will say prison made them lesbian, but th[...] excuse. They were like that before they came in," I elaborated further. "Some of them don't ev[...] leave because they're in love. They will even fight you if they think you're talking to someon[...] Couldn't be me," I finished.
+"No, people don't just get raped. These girls will say prison made them lesbian, but that's an excuse. They were like that before they came in," I elaborated further. "Some of them don't even want to leave because they're in love. They will even fight you if they think you're talking to someone. Couldn't be me," I finished.
 
 <!-- page009 -->
 
@@ -296,7 +296,7 @@ During this time, my biological father's health began to fail after being diagno
 
 Instead of helping me get through the rest of my term, Ms. Teethen was making it hell for no apparent reason, I wasn't given phone privileges. "You're not gonna make it through the drug program," she said. "I'm gonna do everything in my power to get you kicked off it.
 
-"I don't give a fuck about your dead daddy or whoever," she continued. "I'm not gi[...] temporary release or any other privileges because some stupid family member of yours deci[...] over."
+"I don't give a fuck about your dead daddy or whoever," she continued. "I'm not giving you temporary release or any other privileges because some stupid family member of yours decided to keel over."
 
 <!-- page010 -->
 
@@ -332,9 +332,9 @@ With my father's passing, I became laser focused on building myself up and figur
 
 My mother came, as much as possible, and we would make plans in between playing Scrabble and Uno. She was my rock, my biggest supporter, and at times my harshest critic, but it was all in wanting the best for me. Now sitting in prison, I began to discover the best for me wasn't in a man, or in anyone else, but within myself.
 
-"I don't know what he spends it on. He just spends all our little money," my mom would [...] one day about Emerson's spending habits. They both pulled in a sizable pension, plus his post [...] business seemed to make a sizable income, too, but still my mother complained, and all I co[...] listen behind bars. I wasn't able to help or be there in the way I used to be.
+"I don't know what he spends it on. He just spends all our little money," my mom would say one day about Emerson's spending habits. They both pulled in a sizable pension, plus his post-retirement business seemed to make a sizable income, too, but still my mother complained, and all I could do was listen behind bars. I wasn't able to help or be there in the way I used to be.
 
-Who was I now without being able to pull wads of cash out of my pocketbook or write a cl[...] spot when she needed? That was something I had to face, and it became clear that after all t[...] and energy I put into men, I should focus a lot of that on myself. It wasn't just me w[...]
+Who was I now without being able to pull wads of cash out of my pocketbook or write a check on the spot when she needed? That was something I had to face, and it became clear that after all the time and energy I put into men, I should focus a lot of that on myself. It wasn't just me who suffered.
 
 <!-- page011 -->
 
@@ -374,9 +374,9 @@ Terry called me a "hater" for months after that, and even invoked my son Corey t
 
 While I idly sat back thinking his actions and opinion had no effect on where I was headed, the stainless-steel toilet was a bleak representation that eventually both our lives were going to be pulled down the drain by the very home where it was installed.
 
-Prison came with its own set of rules. Never leave the sink wet, tidy your bunk before leaving, and get comfortable with having to use the toilet around other women—not to mention showering and brushing your teeth while someone took a dump just a few stalls down. This was all new to me [...] accustomed to having to clean up after grown-ass women who left the toilet nasty and left the [...] items in the shower.
+Prison came with its own set of rules. Never leave the sink wet, tidy your bunk before leaving, and get comfortable with having to use the toilet around other women—not to mention showering and brushing your teeth while someone took a dump just a few stalls down. This was all new to me and not accustomed to having to clean up after grown-ass women who left the toilet nasty and left their feminine hygiene items in the shower.
 
-It was surely no way to live and a constant reminder of that moment in Atlanta, but it fuel[...] to never return once I was released.
+It was surely no way to live and a constant reminder of that moment in Atlanta, but it fueled my desire to never return once I was released.
 
 <!-- page012 -->
 
@@ -480,9 +480,9 @@ I wasn't just helping my family. Somehow I managed to help keep Langston's broth
 
 The money brought distractions, as Langston decided not to go further with his basketball career or pursue a degree. My grades began to falter as well. It seemed I was always tasked with weighing the benefits of ignoring my phone buzzing in my pants pocket during my economics lecture.
 
-Risk the chance of getting paid today or wait until after the class is over, I would think. *Fuck that!* Many times, I had waited, only not to get an answer afterward, and would play phone tag with the person on the other end. When the money called, I would have to check back in on my studies w[...] convenient.
+Risk the chance of getting paid today or wait until after the class is over, I would think. *Fuck that!* Many times, I had waited, only not to get an answer afterward, and would play phone tag with the person on the other end. When the money called, I would have to check back in on my studies when it was convenient.
 
-It felt like I was being backed into a corner when it came to choosing between my work a[...] I needed to make sure I had a steady income, to keep up with bills and my lifestyle, but I kn[...] I was making it wasn't a guarantee. Plus, from what I saw with my parents, it definitely had[...]
+It felt like I was being backed into a corner when it came to choosing between my work and school. I needed to make sure I had a steady income, to keep up with bills and my lifestyle, but I knew what I was making it wasn't a guarantee. Plus, from what I saw with my parents, it definitely had a shelf life.
 
 <!-- page016 -->
 
@@ -522,9 +522,9 @@ Puzzled, I just waited for any indication that it was a joke, but he stood befor
 
 "The metal detectors won't detect it, and they won't pat your stomach or anything."
 
-It was the most outlandish proposal I'd ever considered, but it was possible. I didn't have much of a choice at this point. James was waiting back home for me to arrive, and I didn't want to back [...] I said I could handle, so I paused for a moment and agreed. "Let's do it!"
+It was the most outlandish proposal I'd ever considered, but it was possible. I didn't have much of a choice at this point. James was waiting back home for me to arrive, and I didn't want to back down on what I said I could handle, so I paused for a moment and agreed. "Let's do it!"
 
-Stack after stack, Tron lined the bills across my stomach and then carefully applied the du[...] them. Then he pulled me around as he wrapped the tape around my back. There wasn't en[...] there. "Take off your pants," he ordered me.
+Stack after stack, Tron lined the bills across my stomach and then carefully applied the duct tape to hold them. Then he pulled me around as he wrapped the tape around my back. There wasn't enough room there. "Take off your pants," he ordered me.
 
 *This is the craziest shit ever,* I thought as he wrapped more money on both legs.
 
@@ -574,9 +574,9 @@ After assessing the situation, I was quick to speak up. "Professor, I don't thin
 
 "Just try to work with him. I'm sure it'll be okay," the professor responded positively.
 
-It didn't work out at all. Right in front of my face, this white boy began slandering me t[...] group members over a parking spot that neither one of us owned—never mind the fact he [...] find another one moments later. They ignored him, and this must have gotten under his skin. [...] my book bag, which had my brand-new MacBook, which my mother had bought me before sh[...] her time, along with a pair of Beats by Dre headphones stored inside it, and hurled it out of th[...]
+It didn't work out at all. Right in front of my face, this white boy began slandering me to the group members over a parking spot that neither one of us owned—never mind the fact he could find another one moments later. They ignored him, and this must have gotten under his skin. He grabbed my book bag, which had my brand-new MacBook, which my mother had bought me before she passed away before her time, along with a pair of Beats by Dre headphones stored inside it, and hurled it out of the window.
 
-I followed him into the hallway and an uncontrollable rage came over me. I just knew he h[...] my laptop and headphones, and I wanted him to pay, so I lunged toward him, getting a clean
+I followed him into the hallway and an uncontrollable rage came over me. I just knew he had broken my laptop and headphones, and I wanted him to pay, so I lunged toward him, getting a clean shot.
 
 <!-- page018 -->
 
@@ -616,7 +616,7 @@ The two lovebirds were splurging on Pizza Hut and Outback Steakhouse, while I st
 
 I shacked up in James's spare bedroom of his luxury apartment on Wilshire Corridor and dreamed of a day I would get things back in order and be able to live on my own again; but until then, I needed to figure out how to pay the electricity bill. I wasn't sure how to get out of this bind, so I pawned my mother's diamond ring, which took me over a year to get back out of a pawnshop. Embarrassed and ashamed, I kept it a secret and paid the rent, hoping to get back on my feet in a few short months.
 
-However, things only seemed to go further into a downward spiral. Staying afloat solel[...] money I had socked away, I'd eventually lose my car as well and had to pay the rent from [...] received after the finance company sent the money left over from auctioning the car. It w[...] saving grace that when my mom returned eventually, I was able to hold on to the apartmen[...] she had somewhere to go after being released. This was especially gratifying after receiving [...] the mail that the town house she left to be managed by her so-called friend had fallen into for[...]
+However, things only seemed to go further into a downward spiral. Staying afloat solely on the money I had socked away, I'd eventually lose my car as well and had to pay the rent from the money received after the finance company sent the money left over from auctioning the car. It was a small saving grace that when my mom returned eventually, I was able to hold on to the apartment so that she had somewhere to go after being released. This was especially gratifying after receiving word in the mail that the town house she left to be managed by her so-called friend had fallen into foreclosure.
 
 <!-- page019 -->
 
@@ -652,9 +652,9 @@ She sat on the sofa, appearing to be in profound thought. *Perhaps in a deep wel
 
 *How can I change this?*
 
-I had never been in such a predicament, and neither had she. I'm sure my mom couldn't [...] the last time, if any, that she'd ever come to the conclusion she was flat broke, but the day [...] arrived. It was a gut punch to my confidence and faith. I moved across the living room t[...] embrace of reassurance that we would figure it out. I had no clue how; and evidently, she didn[...]
+I had never been in such a predicament, and neither had she. I'm sure my mom couldn't remember the last time, if any, that she'd ever come to the conclusion she was flat broke, but the day had arrived. It was a gut punch to my confidence and faith. I moved across the living room to offer an embrace of reassurance that we would figure it out. I had no clue how; and evidently, she didn't know either.
 
-The woman sitting before me was certainly not the woman I knew when I was growing u[...] wholly someone else. Her confidence gone, the woman with all the answers was now fresh ou[...] and down on her luck. She didn't have the answers anymore, let alone any idea of what to eve[...]
+The woman sitting before me was certainly not the woman I knew when I was growing up. She was wholly someone else. Her confidence gone, the woman with all the answers was now fresh out and down on her luck. She didn't have the answers anymore, let alone any idea of what to even do.
 
 <!-- page021 -->
 
@@ -692,7 +692,7 @@ I affirmed to myself that I would excel at my dream without a formal education. 
 
 The weight of putting a sizzle reel together was hard to carry with Lisa B, the other woman, and my mom breathing down my neck. They had decided to just drop the reel on YouTube and see what the results were. The anticipation was unbearable. What if I failed? What if no one liked it or, worse, no one watched it? What if the more experienced industry folks were correct with what they said to us? I didn't want to think about how not only would I be perceived as a failure, but my mom would be, too, fail in front of everyone.
 
-It was during the process of filming the sizzle reel that I wanted to focus on our evo[...] redemption. After being released from federal custody, it was difficult for my mom to find wo[...] felon, she took the first job she was offered. The Topanga Mall welcomed her as a concierge anc[...] all the shoppers who entered the mall; but beyond that, it also brought the opportunity to giv[...] birthed the idea for her own foundation.
+It was during the process of filming the sizzle reel that I wanted to focus on our evolution and redemption. After being released from federal custody, it was difficult for my mom to find work as a felon, she took the first job she was offered. The Topanga Mall welcomed her as a concierge and helped all the shoppers who entered the mall; but beyond that, it also brought the opportunity to give back. It birthed the idea for her own foundation.
 
 <!-- page022 -->
 
@@ -736,9 +736,9 @@ That's where the inspiration originally came from for the name of our foundation
 
 Thinking back on it, when I had been made camp leader, it hadn't been a punishment at all. It had been another lesson to prepare me to help a lot more people on the outside.
 
-That same year, in 2013, my stepfather, Emerson, became ill and was admitted to the ho[...] he had difficulty breathing. After having X-rays, it was discovered that he was in the last sta[...] cancer. Doctors gave him only a few months to prepare for the inevitable. He was placed in [...] where he prepared to say his last goodbyes.
+That same year, in 2013, my stepfather, Emerson, became ill and was admitted to the hospital when he had difficulty breathing. After having X-rays, it was discovered that he was in the last stages of cancer. Doctors gave him only a few months to prepare for the inevitable. He was placed in hospice, where he prepared to say his last goodbyes.
 
-Corey, my mother, and I would drive to Ann Arbor to visit him as he lay hardly conscious, [...] to numerous pieces of monitoring equipment and a breathing machine, which helped oxy-
+Corey, my mother, and I would drive to Ann Arbor to visit him as he lay hardly conscious, hooked up to numerous pieces of monitoring equipment and a breathing machine, which helped oxy-
 
 <!-- page024 -->
 
@@ -756,11 +756,11 @@ Producers expressed interest in the reel, but the industry resisted giving us a 
 
 She was a pen pal, a club troll with no real street experience or history with the law—using Meech for clout and acclaim. She had no right to the Black Mafia Family name.
 
-"Bitch, fuck you, and your kids will see when they take you back to jail!" she screamed th[...]
+"Bitch, fuck you, and your kids will see when they take you back to jail!" she screamed through the phone.
 
-The truth w[...]
+The truth would come
 
-Keeping to her promise [...] I received a call from my probation officer the next day informing me that I needed to come in. Fuck[...] actually filed a report on me, I thought.
+Keeping to her promise, I received a call from my probation officer the next day informing me that I needed to come in. Fuck! She actually filed a report on me, I thought.
 
 <!-- page025 -->
 
@@ -776,7 +776,7 @@ My relationship with Corey shifted after I returned home from prison. Re-adjusti
 
 "Listen, I want to eat what I want to eat," I'd shoot back.
 
-When it came to certain things, I was unflinching about the price or ramifications [...]
+When it came to certain things, I was unflinching about the price or ramifications, coming up with simple justifications of how it made me feel or might not impact us in the long term.
 
 Corey grew concerned over my Instagram posts and advised me on what not to post to avoid negative perceptions, until we received a surprising call from Mayor Eric Garcetti's office.
 
@@ -788,7 +788,7 @@ The stigma of being an ex-felon was real, and Corey was right about the positive
 
 We helped pass a bill outlawing the right to ask potential employees about their criminal past initially, and job fairs followed that resulted in hiring a thousand people through reentry programs.
 
-As we worked together, I discovered and learned more things about my son. He was also r[...]
+As we worked together, I discovered and learned more things about my son. He was also ready for a
 
 <!-- page026 -->
 
@@ -816,9 +816,9 @@ Blindsided by the news, Corey seemed to be deeply affected with anger and confus
 
 Now, Corey always found a way to turn a negative into a positive, no matter the circumstances, and this situation turned out no different. Out of a fateful run-in while out shopping for shoes with Ben, Leah Butler's brother-in-law, who was a close friend of Jessica and her son's, Corey confronted him in the middle of the Topanga Mall about the gossip and the lies being spread about me.
 
-"How dare you? You should be trying to build people up, not break them down, especially having been to prison yourself!" Corey screamed. He went on to accuse the man of being a snitch and t[...] choice words.
+"How dare you? You should be trying to build people up, not break them down, especially having been to prison yourself!" Corey screamed. He went on to accuse the man of being a snitch and told him some choice words.
 
-"Corey, you're right, I did. Nor am I ashamed, but I do hear what you are saying, and I [...] responded in a reasonably calm manner.
+"Corey, you're right, I did. Nor am I ashamed, but I do hear what you are saying, and I appreciate it," I responded in a reasonably calm manner.
 
 <!-- page027 -->
 
@@ -864,11 +864,11 @@ I would have to get better and do more to fight. There was no other option but t
 
 Marlon's case would push me to learn more about the law and different motions that could help to benefit him and others in similar situations. Taking what I had learned in all my free time in prison reading lawbooks, I began to network and pick other brains for knowledge. I pursued further research into how to help our own situations, which led me to file a grievance against his attorney, who totally failed him in his trial proceedings. Chills went through my body as I realized how many other men were probably represented by criminal attorneys who sought only a quick payday from their guilty clients. These lawyers walked away without any thought to the time they so willfully allowed their clients to serve, while they got to go home and be a part of their own children's and families' lives.
 
-Returning to work one afternoon at the mall, I crossed through Nordstrom, where I would [...] old friend Cynthia. Cynthia was a kind girl and she called out my name, breaking me away fro [...] thoughts.
+Returning to work one afternoon at the mall, I crossed through Nordstrom, where I would run into my old friend Cynthia. Cynthia was a kind girl and she called out my name, breaking me away from my thoughts.
 
 "Toni, hey!"
 
-I held steady, pretending to be happy and excited to be working at the mall, but thoughts [...] to survive and where to go from my low-paying job as mall concierge tormented me day and n[...]
+I held steady, pretending to be happy and excited to be working at the mall, but thoughts of how to survive and where to go from my low-paying job as mall concierge tormented me day and night.
 
 "Hey, girl!" I answered back.
 
@@ -914,4 +914,4 @@ Datari was one of the creative executives over at Entertainment One. After all t
 
 Tara was the head of development at Entertainment One. Although she wasn't Black, nor had she done any time in prison, she understood the hardships women go through and believed in my story, along with Datari. I agreed to develop a new show based off what we had done with *BMF Wives*, and without the drama of the other women or the past life I was desperate to put behind me.
 
-Things began to look up and I was now signed to one of the largest producers of reality sh[...] industry. This was the company that had created the likes of the Housewives series, *Growing U[...] and *Braxton Family Values*. I was in a class of high achievers and making my own way for o[...] wasn't a man who helped me do that. Nor was I helping someone else find their inner stren[...] finally doing it *for myself*, and finding a voice for the other women I was seeking to help.
+Things began to look up and I was now signed to one of the largest producers of reality shows in the industry. This was the company that had created the likes of the Housewives series, *Growing Up Hip Hop* and *Braxton Family Values*. I was in a class of high achievers and making my own way for once. It wasn't a man who helped me do that. Nor was I helping someone else find their inner strength. I was finally doing it *for myself*, and finding a voice for the other women I was seeking to help.

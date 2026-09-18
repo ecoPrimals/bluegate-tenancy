@@ -46,9 +46,9 @@ The bus finally pulled up and we climbed on board. Harold pulled out his bankrol
 
 Harold and I arrived back at our car, loaded up, and then hightailed it back to Detroit that night, without running into any more issues. I'd go along for the ride several more times that year before discovering I was pregnant with my third child.
 
-Harold was beyond elated to learn I was having another boy—his first son. Although I wa[...] realized that this only pushed me down a road I was unsure of. Now, even if I found the courag[...] just leave; and with a child on the way, we would undoubtedly be a part of each other's lives f[...]
+Harold was beyond elated to learn I was having another boy—his first son. Although I was happy, I realized that this only pushed me down a road I was unsure of. Now, even if I found the courage to just leave; and with a child on the way, we would undoubtedly be a part of each other's lives forever.
 
-The following summer, at almost two weeks past my due date, I would go into labor the [...] birthday.
+The following summer, at almost two weeks past my due date, I would go into labor the day after Emerson's birthday.
 
 "What kind of name is Corey!" Emerson shrieked in his Southern accent.
 
@@ -96,7 +96,7 @@ Danny nodded and we all took a seat.
 
 "Should we order drinks?" George asked. He was warm, but something seemed off. While we agreed to have a drink, I sat quietly. They would exchange pleasantries about the trip and missing Fred before getting into discussing business. Things continued to seem off. I couldn't put my finger on it, but something in my gut said that it was a setup.
 
-It was then that I noticed two men over at the next table from us. A red flag waved in my head. They didn't seem to fit in with the rest of the crowd. Although they were white, they didn't dress like the rest of the clientele or appear to be drinking. I stayed quiet while Harold talked terms and numbers with George and his friend. Suddenly he nudged me under the table and looked to me for reassurance, but I remained silent, not speaking a word. When it was over, Harold shook their hands with a grin and we d[...]
+It was then that I noticed two men over at the next table from us. A red flag waved in my head. They didn't seem to fit in with the rest of the crowd. Although they were white, they didn't dress like the rest of the clientele or appear to be drinking. I stayed quiet while Harold talked terms and numbers with George and his friend. Suddenly he nudged me under the table and looked to me for reassurance, but I remained silent, not speaking a word. When it was over, Harold shook their hands with a grin and we departed.
 
 "Why wasn't you saying nothing?" Harold asked, annoyed.
 
@@ -104,9 +104,9 @@ It was then that I noticed two men over at the next table from us. A red flag wa
 
 "The cops? Those were Fred's dudes!" he exclaimed.
 
-Despite this, Harold worked the deal out with them, and they arranged to have him pick it [...] returned to Detroit. We were back home and I urged and begged him not to call.
+Despite this, Harold worked the deal out with them, and they arranged to have him pick it up down in Texas before we returned to Detroit. We were back home and I urged and begged him not to call.
 
-"Please don't call, babe! It doesn't feel right. Fuck them! Don't call, I'm telling you it isn't ri[...]
+"Please don't call, babe! It doesn't feel right. Fuck them! Don't call, I'm telling you it isn't right."
 
 <!-- page003 -->
 
@@ -164,11 +164,11 @@ Anita laughed as she sniffled and wiped her nose. "Friday!" she responded.
 
 Just like spending the week getting up, heading out to work, and handling whatever mundane task lay on the agenda, feverishly waiting on the weekend, it was the same in prison. It was usually more relaxed around camp, as most of the counselors and higher-ups were off, while the weekend staff was more lenient regarding patrolling and disciplinary actions. It was when we ladies would gather around, let our hair down, and party—or whatever you could attempt to call it in an all-women gathering with contraband smuggled from the kitchen, through visitations, government-issued jukeboxes. And if you couldn't afford or have the ability to get liquor from the outside, there was homemade moonshine.
 
-The ladies and I planned to turn up this weekend and I had a nice bottle of Patrón tucked away just for the occasion. Anita and I would be drinking away our worries tonight and counting down another day until freedom. Through my time at Victorville Women's Facility, I met a lot of extraordinary women with compelling stories—tales that most people wouldn't believe or could even conceive. It is easy to get caught up in the notion of what you would do in certain situations or color experiences in our own assumptions and misconceive who people are. It is through strife and shared times like this that life and God will debunk those misconceptions and alter our perspective. Sharing stories, we discovered we were all more alike than different. Most of us shared the same fears, worries, and hopes contai[...]
+The ladies and I planned to turn up this weekend and I had a nice bottle of Patrón tucked away just for the occasion. Anita and I would be drinking away our worries tonight and counting down another day until freedom. Through my time at Victorville Women's Facility, I met a lot of extraordinary women with compelling stories—tales that most people wouldn't believe or could even conceive. It is easy to get caught up in the notion of what you would do in certain situations or color experiences in our own assumptions and misconceive who people are. It is through strife and shared times like this that life and God will debunk those misconceptions and alter our perspective. Sharing stories, we discovered we were all more alike than different. Most of us shared the same fears, worries, and hopes contained within us all.
 
 "Girl, I did everything," lamented Valerie, shrugging her shoulders with a certain layer blanketing an "it is what it is" attitude.
 
-"I cooked it, packaged it, shit ... sold most of it. Not including feeding him and fuckin' him [...] on to say. "Next thing I know, my door is being blown off the hinges and the Feds are rushing t[...]"
+"I cooked it, packaged it, shit ... sold most of it. Not including feeding him and fuckin' him too," she went on to say. "Next thing I know, my door is being blown off the hinges and the Feds are rushing through, pointing at me."
 
 <!-- page005 -->
 
@@ -218,7 +218,7 @@ It wasn't normal for ladies to hang out or speak to others beyond their race, es
 
 "I'm sure it's hard without him," I said.
 
-"Eh," she grunted with a shrug and quizzical look on her face. "He didn't do much." She [...] her chair as she gazed into space before bursting into a chuckle. "Don't get me wrong. He did [...] the kids ... and taking care of me. But *breadwinner* he was not. Couldn't make a dollar if he [...] didn't understand it, but ... I loved him. He was there for me. He didn't mind me being the b[...] was jealous. Not of the money, but of the attention."
+"Eh," she grunted with a shrug and quizzical look on her face. "He didn't do much." She leaned back in her chair as she gazed into space before bursting into a chuckle. "Don't get me wrong. He did love the kids ... and taking care of me. But *breadwinner* he was not. Couldn't make a dollar if he tried. He didn't understand it, but ... I loved him. He was there for me. He didn't mind me being the breadwinner. He never was jealous. Not of the money, but of the attention."
 
 <!-- page006 -->
 
@@ -272,11 +272,11 @@ Although I was fond of Clyde, my heart was still swayed toward the streets. The 
 
 Nate was a good friend of mine I had met dealing in the streets. It was one of those rare platonic relationships where we could have a good time, talk about our relationships, and call on each other in times of need. We trusted each other explicitly.
 
-"The Feds picked me up. They were asking all types of questions, and I think they n[...] following me."
+"The Feds picked me up. They were asking all types of questions, and I think they might be following me."
 
 "Oh, my God! So, like, what's going to happen? What do you need me to do?"
 
-Nate shuffled through a coat pocket and pulled out a set of keys. "These are keys to m[...] Southfield." He thumbed through them before stopping at a single gold key. "You'll need this in[...]
+Nate shuffled through a coat pocket and pulled out a set of keys. "These are keys to my condo in Southfield." He thumbed through them before stopping at a single gold key. "You'll need this to get in."
 
 in.
 
@@ -392,9 +392,9 @@ This peace wouldn't last long, though.
 
 Harold was released from prison in the spring of 1999. Although I had expressed my desire for freedom and a divorce, before he was due to arrive, it wasn't easy to convey or convince him that I was serious, especially while on a prison call or during the short time in the visitors' room, where heavy subjects seemed to be avoided, as not to ruin the short time families had to see their loved ones.
 
-Adjusting back to the streets wouldn't be easy for Harold or for me. He was disgruntled by his new fallen place in the hierarchy of the streets. He came home to the funds he had left behind being lower than he expected or remembered—something I'd undoubtedly take the blame for, even [...] wouldn't leave it with me to safeguard.
+Adjusting back to the streets wouldn't be easy for Harold or for me. He was disgruntled by his new fallen place in the hierarchy of the streets. He came home to the funds he had left behind being lower than he expected or remembered—something I'd undoubtedly take the blame for, even if he wouldn't leave it with me to safeguard.
 
-I'd have conflicts about how best to handle the situation or get the message through that [...] move on with my life without him as a husband. Attempting to be friends, helping him find [...] a new world, and co-parenting only confused things and made it more difficult to sever the [...] difficult was the fact I decided to move on with a man who used to work for him and who w[...]
+I'd have conflicts about how best to handle the situation or get the message through that I wanted to move on with my life without him as a husband. Attempting to be friends, helping him find a way in a new world, and co-parenting only confused things and made it more difficult to sever the ties. What made it more difficult was the fact I decided to move on with a man who used to work for him and who was now
 
 <!-- page011 -->
 
@@ -434,7 +434,7 @@ Harold undoubtedly put his foot down on some purchase; Corey, picking up my habi
 
 The sudden impact of another vehicle colliding head-on into the driver's-side door blindsided me. My ears rang with a piercing noise as the car that was careening into mine pushed me off to the side of the road. The airbags deployed, tires skidded, and shattered glass flew everywhere as the car crashed to a halt, leaving me completely dazed and in shock. A dark figure approached and pulled at the passenger door as it screeched open. Frozen, I could just make out that my attacker was Harold. Fear ran down my spine as he balled his fist and began to strike me in the face.
 
-The bones in my wrist cracked as I shielded myself from a devastating pummel to the fa[...] landed the occasional strike across my face. All the fear I felt rushed over me as I prayed he wo[...] Harold's face was red with fury as he took unrelenting swing after swing. It seemed unlil[...] any plans to stop—until I stopped breathing. As I tried to fight him away, I had nowhere to ru[...] was blocked by his SUV, and I couldn't go anywhere or do anything except shield myself fro[...]
+The bones in my wrist cracked as I shielded myself from a devastating pummel to the face. He landed the occasional strike across my face. All the fear I felt rushed over me as I prayed he would stop. Harold's face was red with fury as he took unrelenting swing after swing. It seemed unlikely he had any plans to stop—until I stopped breathing. As I tried to fight him away, I had nowhere to run. My path was blocked by his SUV, and I couldn't go anywhere or do anything except shield myself from his blows.
 
 <!-- page012 -->
 
@@ -486,7 +486,7 @@ During a leisurely browse through Neiman Marcus one day, I met a wealthy woman w
 
 I'd repeatedly run into her in ready-to-wear at Saks; the shoe department at Barneys, where my go-to guy, Walter, would bring champagne, along with the latest stilettos by Manolo, Christian Louboutin, and Prada; then I'd head to Gucci on Rodeo, where Jason and Kelly would whisk me and Corey away to the VIP section, serving us both more champagne and Coca-Cola, respectively. Afterward, they would pull in racks of clothing and countless boxes of shoes from the new season collection. It was easy for me to drop fifty or even a hundred grand in a single shopping trip, and my spending habits brought me exclusive invitations to receive an American Express Centurion Card, also called the Black Card, and additional 20 percent discounts—not to mention being able to pull unreleased runway collections to take home and decide on before purchasing—all off the strength of my "husband" being a heavyweight himself, with links to Sean "P. Diddy" Combs.
 
-In California, you could dream and be anybody you wanted to be. For me, that was bein[...] home mother and the wife of an ultra-wealthy music producer from the Midwest. Shortly aft[...] we'd gone from the suburbs of Sherman Oaks to the much tonier hillside of Bel-Air. The [...] three-story estate, just off Mulholland, would stamp out any doubt or question about the so[...] wealth, let alone if it was a lie when I promptly gave my address with the zip code 90077. My [...] included wealthy tax attorneys, NBA stars Shaquille O'Neal and Gary Payton, and rever[ed...]
+In California, you could dream and be anybody you wanted to be. For me, that was being a stay-at-home mother and the wife of an ultra-wealthy music producer from the Midwest. Shortly after arriving, we'd gone from the suburbs of Sherman Oaks to the much tonier hillside of Bel-Air. The 10,000-square-foot, three-story estate, just off Mulholland, would stamp out any doubt or question about the source of our wealth, let alone if it was a lie when I promptly gave my address with the zip code 90077. My new neighbors included wealthy tax attorneys, NBA stars Shaquille O'Neal and Gary Payton, and revered pastors who presided over the city's most influential congregations.
 
 <!-- page014 -->
 
@@ -534,11 +534,11 @@ Shocked, Peaches hesitated. "What?"
 
 Peaches grew angry that he was directing his rage at Corey. She yelled back, "Don't yell at him!"
 
-When it got back to Terry, their argument caused a chasm of events to unfold. This turned out to be the beginning of a rift that affected our own relationship. Terry sided with Cuzzo and [...] which left me slightly agitated. He was now helping to raise Corey, but even still, Peaches w[...] woman who could do what she wanted.
+When it got back to Terry, their argument caused a chasm of events to unfold. This turned out to be the beginning of a rift that affected our own relationship. Terry sided with Cuzzo, which left me slightly agitated. He was now helping to raise Corey, but even still, Peaches was a woman who could do what she wanted.
 
 *Cuzzo has no authority*, I thought.
 
-Charles, Marlon's childhood friend who had begun to work for the family, had begun ha[...] same feelings and growing resentment. He would chime in one evening, "That's Tee's favorit[...]"
+Charles, Marlon's childhood friend who had begun to work for the family, had begun having the same feelings and growing resentment. He would chime in one evening, "That's Tee's favorite nephew!"
 
 <!-- page015 -->
 
@@ -596,9 +596,9 @@ When we first moved to Los Angeles, I spent most of my time with my mother, so m
 
 At this point, Terry was the only father figure I knew, and he treated me as if I were his own son. We both loved cars, and I had an interest in the finer things in life, and we would talk endlessly about this. Unbeknownst to him, it was his actions and the things he made happen that showed and inspired me to believe anything was possible—that if I worked hard, and had enough faith, I, too, could overcome most things.
 
-As for Lisa, she eventually reentered the picture for the second time when Terry hired he[...] Paul Buford, more commonly referred to as "PJ." Terry met PJ through Lonnie. Lonnie was a [...] driver who came around when my mother and Tee started Oracle Motorsports, an aftermarket body shop on Ventura Boulevard in Studio City, California.
+As for Lisa, she eventually reentered the picture for the second time when Terry hired her back. Paul Buford, more commonly referred to as "PJ." Terry met PJ through Lonnie. Lonnie was a tow truck driver who came around when my mother and Tee started Oracle Motorsports, an aftermarket body shop on Ventura Boulevard in Studio City, California.
 
-I'm not sure where PJ was from exactly, but he was the typical brown-nosing thug from th[...] who began working for Tee as a "runner." This entailed fulfilling small errands, relaying mess[...] natives, hoods, gang leaders, and so forth. Most of it involved the car side of the business befor[...]
+I'm not sure where PJ was from exactly, but he was the typical brown-nosing thug from the streets who began working for Tee as a "runner." This entailed fulfilling small errands, relaying messages to natives, hoods, gang leaders, and so forth. Most of it involved the car side of the business before expanding
 
 <!-- page017 -->
 
@@ -628,7 +628,7 @@ Alarmed, Little Tee interrupted. "You can't get all that!" he yelled at her.
 
 Alexis shot a snarky glance at Little Tee, just like any other girl who'd gotten her way when Daddy said so. It wasn't just her thinking to get what she wanted, we all could. I turned in my old watch and waited for Jacob's assistant to return with the requested pieces. The jewelry, the massive amounts of money spent on clothes and homes, would embroil my mother, along with Jacob, as co-conspirators in a money-laundering case involving the undocumented expenditures on this very trip and much more spent, including the lingering debts, of which Tee and Eric stayed behind to work out the details.
 
-From there, the rest of the kids decided we should hit Junior's, a restaurant in Brooklyn [...] its cheesecake. It became a staple after being featured on MTV's *Making the Band*, featuring [...] Similar to what happened on the show, the driver Tee had arranged to chauffeur us around v[...] us stranded with thousands of dollars' worth of jewelry. So there we were trying our best to k[...] the undesirable part of town.
+From there, the rest of the kids decided we should hit Junior's, a restaurant in Brooklyn famous for its cheesecake. It became a staple after being featured on MTV's *Making the Band*, featuring Diddy. Similar to what happened on the show, the driver Tee had arranged to chauffeur us around vanished, leaving us stranded with thousands of dollars' worth of jewelry. So there we were trying our best to navigate the undesirable part of town.
 
 <!-- page018 -->
 
@@ -650,9 +650,9 @@ Langston was my first faithful friend outside the family, and I would clamp on t
 
 Life had drastically changed with the absence of my mom, and with the majority of the family either in prison as well, or thousands of miles away back in Detroit. The moment she was released, it became apparent that life had changed. The many friends we had before had deserted us.
 
-We went from having multiple cars at our disposal to just one car; and with the loss of another million-dollar townhome, we had no choice but to share my two-bedroom college apartment. It took a tremendous effort to adjust and reacquaint ourselves with the woman we thought we knew [...] my mother would have to accept the fact that her sons were both adults. We no longer frequen [...] restaurants or spent exorbitant amounts of money on clothes. Instead, we applied for food s [...] did the surveys on the back of our Popeyes receipts to receive the free chicken when money w [...] we wanted to eat out.
+We went from having multiple cars at our disposal to just one car; and with the loss of another million-dollar townhome, we had no choice but to share my two-bedroom college apartment. It took a tremendous effort to adjust and reacquaint ourselves with the woman we thought we knew and my mother would have to accept the fact that her sons were both adults. We no longer frequented restaurants or spent exorbitant amounts of money on clothes. Instead, we applied for food stamps and did the surveys on the back of our Popeyes receipts to receive the free chicken when money was tight and we wanted to eat out.
 
-We sold many of the clothes, jewelry, and other objects left in storage to make ends meet a [...] before my mom would urge me to go back to school and do something with my life. Determ [...]
+We sold many of the clothes, jewelry, and other objects left in storage to make ends meet and before my mom would urge me to go back to school and do something with my life. Determined
 
 <!-- page019 -->
 
@@ -686,9 +686,9 @@ Upon returning to the States, I raved about it to Terry nonstop, and was quite s
 
 Puff, Terry, and Meech were close. Terry talked on the phone almost daily with the now-embattled hip-hop icon. Terry would become a confidant to Puff during and after the shooting at a nightclub that led subsequently to a criminal trial, which also involved the artist Shyne. It affected Puff both professionally and personally. We all stood in his corner until, in a twist of fate, he was acquitted of all the charges; if he had been found guilty, it would have been Puff's downfall. Through the ups and downs, remaining steadfast in his corner, Terry and Meech came close to being the financial backers of the clothing line Sean John before Ron Burkle and a bevy of other legitimate businessmen stepped in and took the risk when Puff himself wasn't so confident about his name carrying a full-on streetwear brand.
 
-Leaving Corey behind, and joining Meech and Tara in New York, my cousin Cato and one of Terry's friends named Mike, from back home, would meet us at a party Puff was throwing before we were set to leave the next day. While exiting the club, we would catch wind that the "hip-hop police" had [...] party and were going to tail us back to our hotel. Mike fucked with them, driving in circles a[...] several red lights, before we finally made it to our room. I wondered if it was the hip-hop [...] having a bone to pick for having lost the case against Puff or if the DEA was really behind it. [...] shove the idea deep down in my thoughts.
+Leaving Corey behind, and joining Meech and Tara in New York, my cousin Cato and one of Terry's friends named Mike, from back home, would meet us at a party Puff was throwing before we were set to leave the next day. While exiting the club, we would catch wind that the "hip-hop police" had been at the party and were going to tail us back to our hotel. Mike fucked with them, driving in circles and through several red lights, before we finally made it to our room. I wondered if it was the hip-hop police having a bone to pick for having lost the case against Puff or if the DEA was really behind it. I'd shove the idea deep down in my thoughts.
 
-The next day, we, along with fifty other close friends and associates of Sean's, boarde[...] business jet to Marrakesh. Tommy Lee, Naomi Campbell, Carl Thomas, along with a host [...]
+The next day, we, along with fifty other close friends and associates of Sean's, boarded a business jet to Marrakesh. Tommy Lee, Naomi Campbell, Carl Thomas, along with a host of others,
 
 <!-- page021 -->
 
@@ -726,11 +726,11 @@ Finally, away from the private chefs and catering services serving the tradition
 
 Frowning, Tee responded, "Shit, real recognize real." Against my advice, he kept on his Gucci slides, along with his diamond encrusted Audemars Piguet watch, pinky ring, and diamond chain, implying that regardless of where we were, even the most hood gangsters could recognize another one of their own and he was safe to do as he pleased. Still hesitant, I put my jewelry away and we entered and ordered, without incident, a pair of two-piece meals.
 
-"Let's go shopping," Tee said abruptly as we got back in the cab before telling the driver wh [...] figured it was his attempt to make up for the way he acted while in Morocco and I'd accept it, k [...] always made up for his behavior and cheating by buying me lavish gifts."
+"Let's go shopping," Tee said abruptly as we got back in the cab before telling the driver where to go. I figured it was his attempt to make up for the way he acted while in Morocco and I'd accept it, knowing he always made up for his behavior and cheating by buying me lavish gifts."
 
 Without hesitation, I turned to the driver and said, "Hermès store!"
 
-The Birkin bags were highly sought-out purses by the rich and famous, but were hard to c [...] in the States. After seeking one out from West Coast to East Coast, I had waited for this over [...]
+The Birkin bags were highly sought-out purses by the rich and famous, but were hard to come by in the States. After seeking one out from West Coast to East Coast, I had waited for this over two years.
 
 <!-- page022 -->
 
@@ -768,9 +768,9 @@ Initially there would be Stomping Ground Ubiquitous. At first, it seemed a legit
 
 It wouldn't be until a short time later, while out in Houston, when we all returned from a trip to Cancun that the name "Black Mafia Family" was birthed. It sprouted from a fateful newspaper clip out of Miami that would give rise to a shadowy movement at the time, and the beginning of both the end of a movement and a legacy.
 
-"Yo, we in the news!" "Big Way," another one of Terry's associates from back home, would [...] the kitchen of our Houston town house that evening. I labored over a hot skillet of turkey ch [...] were frying in cooking grease, while Terry sat at the dining table, joined by Marlon, Pig, [...] Cuzzo, reading from a message on his phone:
+"Yo, we in the news!" "Big Way," another one of Terry's associates from back home, would shout from the kitchen of our Houston town house that evening. I labored over a hot skillet of turkey chops that were frying in cooking grease, while Terry sat at the dining table, joined by Marlon, Pig, Ice, and Cuzzo, reading from a message on his phone:
 
-Following the event P. Diddy hosted, yet another star-studded bash he arrived with an [...] that included a large mob of men all dressed in black many of them decked in diamond stud [...]
+Following the event P. Diddy hosted, yet another star-studded bash he arrived with an entourage that included a large mob of men all dressed in black many of them decked in diamond-studded earrings
 
 <!-- page023 -->
 
@@ -810,9 +810,9 @@ Dozens of gunshots rang out on the early morning of November 13, 2003, leaving t
 
 Despite previously partying together in Morocco, Wolf seemingly became enraged that a woman he knew had dealings with Meech; he approached Meech, out of what appeared to be jealousy. This act swiftly turned into an altercation and, unfortunately, guns were pulled out. To this day, it's still unclear who actually took the shot during the melee, but Wolf was pronounced dead at the scene. Although the charges were eventually dropped, the high-profile case caused undue attention and the rift between the brothers widened, while causing some of our friends and associates in the industry, including Sean Combs, to draw some distance.
 
-In Los Angeles, Terry would make inroads on his own ideas and plans to get a label off the ground and further push for legitimacy. Due to all the heat and the arrests of family and associates, he would go further to prepare for the inevitable. Inclined to launder more funds and produce legitimate income, he would be inspired by Marc Laidler, a business associate from Los Angeles, who is co-founder of the once synonymous with rims and celebrity-heavy clientele, 310 Motoring. Already having experience with my own VIP concierge and transportation service in Detroit, Terry would enlist me to help establish Oracle Motorsports, a full auto body and aftermarket automotive shop in Studio City, California. It [...] just minutes from Hollywood and from the backlots of major studios, such as Universal a[...] Brothers.
+In Los Angeles, Terry would make inroads on his own ideas and plans to get a label off the ground and further push for legitimacy. Due to all the heat and the arrests of family and associates, he would go further to prepare for the inevitable. Inclined to launder more funds and produce legitimate income, he would be inspired by Marc Laidler, a business associate from Los Angeles, who is co-founder of the once synonymous with rims and celebrity-heavy clientele, 310 Motoring. Already having experience with my own VIP concierge and transportation service in Detroit, Terry would enlist me to help establish Oracle Motorsports, a full auto body and aftermarket automotive shop in Studio City, California. It was located just minutes from Hollywood and from the backlots of major studios, such as Universal and Warner Brothers.
 
-We considered it a good investment for not only the cash-heavy aspect of the business, but to utilize the resources in-house to build stash spots in the automobiles used to transport cash [...] This made it easier to watch those outside the family who held the knowledge that they ev[...]
+We considered it a good investment for not only the cash-heavy aspect of the business, but to utilize the resources in-house to build stash spots in the automobiles used to transport cash undetected. This made it easier to watch those outside the family who held the knowledge that they ever possessed.
 
 <!-- page025 -->
 
@@ -856,7 +856,7 @@ On the other hand, Damon was having differences at home with his young wife, Kim
 
 Damon happily obliged, stating excitedly, "That boy gone be rich, he something!" Damon saw potential in Corey early on, which helped my son see firsthand that his dreams of making a living legitimately were attainable.
 
-Terry would further entrap Damon in our world when he instructed him to claim over t[...] dollars' worth of jewelry. After a routine stop, which resulted in Terry being arrested, [...] confiscated the jewelry he was traveling with. He made a call to Damon, where through wireta[...] be overheard advising him to take ownership of the pieces, under the guise they were borr[...] music video shoot, which would cause the music producer to be further implicated in a co[...]
+Terry would further entrap Damon in our world when he instructed him to claim over five million dollars' worth of jewelry. After a routine stop, which resulted in Terry being arrested, authorities confiscated the jewelry he was traveling with. He made a call to Damon, where through wiretaps he'd be overheard advising him to take ownership of the pieces, under the guise they were borrowed for a music video shoot, which would cause the music producer to be further implicated in a conspiracy to
 
 <!-- page026 -->
 

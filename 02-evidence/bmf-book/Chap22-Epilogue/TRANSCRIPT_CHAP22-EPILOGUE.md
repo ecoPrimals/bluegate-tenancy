@@ -65,9 +65,9 @@ Although everyone hung out, it seemed there was a brewing feud, or some people f
 
 "Of course not. We were together!" he claimed.
 
-I wasn't sure if I believed him or not, but I thought his tales were amusing enough not only to listen to, but to make the naive mistake of telling my friend Justin. I believed he wouldn't [...] information, especially since I was told it in confidence and wasn't sure if it was true. Justin [...] to share the information with his then-longtime girlfriend, who happened to also be [...] with a friend of Jessica's son, who went to the same public school.
+I wasn't sure if I believed him or not, but I thought his tales were amusing enough not only to listen to, but to make the naive mistake of telling my friend Justin. I believed he wouldn't share the information, especially since I was told it in confidence and wasn't sure if it was true. Justin went on to share the information with his then-longtime girlfriend, who happened to also be sneaking around with a friend of Jessica's son, who went to the same public school.
 
-In true fashion for gossip, by the time the story made its rounds and got back to me, it was [...] been with my so-called talkative friend. It was the furthest thing from the truth. Even still, it was [...]
+In true fashion for gossip, by the time the story made its rounds and got back to me, it was said I had been with my so-called talkative friend. It was the furthest thing from the truth. Even still, it was a lesson
 
 <!-- page003 -->
 
@@ -105,7 +105,7 @@ It wouldn't be until a chance encounter with another associate of his from Compt
 
 Perhaps I had explained it wrong. It was hard to talk about something I lived and experienced firsthand rather than through the eyes of an onlooker. I had no idea the cultural impact my uncle Meech and stepfather, Terry, had on me up to that point. Of course, I explained it wrong; it was awkward to speak about my family, talking in what I felt was a boastful way, but to actually talk about who they were was an entirely new thing for me. How was I ever going to talk about my family in a way that didn't sound out of the norm to me, and didn't betray our code of honor? This marked a time I was openly talking about it and facing the subject head-on.
 
-For years, I kept my background a secret, but just like with my friends who truly knew me, it wouldn't be long before people wanted to know who my "people" were and what they did to make [...]
+For years, I kept my background a secret, but just like with my friends who truly knew me, it wouldn't be long before people wanted to know who my "people" were and what they did to make money
 
 <!-- page004 -->
 
@@ -135,7 +135,7 @@ However, it dawned on me in that moment: *That's the way you speak to me!*
 
 I initially had no plans to let her decompress and tell me about the blowup they had, but this caught my attention. It felt like a message from God to be easy on my mother, as she, too, came from a dysfunctional household. Like me, she was only carrying the weight of her past and responsibility of her family before me. It made things easier to deal with and I was able to show more compassion, allowing for empathy in our own blowups. It gave me permission to forgive not only her, but others and myself as well.
 
-Growing up with parents out in the streets, who are making an obscene amount of money, is not without its hardships. However, most of those difficulties are the results of our own reluctance to look within and find the patterns that we must utilize to break the generational curses that we [...] ourselves out of ignorance. I was able to discover this through both my own self-journey and my journey with my mother, who is not only my rock, but a reflection of many of my own flaws.
+Growing up with parents out in the streets, who are making an obscene amount of money, is not without its hardships. However, most of those difficulties are the results of our own reluctance to look within and find the patterns that we must utilize to break the generational curses that we find in ourselves out of ignorance. I was able to discover this through both my own self-journey and my journey with my mother, who is not only my rock, but a reflection of many of my own flaws.
 
 ## Chapter 23: My Toni
 
@@ -209,7 +209,7 @@ The situation ended up being hopeless. It was late Wednesday, early Thursday mor
 
 "Why do you dread that particular month so much, Tonesa?" Dr. Toby wanted to know.
 
-"Well, where do I start? My brother was killed on Halloween. I got really ill in October. I was [...] in October, went to prison in the same month, and it's also the month that my mother died." Even from saying it all out loud, I slumped farther down in the chair sitting opposite him.
+"Well, where do I start? My brother was killed on Halloween. I got really ill in October. I was shot in October, went to prison in the same month, and it's also the month that my mother died." Even from saying it all out loud, I slumped farther down in the chair sitting opposite him.
 
 "Have you ever thought about changing your perspective?" he asked.
 
