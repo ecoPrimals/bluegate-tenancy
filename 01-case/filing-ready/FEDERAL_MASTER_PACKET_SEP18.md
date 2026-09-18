@@ -321,59 +321,188 @@ everything in this packet.** He has received a full evidence thumb drive.
 
 ## 5. THE PRINCIPAL: BRIAN RODERICK BANKS
 
-| Field | Detail |
-|-------|--------|
-| Full Name | Brian Roderick Banks |
-| DOB | November 15, 1976 |
-| Known Address | 1968 Severn Road, Grosse Pointe Woods MI 48236 |
-| Criminal Record | Guilty plea — false statements/financial condition (MCL 750.218, Feb 2017) |
-| Prior Record | Writing bad checks, credit card fraud (1998-2003, per MI DOE legislator record) |
-| Oakland County | ~1999 case (charges unknown, attorney "Mr. Condino") |
-| BK History | 3 bankruptcies: 97-45020, 98-49073, 06-55281 (all MIEB) |
-| Claimed Credentials | "J.D., Michigan State University College of Law, 2010" — **NEVER ADMITTED TO ANY BAR** |
-| Actual Credentials | BS Criminal Justice (WSU 2004), MEd (WSU 2006), Ph.D. Public Policy (Walden 2022) |
-| School Admin Cert | AD0000048782 (MI DOE) |
-| FBI Wiretap | Caught on FBI wiretap with man later convicted of bribing public officials (Elrick 2022) |
-| Book | "It Had 2 Happen: The Agony of Success" (ISBN 978-1-7357540-3-1) — 184-page party admission under MRE 801(d)(2)(A) / FRE 801(d)(2)(A) |
+| Field | Detail | Source |
+|-------|--------|--------|
+| Full Name | Brian Roderick Banks | PACER, MDOC, MI DOE |
+| DOB | November 15, 1976 | MI DOE legislator record |
+| Known Address | 1968 Severn Road, Grosse Pointe Woods MI 48236 | Wayne ROD #2018023312 |
+| Criminal Record | Guilty plea — false statements/financial condition (MCL 750.218, Feb 2017) | MI DOE, Elrick 2012/2022 |
+| Prior Record | Writing bad checks, credit card fraud (1998-2003) | MI DOE legislator record |
+| Oakland County | ~1999 case (charges unknown, attorney "Mr. Condino") | Banks' book Ch.2 |
+| BK History | **3 bankruptcies:** 97-45020, 98-49073, 06-55281 (all MIEB) | PACER Case Locator |
+| Claimed Credentials | "J.D., Michigan State University College of Law, 2010" — **NEVER ADMITTED TO ANY BAR** | State Bar roster: no record |
+| Actual Credentials | BS Criminal Justice (WSU 2004), MEd (WSU 2006), Ph.D. Public Policy (Walden 2022) | Walden Dissertation #12627 |
+| School Admin Cert | AD0000048782 — applied **Sep 1, 2022** (3 days AFTER school started), granted **Sep 2** | MI DOE, FOX 2 Detroit |
+| FBI Wiretap | Caught on FBI wiretap with man later convicted of bribing public officials | Elrick, Free Press, Aug 2022 |
+| Book | "It Had 2 Happen: The Agony of Success" (ISBN 978-1-7357540-3-1) — 184-page party admission under MRE 801(d)(2)(A) / FRE 801(d)(2)(A) | Amazon; in evidence |
+| Residency Fraud | Listed "Grosse Pointe" as residence while representing HD-1 (Detroit) in 98th Legislature (2015-16) | MI DOE legislator details |
 
-### Credential Fraud Locations (Active):
-1. PCA website: purposecharteracademy.com/ourfounder — "Juris Doctor from MSU College of Law"
-2. MacDowell website: macdowellprep.com/meet-our-superintendent — "Juris Doctorate with a Concentration in Criminal Law"
-3. LinkedIn: "Brian Banks, J.D., Ph.D."
-4. NCSC25 (National Charter Schools Conference) speaker bio — "Juris Doctor degree"
-5. Walden Dissertation #12627 cover page — "JD, Michigan State University College of Law, 2010"
-6. Amazon book listing: "Brian Banks J.D."
-7. Power Voter: Lists Banks as "Attorney, Law Firm of Rodnick, Unger and Kaner, Professional Corporation, present"
+### Credential Fraud Locations (Active — All Archived to Wayback Machine):
+| # | Location | Exact Claim | URL |
+|---|----------|-------------|-----|
+| 1 | PCA website | "Juris Doctor from Michigan State University College of Law" | purposecharteracademy.com/ourfounder |
+| 2 | MacDowell website | "Juris Doctorate with a Concentration in Criminal Law from Michigan State University College of Law" | macdowellprep.com/meet-our-superintendent |
+| 3 | LinkedIn | "Brian Banks, J.D., Ph.D." | linkedin.com/in/brianbanks |
+| 4 | NCSC25 conference bio | "Juris Doctor degree" + "concentration in Criminal Law" | conference.publiccharters.org |
+| 5 | Walden Dissertation #12627 cover page | "JD, Michigan State University College of Law, 2010" — **academic fraud in a published doctoral work** | scholarworks.waldenu.edu/dissertations/12627 |
+| 6 | Amazon book listing | "Brian Banks J.D." | amazon.com (ISBN 173575403X) |
+| 7 | Power Voter | "Attorney, Law Firm of Rodnick, Unger and Kaner, Professional Corporation, **present**" — firm says he was a law clerk for a few months in 2012 | powervoter.us |
+| 8 | National Charter Collaborative | Cohort Three member with J.D. credentials | chartercollab.org/brian-banks/ |
+| 9 | Pahara Institute | Fellow with J.D. credentials | pahara.org |
+
+### The Shell Structure — Zero Employees on the Books:
+MacDowell reports **$0 in personnel expenditures** (MacDowell BudgetTransPersonnelRpt-24-25.pdf).
+Every staff member is technically an employee of Purpose Group LLC (Banks' private CMO).
+**$4,285,201 (72.67% of all school spending)** is classified as "Professional & Technical
+Purchased Services" — meaning every dollar flows through Banks' private company before
+reaching any teacher, janitor, or bus driver.
+
+| Category | MacDowell Reports | What Actually Happens |
+|----------|------------------|----------------------|
+| Staff salaries | **$0** | Paid by Purpose Group LLC ($3,656,134) |
+| Benefits | **$0** | Paid by Purpose Group LLC ($279,940) |
+| "Purchased Services" | **$4,285,201** | Paid TO Purpose Group LLC |
+| Purpose Group reports spending | — | **$3,936,712** on staff |
+| **Unaccounted gap** | — | **$348,489** (management fee — not audited separately) |
+
+Banks' reported salary: **$150,000 base** ($164,070 total with FICA/health).
+But as sole agent of Purpose Group LLC, he also controls the **$348,489 gap**
+between what the school pays his company and what his company reports spending.
+
+### 🔴 REMAINING OSINT GAPS — BANKS:
+- [ ] Oakland County ~1999 case: exact charges, disposition, "Mr. Condino" full name
+- [ ] Michigan ICHAT ($10): full criminal history with all charges/dates
+- [ ] Banks' book: full mining for addresses, claims, "Revelation Day" judge identity
+- [ ] HD-1 candidate filing addresses from MI SOS (did he file from Detroit or GPW?)
+- [ ] Rodnick, Unger & Kaner: did firm notify Power Voter of false listing?
 
 ---
 
-## 5A. OPERATIONAL CORE: HOLLAND/BANKS FINANCIAL UNIT
+## 5A. OPERATIONAL CORE: HOLLAND/BANKS AS ONE CASH-HANDLING UNIT
 
-### Joseph Holland Jr.
-| Field | Detail |
-|-------|--------|
-| MDOC | #443789, discharged May 2024 "WITHOUT IMPROVEMENT" |
-| Conviction | Drug trafficking — cocaine <50g |
-| Incarcerated | Apr 2010 – May 2024 (14 years) |
-| BK History | 5 bankruptcies: 05-81655, 08-65982, 09-46072, 14-46410, 14-51632 (all MIEB) |
-| Current Roles | Purpose Foundation (director), Bank on Banks PAC (treasurer), Banks Living Trust (successor trustee), OFA Michigan (officer) |
-| Property | 21456 Newcastle Rd — JTWRS with Banks since 2007 QCD |
-| Middlebelt | Additional property — taxes paid by Lisa Cudworth while Holland incarcerated |
+### Joseph Holland Jr. (Birth Name: Williams, Joseph Antione)
+| Field | Detail | Source |
+|-------|--------|--------|
+| Birth Name | Williams, Joseph Antione | ICHAT (SID 2321035P) |
+| MDOC | #443789, discharged May 8, 2024 "WITHOUT IMPROVEMENT" | MDOC OTIS |
+| DOB | July 17, 1984 | ICHAT |
+| Physical | 6'0", 232 lbs | ICHAT |
+| Known Address | 1968 Severn Rd, GPW MI 48236 (Banks' home — co-resident) | ROD, LARA filings |
+| PO Box | 361183, Grosse Pointe MI 48236 | IRS (OFA Michigan filing) |
+
+### Criminal Record (Complete):
+| # | Charge | Statute | Date | Agency | Disposition |
+|---|--------|---------|------|--------|-------------|
+| 1 | Drug Possession — Cocaine <25g | MCL 333.7403(2)(a)(v) | 02/19/2009 | Detroit PD | Sentenced 04/13/2009 |
+| 2 | **Drug Trafficking — Cocaine <50g** | MCL 333.7401(2)(a)(iv) | 08/26/2009 | Wayne County | Sentenced 04/19/2010 → MDOC |
+| 3 | Obstructing Judiciary (misdemeanor) | — | 02/15/2010 | Detroit PD | Warrant requested |
+| 4 | Obstructing Judiciary (felony) | — | 02/15/2010 | Detroit PD | Warrant requested |
+
+**MDOC Discharge: May 8, 2024 — "WITHOUT IMPROVEMENT" (14+ years of supervision)**
+
+### Five Bankruptcies + Two Adversary Cases (All MIEB):
+| # | Case | Filed | Name Used | Status | Key Question |
+|---|------|-------|-----------|--------|-------------|
+| 1 | **05-81655** | 2005-10-13 | Joseph Holland, Jr. | Discharged | Pre-Newcastle QCD |
+| 2 | **08-65982** | 2008-10-24 | Joseph Holland | Discharged | 1st post-Newcastle — was it disclosed? |
+| 3 | **09-46072** | 2009-03-03 | Joseph Holland, Jr. | Discharged | **Post-arrest: Newcastle MUST be on Schedule A/B** ★ |
+| 4 | **14-46410** | 2014-04-13 | Joseph Holland, Jr. | Discharged | **Filed FROM PRISON — Newcastle disclosed?** ★★ |
+| 5 | **14-51632** | 2014-07-15 | Joseph Holland, Jr. | Discharged | **Filed FROM PRISON — 3 months after #4** ★★ |
+| 6 | 18-48263 | 2018-06-07 | John Thomas Dinardo, Jr. | — | Holland = **interested party** in Dinardo's BK |
+| 7 | 18-4413 | 2018-09-10 | Holland and Dinardo, Jr. | — | Holland **sued Dinardo** — adversary proceeding |
+
+**Birth name search ("Williams, Joseph Antione") = ZERO PACER results.**
+Holland filed all cases under Holland name only — clean separation.
+
+### Current Roles in Banks Network:
+| Entity | Holland's Role | Banks' Role | Cash Flow |
+|--------|---------------|-------------|-----------|
+| Purpose Foundation (EIN 33-3537910) | Secretary + Treasurer | President + sole Director | Donations (unaudited) |
+| Bank on Banks for Michigan PAC | **Treasurer** | Candidate | $22,225 contributions / $14,500 fines |
+| Brian Banks Living Trust | **1st Successor Trustee** | Settlor + Trustee | $93,700 HELOC |
+| Opportunities For All Michigan (EIN 87-2342269) | **Officer** | Unknown | Dark money mailers |
+| Right Turn Project (EIN 47-2441160, dissolved) | Property holder (Newcastle) | Registered agent | $20K+ received |
+
+### Holland Receives Direct Campaign Payments:
+| Cycle | Payer | Amount | Committee | Source |
+|-------|-------|--------|-----------|--------|
+| 2018 | **Sherry Gay-Dagnogo** | $1,500 | Strong Women Lead PAC | TransparencyUSA |
+| 2018 | **Tenisha Yancey** | $500 | Committee to Elect Yancey | TransparencyUSA |
+| 2022 | **Sherry Gay-Dagnogo** | $500 | Strong Women Lead PAC | TransparencyUSA |
+| **Total** | | **$2,500** | | |
+
+**Dagnogo (authorized PCA → Ombudsman) and Yancey (MacDowell Board Chair) both paid
+Holland directly from campaign committees. For what services?**
+
+### Property Chain (Critical for BK Fraud Theory):
+
+**Newcastle Rd (21456/21553, Harper Woods):**
+| Date | Event | Instrument | Source |
+|------|-------|------------|--------|
+| Pre-2007 | Holland owns solo | TBD | ROD |
+| Jun 1, 2007 | QCD → Banks + Holland JTWRS — **$1 consideration** | #2007402847 | Wayne ROD |
+| Present | Status unknown — still jointly held? | **NEED CURRENT** | |
+
+**Middlebelt (Romulus area):**
+| Date | Event | Who Paid? | Source |
+|------|-------|-----------|--------|
+| ~2010 | 1st tax forfeiture | Holland incarcerated | Wayne ROD |
+| Apr 16, 2010 | Redemption — $3,404.15 | Unknown (**Banks?**) | Wayne ROD |
+| Mar 1, 2012 | 2nd tax forfeiture | Holland still in MDOC | Wayne ROD |
+| Apr 5, 2012 | **Lisa Cudworth** redeems — $2,903.22 | **WHO IS CUDWORTH?** | ROD #2012299455 |
+| Mar 1, 2014 | 3rd tax forfeiture | Holland in MDOC | Wayne ROD |
+| Dec 30, 2014 | **Lisa Cudworth** redeems AGAIN — $1,113.75 | **$4,017 total from Cudworth** | ROD #2015215322 |
+
+**Severn Rd (1968, GPW — Banks' primary, Holland co-resident):**
+| Date | Event | Source |
+|------|-------|--------|
+| Nov 3, 2017 | Banks buys — $232,000 | ROD #2018023312 |
+| Aug 12, 2024 | Transfer to Brian Banks Living Trust — $0 | ROD #2024223261 |
+| Oct 29, 2025 | PSCU HELOC — $93,700 | ROD #2025307267 |
+| Nov 7, 2025 | Certificate of Trust: Holland = 1st Successor Trustee | ROD #2025307266 |
 
 ### 🔴 BANKRUPTCY FRAUD THEORY (18 U.S.C. § 152)
-Holland filed BK in 2009 and twice in 2014 (from prison). He held Newcastle as JTWRS with Banks since 2007. If Newcastle and/or Middlebelt were not disclosed on Schedule A/B, that is federal bankruptcy fraud.
+Holland held Newcastle as JTWRS with Banks since June 2007. He filed BK three
+times AFTER that date (2009, April 2014, July 2014 — last two from prison).
+**Schedule A/B requires disclosure of ALL real property interests.**
+If Newcastle and/or Middlebelt were not disclosed, that is federal bankruptcy fraud.
 
-**PACER PULL NEEDED:** Cases 09-46072, 14-46410, 14-51632 — Schedule A/B
+**⚠️ PACER PULL NEEDED:** Cases 09-46072, 14-46410, 14-51632 — Schedule A/B, SOFA, Petition
+**Estimated cost: ~$27-45 in PACER fees. This is the cheapest federal crime we can prove or disprove.**
 
 ### Right Turn Project — The Dark Money Charity
-- **Address:** 21456 Newcastle Rd — HOLLAND'S PROPERTY
-- **EIN:** 47-2441160
-- **Officer:** Brian Banks
-- **IRS Status:** Dissolved 2019 (auto-revoked for 3 years non-filing)
-- **MI AG:** Never registered for charitable solicitation (received compliance letter 2016, never responded)
-- **Funding:** $20,000 from MI Deserves Better SuperPAC (2015) + $1,000 from Operating Engineers Local 324 PAC (2019, AFTER dissolution)
-- **Political Activity:** Banks/team wore campaign T-shirts at charity health expo (2016) — 501(c)(3) violation
-- **Assets/Income Reported:** $0/$0/$0 for all years
+| Field | Detail | Source |
+|-------|--------|--------|
+| Address | 21456 Newcastle Rd — HOLLAND'S PROPERTY | IRS TEOS |
+| EIN | 47-2441160 | IRS |
+| Officer | Brian Banks | IRS TEOS |
+| IRS Status | Auto-revoked 2019 (3 years non-filing) | IRS |
+| MI AG | Never registered for charitable solicitation — received compliance letter 2016, **never responded** | MI AG Charitable Trust |
+| Funding | $20,000 from MI Deserves Better SuperPAC (2015) + $1,000 from Operating Engineers Local 324 PAC (**2019, AFTER dissolution**) | TransparencyUSA |
+| Political Activity | Banks/team wore campaign T-shirts at charity health expo (May 2016) — 501(c)(3) violation | MLive, photos |
+| Assets/Income Reported | $0 assets / $0 income / $0 revenue — ALL years | IRS (only 1 filing, Dec 2015) |
+| Quid Pro Quo | MI Deserves Better SuperPAC (chaired by Devin Hutchings) gave $20K to Right Turn; Banks sat on House Insurance Committee; Hutchings ran CPAN (Coalition Protecting Auto No-Fault) | TransparencyUSA, MLive ("secretive funds") |
+
+### 🔴 Lisa Cudworth — Unknown Proxy (Priority OSINT Target):
+- Paid $4,017 in Holland's Middlebelt property taxes while he was incarcerated
+- **Age ~55, listed at 1774 Michigan Blvd, Lincoln Park MI 48146** — same city as Banks' earliest felonies
+- Lincoln Park address shared with Gregory J. Geise / Lisa L. Geise
+- No PACER results — not a federal litigant or debtor
+- **Theory:** Banks' proxy from Lincoln Park era, or Holland's family member
+
+### 🔴 John Thomas Dinardo Jr. — Holland's Adversary (Secondary OSINT Target):
+- Holland was an interested party in Dinardo's BK (18-48263) and then **sued Dinardo** (18-4413)
+- **LARA:** Builder license #2101122299 (INACTIVE), Roseville MI contractor
+- If Holland had assets/debts owed to him, why was he simultaneously filing his own BKs?
+
+### 🔴 REMAINING OSINT GAPS — HOLLAND:
+- [ ] **PACER Schedules A/B** (cases 3-5): Did he disclose Newcastle + Middlebelt? ($27-45)
+- [ ] **PACER 97-45020** (Banks' newly discovered 3rd BK): docket + petition
+- [ ] Lisa Cudworth full identification: Wayne ROD, social media, Holland/Banks family tree
+- [ ] Newcastle current ROD status: still JTWRS or transferred?
+- [ ] LARA search: "Joseph Holland" AND "Joseph Williams" as agent/officer — any other entities?
+- [ ] MDOC visitor logs: did Banks visit Holland in prison? (FOIA)
+- [ ] Dinardo adversary: what did Dinardo owe Holland?
 
 ---
 
@@ -443,52 +572,150 @@ more institutional power.
 ## 7. BMF/DRUG NEXUS (Your Own Case, USAO)
 
 ### Tonesa Welch (née Banks) — Banks' Step-Aunt
-| Field | Detail |
-|-------|--------|
-| BMF Case | USA v. Flenory et al, 2:05-cr-80955 (MIEDC), Defendant #22 |
-| BOP # | 32373-112 |
-| Conviction | Money laundering (BMF) |
-| Sentence | 57 months, June 20, 2008 |
-| Released | ~2012 (early release via RDAP) |
-| CA Case | USA v. Welch, 05-2208 (CACDC) — California component |
-| CA BKs | 08-16922, 09-13518 (post-BMF) |
-| RE Activity | Teachers REA, LLC v. Darry Price et al, 18-3334 (CACDC) — post-prison real estate |
-| Current | Los Angeles — published "Black Mafia Queen" (Kensington Publishing, 2026) |
-| Son | H. Corey Mills — owns "Black Mafia Family LLC" |
-| Banks Connection | Step-nephew endorsed her book while running federally funded schools |
+| Field | Detail | Source |
+|-------|--------|--------|
+| BMF Case | USA v. Flenory et al, 2:05-cr-80955 (MIEDC), **Defendant #22** | PACER |
+| BOP # | 32373-112 | BOP Inmate Locator |
+| Conviction | Money laundering (BMF enterprise) | PACER |
+| Sentence | 57 months, June 20, 2008 (Judge Avern Cohn) | PACER |
+| Released | ~2012 (early release via RDAP drug treatment program) | BOP records |
+| CA Case | USA v. Welch, 05-2208 (CACDC) — California prosecution component | PACER |
+| CA Bankruptcies | 08-16922 (Sep 2008), 09-13518 (Mar 2009) — **post-BMF conviction** | PACER |
+| Post-Prison RE | Teachers REA, LLC v. Darry Price et al, 18-3334 (CACDC) — Welch defendant in real estate case | PACER |
+| Current | Los Angeles — published "Black Mafia Queen" (Kensington Publishing, 2026) | kensingtonbooks.com |
+| Son | **H. Corey Mills** — owns "**Black Mafia Family LLC**" | Business filings |
+| Self-Styled | "Dr. Tonesa Welch" — doctorate status unknown | Social media |
+| Nonprofit | "Sylent Heart" — for children of incarcerated parents | Social media |
+| Spirit of Detroit | Received "Spirit of Detroit" award — **who nominated her?** | Media reports |
+| Banks Connection | Step-nephew endorsed her book while running federally funded schools | Book endorsement |
+
+### The BMF operated coast-to-coast:
+Welch was prosecuted in BOTH E.D. Michigan (05-80955) AND C.D. California (05-2208).
+She filed two California bankruptcies post-conviction (2008, 2009) and subsequently
+appeared as a defendant in a California real estate case (Teachers REA v. Price, 2018).
+
+### Her son commoditizes the brand:
+H. Corey Mills owns **"Black Mafia Family LLC"** — literally branding an enterprise
+the federal government spent years dismantling. Banks endorsed Tonesa's 2026 book
+while serving as superintendent of two federally funded charter schools. That
+endorsement is in print and constitutes a party admission.
 
 ### USAO E.D. Michigan: You prosecuted Tonesa Welch. She is in your system.
 Her step-nephew is now running charter schools with federal education funds
 while employing a convicted drug trafficker as his financial officer.
+The man on your FBI wiretap now controls $7M+ in annual public school revenue.
+
+### 🔴 REMAINING OSINT GAPS — BMF NEXUS:
+- [ ] PACER 05-80955 full docket: sentencing docs, cooperation agreements, family connections
+- [ ] Teachers REA v. Price (18-3334): what was Tonesa doing in post-prison real estate?
+- [ ] "Dr. Tonesa Welch": what doctorate? Where from? Another credential fraud?
+- [ ] Spirit of Detroit award: who nominated a convicted BMF money launderer?
+- [ ] H. Corey Mills / "Black Mafia Family LLC": formation state, address, activities
+- [ ] Darry Price (co-defendant with Tonesa in 18-3334): who is he?
 
 ---
 
 ## 8. THE BENCH: Judges Who Knew and Didn't Report
 
-### Judges with documented knowledge of Banks' fraud who failed to report:
+### JUDGE 1: Cylenthia LaToye Miller — Wayne County 3rd Circuit
+**ON BALLOT NOVEMBER 3, 2026. Three active scandals. PCA Board Chair.**
 
-| Judge | Court | Connection | Evidence |
-|-------|-------|-----------|----------|
-| **Denise Langford Morris** | Oakland CC (ret) → JAMS | Wrote foreword to Banks' book calling him "Brian Banks, J.D." | Book published evidence |
-| **Vonda Evans** | Wayne 3rd CC (ret) → Vonda's Law | Mentor, deathbed visits, graduation dinner, 2022 endorsement | Book Ch.9, Ch.12 |
-| **Cylenthia Miller** | Wayne 3rd CC | "Mentor," "big sister," deathbed, law school mentorship. **ON BALLOT NOV 3, 2026.** Gun at DTW (2024), dismissed infant murder (2025, Worthy appealed), practiced law while judge (2026, referred to Bar). **Her attorney on the gun case: TODD PERKINS — Banks' attorney.** | Book Ack, Ch.9, Ch.13; WXYZ reporting |
-| **Tenisha Yancey** | 36th District Court | Grew up on same street, recruited as successor in HD-1. **In 2024, her ONLY campaign expenditure was $383.82 to "Banks Strategy and Consultants" — Banks' LLC.** Sister Chalena = PCA School Leader. | Book Ch.13, TransparencyUSA |
-| **Aliyah Sabree** | Wayne 3rd CC (Family Div) | "Aliyah" in BLSA chapter, $80K campaign. **ALSO ON BALLOT NOV 3, 2026 (special election).** Father Eric = most-sued county official. | Book Ch.8 |
-| **Sean Perkins** | Inkster 22nd Dist | Brother of Banks' attorney Todd Perkins (4 BKs) | Family connection |
-| **Kelly A. Ramsey** | Wayne 3rd CC (Criminal Div) | Daughter Alexis "strongly recommended" Banks to Promise Schools | Daughter is exec dir of org judge co-founded |
+| Field | Detail | Source |
+|-------|--------|--------|
+| Appointed | Jul 24, 2019 by Gov. Whitmer (replaced Judge Daniel Hathaway) | gov.michigan.gov |
+| First elected | Nov 2020 (245,117 votes) | Ballotpedia |
+| Current term ends | Jan 1, 2027 — seeking 6-year re-election | MI SOS |
+| Banks Connection | "Mentor," "big sister," deathbed visits, law school mentorship | Book Ack, Ch.9, Ch.13 |
+| School Board | **Chairperson, PCA Board of Directors** — per LinkedIn post Mar 24, 2026: "I am so honored and proud to serve as the Chairperson of the Board of Directors of this amazing new school - Purpose Charter Academy for Law & Public Service! Way to lead, Brian Banks, J.D., Ph.D.!" | LinkedIn (archived) |
 
-### Judges with documented knowledge + judges whose family members advanced Banks:
+**Three Active Scandals:**
+1. **Gun at DTW (Jun 2024):** Loaded .380 S&W found in purse by TSA. Unregistered. Told police she got it "from her brother" in Ohio — Perkins later admitted the man was NOT a relative. Pled no contest. $1,400 fines, 90 days probation. **Attorney: TODD PERKINS (Banks' attorney).** Prosecutor Worthy recused. (WXYZ/Ross Jones)
+2. **Dismissed Infant Murder (Dec 2025):** Dismissed charges against Charles Evans (killed 9-month-old Kinsley). Worthy: "outrageous," "bias throughout the trial," said Miller should have recused over attorney conflict. Appeal pending. (WXYZ/Ross Jones)
+3. **Practiced Law While Judge (Jun 2026):** Appeared in 54-B District Court (East Lansing) for ward. Judge Greenwalt: "wholly improper." Referred to State Bar. (WXYZ/Ross Jones + Clutch Justice/Rita Williams)
 
-**Miller, Yancey, Evans, Langford Morris** = knew Banks was not a lawyer, documented in his own book.
-**Aliyah Sabree** = BLSA chapter with Banks at MSU Law, father endorsed Banks.
-**Sean Perkins** = brother is Banks' attorney who facilitates his legal filings.
-**Kelly Ramsey** = daughter Alexis was the entry point for Banks into the charter school pipeline.
+**JTC Outcome on Gun Case:** "Dismissed with an admonition" — take precautions before travel and "ensure the veracity of future statements to police." (Rita Williams identified Miller from anonymized JTC report)
 
-**All judges above sit in Wayne County courts or Inkster 22nd District.
+### JUDGE 2: Tenisha Yancey — 36th District Court
+**Still paying Banks' LLC in 2024. Sister runs Banks' new school.**
+
+| Field | Detail | Source |
+|-------|--------|--------|
+| Court | 36th District Court (term ends Jan 1, 2029) | Ballotpedia |
+| Banks Connection | Grew up on same street, recruited as HD-1 successor | Book Ch.13 |
+| School Board | **Board Chair, MacDowell Preparatory Academy** | macdowellprep.com |
+| Sister | **Dr. Chalena Yancey Beasley** = PCA School Leader — confirmed via dissertation dedication | Walden dissertation |
+| 2024 Campaign | **SOLE expenditure: $383.82 to "Banks Strategy and Consultants"** (Banks' LLC). Sole contribution: $383.82 from Yancey herself. Her ONLY financial activity was paying Banks. | TransparencyUSA |
+| Campaign → Inner Link | $8,025 total to Inner Link Graphics | TransparencyUSA |
+
+### JUDGE 3: Aliyah Sabree — Wayne County 3rd Circuit (Family Division)
+**ON BALLOT NOVEMBER 3, 2026 (special election). Sabree dynasty member.**
+
+| Field | Detail | Source |
+|-------|--------|--------|
+| Division | Family Division — hears custody cases involving Detroit children | Wayne County courts |
+| Banks Connection | "Aliyah" in BLSA chapter at MSU Law with Banks | Book Ch.8 |
+| Campaign | $28,822 total ($80K per other sources) | TransparencyUSA |
+| Father | Eric Sabree — Wayne County Treasurer, most-sued county official, 40+ federal cases | See §6 |
+| Brother | Adam Sabree — Inkster 22nd District judge, ex-Metro Property Group counsel | See §6 |
+| Election | Third Sabree in institutional power: father = Treasurer, brother = judge, she = judge | |
+
+### JUDGE 4: Denise Langford Morris — Oakland County CC (ret) → JAMS (P34884)
+| Field | Detail | Source |
+|-------|--------|--------|
+| Career | Oakland CC Judge 30 years (1992-2022), now JAMS mediator/arbitrator | JAMS.com, ICLE |
+| Prior | **Assistant U.S. Attorney, E.D. Michigan** (Civil Division, 1989-1992) | JAMS bio |
+| Banks Connection | Wrote foreword to Banks' book identifying him as "Brian Banks, J.D." | Published book |
+| Bar Status | P#34884, Active | MI State Bar |
+| 2010 SC race | Lost to Robert P. Young Jr. Campaign raised ~$250K (underreported, later amended). $800K in independent spending against her (NRA-linked). | TransparencyUSA |
+
+### JUDGE 5: Vonda Evans — Wayne County 3rd Circuit (ret) → Vonda's Law PLLC
+| Field | Detail | Source |
+|-------|--------|--------|
+| Career | Wayne 3rd CC Judge 1997-2019 (21 years). Retired Feb 2019 — JTC was "poised to suspend" her. | WXYZ |
+| Current | Attorney, Vonda's Law PLLC, 28145 Greenfield Rd Ste 200, Southfield MI 48076 | vondaslaw.com |
+| Bar Status | Active, In Good Standing (licensed since 1990, Thomas M. Cooley Law School) | MI State Bar |
+| Banks Connection | 21-year mentor relationship. Deathbed visits. Graduation dinner. 2022 campaign endorsement. | Book Ch.9, Ch.12 |
+
+### JUDGE 6: Sean Perkins — Inkster 22nd District Court
+| Field | Detail | Source |
+|-------|--------|--------|
+| Court | Inkster 22nd District (Room 535) | Court directory |
+| Banks Connection | Brother of **Todd Perkins** (Banks' attorney, 4 BKs, P55623) | Family connection |
+| Conflict | Todd files lawsuits for Banks. Sean sits on the bench. Same family, both sides. | |
+
+### JUDGE 7: Kelly A. Ramsey — Wayne County 3rd Circuit (Criminal Division)
+| Field | Detail | Source |
+|-------|--------|--------|
+| Career | Elected Nov 2016. Prior: 23+ years referee in Wayne CC Family Division/Juvenile. 5+ years Wayne County APA. | Legal News |
+| Banks Connection | Daughter **Alexis Ramsey** "strongly recommended on more than one occasion" that Promise Schools hire Banks | FOX 2 Detroit (2019); HP Board member Eban Morales quote |
+| Ramsey Cluster | Alexis (pushed Banks → Promise Schools) → Carl Ramsey (7th grade teacher at MacDowell) → Tarajah Ramsey (External Relations Officer at MacDowell since Jun 2021) | MacDowell website, LinkedIn |
+| Alexis → Perkins | Alexis Ramsey appeared on Todd Perkins' podcast "Perkins for the People" (Mar 2026). Perkins was City Attorney for Highland Park where Alexis was school board president. | Podcast, BridgeDetroit |
+| We Care Foster Care | Alexis is ED of We Care Foster Care, successor to "For The Seventh Generation" — an org Judge Ramsey **co-founded** | Legal News |
+
+### The Judicial Map — Who Chairs What:
+| Judge | School Board Role | Court Division |
+|-------|------------------|----------------|
+| **Miller** | PCA Board **Chair** | 3rd Circuit |
+| **Yancey** | MacDowell Board **Chair** | 36th District |
+| **[Third judge?]** | Unknown — Clutch Justice says "three sitting judges" on school boards | Unknown |
+
+**Clutch Justice (Rita Williams, Sep 13, 2026) identified "three sitting judges" across
+both school boards. We have confirmed Miller (PCA) and Yancey (MacDowell). The third
+judge has not been publicly identified.**
+
+### Recusal Failure:
+All 7 judges above sit in Wayne County courts or Inkster 22nd District.
 Any case involving Banks, his schools, his entities, or his network members
-could land before one of these judges. None has recused.**
+could land before one of these judges. **None has filed a recusal.**
+All have active JTC complaints or supplements filed or drafted.
 
-**All have active JTC complaints or supplements filed or drafted.**
+### 🔴 REMAINING OSINT GAPS — JUDICIAL NETWORK:
+- [ ] Identity of third judge on school boards (Clutch Justice reference)
+- [ ] Adam Sabree + Sean Perkins term end dates / next elections
+- [ ] Kelly Ramsey term end date / next election
+- [ ] Are Carl Ramsey and Tarajah Ramsey related to Judge Ramsey? (family tree)
+- [ ] Greenwalt's referral to Bar re: Miller OWI appearance — was it actually filed?
+- [ ] Miller's 2026 campaign filings: who's funding her re-election?
 
 ---
 
@@ -547,24 +774,43 @@ the network designed it to work.**
 
 ## 10. THE OMBUDSMAN PROBLEM: DAGNOGO'S GOLDEN PARACHUTE
 
-### Victoria Dagnogo — Detroit Ombudsman (10-year term through 2035)
+### Victoria (Sherry Gay-) Dagnogo — Detroit Ombudsman (10-year term through 2035)
+
+| Field | Detail | Source |
+|-------|--------|--------|
+| Current | Detroit Ombudsman (appointed Sep 2025, term through 2035) | City of Detroit |
+| Previous | DPSCD Board Member (was ON board when PCA authorized, Jul 2025) | Chalkbeat, BridgeDetroit |
+| Previous | MI House of Representatives | MI Legislature |
+| Campaign Committee | "Dagnogo For Jobs And Edu" (ID 515680, treas. Crystal Gant Mitchell) | MI SOS |
+| AG Referral | **Referred to MI AG for failure to file** (Oct 2023) — same pattern as Banks' PACs | MI SOS referral list |
+| PCA Role | Named the PCA development team to Chalkbeat: Judge Miller, Attorney Moreland, + 6 unnamed members | Chalkbeat (Sep 2025) |
+| Payments to Holland | **$1,500 (2018)** + **$500 (2022)** from Strong Women Lead PAC → Joseph Holland Jr. | TransparencyUSA |
+| Payments to Yancey | **$250 (2022)** to "Tenisha Yancey District Judge" | TransparencyUSA |
 
 **The Timeline:**
 1. Dagnogo was a DPSCD Board Member when PCA was authorized (July 2025)
-2. She described the PCA development team to Chalkbeat
-3. She then RESIGNED from DPSCD Board → appointed Detroit Ombudsman
-4. The Ombudsman position is a **10-year term** — she is protected through 2035
-5. As Ombudsman, she investigates citizen complaints against ALL city departments
-6. Her campaign committee "Dagnogo For Jobs And Edu" was **referred to the MI AG
-   for failure to file** (Oct 2023) — same non-compliance pattern as Banks' PACs
+2. She personally named the PCA development team to Chalkbeat (including Judge Miller and AAG Moreland)
+3. She paid Holland $2,000 from her own PAC across 2018 and 2022
+4. Her campaign committee was **referred to the MI AG for failure to file** (Oct 2023) — same pattern as Banks' PACs
+5. She then **RESIGNED from DPSCD Board → appointed Detroit Ombudsman** (Sep 2025)
+6. The Ombudsman position is a **10-year term** — she is protected through 2035
+7. As Ombudsman, she investigates citizen complaints against **ALL city departments**
 
 **Why This Matters for Federal Investigators:**
-- A person who helped authorize a school for a convicted felon
-  now sits in the office that handles citizen complaints about city government
+- She helped authorize a school for a convicted felon, then moved into the
+  office that handles citizen complaints about city government
+- She **paid Holland directly** — the same convicted drug trafficker who serves
+  as financial officer across Banks' entities
 - She cannot easily be removed (10-year appointment)
 - If Detroit residents complain about DPSCD's authorization of Banks' schools,
   the complaint routes through Dagnogo's office
-- Her own campaign finance non-compliance matches Banks' network pattern
+- Her own campaign finance non-compliance matches the Banks network pattern:
+  Banks' PAC → AG referred. Dagnogo's PAC → AG referred. Same year (Oct 2023).
+
+### 🔴 REMAINING OSINT GAP:
+- [ ] Dagnogo's Strong Women Lead PAC: full payee/donor list — who else did she pay?
+- [ ] Crystal Gant Mitchell (Dagnogo's treasurer): any other network connections?
+- [ ] What "services" did Holland provide for $2,000 in campaign payments?
 
 ---
 
@@ -572,15 +818,41 @@ the network designed it to work.**
 
 ### Inner Link Graphics — $98,291 Closed Loop (7 Committees)
 
-| Committee | Paid to ILG | Connection |
-|-----------|------------|-----------|
-| Brian Banks for Senate | $39,315 | Banks' campaign |
-| MI Deserves Better Auto Insurance (SuperPAC) | $37,151 | Hutchings chairs; gave $20K to Right Turn Project |
-| Bank on Banks for Michigan | $10,600 | Holland treasurer; $14.5K fines, AG referred |
-| Committee to Elect Tenisha Yancey | $8,025 | Banks' successor in HD-1 |
-| Bank on Wayne County | $2,000 | Banks treasurer; AG failure-to-file |
-| Committee to Elect Latisha Johnson | $850 | PCA Board Secretary; OFA dark money |
-| Voices of Women to Win | $350 | Unknown — investigate |
+| Committee | Paid to ILG | Connection | Source |
+|-----------|------------|-----------|--------|
+| Brian Banks for Senate | $39,315 | Banks' campaign | TransparencyUSA |
+| MI Deserves Better Auto Insurance (SuperPAC) | $37,151 | Hutchings chairs; gave $20K to Right Turn Project | TransparencyUSA |
+| Bank on Banks for Michigan | $10,600 | Holland treasurer; $14.5K fines, AG referred | TransparencyUSA |
+| Committee to Elect Tenisha Yancey | $8,025 | Banks' successor in HD-1, MacDowell Board Chair | TransparencyUSA |
+| Bank on Wayne County | $2,000 | Banks treasurer; AG failure-to-file | TransparencyUSA |
+| Committee to Elect Latisha Johnson | $850 | PCA Board Secretary; OFA dark money mailers | TransparencyUSA |
+| Voices of Women to Win | $350 | Unknown — investigate | TransparencyUSA |
+| **TOTAL** | **$98,291** | **7 committees, all Banks network** | |
+
+### Inner Link Graphics — Owner Identified:
+| Field | Detail | Source |
+|-------|--------|--------|
+| Owner | **Larry Thomas Jr.** | LinkedIn |
+| Entity | The Inner Link, LLC | LARA (need to pull) |
+| Location | Detroit/Greater Detroit Area | LinkedIn |
+| Operating Since | February 2004 (22 years) | LinkedIn |
+| Specialties | Graphic/web/logo design, printing, promotions | LinkedIn |
+| Core Market | Small business, nonprofits, faith-based organizations | LinkedIn |
+| Also Runs | "The Larry Thomas Group, LLC" — Certified Professional Coach | LinkedIn |
+| Connection | **Janelle D. Thomas (PHR)** — likely family member (same surname), connected to NAAAHR | LinkedIn |
+
+**$98K from 7 Banks-network committees to one vendor. Is Thomas a legitimate vendor
+at fair-market rates, or a pass-through? Standard campaign printing for these volumes
+would cost a fraction of $98K. LARA pull needed for entity details.**
+
+### Devin Hutchings — The Dark Money Bridge:
+| Field | Detail | Source |
+|-------|--------|--------|
+| Firm | DB Strategies LLC (Ypsilanti MI) | LinkedIn, Siviq.co |
+| Key Role | Chair, MI Deserves Better SuperPAC | TransparencyUSA |
+| Also | President, CPAN (Coalition Protecting Auto No-Fault) | LinkedIn |
+| Banks Connection | Book Ack + Ch.13 — "first client" | Banks' book |
+| The Quid Pro Quo | Hutchings' auto insurance lobby → MI Deserves Better → $20K to Right Turn Project (Banks/Holland at Newcastle). Hutchings' SuperPAC → $37K to Inner Link Graphics. Meanwhile, Banks sat on **House Insurance Committee**. | TransparencyUSA, MLive ("secretive funds") |
 
 ### The Pipeline:
 ```
@@ -588,23 +860,51 @@ AUTO INSURANCE LOBBY
         │
         ▼
 MI Deserves Better SuperPAC ──── $20K ──→ Right Turn Project (Banks/Holland)
-  (Devin Hutchings, chair)         │
-        │                          │
+  (Devin Hutchings, chair)         │        (at Holland's Newcastle Rd)
+        │                          │        ($0 reported to IRS)
         ├─── $37K ──→ Inner Link Graphics ←── $52K ── Banks campaigns
-        │                                  ←── $8K ── Yancey campaign
+        │           (Larry Thomas Jr.)     ←── $8K ── Yancey campaign
         │                                  ←── $850 ── Johnson campaign
         │
         ▼
 Banks sits on House Insurance Committee
+(WHILE receiving Hutchings' money through a charity and vendor)
 ```
 
+### Gift Card Self-Dealing ($13,970 — MacDowell Check Register FY 2023-24):
+| Date | Amount | Description | Source |
+|------|--------|-------------|--------|
+| Aug 2023 | $1,890 | "Staff gift cards" | MacDowell Check Detail |
+| Nov 2023 | $400 | "Gift cards for travel" | MacDowell Check Detail |
+| Dec 2023 | **$9,945** | "Staff gift cards" (single check) | MacDowell Check Detail |
+| Jan 2024 | $265 | "Reimbursement" | MacDowell Check Detail |
+| Jun 2024 | $1,470 | "Staff gift cards, NCSC24" | MacDowell Check Detail |
+| **TOTAL** | **$13,970** | | |
+
+**$9,945 in gift cards on a single check in December. To whom? For what?
+Gift cards are the #1 vehicle for self-dealing in small organizations —
+untraceable, fungible, no audit trail.**
+
+Also: **$1,000 to "Rafeal Camper"** with memo "Prayers to you and your fam" —
+an unexplained payment from school funds to an individual. (Clutch Justice)
+
 ### AG Failure-to-File Referrals (Network-Wide):
-| Committee | Treasurer | AG Referral |
-|-----------|-----------|-------------|
-| Bank on Banks for Michigan | Joseph Holland Jr. | Oct 2023, Apr 2025 |
-| Bank on Wayne County | Brian Banks | Oct 2023 |
-| Dagnogo For Jobs And Edu | Crystal Gant Mitchell | Oct 2023 |
-| Stallworth For MSU Board | Heather Ricketts | Oct 2025 |
+| Committee | ID | Treasurer | AG Referral | Source |
+|-----------|-----|-----------|-------------|--------|
+| Bank on Banks for Michigan | 517977 | Joseph Holland Jr. | Oct 2023, **Apr 2025** | MI SOS |
+| Bank on Wayne County | 520370 | Brian Banks | Oct 2023 | MI SOS |
+| Dagnogo For Jobs And Edu | 515680 | Crystal Gant Mitchell | Oct 2023 | MI SOS |
+| Stallworth For MSU Board | 521764 | Heather Ricketts | Oct 2025 | MI SOS |
+
+**Every political entity connected to Banks is noncompliant.
+Holland as treasurer = perpetual noncompliance. This is a network-wide pattern.**
+
+### 🔴 REMAINING OSINT GAPS — DARK MONEY:
+- [ ] LARA pull "The Inner Link, LLC" — formation date, registered agent, address
+- [ ] Larry Thomas Jr. ↔ Banks: personal connection? Social media cross-ref
+- [ ] "Voices of Women to Win" ($350 to ILG): who runs this committee?
+- [ ] Hutchings' full nonprofit portfolio: Adult Comfort Living Housing Foundation?
+- [ ] "Carol Banks" received $18K from Save Detroit Jobs — relation to Brian Banks?
 
 ---
 
@@ -745,39 +1045,116 @@ The suburbs are the manor house.**
 
 ## 14. MAIL FRAUD & OBSTRUCTION (USPS OIG)
 
-### Leon A. Smith — USPS Mail Carrier, Harper Woods PO
-- **OIG Cases:** #174517, #202990, #208322
-- **Conduct:** Intercepted 5 certified letters containing civil lawsuit documents,
-  forged ALL FIVE green card signatures (PS Form 3811)
-- **Evidence:** Handwriting comparison against Wayne County ROD notarized documents
-  proves Leon forged all signatures — not Marquita, not Simone
-- **Consciousness of Guilt:** Responded "Good luck" when confronted with evidence (Sep 17, 2026)
-- **Retaliation:** Physically assaulted DaSean Mitchell 12 days after interception
-  (Sep 2, 2026, Ring camera, DPD Report #26-0909-0176)
-- **Federal Violations:**
-  - 18 U.S.C. § 1708 — Theft/receipt of stolen mail
-  - 18 U.S.C. § 1702 — Obstruction of correspondence
-  - 18 U.S.C. § 1341 — Mail fraud
-  - 18 U.S.C. § 1001 — False statements on official USPS documents
+### Leon A. Smith — USPS Mail Carrier, Harper Woods Post Office
+
+| Field | Detail | Source |
+|-------|--------|--------|
+| Position | USPS Mail Carrier | Employment records |
+| Post Office | Harper Woods PO (covers Dresden St delivery route) | USPS |
+| Relationship | Married to Shayla Smith; father-in-law of Marquita Smith | Family records |
+| BK History | **4 solo + 2 joint** bankruptcies (all MIEB) | PACER |
+| OIG Cases | #174517 (mail interception), #202990 (initial reference), #208322 (forgery supplement) | USPS OIG filings |
+
+### The Conduct:
+1. **Mail Interception (Aug 2026):** Leon intercepted 5 certified letters addressed to
+   his wife Shayla and her family members at 20021 Dresden St, Harper Woods MI 48225.
+   The letters contained civil lawsuit summons and complaints (Ingham County cases 4301, 4349).
+
+2. **Signature Forgery:** All 5 green card return receipts (PS Form 3811) bear forged signatures.
+   Handwriting comparison against Wayne County ROD notarized documents (where Marquita and
+   Simone's genuine signatures appear) proves Leon forged all signatures — the forged
+   signatures do not match the actual recipients' handwriting.
+
+3. **Consciousness of Guilt (Sep 17, 2026):** When confronted with the forgery evidence,
+   Leon responded **"Good luck"** via text — acknowledging receipt of the accusation
+   without denial. Screenshots captured and filed with OIG.
+
+4. **Physical Retaliation (Sep 2, 2026):** 12 days after the mail interception, Leon
+   physically assaulted DaSean Mitchell at 20021 Dresden St. Captured on **Ring doorbell
+   camera.** Detroit Police Department Report **#26-0909-0176** filed.
+
+### Federal Violations:
+| Statute | Offense | Specific Conduct |
+|---------|---------|-----------------|
+| **18 U.S.C. § 1708** | Theft/receipt of stolen mail | Intercepted 5 certified letters |
+| **18 U.S.C. § 1702** | Obstruction of correspondence | Prevented delivery of legal documents |
+| **18 U.S.C. § 1341** | Mail fraud | Used USPS position to forge official documents |
+| **18 U.S.C. § 1001** | False statements | Forged signatures on PS Form 3811 (federal document) |
+
+### Network Bankruptcy Pattern (Smith Family):
+| Person | Solo BKs | Joint BKs | Total | Source |
+|--------|---------|----------|-------|--------|
+| Leon A. Smith | **4** | 2 | 6 | PACER |
+| Marquita Smith | **3** | 2 | 5 | PACER |
+| Simone Smith | **3** | 0 | 3 | PACER |
+| **Smith family total** | | | **14** | |
+
+**Combined with Banks (3), Holland (5), Perkins (4), Welch (2) = 28 bankruptcies across the network.**
+
+### Evidence Filed:
+| Item | Filed With | Date |
+|------|-----------|------|
+| OIG Complaint Full Package | USPS OIG (#174517, #202990) | Aug 2026 |
+| OIG Supplement with Forgery Proof | USPS OIG (#208322) | Sep 17, 2026 |
+| Ring Doorbell Video + Keyframes | DPD (#26-0909-0176) | Sep 2, 2026 |
+| Signature Comparison Exhibits (B1-B3) | OIG + pending court filing | Compiled |
+| "Good Luck" Text Screenshots | OIG supplement | Sep 17, 2026 |
+| USPS Tracking 9589 — Leon DELIVERED confirmation | Evidence file | Aug 21, 2026 |
 
 ---
 
-## 15. ENTITY MAP
+## 15. ENTITY MAP — ALL KNOWN ENTITIES
 
+### Banks-Controlled Entities:
+| # | Entity | Type | LARA/EIN | Agent/Officer | Status | Key Fact |
+|---|--------|------|----------|---------------|--------|----------|
+| 1 | Banks Strategy & Consultants LLC | LLC | LARA 802070120 | Banks | Active | Yancey paid $383.82 (2024) |
+| 2 | The Purpose Group LLC | CMO | LARA (Nov 2024) | Banks | Active | Takes $4.28M (72.67%) of school revenue |
+| 3 | Purpose Foundation | 501(c)(3) | EIN 33-3537910 / LARA 803294855 | Banks (pres), Holland (sec+treas) | Active (Dec 2024) | 4 directors, Banks' home address |
+| 4 | Purpose Charter Academy | Charter School | — | Banks (supt) | Active (Jul 2025) | DPSCD authorized; Miller = Board Chair |
+| 5 | MacDowell Preparatory Academy | Charter School | EIN 45-5238640, UEI Y2U3UFZ88M74 | Banks (supt) | Active | $967K deficit, 3% math, 0 employees on books |
+| 6 | Right Turn Project Inc | 501(c)(3) | EIN 47-2441160 | Banks | IRS Dissolved 2019 | At Holland's Newcastle; $0 reported, $20K+ received |
+| 7 | Bank on Banks for Michigan | PAC | Committee 517977 | Holland (treas) | AG Referred ×2 | $14.5K fines, $22K contributions |
+| 8 | Bank on Wayne County | PAC | Committee 520370 | Banks (treas) | AG Referred | 2022 WC Commissioner campaign |
+| 9 | Brian Banks Living Trust | Trust | ROD #2025307266 | Banks (trustee), Holland (successor) | Active | PSCU HELOC $93,700 |
+| 10 | Opportunities For All Michigan | 501(c)(3) | EIN 87-2342269 | **Holland** | Active (no filing since 2021) | Dark money mailers for Johnson |
+
+### Network-Adjacent Entities:
 | # | Entity | Type | Agent/Officer | Status | Key Fact |
 |---|--------|------|---------------|--------|----------|
-| 1 | Banks Strategy & Consultants LLC | LLC | Banks | Active | LARA 802070120 |
-| 2 | The Purpose Group LLC | CMO/LLC | Banks | Active (Nov 2024) | Manages both schools, $3.9M ESP |
-| 3 | Purpose Foundation | 501(c)(3) | Banks | Active (Dec 2024) | 4 directors, Banks' home address |
-| 4 | Purpose Charter Academy | Charter School | Banks | Active (Jul 2025) | DPSCD authorized |
-| 5 | MacDowell Preparatory Academy | Charter School | Banks | Active | $967K deficit, 3% math proficiency |
-| 6 | Right Turn Project Inc | 501(c)(3) | Banks | IRS Dissolved 2019 | At Holland's Newcastle address |
-| 7 | Bank on Banks for Michigan | PAC | Holland (treas) | AG Referred | $14.5K fines unpaid |
-| 8 | Bank on Wayne County | PAC | Banks (treas) | AG Referred | 2022 WC Commissioner campaign |
-| 9 | Brian Banks Living Trust | Trust | Banks/Holland | Active | Holland = successor trustee |
-| 10 | Opportunities For All Michigan | 501(c)(3) | Holland | Active? | Dark money mailers for Johnson |
-| 11 | Perkins Law Group PLLC | Law Firm | Todd Perkins | Active | Banks' attorney, 4 personal BKs |
-| 12 | MECCA Development Corp | Nonprofit | Latisha Johnson | Active | PCA Board Sec's org |
+| 11 | Perkins Law Group PLLC | Law Firm | Todd Perkins (P55623) | Active | 615 Griswold Ste 1300; Banks' attorney, 4 BKs |
+| 12 | Verkeydia Hall Law PLLC | Law Firm | Verkeydia Hall | Active | **Same building** as Perkins (615 Griswold) |
+| 13 | MECCA Development Corp | Nonprofit | Latisha Johnson | Active | PCA Board Secretary's org |
+| 14 | The Inner Link, LLC | Vendor | Larry Thomas Jr. | Active (since 2004) | $98,291 from 7 network committees |
+| 15 | Strong Women Lead PAC | PAC | Crystal Gant Mitchell | Active? | Dagnogo's PAC — paid Holland $2,000 |
+
+### Sabree Dynasty Entities:
+| # | Entity | Type | Agent/Officer | Status | Key Fact |
+|---|--------|------|---------------|--------|----------|
+| 16 | U.S. Development Services LLC | LLC | Eric Sabree (formed 2002), wife Badriyyah | Active? | FBI investigated family auction purchases |
+| 17 | Metro Property Group LLC | LLC | Sameer/Ali Beydoun | Litigation | Adam Sabree was in-house counsel; RICO allegations |
+| 18 | Woodward Law Group PLLC | Law Firm | LARA 801902111, Agent: James A. Murray III | Active (Jan 2014) | Founded by Adam Sabree; 135 N Old Woodward, Birmingham |
+
+### BMF / Welch Entities:
+| # | Entity | Type | Agent/Officer | Status | Key Fact |
+|---|--------|------|---------------|--------|----------|
+| 19 | Black Mafia Family LLC | LLC | H. Corey Mills (Tonesa's son) | Active? | Commoditizing the BMF brand |
+| 20 | Sylent Heart | Nonprofit | Tonesa Welch | Active | "For children of incarcerated parents" |
+| 21 | Teachers REA, LLC | RE Company | Unknown | CA litigation | Welch defendant in 18-3334 (CACDC) |
+
+### Dissolved / Zombie Entities:
+| # | Entity | Type | EIN | Status | Key Fact |
+|---|--------|------|-----|--------|----------|
+| 22 | American Promise Schools / Promise Schools | 501(c)(3) | EIN 46-4341453 | **Zombie** — final 990 NOT filed as terminated; $829K net assets, $1.8M cash on last filing | Saul Green (former US Attorney) was Treasurer from founding through dissolution. $1.2M "federal income taxes" liability on a 501(c)(3). |
+
+### 🔴 REMAINING OSINT GAPS — ENTITIES:
+- [ ] Purpose Foundation: LARA pull for 4 director names (could be Holland, Perkins, judges)
+- [ ] Purpose Group LLC: LARA pull for members/registered agent details
+- [ ] OFA Michigan: LARA registration? IRS auto-revocation status?
+- [ ] The Inner Link LLC: LARA entity details
+- [ ] Promise Schools: did MI AG approve dissolution? (MCL 450.251)
+- [ ] Woodward Law Group: current status, any other officers?
+- [ ] Black Mafia Family LLC: formation state, address, activities
 
 ---
 
@@ -852,26 +1229,80 @@ The suburbs are the manor house.**
 
 ## 17. EVIDENCE INDEX
 
-### Documents Available on Request:
+### Category A: Banks' Own Admissions
 | # | Document | Source | Status |
 |---|----------|--------|--------|
-| 1 | Banks' book — full text transcript | ISBN 978-1-7357540-3-1 | Transcribed |
-| 2 | OIG Complaint Full Package | USPS OIG | Filed — #174517/#202990 |
-| 3 | OIG Supplement w/ Forgery Proof | USPS OIG | Filed — #208322 |
-| 4 | Ring Doorbell Assault Video + Key Frames | DPD #26-0909-0176 | Captured |
-| 5 | Signature Comparison Exhibits (B1-B3) | Wayne ROD vs. Green Cards | Compiled |
-| 6 | Leon "Good Luck" Text Screenshots | Personal phone | Captured |
-| 7 | MacDowell Audited Financial Statements | macdowellprep.com (public) | Downloaded |
-| 8 | TransparencyUSA — Inner Link Graphics payee data | transparencyusa.org | Captured |
-| 9 | AG Failure-to-File Referral Lists (Oct 2023, Apr 2025) | michigan.gov/sos | Downloaded |
-| 10 | Banks' Walden Dissertation #12627 | scholarworks.waldenu.edu | Downloaded |
-| 11 | PACER Case Locator results (all subgraphs) | PACER | Compiled |
-| 12 | Wayne County ROD documents (Dresden, Newcastle) | waynecountylandrecords.com | Downloaded |
-| 13 | LARA Entity Records (Purpose Group, Purpose Foundation) | LARA | Captured |
-| 14 | Elrick 2022 Free Press Article | freep.com | Archived |
-| 15 | Clutch Justice MacDowell Article (Sep 13, 2026) | clutchjustice.com | Archived |
-| 16 | Banks NCSC25 Speaker Bio | conference.publiccharters.org | Captured |
-| 17 | Morse Episode 85 — Banks Interview (video + transcript) | 855mikewins.com | Downloaded |
+| A1 | Banks' book — "It Had 2 Happen" full text transcript | ISBN 978-1-7357540-3-1 | Transcribed — party admission under FRE 801(d)(2)(A) |
+| A2 | Banks' Walden Dissertation #12627 — lists fake J.D. on cover page | scholarworks.waldenu.edu | Downloaded |
+| A3 | Morse Episode 85 — Banks interview video (1080p, 318.9MB) + transcript + metadata | 855mikewins.com | Downloaded — 8 documented falsehoods |
+| A4 | Banks' LinkedIn "J.D., Ph.D." profile | linkedin.com | Archived to Wayback Machine |
+| A5 | Banks' PCA website "Juris Doctor" claim | purposecharteracademy.com/ourfounder | Archived |
+| A6 | Banks' MacDowell website "Juris Doctorate" claim | macdowellprep.com/meet-our-superintendent | Archived |
+| A7 | NCSC25 speaker bio — "Juris Doctor degree" | conference.publiccharters.org | Captured |
+| A8 | Power Voter — lists Banks as "Attorney" at Rodnick, Unger & Kaner, "present" | powervoter.us | Captured |
+| A9 | Amazon listing — "Brian Banks J.D." | amazon.com | Captured |
+| A10 | Miller LinkedIn post — PCA Board Chair, calls Banks "Brian Banks, J.D., Ph.D." | linkedin.com (Mar 24, 2026) | Archived |
+
+### Category B: Mail Fraud / Obstruction Evidence
+| # | Document | Source | Status |
+|---|----------|--------|--------|
+| B1 | OIG Complaint Full Package | USPS OIG #174517, #202990 | Filed |
+| B2 | OIG Supplement w/ Forgery Proof | USPS OIG #208322 | Filed Sep 17, 2026 |
+| B3 | Ring Doorbell Assault Video + Key Frames | DPD #26-0909-0176 | Captured |
+| B4 | Signature Comparison Exhibits (B1-B3) | Wayne ROD vs. PS Form 3811 | Compiled |
+| B5 | Leon "Good Luck" Text Screenshots | Personal phone | Captured |
+| B6 | USPS Tracking 9589 — delivery confirmation | USPS | Captured |
+
+### Category C: Financial Evidence
+| # | Document | Source | Status |
+|---|----------|--------|--------|
+| C1 | MacDowell Audited Financial Statements 2024-25 | macdowellprep.com | Downloaded |
+| C2 | MacDowell Check Detail 2023-24 (gift cards, $1K "Rafeal Camper") | macdowellprep.com | Downloaded |
+| C3 | MacDowell Personnel Expenditure Report ($0 employees) | macdowellprep.com | Downloaded |
+| C4 | MacDowell Superintendent Compensation ($150K base) | macdowellprep.com | Downloaded |
+| C5 | ESP Expenditure Report ($3.9M through Purpose Group) | macdowellprep.com | Downloaded |
+| C6 | ESP Operating Expenditure Report | macdowellprep.com | Downloaded |
+| C7 | MacDowell Amended Budget 2024-25 (projects -$1.18M deficit) | macdowellprep.com | Downloaded |
+| C8 | TransparencyUSA — Inner Link Graphics ($98K, 7 committees) | transparencyusa.org | Captured |
+| C9 | TransparencyUSA — Holland as payee ($2,500 from Dagnogo + Yancey) | transparencyusa.org | Captured |
+| C10 | TransparencyUSA — Yancey $383.82 to Banks Strategy (2024) | transparencyusa.org | Captured |
+| C11 | AG Failure-to-File Referral Lists (Oct 2023, Apr 2025) | michigan.gov/sos | Downloaded |
+
+### Category D: Public Records / OSINT
+| # | Document | Source | Status |
+|---|----------|--------|--------|
+| D1 | PACER Case Locator — all subgraphs (Holland 7 cases, Banks 3, Sabree 40+, Welch 5, Perkins 4) | PACER | Compiled |
+| D2 | Wayne County ROD documents (Dresden, Newcastle, Severn, Middlebelt) | waynecountylandrecords.com | Downloaded |
+| D3 | LARA Entity Records (Purpose Group, Purpose Foundation, Banks Strategy) | LARA | Captured |
+| D4 | IRS TEOS records (Right Turn Project, OFA Michigan, Purpose Foundation) | IRS.gov | Captured |
+| D5 | Holland ICHAT transcript + screenshots (3 pages) | MI ICHAT | Captured |
+| D6 | Holland MDOC OTIS record | MDOC | Captured |
+| D7 | Promise Schools final 990 (FY 2022 — $1.2M tax liability, Saul Green as Treasurer) | ProPublica / IRS | Extracted |
+| D8 | MI DOE legislator record — Banks' residency discrepancy (GPW in 2015-16 for HD-1) | mdoe.state.mi.us | Captured |
+
+### Category E: Investigative Journalism
+| # | Document | Source | Status |
+|---|----------|--------|--------|
+| E1 | Elrick 2012 exposé — original Banks criminal history | Detroit Free Press | Archived |
+| E2 | Elrick 2022 — full criminal/financial history, FBI wiretap ref | Detroit Free Press | Archived |
+| E3 | Elrick 2023 — "Back to Fool" (MacDowell) | Detroit Free Press | Archived |
+| E4 | Clutch Justice — MacDowell financials (Sep 13, 2026) | clutchjustice.com | Archived |
+| E5 | Detroit News — FBI investigating Sabree family land deals (Mar 2019) | Detroit News | Archived |
+| E6 | Detroit News — Sabree tax auction rule violations (Feb 2019) | Detroit News | Archived |
+| E7 | FOX 2 Detroit — Banks hired by Promise Schools (2019) | FOX 2 | Archived |
+
+### Category F: Items Needing Acquisition (Pending)
+| # | Document | Source | Status | Priority |
+|---|----------|--------|--------|----------|
+| F1 | Holland BK Schedules A/B (cases 3-5) | PACER | **NOT YET PULLED** | 🔴 CRITICAL — $27-45 |
+| F2 | Banks BK 97-45020 (3rd BK) docket | PACER | **NOT YET PULLED** | 🔴 HIGH |
+| F3 | BMF docket 05-80955 (Welch) | PACER | **NOT YET PULLED** | 🟡 |
+| F4 | Purpose Foundation 4 directors | LARA | **NEED KEVIN SCREENSHOT** | 🔴 |
+| F5 | Purpose Group LLC details | LARA | **NEED KEVIN SCREENSHOT** | 🔴 |
+| F6 | MacDowell Check Register 2024-25 | macdowellprep.com | **NEED KEVIN DOWNLOAD** | 🟡 |
+| F7 | ESP/CMO Contract | macdowellprep.com | **NEED KEVIN DOWNLOAD** | 🟡 |
+| F8 | ICHAT — Banks full criminal history | MI ICHAT | **$10** | 🟡 |
+| F9 | DPD Report #26-0909-0176 (assault) | 5th Precinct | **$10 cash** | 🔴 |
 
 ---
 
