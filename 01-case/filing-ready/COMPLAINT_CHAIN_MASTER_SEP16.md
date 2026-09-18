@@ -75,16 +75,31 @@
 
 ---
 
-## ROUND 4 — Federal Packets — Target: Monday Sep 22
+## ROUND 4 — UNIFIED FEDERAL MASTER PACKET — Target: Monday Sep 22
 
-| Packet | Agency | New Evidence | Chains To |
-|--------|--------|-------------|-----------|
-| FBI Supplement | FBI Detroit / USAO | BMF family connection (Tonesa Welch, 2:05-cr-80955), judicial grooming pipeline, book confession, Stallworth→Duggan→Sabree chain | Supplements `FBI_REFERRAL_BANKS_ENTERPRISE_SEP13.md` |
-| DEA Referral | DEA Detroit | BMF step-aunt (Tonesa Welch, Terry Flenory's partner) + Holland (convicted drug trafficker) as charter school financial officer + Banks endorsed Welch's 2026 book | NEW — federal drug nexus to publicly funded school |
-| IRS CI Referral | IRS Criminal Investigation | Right Turn Project (IRS dissolved), gift card self-dealing ($9,945), PAC non-compliance ($14.5K fines), Inner Link Graphics $118K loop | NEW — tax/charity/campaign fraud thread |
-| DOE OIG Supplement | Dept of Education OIG | Superintendent endorsed convicted BMF member's book; book proves he knew bar admission was required | Supplements `DOE_OIG_COMPLAINT.md` |
-| USAO Cover Letter | US Attorney, E.D. Mich. | They prosecuted BMF (2:05-cr-80955). Tonesa Welch is in their system. Banks is her step-nephew running charter schools. | NEW — connects to their own case |
-| MI AG Supplement | Michigan AG | Book proves Banks knew bar admission was separate step (Ch. 8, p. 177); Baker College teaching while unlicensed | Supplements `36E_AG_UPL_PROSECUTION.md` |
+### ⚡ STRATEGY SHIFT: ONE PACKET, ALL AGENCIES, FULL PICTURE
+
+Instead of 6-8 tailored packets, we send ONE comprehensive master document
+to EVERY federal agency simultaneously. Federal agencies operate in information
+silos — FBI sees crime, DEA sees drugs, IRS sees money, DOE sees schools.
+Kevin Mok is not bound by those silos. The master packet gives every agency
+the complete network map so they can coordinate or act independently.
+
+**File:** `FEDERAL_MASTER_PACKET_SEP18.md`
+
+| Recipient | Method | Contains |
+|-----------|--------|----------|
+| FBI Detroit | Fax + Online + Certified Mail | Full master packet + exhibits |
+| DEA Detroit | Fax + Online + Certified Mail | Full master packet + exhibits |
+| IRS CI Detroit | Fax + Online + Mail | Full master packet + Form 3949-A |
+| DOE OIG | Online portal + Mail | Full master packet + exhibits |
+| USAO E.D. Mich. | Fax + Certified Mail | Full master packet + exhibits |
+| FinCEN | Online portal + Mail | Full master packet + SAR narrative |
+| MI AG | Fax + Certified Mail | Full master packet + exhibits |
+| USTP Detroit | Fax + Mail | Full master packet + BK fraud exhibits |
+
+**Each agency receives the SAME document.** Section 14 (Recommendations by Agency)
+tells each one which pieces fall under their jurisdiction. But they ALL see the network.
 
 ---
 
