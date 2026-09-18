@@ -1,5 +1,24 @@
 # WEEKEND BATTLE PLAN — September 18-21, 2026
-# "A weekend for us is a month of normal OSINT work for others"
+# TWO-FRONT STRATEGY: (1) End Smith Custody (2) Pin Banks + Beacon Feds
+# "October is coming."
+# SEE ALSO: STRATEGIC_ASSESSMENT_SEP18.md (master strategy doc)
+
+---
+
+## STRATEGIC CONTEXT — UPDATED SEP 18
+
+**Banks is in DC tonight** for Congressional Black Caucus party. He will not see
+the PPO blast (sent today, 7 channels) until he returns. This gives us 48-72 hours
+of operational freedom before retaliatory filings or evidence scrubbing can begin.
+
+**Two-book cross-reference CONFIRMED:** Brian Banks is Tonesa Welch's half-nephew
+through blood grandfather OD Banks. 6,020 lines of published party admissions across
+both autobiographies. The family tree is mapped. The bloodline is paternal.
+
+**October Doctrine ACTIVE:** From Tonesa's book — "I hate October!" Brother murdered
+Halloween morning 2003. Shot in October. Prison in October. Mother died in October.
+Every deadline converges in October: defaults (Oct 6-7), hearing (Oct 9), election (Nov 3).
+See STRATEGIC_ASSESSMENT_SEP18.md Section IV for deployment rules.
 
 ---
 
@@ -9,14 +28,14 @@
 
 | # | Deliverable | File | Status |
 |---|------------|------|--------|
-| 1 | Federal Master Packet (full network map, 15 sections) | `FEDERAL_MASTER_PACKET_SEP18.md` | ✅ Drafted, 687 lines |
-| 2 | Power Map (institutional hierarchy) | Section 2 of master packet | ✅ Complete |
-| 3 | Already In Your Systems (active investigations) | Section 3 of master packet | ✅ Complete |
-| 4 | Banks/Holland operational core | Section in master packet | ✅ Complete |
+| 1 | Federal Master Packet (full network map, 18 sections) | `FEDERAL_MASTER_PACKET_SEP18.md` | ✅ Drafted, 1,480 lines |
+| 2 | Power Map (institutional hierarchy) | Section 3 of master packet | ✅ Complete |
+| 3 | Already In Your Systems (active investigations) | Section 4 of master packet | ✅ Complete |
+| 4 | Banks/Holland operational core | Section 5/5A of master packet | ✅ Complete |
 | 5 | MacDowell takeover timeline (SABIS→APS→Banks) | OSINT Batch 4 + master packet | ✅ Complete |
 | 6 | Miller election vulnerability | OSINT Batch 5 | ✅ Documented |
 | 7 | Yancey→Banks Strategy $383 payment (2024) | OSINT Batch 5 | ✅ Documented |
-| 8 | Dagnogo ombudsman golden parachute | Master packet Section 8 | ✅ Complete |
+| 8 | Dagnogo ombudsman golden parachute | Master packet Section 10 | ✅ Complete |
 | 9 | Ramsey cluster (3 Ramseys at MacDowell) | OSINT Batch 4 | ✅ Documented |
 | 10 | Complaint chain master (32 filings) | `COMPLAINT_CHAIN_MASTER_SEP16.md` | ✅ Updated |
 | 11 | Round 3 JTC — Langford Morris | `JTC_COMPLAINT_LANGFORD_MORRIS.md` | ✅ Drafted |
@@ -26,12 +45,18 @@
 | 15 | Round 3 Bar — Langford Morris | `BAR_COMPLAINT_LANGFORD_MORRIS.md` | ✅ Drafted |
 | 16 | Round 3 Bar — Vonda Evans | `BAR_COMPLAINT_VONDA_EVANS.md` | ✅ Drafted |
 | 17 | Round 3 Bar — Legislative Staff (4) | `BAR_COMPLAINTS_LEGISLATIVE_STAFF_SEP16.md` | ✅ Drafted |
-| 18 | OSINT Scrape Results (5 batches) | `OSINT_SCRAPE_RESULTS_SEP17.md` | ✅ 1050+ lines |
+| 18 | OSINT Scrape Results (5 batches) | `OSINT_SCRAPE_RESULTS_SEP17.md` | ✅ 2,100+ lines |
 | 19 | OIG Complaint + Supplement | Filed — #174517/#202990/#208322 | ✅ Filed |
 | 20 | OIG Supplement PDF | `OIG_SUPPLEMENT_PROOF_PACKAGE_SEP17.pdf` | ✅ Built, 1.12MB |
 | 21 | Reporting entity matrix (all channels) | `FEDERAL_REPORTING_EXPANDED_SEP17.md` | ✅ Complete |
 | 22 | Credential collapse letter | `CREDENTIAL_COLLAPSE_LETTER_SEP16.md` | ✅ Drafted |
 | 23 | Elrick evidence package | Thumb drive delivered | ✅ Delivered Sep 15 |
+| 24 | Banks book transcript (full) | `banks-book/BANKS_BOOK_TRANSCRIPT.md` | ✅ 2,888 lines |
+| 25 | BMF book transcript (full) | `bmf-book/BMF_BOOK_TRANSCRIPT.md` | ✅ 3,132 lines |
+| 26 | Banks book intelligence summary | `banks-book/BOOK_CHAPTER_SUMMARY.md` | ✅ 514 lines |
+| 27 | Blood confirmation (OD Banks family tree) | Cross-reference of both books | ✅ Confirmed |
+| 28 | PPO blast to Banks (7 channels) | `BANKS_PPO_SERVICE_BLAST_SEP18.md` | ✅ SENT Sep 18 |
+| 29 | Strategic Assessment (master strategy) | `STRATEGIC_ASSESSMENT_SEP18.md` | ✅ Created Sep 18 |
 
 ---
 
@@ -183,37 +208,60 @@ put it all together before.
 
 ---
 
-## EXECUTION ORDER
+## EXECUTION ORDER — UPDATED SEP 18
 
 ### Friday Sep 18 (Today — remaining hours)
-1. ⚡ Wayback Machine archiving (8 URLs) — before anything can be taken down
-2. ⚡ Fill OSINT gaps 3A + 3B (LARA pulls — quick wins)
-3. Start journalist briefing packet draft
+**PRIORITY: PRESERVE EVIDENCE BEFORE BANKS RETURNS FROM DC**
+1. ⚡ Wayback Machine archiving (8 URLs) — Kevin manual, TONIGHT
+2. ⚡ Confirm PPO blast sent on all 7 channels (check fax confirmations, email sent receipts)
+3. Start master packet PDF conversion (agent can draft, Kevin prints)
+4. Fill OSINT gaps where possible (agent: WebSearch/WebFetch)
 
 ### Saturday Sep 19
-4. Print + fax + mail Round 3 JTC/Bar filings (7 filings)
-5. Fill remaining OSINT gaps (3C-3H)
-6. Build PDF version of master packet with exhibits
-7. Coordinate with Elrick (what can he run? when?)
+**PRIORITY: GET ROUND 3 IN THE MAIL BEFORE BANKS READS THE BLAST**
+5. Print + fax + mail Round 3 JTC/Bar filings (7 filings)
+   - JTC fax: (517) 373-5738
+   - State Bar fax: (517) 482-0768
+   - AGC fax: (313) 961-5819
+6. Fill remaining OSINT gaps (Kevin: LARA screenshots, PACER)
+7. Build journalist briefing packet (agent drafts, Kevin reviews)
+8. Coordinate with Elrick (what can he run? when? before Nov 3?)
 
 ### Sunday Sep 20
-8. Final review of master packet PDF
-9. Build IRS Form 3949-A
-10. Build Forge-hosted public packet (redacted version)
-11. Harmed parties outreach draft
-12. Address + prepare all certified mail envelopes
+**PRIORITY: FINALIZE EVERYTHING FOR MONDAY DEPLOYMENT**
+9. Final review of master packet PDF
+10. Build IRS Form 3949-A
+11. Build Forge-hosted public packet (redacted version)
+12. Harmed parties outreach draft
+13. Address + prepare all certified mail envelopes (8 agencies)
+14. Draft Kevin's response to Shayla's Wayne PPO (due Sep 25)
 
 ### Monday Sep 22 — DEPLOYMENT DAY
-13. Fax blitz: all 8 agencies
-14. Online portal submissions (tips.fbi.gov, etc.)
-15. Email to all agency addresses
-16. Certified mail all 8 packets
-17. Screenshot every confirmation
-18. Send journalist packets to Elrick, Rita, Ross Jones, Chalkbeat
-19. Notify Bowles attorney (Kavanaugh) — "you may want to see this"
+**PRIORITY: SIMULTANEOUS LAUNCH — ALL 8 AGENCIES AT ONCE**
+15. Fax blitz: all 8 agencies (fax service set up Saturday)
+16. Email PDF to every agency email address
+17. Online portal submissions (tips.fbi.gov, dea.gov, oighotline.ed.gov, etc.)
+18. Certified mail all 8 packets (same day, Kinkos/FedEx)
+19. Screenshot every confirmation for evidence folder
+20. Send journalist packets to Elrick, Rita, Ross Jones, Chalkbeat
+21. Credential collapse letter (BCC Elrick + Rita)
+22. Notify Bowles attorney (Kavanaugh) — "you may want to see this"
+
+### Beyond Monday — OCTOBER BEGINS
+- Sep 25: Kevin's Wayne PPO response (filed)
+- Sep 29: PPO hearing — Koenig, Ingham, 1:30 PM
+- Sep 30: DaSean's emergency motion response (Wayne)
+- Oct 1: DaSean's venue motion (Wayne -> Ingham) — OCTOBER DOCTRINE ACTIVE
+- Oct 6: Default judgment motion — Banks (4349)
+- Oct 7: Default judgment motion — Smiths (4301)
+- Oct 9: CMC + motion hearing — Triplett, Wayne, Noon
+- Oct 31: Halloween. Maximum atmospheric pressure.
+- Nov 3: ELECTION DAY — Miller + Aliyah Sabree on ballot
 
 ---
 
 *Kevin Mok — September 18, 2026*
-*"We're not filing 50 separate complaints. We're giving everyone the same map*
-*and letting the network's own connections do the work."*
+*"He published the conspiracy roster. We just verified it."*
+*"She published the family tree. We just cross-referenced it."*
+*"Together, they gave us 6,020 lines of confessions in two books."*
+*"October is coming."*
