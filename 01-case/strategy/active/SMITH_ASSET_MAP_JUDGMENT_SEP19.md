@@ -18,6 +18,7 @@
 | **17378 Dresden St (vacant lot)** | ~$250–$1,000 | Adjacent vacant lot, fee simple. Low value |
 | **Union benefits** | Unknown | USPS/NALC union member. Pension, health insurance |
 | **Vehicles** | Unknown current | Had 2014 Chrysler 300 ($16K) in 2017 |
+| **⚠️ FIREARM** | $100 (2017 BK) | Declared on 17-52263 Schedule A/B. **PPO-RELEVANT — AMEND** |
 
 **Collection strategy for Leon:**
 - **Wage garnishment** is the primary tool. USPS is a reliable payor. 25% of $2,753 take-home = ~$688/mo
@@ -66,7 +67,7 @@
 |-------|-------|-------|
 | **21734 Normandy Ave, Eastpointe** | Unknown (Rocket Mortgage — likely $100K–$150K purchase) | Ch.7 = trustee may liquidate unless exempt |
 | **Vehicle** | Unknown (GM Financial on creditor list) | Likely has a car note |
-| **Student loans** | Nondischargeable (ECMC + Dept of Education) | These survive BK |
+| **Student loans** | Nondischargeable (ECMC + Dept of Education) | **These are SHAYLA'S education loans** — Bowling Green + Wayne State (uncompleted degree). Simone holds the debt in her name. Loans survive BK under § 523(a)(8) |
 | **Income** | Unknown — schedules were missing | Due Sep 8, may be filed now |
 
 **Collection strategy for Simone:**

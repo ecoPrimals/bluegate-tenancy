@@ -75,7 +75,7 @@ Pattern: File → discharge → reload → file again.
 | Attorney phone | **586-573-9000** | 12-53099 cover |
 | Attorney fax | 586-573-9001 | 12-53099 cover |
 | Attorney email | **babisanfield@gmail.com** | 12-53099 cover |
-| Owns firearm | Yes ($100 value, 2017) | 17-52263 Schedule A/B |
+| ⚠️ **OWNS FIREARM** | Yes ($100 value, 2017) — **PPO-RELEVANT: AMEND PPO FILING** | 17-52263 Schedule A/B |
 | Vehicle (2017) | 2014 Chrysler 300, 43K miles, $16K | 17-52263 Schedule A/B |
 | Vehicle (2017) | 2002 Ford Escape, 180K miles, not running, $1.5K | 17-52263 Schedule A/B |
 | Property (2017) | 17370 Dresden St — $25,000 fee simple | 17-52263 Schedule A/B |
@@ -189,7 +189,7 @@ Pattern: File → discharge → reload → file again.
 | Creditors | 1–49 (29 on matrix) | 26-49404 petition/matrix |
 | Key creditor | **Rocket Mortgage LLC** (1050 Woodward Ave, Detroit) | 26-49404 matrix |
 | Key creditor | **GM Financial** (Fort Worth TX) — car loan | 26-49404 matrix |
-| Key creditor | **ECMC** (student loans) + Dept of Education | 26-49404 matrix |
+| Key creditor | **ECMC** (student loans) + Dept of Education — **These are SHAYLA's loans** from Bowling Green State + Wayne State (uncompleted degree). Simone holds the debt in her name | 26-49404 matrix + Kevin confirmation |
 | Credit cards | Amex, BOA, Chase, Capital One, Old Navy/Syncb, Amazon/Syncb | 26-49404 matrix |
 | Medical | Canton Family Dentistry, Henry Ford St. John Hospital, M Hazem Raslan MD PC, Medstar Ambulance, UDM Dental Corktown, Woods Dentistry | 26-49404 matrix |
 | Filing fee | $338 (installments approved) | 26-49404 |
