@@ -15,7 +15,7 @@
 | **USPS salary** | ~$5,077/mo gross (~$60K/yr) | Garnishable. Federal employee wage garnishment under 5 U.S.C. § 5520a. Max 25% of disposable earnings |
 | **Federal TSP retirement** | Unknown balance (contributing $231/mo since ~2013, ~13 years) | Estimated $50K–$100K+. Protected from garnishment WHILE employed, but accessible upon separation/retirement via QDRO-equivalent |
 | **17370 Dresden St** | ~$25K–$60K (post-mortgage) | He's on the deed. $68K Lake Trust mortgage encumbers it. Current equity depends on appraisal |
-| **17378 Dresden St (vacant lot)** | ~$250–$1,000 | Adjacent vacant lot, fee simple. Low value |
+| **17378 Dresden St (vacant lot)** | Declared $250 (2017) — **likely higher** | Adjacent lot, **fenced in as extended yard** since ~2022. Street View 2013→2026 shows progressive absorption. Double-wide lot increases combined property value |
 | **Union benefits** | Unknown | USPS/NALC union member. Pension, health insurance |
 | **Vehicles** | Unknown current | Had 2014 Chrysler 300 ($16K) in 2017 |
 | **⚠️ FIREARM** | $100 (2017 BK) | Declared on 17-52263 Schedule A/B. **PPO-RELEVANT — AMEND** |

@@ -58,7 +58,22 @@
 | Property | Value | Encumbrance | Notes |
 |----------|-------|-------------|-------|
 | 17370 Dresden St | ~$25K (2017 assessed) | $68K Lake Trust mortgage (Jun 2025) | On deed. Marquita added Jun 24, 2025 via QCD |
-| 17378 Dresden (lot) | $250 (2017) | None | Adjacent vacant lot |
+| 17378 Dresden (lot) | $250 (2017 BK) | None | Adjacent vacant lot — **FENCED IN as extended yard** |
+
+### Street View Timeline (Google Maps captures: 2013, 2018, 2022, 2026)
+| Year | Observation |
+|------|-------------|
+| **2013** | Row of intact brick Tudors. Smith house (right) has standard-size lot. Neighboring house(s) still standing |
+| **2018** | Neighboring house deteriorating/abandoned. Lot becoming vacant. Smith house maintained |
+| **2022** | Neighboring structure gone. Chain-link fencing appears — Smith house expanding yard into vacant lot (17378) |
+| **2026** | Smith house now has **visibly larger fenced yard**, fully absorbing the 17378 vacant lot. Property improved with fencing |
+
+**Significance:**
+- Leon declared 17378 at **$250** on his 2017 BK — but he's actively improved it (fencing) and uses it as extended yard
+- The combined lot (17370 + 17378) is effectively a **double-wide** property — increases the real value beyond any single-lot assessment
+- Improvements made during serial bankruptcies = either unreported asset enhancement or evidence of means exceeding what BK filings claim
+- The fencing shows active possession, control, and improvement — not a derelict empty lot
+- Street View images saved as evidence in project assets (Sep 19, 2026)
 
 ### Vehicles (2017, may be outdated)
 | Vehicle | Year | Value | Notes |
