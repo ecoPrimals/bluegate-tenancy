@@ -1,5 +1,5 @@
-# PRE-DEFAULT DEMAND LETTER — BRIAN BANKS
-# Ingham County Case No. 26-4349
+# DEMAND LETTER — BRIAN BANKS
+# Ingham County Case No. 26-000004349-CZ
 # NOT LEGAL ADVICE — Draft for attorney review
 
 ---
@@ -12,249 +12,246 @@
 
 ---
 
-## TO: BRIAN RODERICK BANKS
-a/k/a "Brian Banks, J.D., Ph.D."
-
+**TO:** BRIAN RODERICK BANKS a/k/a "Brian Banks, J.D., Ph.D."
 1968 Severn Road, Grosse Pointe Woods, MI 48236
-21456 Newcastle Road, Harper Woods, MI 48225 (JTWRS with Joseph Holland)
+21456 Newcastle Road, Harper Woods, MI 48225
 Purpose Charter Academy, 10101 E. Canfield St, Detroit, MI
 MacDowell Preparatory Academy, 18551 Ryan Rd, Detroit, MI 48234
 
 ---
 
-**RE:** DEMAND FOR SETTLEMENT — Ingham County Case No. 26-4349;
-**related PPO proceeding; and Federal/State Agency Referrals**
+**RE:** Demand for Settlement — Case No. 26-000004349-CZ
+**and all related proceedings**
 
 ---
 
-Mr. Banks:
+## A. THE NETWORK
 
-This letter constitutes a formal demand for resolution of the above-
-captioned matter. You should consult an attorney before responding.
+You are the center of it. Every defendant in every case receives this
+same network map, because every case arises from the same conspiracy,
+the same actors, and the same pattern. The difference between this
+letter and the one the Smiths received is Section B. The math and the
+machine are the same.
 
-## I. WHAT HAPPENED
+### The Network — Key Actors
 
-My brother, DaSean Mitchell, is the father of two daughters — Sahana
-(9) and Allanna (7) — who are currently enrolled at your school,
-Purpose Charter Academy. DaSean is engaged in a custody dispute with
-his ex, Shayla Smith, in Wayne County (Case No. 26-108221-DC).
+| Actor | Role | Status |
+|-------|------|--------|
+| **Brian Banks** | Superintendent, PCA + MacDowell; 8+ felony convictions; claims "J.D." (never admitted to any bar); half-nephew of BMF defendant Tonesa Welch | **YOU — Defendant, Case 4349; PPO filed; NO ANSWER** |
+| **Joseph Holland** | MDOC #443789; convicted drug trafficker; discharged "WITHOUT IMPROVEMENT" May 2024; your co-owner (JTWRS, Newcastle Rd); Sec/Treasurer Purpose Foundation; school financial officer | Subject of federal packet; future defendant |
+| **Leon Smith** | USPS mail carrier; intercepted and forged certified mail; USPS OIG #174517, #202990, #208322 | Defendant — Case 4301; PPO filed; no answer |
+| **Shayla Smith** | DaSean's ex; enrolled children at PCA without consent; retaliatory PPO against Kevin; Facebook report | Defendant — Case 4301; no answer |
+| **Marquita Smith** | Leon's wife; 5 bankruptcies; knowledge of mail fraud | Defendant — Case 4301; no answer |
+| **Simone Smith** | Shayla's sister; active Ch.13 bankruptcy (false address); holds Shayla's college debt | Defendant — Case 4301; no answer |
+| **Todd Perkins** (P55623) | Your attorney; brother of Judge Sean Perkins; defended Judge Miller; 3 bankruptcies | Bar complaint filed; potential defendant |
+| **Judge Cylenthia Miller** | 3rd Cir.; PCA Board Chair; DTW gun arrest; your "mentor" and "big sister" | JTC complaint filed; ON NOV 3 BALLOT |
+| **Judge Tenisha Yancey** | 36th Dist.; MacDowell Board Chair; campaign paid your LLC; sister runs PCA | JTC complaint filed |
+| **Judge Sean Perkins** | 36th Dist.; Perkins' brother | JTC complaint filed |
+| **Tonesa Welch** | Your blood aunt; BMF defendant #22; USA v. Flenory et al (2:05-cr-80955) | Federal record; published confession |
 
-I have been assisting DaSean in investigating the circumstances
-surrounding his children's welfare and their school. When I attempted
-to access PCA on DaSean's behalf — as the children's uncle and
-DaSean's authorized representative — **you personally denied me
-access and claimed legal authority to do so.**
+### Active Litigation Docket
 
-On September 9, 2026, when Detroit Police responded to PCA, you told
-responding officers that you are "an attorney."
-(Source: DPD Report #26-0909-0176)
+| Case | Court | Caption | Status |
+|------|-------|---------|--------|
+| **26-000004349-CZ** | Ingham 30th Cir. (Stokes) | **Mok v. Banks** | **YOUR CASE — NO ANSWER — DEFAULT IMMINENT** |
+| **26-000004301-DM** | Ingham 30th Cir. (Stokes) | **Mok v. Smith et al.** | No answer — default imminent |
+| 26-108221-DC | Wayne Cir. (Triplett) | Mitchell v. Smith (custody) | Active — Oct 9 hearing |
+| PPO ×6 | Ingham (Koenig) | Mitchell v. Smiths + Banks | **Hearing Sep 29, 1:30 PM** |
 
-**You are not an attorney.** You have never been admitted to the
-Michigan Bar or any other bar in any jurisdiction. The Michigan State
-Bar has no record of your admission. You are a convicted felon with
-eight or more criminal convictions. (Source: Michigan State Bar search;
-your own autobiography, *It Had 2 Happen*, ISBN 978-1-7357540-3-1)
+### Federal/State Referrals — Active
 
-By denying me access on a legal basis — claiming authority as "an
-attorney" to determine who may visit children at your school during
-an active custody dispute — you exercised legal judgment you had no
-authority to exercise. You interposed yourself between DaSean and me,
-making a decision about parental access that properly belongs to the
-courts or to DaSean as the children's father. That is **Unauthorized
-Practice of Law** (MCL 450.681 et seq.).
+| Agency | Subject | Status |
+|--------|---------|--------|
+| USPS OIG | Leon Smith — mail interception/forgery (#174517, #202990, #208322) | Active |
+| DOE OIG | Banks — federal education fraud, credential forgery | Under review |
+| FBI Detroit | Banks network — RICO pattern, public corruption | Pending |
+| DEA Detroit | BMF nexus — Welch blood connection, Holland trafficking | Pending |
+| IRS CI | Banks — tax-exempt abuse, campaign finance | Pending |
+| USAO E.D. Mich. | Multi-agency referral — full network | Pending |
+| FinCEN | Banks — suspicious financial patterns | Pending |
+| Michigan AG | Banks — UPL (MCL 450.681), campaign finance | Pending |
+| U.S. Trustee | Holland, Marquita, Simone — bankruptcy fraud | Active |
+| JTC | 5 judges | Active |
 
-The UPL was directed at me personally. I was denied access. I was lied
-to about your credentials. My rights were impaired by your fraudulent
-exercise of legal authority.
+### Media + Public Record
 
-## II. WHO YOU ARE — SOURCED
+- Elrick (Free Press), Williams (Clutch Justice), Jones (WXYZ), Chalkbeat
+- Public archive: git.primals.eco/publicRecord/detroit — SHA-256 timestamps
 
-| Fact | Source |
-|------|--------|
-| 8+ felony convictions (1993-2003): B&E, larceny, fleeing police, drug possession, credit card fraud, identity theft | Your book, Ch. 4-5; MRE 801(d)(2)(A) party admission |
-| Guilty plea to false statements (2017) | Michigan DOE records; ML Elrick, Detroit Free Press |
-| Claims "J.D." from MSU College of Law — never admitted to any bar | Michigan State Bar: no record |
-| "Ph.D." dissertation lists "Brian Banks, J.D." on cover page | Walden University #12627 |
-| Caught on FBI wiretap with individual later convicted of bribing officials | Elrick, Free Press, Aug 2022 |
-| School admin certificate applied for 3 days AFTER school started; approved next day | Michigan DOE records; FOX 2 Detroit |
-| DPSCD rejected him in 2019 — called background "untenable" | DPSCD records |
-| Lives at 1968 Severn Rd, Grosse Pointe Woods (not Detroit) — $232K home | Wayne County property records |
-| Told police Sep 9, 2026 he is "an attorney" | DPD Report #26-0909-0176 |
-| **3 bankruptcies:** 97-45020 (Mar 27, 1997), 98-49073 (May 14, 1998), 06-55281 (Oct 23, 2006) — all MIEB | PACER Case Locator, confirmed Sep 19, 2026 |
+**September 22: 45-page packet to all 8 agencies. You are the subject.**
 
-### BMF Blood Connection:
+---
 
-You are the biological half-nephew of Tonesa Welch (née Banks),
-federal defendant #22 in USA v. Flenory et al. (2:05-cr-80955,
-E.D. Mich.) — the largest cocaine trafficking organization in
-American history. (Source: cross-reference of both published
-autobiographies)
+## B. WHAT YOU DID TO ME — SOURCED
 
-| Person | Your Book Says | Welch's Book Says |
-|--------|---------------|-------------------|
-| OD Banks | "my grandfather" | "my father" |
-| Rose | "my step-grandmother" | "his wife, my stepmother" |
-| Jackie | "my step-aunt" | "my sister" |
-| Kim | "my step-aunt" | "my sister" |
-| Joyce | "my mother" | (OD's daughter, Banks surname) |
-| Tonesa "Toni" | "Step-aunt Toni... BMF... remain close" | (author) |
+My brother DaSean Mitchell is the father of Sahana (9) and Allanna (7),
+currently enrolled at your school. I was assisting DaSean in investigating
+PCA and its administration.
 
-Your mother Joyce Banks is OD Banks' daughter with first wife Mary.
-Tonesa is OD Banks' daughter from an affair with Carol Thomas. They
-are half-sisters through OD Banks. You are Tonesa's half-nephew.
-Blood relation.
+**The triggering event:**
+- I visited PCA on DaSean's behalf to investigate the school. You
+  personally denied me access and claimed legal authority to do so.
+- Sep 9, 2026: Detroit Police responded. You told officers you are
+  "an attorney." (DPD Report #26-0909-0176)
+- **You are not an attorney.** Never admitted to any bar. Michigan State
+  Bar: no record. You are a convicted felon (8+ convictions) who made
+  a legal determination — who may access children during a custody
+  dispute — while holding yourself out as a lawyer.
+- That is **Unauthorized Practice of Law** (MCL 450.681). Directed at me.
+  I was denied access. I was lied to about your credentials. My rights
+  were impaired.
+- You also filed a false police report about my visit.
+  (Cease-and-desist letter, Sep 10, 2026)
 
-You endorsed Tonesa's book — *Black Mafia Queen* — while serving as
-superintendent of two federally funded charter schools.
-
-### Joseph Holland — Your Co-Owner:
+**Who you are:**
 
 | Fact | Source |
 |------|--------|
-| MDOC #443789 — convicted drug trafficker (cocaine delivery/manufacture) | MDOC OTIS |
-| Sentenced 31-240 months | MDOC OTIS |
-| 5 bankruptcies (2005-2014), last two filed FROM PRISON | PACER, confirmed Sep 19, 2026 |
-| Discharged from MDOC supervision "WITHOUT IMPROVEMENT" May 29, 2024 | MDOC OTIS |
-| Co-owns 21456 Newcastle Rd as JTWRS with you (QCD June 2007) | Wayne County ROD |
-| Lives at your home, 1968 Severn Rd, GPW | Property records; MDOC OTIS |
-| Secretary/Treasurer of Purpose Foundation | LARA ID 803294855 |
-| Treasurer of Bank on Banks PAC | MI SOS campaign finance records |
-| Successor trustee of your personal trust (holds the house) | Wayne County ROD |
+| 8+ felony convictions (B&E, larceny, fleeing police, drugs, credit card fraud, identity theft, false statements 2017) | Your book Ch. 4-5; MRE 801(d)(2)(A) party admission |
+| Claims "J.D." — never admitted to any bar | MI State Bar: no record |
+| "Ph.D." dissertation lists "Brian Banks, J.D." on cover | Walden #12627 |
+| Admin certificate applied 3 days AFTER school started | MI DOE; FOX 2 |
+| DPSCD rejected you 2019 — "untenable" | DPSCD records |
+| FBI wiretap with individual convicted of bribing officials | Elrick, Free Press Aug 2022 |
+| 3 bankruptcies: 97-45020 (Mar 97), 98-49073 (May 98), 06-55281 (Oct 06) | PACER confirmed Sep 19 |
+| Told police "I am an attorney" — Sep 9, 2026 | DPD #26-0909-0176 |
+| Resides at 1968 Severn Rd, GPW ($232K) — not Detroit | Wayne ROD |
 
-Holland handles financial operations at schools serving DaSean's
-children. A convicted drug trafficker, discharged "without improvement"
-16 months ago, has access to school funds and proximity to minors.
+**BMF blood connection:**
+- OD Banks = your grandfather = Tonesa Welch's father. Both books confirm.
+  Joyce Banks (your mother) and Tonesa are half-sisters through OD.
+  You are Tonesa's half-nephew. Blood. Both autobiographies name the
+  same family (OD, Rose, Jackie, Kim, Joyce) from opposite sides.
+- You endorsed Tonesa's *Black Mafia Queen* — confessing to BMF
+  co-founding, 500-kilo cocaine shipments, money laundering — while
+  running two federally funded schools.
 
-## III. CIVIL CONSPIRACY — CONNECTION TO THE SMITHS
+**Joseph Holland — your co-owner:**
+- MDOC #443789. Convicted drug trafficker. 31-240 months. Discharged
+  "WITHOUT IMPROVEMENT" May 2024. 5 bankruptcies (last 2 from prison).
+- Co-owns Newcastle Rd with you (JTWRS, QCD June 2007). Lives at your
+  home (1968 Severn). Sec/Treasurer of Purpose Foundation. Treasurer of
+  Bank on Banks PAC. Successor trustee of your personal trust.
+- Handles financial operations at schools serving DaSean's children.
 
-You did not act alone. Shayla Smith enrolled DaSean's children at your
-school. You then:
-- Denied me access to PCA on DaSean's behalf
-- Claimed legal authority you do not possess (told police: "attorney")
-- Directed or facilitated Shayla's retaliatory filings against me
-- Drafted or assisted with Shayla's legal documents (UPL)
-- Filed a false police report concerning my visit to PCA
-  (Source: cease-and-desist letter, Sep 10, 2026)
+**Coordination with the Smiths:**
+- Shayla enrolled DaSean's children at your school.
+- You denied me access, claimed to be a lawyer.
+- Leon intercepted my certified mail and forged 4 green cards.
+  (OIG Supplement Sep 17 — Case #208322)
+- Leon assaulted DaSean Sep 2 at 3409 Cornerstone Blvd while Shayla
+  removed the children. (Ring camera)
+- Shayla filed retaliatory PPO against me. Reported me on Facebook,
+  blocking my Messenger. Filed emergency motion omitting the assault.
+- Common plan. Civil conspiracy. *Advocacy Org. v Auto Club*, 257
+  Mich App 365 (2003).
 
-The Smith family — Leon, Shayla, Marquita, and Simone — are defendants
-in my separate suit, **Ingham County Case No. 26-4301**. Their conduct:
-- Leon (USPS carrier) intercepted my certified mail and forged all four
-  PS Form 3811 return receipts (Source: OIG Supplement, Sep 17, 2026)
-- Leon assaulted DaSean on Sep 2 while Shayla removed the children
-  (Source: Ring camera, DPD response)
-- Shayla filed a retaliatory PPO against me after being served
-- Shayla reported me on Facebook, blocking my Messenger communications
+---
 
-All in furtherance of a common plan. Under Michigan's civil conspiracy
-doctrine, **you may be jointly and severally liable for the Smith
-defendants' tortious acts**, and they for yours. *Advocacy Org. for
-Patients & Providers v Auto Club Ins Ass'n*, 257 Mich App 365 (2003).
+## C. THE MATH
 
-**Combined exposure: Case 4349 ($1,025,000) + Case 4301 via conspiracy
-(up to $790,000) = up to $1,815,000.**
+### Direct Liability (Case 4349)
 
-## IV. CURRENT LEGAL EXPOSURE
+| Category | Amount |
+|----------|--------|
+| Economic (lost income 750hrs × $200, investigation, legal costs) | $225,000 |
+| Non-economic (IIED, child safety, reputational harm) | $250,000 |
+| Punitive (UPL, credential fraud, concealment, conspiracy) | $550,000 |
+| **Case 4349 Direct Total** | **$1,025,000** |
 
-1. **Case 26-4349** — No answer filed. Default clock expired. Motion
-   for default judgment will be filed seeking **$1,025,000**.
+### Civil Conspiracy Overlay (Case 4301 — Mok v. Smiths)
 
-2. **PPO** — Hearing September 29, 2026, 1:30 PM, Judge Koenig,
-   Ingham County. You were served via 7 channels September 18, 2026
-   (certified mail ×2, first-class mail ×2, fax ×2, email, LinkedIn DM).
-   (Source: PPO_BLAST_TRACKER_SEP18.md)
+You directed the Smiths' retaliation. Banks drafted Shayla's papers.
+Banks denied me access. The Smiths executed: mail fraud, forgery,
+assault, retaliatory PPO, Facebook report. All in furtherance.
 
-3. **Federal Agency Referrals** — Monday September 22, 2026:
-   FBI Detroit, DEA Detroit, IRS CI, DOE OIG, USAO E.D. Mich.,
-   FinCEN, Michigan AG, and U.S. Trustee all receive the full network
-   intelligence packet simultaneously. 45 pages. 18 sections. Each
-   agency has jurisdiction over a different piece. None has seen the
-   full picture until now. (Source: FEDERAL_MASTER_PACKET_SEP18.pdf)
+| Your conspiracy exposure from Case 4301 | up to $790,000 |
+|-----------------------------------------|-----------------|
 
-4. **Existing complaints filed:** JTC complaints against 5 network
-   judges (Miller, Yancey, Sean Perkins, Adam Sabree, Aliyah Sabree).
-   AGC complaints against 9 attorney respondents. State Bar UPL
-   complaint. DOE OIG complaint. AG referral for MCL 450.681
-   prosecution. (Source: COMPLAINT_CHAIN_MASTER_SEP16.md)
-
-5. **Media:** Journalist packets distributed to ML Elrick (Free Press,
-   14-year coverage), Rita Williams (Clutch Justice), Ross Jones (WXYZ),
-   and Chalkbeat Detroit.
-
-6. **Public record:** All filings archived with cryptographic SHA-256
-   timestamps at git.primals.eco/publicRecord/detroit. Self-hosted.
-   Cannot be taken down.
-
-## V. DAMAGES — THE CLOCK
+### The Clock — $200/hour
 
 | Scenario | Case 4349 | + Conspiracy (4301) | Total |
 |----------|-----------|-------------------|-------|
-| **Default (Oct 2026)** | **$1,025,000** | up to $790,000 | **$1,815,000** |
-| **Contested 12 months** | $1,595,000 | up to $1,360,000 | $2,955,000 |
-| **Contested to trial** | $2,165,000 | up to $1,930,000 | $4,095,000 |
+| **Default (Oct 2026)** | **$1,025,000** | $790,000 | **$1,815,000** |
+| **Contested 12 months** | $1,595,000 | $1,360,000 | **$2,955,000** |
+| **Contested to trial** | $2,165,000 | $1,930,000 | **$4,095,000** |
 
-My time is valued at $200/hour. Every hour you force me to litigate adds
-to your liability, jointly and severally with the Smith defendants.
-Every month adds ~$95,000.
-
-## VI. DEMAND
-
-Within **fourteen (14) days**:
-
-### A. Financial Resolution
-1. Payment of **$1,000,000** in settlement of all civil claims
-   (below assessed damages; early-resolution discount expires upon
-   entry of default judgment)
-
-### B. Regarding DaSean's Children
-1. Cooperate in the immediate unenrollment of DaSean's daughters from PCA
-2. Provide all records related to their enrollment, attendance, and
-   communications with Shayla Smith regarding enrollment
-3. Remove Joseph Holland from any proximity to school operations
-
-### C. Institutional Resolution
-1. Cease all use of "J.D." in any capacity — LinkedIn, school websites,
-   Amazon, dissertation references
-2. No further exercise of legal authority over any custody or access
-   matter involving DaSean's children or me
-3. No contact with any Smith family member regarding this litigation
-4. No retaliatory filings of any kind
-5. No destruction of evidence (websites, social media, school records)
-
-### D. What Happens If You Don't Respond
-1. Default judgment motion filed in Case 4349
-2. Civil conspiracy amendment linking you to Case 4301 damages
-3. PPO hearing proceeds September 29 — appear or default
-4. Federal packet deploys to 8 agencies September 22
-5. Journalists publish
-6. Discovery targets all financial records, school records, and
-   communications with Smiths, Holland, and Perkins
-7. Your books are the confessions. The OSINT is the lock. Both are
-   already in the filed record.
-
-Sincerely,
-
-**Kevin Mok**
-(517) 420-8938
-kevin@kevmok.com
++$95,000/month. Each new case filed = more conspiracy exposure for you.
 
 ---
 
-*cc: File*
+## D. THE MACHINE
+
+This litigation is not reactive. It executes on a calendar.
+
+| Day | What Happens | Regardless |
+|-----|-------------|------------|
+| **T+0** | Suit filed. Service (7 channels). | — |
+| **T+14** | This demand letter. | Whether or not you've read service. |
+| **T+21** | Answer deadline expires. | Whether or not you've hired counsel. |
+| **T+22** | Default motion filed. | Whether or not you plan to respond. |
+| **T+30** | Default judgment hearing. | Whether or not you appear. |
+| **T+45** | Discovery served if answered. | Under oath. Your book is Exhibit E. |
+| **Ongoing** | New actors identified. New suits filed. Each references all prior. | The subgraph is being mapped. |
+
+**What your response changes:**
+- **Settle** → exposure caps at demand amount.
+- **Answer** → discovery. Under oath about credentials, Holland, Welch, the children.
+- **Ignore** → default judgment. $1,025,000 becomes a judgment.
+- **Retaliate** → documented. Each filing strengthens the pattern.
+
+**What it does NOT change:**
+- Federal packet deploys Sep 22.
+- PPO hearing Sep 29.
+- New defendants added as subgraph breaks.
+- Public archive grows.
+- Clock runs.
+- Your book is already transcribed. Welch's book is already transcribed.
+  Both are already in the filed record. 6,020 lines of party admissions
+  and intelligence. That does not change regardless of what you do.
+
+---
+
+## E. DEMAND
+
+Within **fourteen (14) days**:
+
+### Financial
+- **$1,000,000** in settlement. Below assessed damages. Discount
+  expires at default judgment and is not available in future demands.
+
+### Regarding DaSean's Children
+1. Cooperate in immediate unenrollment from PCA.
+2. Provide all enrollment, attendance, and communication records.
+3. Remove Joseph Holland from school operations.
+
+### Institutional
+1. Cease all use of "J.D." — LinkedIn, websites, Amazon, all platforms.
+2. No legal authority over any custody or access matter.
+3. No contact with any Smith regarding this litigation.
+4. No retaliatory filings.
+5. No evidence destruction.
+
+### If No Response in 14 Days
+T+22. See Section D.
+
+---
+
+Without prejudice to any rights, remedies, or claims, all reserved.
+
+**Kevin Mok**
+(517) 420-8938 · kevin@kevmok.com
 
 ---
 
 **CERTIFICATE OF SERVICE**
 
-I certify that on ____________, 2026, I served copies of this letter by:
+Served ____________, 2026 by:
 
-☐ Certified mail to:
-  - 1968 Severn Road, Grosse Pointe Woods, MI 48236
-  - 21456 Newcastle Road, Harper Woods, MI 48225
-☐ First class mail to:
-  - PCA: 10101 E. Canfield St, Detroit, MI
-  - MacDowell: 18551 Ryan Rd, Detroit, MI 48234
-☐ Email: [previously established service email]
+☐ Certified mail: 1968 Severn Rd, Grosse Pointe Woods 48236
+☐ Certified mail: 21456 Newcastle Rd, Harper Woods 48225
+☐ First class: PCA, 10101 E. Canfield St, Detroit
+☐ First class: MacDowell, 18551 Ryan Rd, Detroit 48234
+☐ Email: [established service email]
 
-_______________________
-Kevin Mok
-Date: _______________
+_______________________ Kevin Mok
