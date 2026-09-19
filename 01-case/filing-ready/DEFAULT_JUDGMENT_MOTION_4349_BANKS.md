@@ -1,17 +1,19 @@
 # MOTION FOR DEFAULT AND DEFAULT JUDGMENT
-# Ingham County Case No. 26-4349
+# Ingham County Case No. 26-000004349-CZ
 # MOK v. BANKS
+# Judge: Hon. Stokes
 # NOT LEGAL ADVICE — Draft for attorney review
 
 ---
 
 ## STATE OF MICHIGAN
-## IN THE CIRCUIT COURT FOR THE COUNTY OF INGHAM
+## IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM
 
 **KEVIN MOK,**
 Plaintiff,
 
-Case No. 26-4349
+Case No. 26-000004349-CZ
+Hon. Stokes
 
 v.
 
@@ -37,18 +39,21 @@ on all counts of the Complaint. In support thereof, Plaintiff states:
    alleging claims arising from Defendant Banks' Unauthorized Practice
    of Law, fraud, and related tortious conduct directed at Plaintiff.
 
-2. Plaintiff is the brother of DaSean Mitchell, who is the father
-   of two minor children currently enrolled at Purpose Charter Academy
-   (PCA), a charter school operated by Defendant Banks. DaSean Mitchell
-   is engaged in a custody dispute with Shayla Smith (Wayne County
-   Case No. 26-108221-DC). Plaintiff has been assisting DaSean with
-   the investigation of his children's school and welfare.
+2. Plaintiff is the brother of DaSean Mitchell. DaSean is the father
+   of two minor children — Sahana (9) and Allanna (7) — currently
+   enrolled at Purpose Charter Academy (PCA), 10101 E. Canfield St,
+   Detroit, a charter school operated by Defendant Banks. DaSean is
+   engaged in a custody dispute with Shayla Smith (Wayne County Case
+   No. 26-108221-DC). Plaintiff has been assisting DaSean with the
+   investigation of his children's school and welfare.
 
 3. Defendant Banks was served as follows:
    - On [date] via [method] at [address]
-   - Supplemental service blast (7 channels) on September 18, 2026,
-     including certified mail, first-class mail, fax, email, and
-     LinkedIn direct message to all known addresses.
+   - Supplemental service blast (7 channels) on September 18, 2026:
+     certified mail to 1968 Severn Rd, GPW and 21456 Newcastle Rd,
+     Harper Woods; first-class mail to PCA (10101 E. Canfield) and
+     MacDowell (18551 Ryan Rd); fax ×2; email; LinkedIn DM.
+     (Source: PPO_BLAST_TRACKER_SEP18.md)
 
 4. Twenty-one (21) days have elapsed since service upon Defendant.
    No answer, motion to dismiss, or any responsive pleading has been
@@ -60,26 +65,30 @@ on all counts of the Complaint. In support thereof, Plaintiff states:
 
 ### A. How This Case Started — Banks Exercised UPL Against Plaintiff
 
-6. Plaintiff Kevin Mok attempted to visit DaSean's children at
-   Purpose Charter Academy on DaSean's behalf — as DaSean's brother
-   and authorized representative.
+6. Plaintiff Kevin Mok visited Purpose Charter Academy on DaSean
+   Mitchell's behalf — as DaSean's brother and authorized
+   representative — to investigate the circumstances of DaSean's
+   daughters' enrollment and the school's administration.
 
 7. Defendant Banks personally denied Plaintiff access to the school
    and to DaSean's children. In doing so, Banks claimed legal authority
-   to make this determination. On September 9, 2026, when police
-   responded to the school, Banks told officers that he is "an attorney."
+   to make this determination. On September 9, 2026, when Detroit
+   Police responded to the school, Banks told officers that he is
+   "an attorney." (Source: DPD Report #26-0909-0176)
 
 8. **Banks is not an attorney.** He has never been admitted to the
    Michigan Bar or any other bar. The Michigan State Bar has no record
-   of his admission. He has no law license. He is a convicted felon
-   with eight or more criminal convictions.
+   of his admission. He is a convicted felon with eight or more
+   criminal convictions. (Source: Michigan State Bar search; Banks'
+   autobiography, *It Had 2 Happen*, ISBN 978-1-7357540-3-1)
 
-9. By denying Plaintiff access on a legal basis — making a
-   determination about who may visit children at his school, in the
-   context of an active custody dispute — Banks exercised legal judgment
-   that he had no authority to exercise. He interposed himself between
-   DaSean and Plaintiff, making a decision about parental access that
-   properly belongs to the courts or to DaSean as the children's father.
+9. By denying Plaintiff access on a legal basis — claiming authority
+   as "an attorney" to determine who may visit children at his school,
+   in the context of an active custody dispute — Banks exercised legal
+   judgment he had no authority to exercise. He interposed himself
+   between DaSean and Plaintiff, making a determination about parental
+   access that properly belongs to the courts or to DaSean as the
+   children's father.
 
 10. This constitutes **Unauthorized Practice of Law (UPL)** under
     MCL 450.681 et seq. and the common law. The UPL was directed at
@@ -87,87 +96,137 @@ on all counts of the Complaint. In support thereof, Plaintiff states:
     the person lied to about Banks' credentials, and the person whose
     rights were impaired by Banks' fraudulent exercise of legal authority.
 
+11. Banks also filed a false police report concerning Plaintiff's
+    visit to PCA. (Source: cease-and-desist letter sent Sep 10, 2026;
+    git commit "Facebook spoliation")
+
 ### B. Banks' Criminal History and Pattern of Fraud
 
-11. Banks has eight or more felony convictions including breaking and
+12. Banks has eight or more criminal convictions including breaking and
     entering, larceny, receiving stolen property, credit card fraud,
-    identity theft, fleeing and eluding police, and false statements
-    (HYTA 1993, 1997-2003 pattern, 2017 guilty plea). These are
-    documented in his own autobiography, *It Had 2 Happen: The Agony
-    of Success* (ISBN 978-1-7357540-3-1), which constitutes a party
-    admission under MRE 801(d)(2)(A).
+    identity theft, fleeing and eluding police, drug possession, and
+    false statements (HYTA 1993, 1997-2003 pattern, 2017 guilty plea).
+    These are documented in his own autobiography, *It Had 2 Happen:
+    The Agony of Success* (ISBN 978-1-7357540-3-1), which constitutes
+    a party admission under MRE 801(d)(2)(A).
+    (Source: Banks' book, Ch. 4-5; Michigan DOE records; ML Elrick,
+    Detroit Free Press)
 
-12. Banks publicly claims the credential "J.D." from Michigan State
+13. Banks publicly claims the credential "J.D." from Michigan State
     University College of Law. He has never been admitted to any bar.
-    The credential is used on his LinkedIn profile, school websites,
+    The credential appears on his LinkedIn profile, school websites,
     Amazon author page, and other public platforms.
+    (Source: Michigan State Bar — no record; LinkedIn archive;
+    Amazon listing ISBN 173575403X)
 
-13. Banks' "Ph.D." dissertation from Walden University (No. 12627)
+14. Banks' "Ph.D." dissertation from Walden University (No. 12627)
     lists "Brian Banks, J.D." on its cover page — embedding the
     fraudulent law credential into an academic record.
+    (Source: Walden University ProQuest)
 
-14. Banks has three personal bankruptcies:
-    - Case 97-45020 (filed March 27, 1997, MIEB)
-    - Case 98-49073 (filed May 14, 1998, MIEB)
-    - Case 06-55281 (filed October 23, 2006, MIEB)
+15. Banks' school administrator certificate was applied for 3 days
+    AFTER school started and was granted the next day.
+    (Source: Michigan DOE records; FOX 2 Detroit)
+
+16. Detroit Public Schools rejected Banks in 2019, calling his
+    background **"untenable."** DPSCD then authorized his second
+    school (MacDowell) in 2025.
+    (Source: DPSCD records)
+
+17. Banks was caught on an FBI wiretap with an individual later
+    convicted of bribing public officials.
+    (Source: ML Elrick, Detroit Free Press, Aug 2022)
+
+18. Banks has three personal bankruptcies:
+    - Case 97-45020 (filed March 27, 1997, MIEB, as "Brian R. Banks")
+    - Case 98-49073 (filed May 14, 1998, MIEB, as "Brian Roderick Banks")
+    - Case 06-55281 (filed October 23, 2006, MIEB, as "Brian Roderick Banks")
     All confirmed via PACER Case Locator, September 19, 2026.
 
-### C. Banks' Network — BMF Blood Connection
+### C. BMF Blood Connection
 
-15. Banks is the biological half-nephew of Tonesa Welch (née Banks),
+19. Banks is the biological half-nephew of Tonesa Welch (née Banks),
     federal defendant #22 in USA v. Flenory et al. (2:05-cr-80955,
     E.D. Mich.), the largest cocaine trafficking organization in
-    American history. This blood relationship is confirmed by
-    cross-referencing both published autobiographies:
-    - Welch identifies "OD Banks" as her biological father
-    - Banks identifies "OD Banks" as his paternal uncle
-    - Both share the Banks surname through OD Banks' bloodline
+    American history.
 
-16. The full Banks family tree links Brian Banks through blood to:
-    OD Banks → Tonesa Welch → Terry Flenory → BMF enterprise.
+20. This blood relationship is confirmed by cross-referencing both
+    published autobiographies:
+
+    | Person | Banks' Book | Welch's Book |
+    |--------|------------|-------------|
+    | OD Banks | "my grandfather" | "my father" |
+    | Rose | "my step-grandmother" | "his wife, my stepmother" |
+    | Joyce | "my mother" (OD's daughter) | (OD's daughter, Banks surname) |
+    | Tonesa | "Step-aunt Toni... BMF... remain close" | (author) |
+
+    Banks' mother Joyce is OD Banks' daughter. Tonesa is OD Banks'
+    daughter from an affair with Carol Thomas. They are half-sisters.
+    **Brian Banks is Tonesa Welch's half-nephew through OD Banks.**
+
+21. Banks endorsed Tonesa's book — *Black Mafia Queen* — while serving
+    as superintendent of two federally funded charter schools. Tonesa's
+    book confesses in detail to co-founding the BMF empire, 500-kilo
+    cocaine shipments, and money laundering.
 
 ### D. Joseph Holland — Drug Trafficker in DaSean's Children's School
 
-17. Banks co-owns the property at 21456 Newcastle Road, Harper Woods,
-    MI 48225 as Joint Tenants with Rights of Survivorship (JTWRS) with
-    Joseph Holland a.k.a. Joseph Antione Williams (MDOC #443789).
+22. Banks co-owns 21456 Newcastle Road, Harper Woods, MI 48225 as
+    Joint Tenants with Rights of Survivorship (JTWRS) with Joseph
+    Holland a.k.a. Joseph Antione Williams (MDOC #443789). QCD filed
+    June 2007. (Source: Wayne County ROD)
 
-18. Holland is a convicted drug trafficker (delivery/manufacture of
+23. Holland is a convicted drug trafficker (delivery/manufacture of
     cocaine, possession of cocaine, possession of marijuana), sentenced
-    to 31–240 months. He was discharged "WITHOUT IMPROVEMENT" from
-    MDOC supervision on May 29, 2024. He has five personal bankruptcies
-    (2005-2014), including two filed from prison.
+    to 31–240 months. Discharged "WITHOUT IMPROVEMENT" from MDOC
+    supervision May 29, 2024. (Source: MDOC OTIS)
 
-19. Holland handles financial operations at Purpose Charter Academy
-    and MacDowell Preparatory Academy — schools serving DaSean's
-    children — placing a convicted drug trafficker in proximity to
-    minors and school funds.
+24. Holland has five personal bankruptcies (2005-2014), including two
+    filed from prison (Case 14-46410, filed Apr 13, 2014; Case 14-51632,
+    filed Jul 15, 2014). (Source: PACER, confirmed Sep 19, 2026)
+
+25. Holland serves as Secretary/Treasurer of Purpose Foundation (LARA
+    ID 803294855), Treasurer of Bank on Banks PAC, and successor trustee
+    of Banks' personal trust (which holds 1968 Severn Rd).
+    (Source: LARA records; MI SOS campaign finance; Wayne County ROD)
+
+26. Holland handles financial operations at PCA and MacDowell — schools
+    serving DaSean's children — placing a convicted drug trafficker in
+    proximity to minors and school funds.
 
 ### E. Civil Conspiracy — Connection to the Smiths (Case 4301)
 
-20. Banks did not act alone. Shayla Smith enrolled DaSean's children
-    at PCA. Banks then denied Plaintiff access. The Smith family
-    retaliated against Plaintiff with mail fraud, forgery, assault,
-    and retaliatory PPO filings — all in furtherance of a common plan
-    to maintain Banks' control of the school and prevent investigation.
+27. Banks did not act alone. Shayla Smith enrolled DaSean's children
+    at PCA. Banks then denied Plaintiff access and claimed to be a
+    lawyer. The Smith family retaliated against Plaintiff:
+    - Leon Smith (USPS carrier) intercepted Plaintiff's certified mail
+      and forged all 4 PS Form 3811 return receipts (Source: OIG
+      Supplement, Sep 17, 2026 — Case #208322)
+    - Leon Smith assaulted DaSean on Sep 2 while Shayla removed the
+      children (Source: Ring camera, 3409 Cornerstone Blvd)
+    - Shayla filed a retaliatory PPO against Plaintiff
+    - Shayla reported Plaintiff on Facebook, blocking his Messenger
+      communications with friends and family
+    All in furtherance of a common plan to maintain Banks' control of
+    the school and prevent investigation.
 
-21. The Smith Defendants (Case 26-4301) and Banks acted as co-conspirators.
-    Banks directed or facilitated the Smiths' retaliation against
-    Plaintiff. **Banks is potentially jointly and severally liable for
-    the Smith Defendants' tortious acts** under Michigan's civil
-    conspiracy doctrine. *Advocacy Org. for Patients & Providers v
-    Auto Club Ins Ass'n*, 257 Mich App 365 (2003).
+28. The Smith Defendants (Case 26-000004301-DM) and Banks acted as
+    co-conspirators. **Banks is potentially jointly and severally
+    liable for the Smith Defendants' tortious acts** under Michigan's
+    civil conspiracy doctrine. *Advocacy Org. for Patients & Providers
+    v Auto Club Ins Ass'n*, 257 Mich App 365 (2003).
 
 ## III. CLAIMS (as pleaded in Complaint)
 
 | Count | Claim | Basis |
 |-------|-------|-------|
-| I | Unauthorized Practice of Law | MCL 450.681; Banks denied Plaintiff access while claiming to be an attorney and exercising legal authority over custody/access |
-| II | Fraud / Fraudulent Misrepresentation | Banks told Plaintiff and police he was an attorney; false credential on school materials, LinkedIn, dissertation |
-| III | Tortious Interference with Parental Relationship | Banks blocked Plaintiff's access to DaSean's children on DaSean's behalf |
-| IV | Endangerment of Children | Convicted felon (8+ charges) + convicted drug trafficker (Holland) operate schools serving minors |
-| V | Intentional Infliction of Emotional Distress (IIED) | Pattern of fraud, UPL, police confrontation, blocking family access |
-| VI | Civil Conspiracy | Common plan with Smith Defendants linking Cases 4301 and 4349 |
+| I | Unauthorized Practice of Law | MCL 450.681 — Banks denied Plaintiff access while claiming to be an attorney; exercised legal authority over custody/access as a convicted felon with no law license |
+| II | Fraud / Fraudulent Misrepresentation | Banks told Plaintiff and police he was an attorney; false "J.D." credential on school materials, LinkedIn, dissertation, Amazon |
+| III | Tortious Interference with Parental Relationship | Banks blocked Plaintiff's access to DaSean's children on DaSean's behalf; used false legal authority |
+| IV | Endangerment of Children | Convicted felon (8+ convictions) + convicted drug trafficker (Holland, MDOC #443789) operate schools serving minors including DaSean's daughters |
+| V | Intentional Infliction of Emotional Distress (IIED) | Pattern: UPL confrontation, false police report, denial of access, discovery that children attend school with felon/trafficker |
+| VI | False Police Report | Banks filed false report re: Plaintiff's visit to PCA on Sep 9 |
+| VII | Civil Conspiracy | Common plan with Smith Defendants linking Cases 4301 and 4349 |
 
 ## IV. DAMAGES
 
@@ -175,28 +234,28 @@ on all counts of the Complaint. In support thereof, Plaintiff states:
 
 | Item | Amount | Basis |
 |------|--------|-------|
-| Lost professional income (litigation time through default) | $150,000 | 750 hrs × $200/hr — investigation, federal agency filings, OSINT, PACER, case preparation |
-| Investigation and evidence costs | $50,000 | PACER, document production, archival systems, Wayback Machine |
-| Legal costs and filing fees | $25,000 | Multiple filings, service (7 channels), certified mail, printing |
+| Lost professional income (litigation time through default) | $150,000 | 750 hrs × $200/hr — investigation, federal agency filings, OSINT, PACER, case prep |
+| Investigation and evidence costs | $50,000 | PACER, document production, archival systems (Wayback Machine, Forgejo), process server |
+| Legal costs and filing fees | $25,000 | Multiple filings, service (7 channels), certified mail, printing, fax |
 | **Economic subtotal** | **$225,000** | |
 
 ### B. Non-Economic Damages
 
 | Item | Amount | Basis |
 |------|--------|-------|
-| Emotional distress — UPL confrontation | $100,000 | Banks exercised false legal authority directly against Plaintiff |
-| Emotional distress — child safety | $100,000 | Discovery that DaSean's nieces attend school with felon/drug trafficker |
-| Reputational harm | $50,000 | Banks' false "attorney" claim to police created misleading record |
+| Emotional distress — UPL confrontation | $100,000 | Banks exercised false legal authority directly against Plaintiff; told police he's an attorney while being a convicted felon |
+| Emotional distress — child safety | $100,000 | Discovery that DaSean's nieces attend school with convicted felon + convicted drug trafficker |
+| Reputational harm | $50,000 | Banks' false police report created misleading record about Plaintiff |
 | **Non-economic subtotal** | **$250,000** | |
 
 ### C. Punitive Damages
 
 | Basis | Amount | Justification |
 |-------|--------|---------------|
-| UPL — felony operating schools | $200,000 | Convicted felon claiming J.D. to exercise legal authority over families |
-| Fraud on public — fake credentials | $150,000 | Systematic credential fraud affecting enrollment decisions for children |
-| Concealment of criminal history | $100,000 | Parents unaware of felony record, BMF connection, Holland's drug convictions |
-| Conspiracy with Smith Defendants | $100,000 | Directed retaliation against Plaintiff through surrogates |
+| UPL — convicted felon operating schools under fake credentials | $200,000 | 8+ convictions; claiming "J.D." to exercise legal authority over families |
+| Fraud on public — systematic credential fraud | $150,000 | "J.D." on LinkedIn, Amazon, websites, dissertation — affecting enrollment decisions for children |
+| Concealment of criminal history from parents | $100,000 | Parents unaware of felony record, BMF blood connection, Holland's drug convictions |
+| Conspiracy with Smith Defendants | $100,000 | Directed retaliation against Plaintiff through surrogates; coordinated with UPL |
 | **Punitive subtotal** | **$550,000** | |
 
 ### D. TOTAL
@@ -264,7 +323,8 @@ I, Kevin Mok, being duly sworn, state under penalty of perjury:
    Servicemembers Civil Relief Act, 50 U.S.C. § 3931 et seq.
 
 3. Defendant's employment is as a civilian school superintendent
-   at Purpose Charter Academy and MacDowell Preparatory Academy.
+   at Purpose Charter Academy (10101 E. Canfield St, Detroit) and
+   MacDowell Preparatory Academy (18551 Ryan Rd, Detroit).
 
 _______________________
 Kevin Mok
@@ -274,20 +334,22 @@ Subscribed and sworn before me on _____________, 2026.
 
 ## EXHIBIT LIST
 
-| Ex. | Description |
-|-----|-------------|
-| A | Proof of service on Defendant (all 7 channels documented) |
-| B | Certification of non-filing / no responsive pleading |
-| C | Police report — September 9, 2026 (Banks: "I am an attorney") |
-| D | Michigan State Bar — no record of Brian Banks admission |
-| E | Banks' autobiography — relevant admissions (MRE 801(d)(2)(A)) |
-| F | Welch autobiography — BMF blood connection confirmation |
-| G | PACER records — Banks' 3 bankruptcies (97-45020, 98-49073, 06-55281) |
-| H | Wayne County property records — Newcastle Rd JTWRS (Banks + Holland) |
-| I | MDOC OTIS printout — Joseph Holland (MDOC #443789) |
-| J | PCA enrollment records — DaSean's children (no paternal consent) |
-| K | DOE OIG complaint and acknowledgment |
-| L | JTC complaints against network judges |
-| M | Screenshots of Banks' "J.D." credential usage (LinkedIn, Amazon, school websites) |
-| N | Walden University dissertation cover page showing "Brian Banks, J.D." |
-| O | Damages calculation worksheet |
+| Ex. | Description | Source |
+|-----|-------------|--------|
+| A | Proof of service on Defendant (all 7 channels documented) | Service records |
+| B | Certification of non-filing / no responsive pleading | Court records |
+| C | DPD Report #26-0909-0176 (Banks: "I am an attorney") | Detroit Police |
+| D | Michigan State Bar — no record of Brian Banks admission | State Bar search |
+| E | Banks' autobiography — relevant admissions, Ch. 4-5, 10-11 (MRE 801(d)(2)(A)) | ISBN 978-1-7357540-3-1 |
+| F | Welch autobiography — BMF blood connection, family tree cross-reference | *Black Mafia Queen* |
+| G | PACER records — Banks' 3 bankruptcies (97-45020, 98-49073, 06-55281) | PACER Case Locator |
+| H | Wayne County property records — Newcastle Rd JTWRS (Banks + Holland, QCD June 2007) | Wayne County ROD |
+| I | MDOC OTIS printout — Joseph Holland (MDOC #443789), discharged "WITHOUT IMPROVEMENT" | MDOC OTIS |
+| J | PCA enrollment records — DaSean's children enrolled Jul 22 without paternal consent | PCA records |
+| K | DOE OIG complaint and acknowledgment | DOE OIG correspondence |
+| L | JTC complaints against 5 network judges (Miller, Yancey, S. Perkins, A. Sabree, Al. Sabree) | JTC filings |
+| M | Screenshots of Banks' "J.D." credential usage (LinkedIn, Amazon, school websites) | Wayback archives |
+| N | Walden University dissertation cover page showing "Brian Banks, J.D." | ProQuest #12627 |
+| O | Cease-and-desist letter to Banks, Sep 10, 2026 (referencing false police report, Facebook spoliation) | Kevin Mok records |
+| P | Federal Master Packet (45 pages) — full network intelligence | FEDERAL_MASTER_PACKET_SEP18.pdf |
+| Q | Damages calculation worksheet | Plaintiff's records |

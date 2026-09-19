@@ -24,7 +24,7 @@ The packet documents a **racketeering network** centered on **Brian Banks**, a c
 ## THE PLAYERS (SHORT VERSION)
 
 ### Kevin Mok (Our Client)
-Father of two children (ages 3 and 5). The children's maternal family enrolled them in Banks' charter school (Purpose Charter Academy) without Kevin's knowledge. When Kevin discovered the school was run by a convicted felon with a drug trafficker handling finances, and tried to unenroll his children, the family retaliated — mail fraud, forged legal documents, physical assault (caught on Ring camera), and retaliatory court filings. Kevin's investigation uncovered a network that extends far beyond one school.
+Senior distributed systems engineer. Brother of DaSean Mitchell. Kevin has been assisting DaSean — his military brother — in investigating the circumstances of DaSean's children's enrollment at Banks' charter school (Purpose Charter Academy). When Kevin discovered PCA was run by a convicted felon with a drug trafficker handling finances, and attempted to access the school on DaSean's behalf, Banks denied him access while claiming to be an attorney (he is not). The Smith family (DaSean's ex Shayla and her parents) then retaliated against Kevin — intercepting his legal mail, forging certified mail return receipts, filing a retaliatory PPO against him, and reporting him on Facebook (blocking his Messenger communications). Kevin's investigation uncovered a network that extends far beyond one school.
 
 ### Brian Banks ("The Superintendent")
 - 8+ felony convictions (B&E, larceny, fleeing police, drug possession)
@@ -42,11 +42,11 @@ Father of two children (ages 3 and 5). The children's maternal family enrolled t
 - Discharged from parole May 2024 "WITHOUT IMPROVEMENT"
 - Now handles financial operations for Banks' schools
 
-### The Smith Family (Kevin's Adversaries in Custody)
-- **Leon Smith** — USPS mail carrier; intercepted Kevin's legal mail, forged certified mail green cards (PS Form 3811), physically assaulted Kevin (Ring camera evidence). Under active USPS OIG investigation (#174517, #202990, #208322)
-- **Shayla Smith** — Leon's daughter, mother of Kevin's children. Enrolled children at PCA without Kevin's consent. Filed retaliatory PPO against Kevin in Wayne County after being served
-- **Marquita Smith** — Leon's wife. 5+ bankruptcies between her and Leon
-- **Simone Smith** — Shayla's sister. Currently in bankruptcy
+### The Smith Family (DaSean's Ex's Family — Retaliating Against Kevin)
+- **Leon Smith** — USPS mail carrier at Harper Woods station; intercepted Kevin's certified legal mail, forged all 4 PS Form 3811 return receipts (confirmed by handwriting analysis — OIG Supplement Sep 17). Assaulted DaSean on Sep 2 at 3409 Cornerstone Blvd (Ring camera evidence). Under active USPS OIG investigation (#174517, #202990, #208322)
+- **Shayla Smith** — Leon's daughter, DaSean's ex, mother of Sahana (9) and Allanna (7). Enrolled DaSean's children at PCA without his consent. Filed retaliatory PPO against Kevin in Wayne County after being served. Reported Kevin on Facebook, blocking his Messenger communications with friends and family
+- **Marquita Smith** — Leon's wife. 5+ bankruptcies between her and Leon. Property transfer 6 days before bankruptcy filing
+- **Simone Smith** — Shayla's sister. Currently in Chapter 13 bankruptcy (341 meeting Sep 17). Listed false address (Dresden) while carrying mortgage at 21734 Normandy Ave, Eastpointe. Holds Shayla's college debt
 
 ### The Judges (Network Protection Layer)
 - **Judge Cylenthia Miller** — 3rd Circuit Court. PCA Board Chair. Gun incident at DTW airport. ON THE NOVEMBER 3 BALLOT
@@ -68,7 +68,7 @@ Father of two children (ages 3 and 5). The children's maternal family enrolled t
 
 ### 1. Ingham County Case 4301 — Mok v. Smith Family
 - **Court:** Ingham County Circuit Court
-- **Defendants:** Leon Smith, Shayla Smith, Marquita Smith
+- **Defendants:** Leon Smith, Shayla Smith, Marquita Smith, Simone Smith
 - **Claims:** Mail fraud, forgery of federal documents (PS Form 3811), assault, intentional interference with custody
 - **Status:** RUNNING — **no answer filed by defendants — default clock ticking**
 - **Default judgment motion target:** ~Oct 7
@@ -80,13 +80,13 @@ Father of two children (ages 3 and 5). The children's maternal family enrolled t
 - **Status:** RUNNING — **no answer filed by Banks — default clock ticking**
 - **Default judgment motion target:** ~Oct 6
 
-### 3. Wayne County Case 26-108221-DC — Smith v. Mok (Custody)
+### 3. Wayne County Case 26-108221-DC — DaSean Mitchell v. Shayla Smith (Custody)
 - **Court:** Wayne County Circuit Court, Family Division
-- **Nature:** Custody dispute over Kevin's two children
-- **Status:** ACTIVE — Shayla filed retaliatory emergency motion + PPO against Kevin after being served in Ingham
-- **Key:** Kevin's attorney DaSean Mitchell is handling this front
+- **Nature:** Custody dispute between DaSean Mitchell (father) and Shayla Smith (mother) over Sahana (9) and Allanna (7)
+- **Status:** ACTIVE — Shayla filed retaliatory emergency motion + PPO against Kevin (DaSean's brother) after being served in Ingham
+- **Key:** DaSean is the father and the custody litigant. Kevin assists DaSean. Kevin cites this case as leverage in his own Ingham suits.
 - **Next hearing:** Oct 9 — CMC + Motion hearing before Judge Triplett
-- **Strategy:** Move venue to Ingham (Smiths + Kevin are Ingham residents; Wayne court has 3 Banks-network judges and 50K case backlog)
+- **Strategy:** Move venue to Ingham (both parties have Macomb County addresses; Wayne court has 3 Banks-network judges and 50K case backlog)
 
 ### 4. PPOs (Personal Protection Orders) — Ingham County
 - **Filed by Kevin against:** Brian Banks, Leon Smith, Shayla Smith, Marquita Smith, Simone Smith, and one additional
@@ -101,29 +101,32 @@ Father of two children (ages 3 and 5). The children's maternal family enrolled t
 ### Per-Defendant Damages Framework
 
 **Against Leon Smith (4301):**
-- Federal mail fraud (18 U.S.C. § 1341) — statutory
-- Assault and battery — medical, emotional distress, pain and suffering
-- Forgery of federal documents — statutory + punitive
-- Interference with custody rights
+- Federal mail fraud (18 U.S.C. § 1341) — intercepted Kevin's certified mail; forged all 4 green cards
+- Forgery of federal documents (PS Form 3811) — statutory + punitive
+- Abuse of federal position (39 U.S.C. § 3623) — used USPS employment for personal litigation
+- Coordinated assault on DaSean (Sep 2, Ring camera) — evidence of conspiracy pattern
 - IIED (Intentional Infliction of Emotional Distress)
 
 **Against Shayla Smith (4301):**
-- Unilateral enrollment of children at school run by convicted felon without custodial consent
-- Interference with parental rights
-- Conspiracy with Leon re: mail fraud
-- Retaliatory filing damages (costs of defending Wayne PPO)
+- Unilateral enrollment of DaSean's children at school run by convicted felon without paternal consent
+- Interference with parental rights (retaliation against Kevin for helping DaSean)
+- Retaliatory PPO against Kevin — abuse of process, defamation/false light
+- False Facebook report blocking Kevin's Messenger communications — tortious interference
+- Conspiracy with Leon re: mail fraud; conspiracy with Banks re: UPL
 
 **Against Marquita Smith (4301):**
 - Conspiracy, aiding and abetting Leon's conduct
 - Knowledge of mail fraud (lives at the address)
 
 **Against Brian Banks (4349):**
-- UPL damages (practicing law without license while handling Kevin's children's education)
-- Fraud (fake credentials — "J.D.", "Ph.D." — used to gain authority over children)
-- Endangerment (employed a convicted drug trafficker in a school serving children)
-- Interference with parental rights
+- UPL damages (denied Kevin access to DaSean's children's school while claiming to be an attorney — he is a convicted felon with no law license)
+- Fraud (fake credentials — "J.D.", "Ph.D." — used to gain legal authority over families)
+- Endangerment (employed convicted drug trafficker Holland in school serving DaSean's children)
+- Tortious interference with parental relationship (blocked Kevin's access on DaSean's behalf)
+- False police report (filed re: Kevin's visit to PCA)
 - IIED
-- Punitive damages (8 felony convictions, pattern of fraud, no remorse)
+- Punitive damages (8 felony convictions, pattern of fraud, BMF blood connection, no remorse)
+- Civil conspiracy with Smith Defendants (directed retaliation through surrogates)
 
 ### Broader Network Damages (Federal Civil Rights — Potential § 1983 / § 1985)
 - Conspiracy to deprive civil rights (using network judges to capture custody proceedings)
@@ -131,9 +134,9 @@ Father of two children (ages 3 and 5). The children's maternal family enrolled t
 - If any judge acts on a case involving Kevin or his children without recusal, that's a direct § 1983 violation
 
 ### Factors for Damages Calculation
-- Kevin's income/earning capacity impacted by custody litigation
-- Legal fees (DaSean, filing fees, PACER costs, travel to Detroit)
-- Emotional distress (children enrolled at a school run by a convicted felon and drug trafficker)
+- Kevin's income/earning capacity impacted by litigation (senior distributed systems engineer, $200/hr)
+- Legal fees (filing fees, PACER costs, process server $1,000+, travel to Detroit, certified mail)
+- Emotional distress (DaSean's children — Kevin's nieces — enrolled at a school run by a convicted felon and drug trafficker)
 - Risk of harm to children (Holland lives at Banks' home, is around the school)
 - Punitive multiplier: this is a PATTERN — not an isolated incident
 - Reputational harm
