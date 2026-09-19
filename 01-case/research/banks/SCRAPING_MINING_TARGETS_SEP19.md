@@ -150,12 +150,17 @@ These are long-form audio/video interviews that may contain useful admissions, n
 | # | Priority | Target | Method | Status |
 |---|----------|--------|--------|--------|
 | 1 | 🟡 | Yancey ROD analysis (21 records already pulled) | Analysis of existing data | NOT STARTED — full HOME loan trail for Yancey family |
-| 2 | 🟡 | Gregory Terrell & Company CPA | WebSearch | Is this also MacDowell's auditor? Cross-reference needed |
-| 3 | 🟡 | MacDowell budget PDFs | WebFetch from transparency page | Banks' exact salary, Purpose Group contract terms |
-| 4 | 🟡 | TransparencyUSA — Perkins campaign contributions | WebSearch | Any Banks network overlap in Perkins' mayoral campaign donors? |
-| 5 | ⚪ | Sabree oral history transcript | WebFetch scholarworks.wmich.edu | Mine for network connections |
+| 2 | ✅ | Gregory Terrell & Company CPA | WebSearch | **DONE Sep 19**: MacDowell auditor = Alan C. Young, NOT Terrell |
+| 3 | ✅ | MacDowell budget PDFs | WebFetch from transparency page | **DONE Sep 19**: Check register + audited financials fetched |
+| 4 | ✅ | TransparencyUSA — Perkins campaign contributions | WebSearch | **DONE Sep 19**: NUCLEAR — $15,168 to network judges |
+| 5 | ⚪ | Sabree oral history transcript | WebFetch scholarworks.wmich.edu | Fetch timed out — retry needed |
 | 6 | ⚪ | Perkins podcast transcripts | WebFetch/listen | Mine for admissions about network |
-| 7 | ⚪ | Banks PACER ALL-courts results — verify Kansas + NYWDC cases | WebSearch + PACER | Are USA v. Banks (ksdc 2000) and USA v. Wright et al (nywdc 1997) our Brian Banks? |
+| 7 | ✅ | Banks PACER ALL-courts results — verify Kansas + NYWDC cases | WebSearch | **DONE Sep 19**: ELIMINATED — not our Banks |
+| 8 | ✅ | Yancey full campaign finance trail | TransparencyUSA | **DONE Sep 19**: $29,543+ to Banks network entities |
+| 9 | ✅ | PCA board composition + Miller confirmation | WebSearch + LinkedIn | **DONE Sep 19**: Miller = Chair, Moreland atty, Dagnogo board |
+| 10 | ✅ | Clutch Justice MacDowell investigation | WebFetch | **DONE Sep 19**: Sep 13, 2026 article — gift cards, deficit, rankings |
+| 11 | 🟡 | TransparencyUSA — ALL network judges' campaign finances | WebSearch | Remaining: McConico, David Perkins, Aliyah Sabree donors |
+| 12 | 🟡 | MacDowell budget page — earlier check registers | WebFetch | 2024-25 register available per transparency page |
 
 ---
 
@@ -196,31 +201,52 @@ These are long-form audio/video interviews that may contain useful admissions, n
 ---
 
 ## ═══════════════════════════════════════
-## EXECUTION PRIORITY — WHAT TO DO NEXT
+## EXECUTION PRIORITY — UPDATED Sep 19, 9:30 AM
 ## ═══════════════════════════════════════
 
-### 🔴 IMMEDIATE (Today, Sep 19)
-1. **LARA screenshots** — Purpose Foundation + Purpose Group (Kevin, 10 min)
-2. **PACER CM/ECF** — Holland BK #3, #4, #5 Schedule A/B (Kevin, 30 min, ~$10)
-3. **Acquire Jabari Hayes "Miles in the Life"** — Kindle if available (Kevin, $10-15)
-4. **Wayback Machine** — Archive remaining 7 URLs (Kevin, 15 min)
+### ✅ COMPLETED THIS MORNING (Sep 19 agentic sweep)
+1. ✅ **Gregory Terrell vs MacDowell** — RESOLVED: Auditor is Alan C. Young & Associates, not Terrell
+2. ✅ **Perkins campaign contributions** — NUCLEAR: $15,168 to network judges (see OSINT_SWEEP_SEP19_0930.md)
+3. ✅ **David Perkins → Banks $125** — CONFIRMED via TransparencyUSA
+4. ✅ **Banks ALL-courts PACER** — ELIMINATED: Kansas = Albert Dewayne Banks, NYWDC = Kay/Leslie Wright
+5. ✅ **Hayes book availability** — Paperback only, ISBN 0615278949, ~$10-30 on ThriftBooks/AbeBooks
+6. ✅ **MacDowell board full roster** — 9 members including 2 attorneys, union rep, nonprofit exec
+7. ✅ **Clutch Justice article** — Sep 13 investigation: $13,970 gift cards, $967K deficit, 3% math
+8. ✅ **McConico deep dive** — Chief Judge, Highland Park City Attorney, U of D Jesuit, WCCC prof
+9. ✅ **Yancey full money trail** — $29,543+ to Banks network (Banks Strategy, Inner Link, Fadel)
+10. ✅ **PCA board** — Miller is Chair (LinkedIn Mar 2026), Moreland attorney, Dagnogo on board
+11. ✅ **MacDowell check register** — Fetched full FY2023-24 PDF, confirmed all payments
+12. ✅ **MacDowell audited financials FY2025** — Fetched, $967K deficit confirmed, self-managed since Jul 2022
+13. ✅ **Board member background checks** — Hall (615 Griswold), Longstreet (NDS), Coffee (MGP), Preuss (IBEW)
 
-### 🟡 THIS WEEKEND
-5. **ICHAT** — Banks full criminal history ($10)
-6. **Oakland County Clerk** — Banks 1999 "Revelation Day" case
-7. **Yancey ROD analysis** — Cursor can do from existing data
-8. **MacDowell budget PDFs** — Cursor WebFetch attempt
-9. **Verify Banks ALL-courts PACER hits** — Kansas + NYWDC
+### 🔴 KEVIN MANUAL — TODAY
+1. **LARA screenshots** — Purpose Foundation + Purpose Group (10 min)
+2. **PACER CM/ECF** — Holland BK #3, #4, #5 Schedule A/B (30 min, ~$10)
+3. **Acquire Jabari Hayes "Miles in the Life"** — Paperback from ThriftBooks ($10-30)
+4. **Wayback Machine** — Archive remaining 7 URLs (15 min)
+
+### 🟡 AGENTIC — CURSOR CAN DO NOW
+5. **Yancey ROD analysis** — from existing 21 records already pulled
+6. **Mine MacDowell check register** — deeper analysis of FY2023-24 payments
+7. **Mine MacDowell audited financials** — full line-by-line analysis
+8. **Sabree oral history** — WMU scholarworks (fetch timed out, retry)
+9. **TransparencyUSA deep dive** — Pull full contributor lists for ALL network judges
+10. **MacDowell budget transparency page** — more check registers available
+
+### 🟡 KEVIN MANUAL — THIS WEEKEND
+11. **ICHAT** — Banks full criminal history ($10)
+12. **Oakland County Clerk** — Banks 1999 "Revelation Day" case
+13. **LARA** — Inner Link LLC, Promise Schools dissolution, OFA Michigan
 
 ### ⚪ NEXT WEEK
-10. **Transcribe Hayes book** (if acquired)
-11. **Mine Perkins podcasts** for admissions
-12. **Mine Sabree oral history** for connections
-13. **Mara Shalhoup BMF book** (if budget allows)
-14. **Wayne ROD Sabree deep pull** (Kevin, time-intensive)
-15. **BoardDocs DPSCD** July 2025 PCA vote
+14. **Transcribe Hayes book** (if acquired)
+15. **Mine Perkins podcasts** for admissions (5+ sources identified)
+16. **Mara Shalhoup BMF book** (if budget allows)
+17. **Wayne ROD Sabree deep pull** (Kevin, time-intensive)
+18. **BoardDocs DPSCD** July 2025 PCA vote
+19. **Todd/David Perkins family relationship** — confirm brothers?
 
 ---
 
 *Kevin Mok — September 19, 2026*
-*"They penned their confessions. We read them."*
+*"Follow the money. It always leads back to the same names."*
