@@ -13,12 +13,12 @@
 ---
 
 **TO:** LEON A. SMITH — 17370 Dresden St, Detroit, MI 48205
-**TO:** MARQUITA L. SMITH — 17370 Dresden St, Detroit, MI 48205;
-also 42096 Merrimac Cir, Clinton Twp, MI 48038
+**TO:** MARQUITA R. SMITH — 16460 Bowman St, Roseville, MI 48066;
+also 17370 Dresden St, Detroit, MI 48205 (on deed, not resident)
 **TO:** SHAYLA R. SMITH — 17370 Dresden St, Detroit, MI 48205;
 also 32332 N River Rd, Harrison Township, MI 48045
-**TO:** SIMONE R. SMITH — 17370 Dresden St, Detroit, MI 48205;
-also 21734 Normandy Ave, Eastpointe, MI 48021
+**TO:** SIMONE R. SMITH — 21734 Normandy Ave, Eastpointe, MI 48021;
+also 17370 Dresden St, Detroit, MI 48205 (family address)
 
 ---
 
@@ -45,10 +45,10 @@ case arises from the same conspiracy and the same actors.
 |-------|------|--------|
 | **Brian Banks** | Superintendent, PCA + MacDowell; 8+ felony convictions; claims "J.D." (never admitted to any bar); half-nephew of BMF defendant Tonesa Welch | Defendant — Case 4349; PPO filed; no answer |
 | **Joseph Holland** | MDOC #443789; convicted drug trafficker; discharged "WITHOUT IMPROVEMENT" May 2024; Banks' co-owner (JTWRS, Newcastle Rd); Secretary/Treasurer of Purpose Foundation; school financial officer | Subject of federal packet; future defendant |
-| **Leon Smith** | USPS mail carrier, Harper Woods; intercepted and forged certified mail; under USPS OIG investigation #174517, #202990, #208322 | Defendant — Case 4301; PPO filed; no answer |
-| **Shayla Smith** | DaSean Mitchell's ex; enrolled children at PCA without paternal consent; filed retaliatory PPO against Kevin; reported Kevin on Facebook | Defendant — Case 4301; PPO filed; no answer |
-| **Marquita Smith** | Leon's wife; 5 bankruptcies; knowledge of mail interception; property transfers pre-bankruptcy | Defendant — Case 4301; PPO filed; no answer |
-| **Simone Smith** | Shayla's sister; active Chapter 13 bankruptcy (false address); holds Shayla's college debt; knowledge of mail interception | Defendant — Case 4301; PPO filed; no answer |
+| **Leon Smith** | USPS mail carrier, Harper Woods; **4 bankruptcies (1995–2012)**; intercepted and forged certified mail; under USPS OIG investigation #174517, #202990, #208322 | Defendant — Case 4301; PPO filed; no answer |
+| **Shayla Smith** | DaSean Mitchell's ex; enrolled children at PCA without paternal consent; filed retaliatory PPO against Kevin; reported Kevin on Facebook; Lake Trust CU employee (NMLS# 2649162) | Defendant — Case 4301; PPO filed; no answer |
+| **Marquita Smith** | **Separated from Leon; lives with Mario Smith in Roseville**; 4 bankruptcies; concealed Dresden + $68K mortgage from BK court; Foot Locker manager 10 yrs | Defendant — Case 4301; PPO filed; no answer |
+| **Simone Smith** | Shayla's sister; active Chapter 7 (26-49404-lsg); SSN ×5193; 21734 Normandy, Eastpointe; Rocket Mortgage; student loans; holds Shayla's college debt | Defendant — Case 4301; PPO filed; no answer |
 | **Todd Perkins** (P55623) | Banks' attorney; brother of Judge Sean Perkins; defended Judge Miller on DTW gun case; 3 personal bankruptcies | Subject of bar complaint; potential future defendant |
 | **Judge Cylenthia Miller** | 3rd Circuit Court; PCA Board Chair; DTW gun arrest; dismissed infant murder case; ON NOVEMBER 3 BALLOT | JTC complaint filed |
 | **Judge Tenisha Yancey** | 36th District Court; MacDowell Board Chair; campaign paid Banks' LLC; sister runs PCA day-to-day | JTC complaint filed |
@@ -154,21 +154,25 @@ running it. Your response was to retaliate against me personally.
 
 ### Marquita Smith
 
-- Reside at 17370 Dresden (interception address) and 42096 Merrimac Cir,
-  Clinton Twp ($203,500, Dec 2019 — Macomb ROD Doc# 20199147518).
-  List only Dresden in filings.
+- Named on 17370 Dresden deed and $68K Lake Trust mortgage, but **you
+  do not live there.** You reside at 16460 Bowman St, Roseville MI 48066
+  with Mario Antwun Smith. Prior: 21724 Arrowhead St, St. Clair Shores
+  (2022–April 2026). You have not resided at Dresden since at least 2022.
+  (Source: 26-47542-mlo SOFA, under penalty of perjury)
 - Knowledge of and benefited from mail interception. The letters named you.
-- 5 personal bankruptcies. $381,000 undisclosed assets reported to trustee.
+- 4 personal bankruptcies (12-53099, 22-42022, 25-46692, 26-47542).
+  Concealed Dresden property and $68K Lake Trust mortgage from BK court.
+  Trustee Tammy Terry and US Trustee notified Sep 4, 2026.
 - Dresden QCD from Leon to Leon + Marquita (Jun 24, 2025, Wayne ROD
   Doc# 2025200597) + $68K Lake Trust mortgage (Doc# 2025201292) —
   six days before your third bankruptcy.
 
 ### Simone Smith
 
-- Active Chapter 13 (Case 26-49404, MIEB; 341 meeting Sep 17). Listed
-  Dresden as address while carrying mortgage at 21734 Normandy Ave,
-  Eastpointe ($106,215, Jun 2023 — Macomb ROD Doc# 202300053348).
-  False address = potential 18 U.S.C. § 152.
+- Active Chapter 7 (Case 26-49404-lsg, MIEB; filed Aug 24, 2026).
+  Resides at 21734 Normandy Ave, Eastpointe MI 48021 (Rocket Mortgage).
+  SSN ×5193. Attorney: Ryan Moran, Moran Law (P70753).
+  Schedules were missing as of filing — due Sep 8.
 - Knowledge of mail interception — Leon forged receipt for letter
   addressed to you at Dresden.
 - Hold Shayla's college debt in your name — financial entanglement
