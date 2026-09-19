@@ -180,7 +180,9 @@ the ability — and motive — to shield the enterprise from accountability.
 | Name | Position | Power | Network Role | Already Under Scrutiny? |
 |------|----------|-------|-------------|------------------------|
 | **Eric R. Sabree** | Wayne County Treasurer (since 2016) | Controls $2.2B+ in tax collections, chairs Land Bank, handles foreclosures | Endorsed Banks (2022), campaign donor overlap, dynasty below | **YES — 40+ federal cases as defendant. 6th Cir: "Wayne County violated the law. It did."** |
-| **Latisha Johnson** | Detroit City Council District 4 | Votes on city contracts, land use, ordinances | PCA Board Secretary, OFA dark money mailers (Holland's nonprofit), campaign paid Inner Link Graphics | No federal scrutiny known |
+| **Latisha Johnson** | Detroit City Council District 4 | Votes on city contracts, land use, ordinances | **PCA Board Secretary**, OFA dark money mailers (Holland's nonprofit), campaign paid Inner Link Graphics ($850) | No federal scrutiny known |
+| **Lamar Moreland** | **Assistant Attorney General, State of Michigan** | Represents the state in legal matters; AG office received Banks' campaign finance noncompliance referrals | **PCA Board Vice Chair** — sits on a school board run by the man his own office has referrals against. AGC respondent for racketeering. | AGC complaint filed |
+| **Devin Hutchings** | Founder, DH Strategies; President, CPAN | Auto insurance lobby influence; ran ex-offender housing in Wayne County | **PCA Board Treasurer** — operates the dark money pipeline (MI Deserves Better → $20K → Right Turn Project at Holland's property) AND handles money for Banks' school. Also ran Adult Comfort Living Housing Foundation for male ex-offenders (Holland = male ex-offender). | No |
 | **Angelique Peterson-Mayberry** | DPSCD Board President | Authorized PCA (Banks' 2nd school, July 2025). Oversees all DPSCD charters. | Approved Banks' expansion despite DPSCD calling him "untenable" in 2019 | No |
 | **Victoria Dagnogo** | Detroit Ombudsman (10-year term through 2035) | Investigates citizen complaints against ALL city departments. Cannot be easily removed. | Was ON DPSCD board when PCA was voted in (Jul 2025), then RESIGNED → Ombudsman. Her campaign committee was AG-referred for failure-to-file. | AG referral (Oct 2023) |
 
@@ -191,8 +193,8 @@ the ability — and motive — to shield the enterprise from accountability.
 | **Cylenthia LaToye Miller** | Wayne County 3rd Circuit | Hears civil, criminal, family cases in Wayne County | "Mentor," "big sister," deathbed with Banks, law school mentorship. MacDowell board connection. Book acknowledgments. |
 | **Tenisha Yancey** | Wayne County 3rd Circuit | Same | Grew up same street as Banks, recruited as HD-1 successor. Sister Chalena = PCA School Leader. $8K campaign → Inner Link. |
 | **Aliyah Sabree** | Wayne County 3rd Circuit | Family Division — hears custody cases involving Detroit children | Eric Sabree's daughter. BLSA chapter with Banks at MSU Law. $80K campaign. Father endorsed Banks. |
-| **Adam Sabree** | Inkster 22nd District Court | District court jurisdiction | Eric Sabree's family. Connected to Woodward Property Group, Metro Property Group. |
-| **Sean Perkins** | Inkster 22nd District Court | District court jurisdiction | Brother of Todd Perkins (Banks' attorney, 4 bankruptcies). |
+| **Adam Sabree** | **36th District Court** (elected Nov 2022, term ends Jan 1, 2029) | District court jurisdiction — **same court as Yancey and Sean Perkins** | Eric Sabree's son. Previously in-house counsel for Metro Property Group (RICO-accused). Father endorsed Banks. |
+| **Sean Perkins** | **36th District Court** (appointed May 2021 by Whitmer, elected Nov 2022, term ends Jan 1, 2029) | District court jurisdiction — Room 535 | Brother of Todd Perkins (Banks' attorney, 4 bankruptcies). Wayne State + Cooley Law School. |
 | **Kelly A. Ramsey** | Wayne County 3rd Circuit (Criminal Div) | Hears criminal cases | Daughter Alexis "strongly recommended" Banks to Promise Schools, leading to his takeover of MacDowell. |
 
 **All Wayne County 3rd Circuit judges above could potentially hear cases involving
@@ -243,7 +245,7 @@ the curtain — as PAC treasurer, nonprofit officer, and trust successor.
 
 | Name | Position | Network Role |
 |------|----------|-------------|
-| **Todd Perkins** (P55623) | Attorney, Perkins Law Group PLLC | Banks' personal attorney. Filed civil suits for Banks. 4 personal bankruptcies. Brother is Judge Sean Perkins (Inkster 22nd). |
+| **Todd Perkins** (P55623) | Attorney, Perkins Law Group PLLC | Banks' personal attorney. Filed civil suits for Banks. 4 personal bankruptcies. Brother is Judge Sean Perkins (36th District Court). |
 
 **Office address:** 615 Griswold St, Ste 1300, Detroit MI 48226
 - **Same building** as Verkeydia Hall Law PLLC (MacDowell board member)
@@ -539,8 +541,12 @@ If Newcastle and/or Middlebelt were not disclosed, that is federal bankruptcy fr
 - Ethics board dismissed complaint 5-1 — chair dissented over missing documents
 
 ### 🔴🔴🔴 METRO PROPERTY GROUP — ADAM SABREE WAS IN-HOUSE COUNSEL:
-**Before becoming a judge, Adam Sabree was in-house counsel for Metro Property Group, LLC**
+**Before becoming a 36th District Court judge (elected Nov 2022, term ends Jan 1, 2029),
+Adam Sabree was in-house counsel for Metro Property Group, LLC**
 (per votesabree.com: "My legal career began as in-house counsel for a real estate company").
+
+**He now sits on the SAME 36th District Court as Tenisha Yancey and Sean Perkins — 3 of
+the 7 network judges documented in this packet share a single courthouse.**
 
 Metro Property Group faces RICO-level fraud allegations in YOUR COURT:
 **Llewellyn-Jones v. Metro Property Group, LLC, Case No. 2:13-cv-11977 (E.D. Mich., Judge Lawson)**
@@ -564,7 +570,7 @@ more institutional power.
 - Banks and Sabree share campaign donors and endorsement networks
 - Sabree's Land Bank handles tax-foreclosed properties — same mechanism in Bowles (active class action)
 - Judge Aliyah Sabree (3rd Circuit, Wayne County) is Eric Sabree's daughter
-- Judge Adam Sabree (Inkster 22nd District) — in-house counsel for RICO-accused fraud operation, then managed litigation for father's office, now a judge
+- Judge Adam Sabree (**36th District Court** — elected Nov 2022, term ends Jan 1, 2029) — in-house counsel for RICO-accused fraud operation, then managed litigation for father's office, now a judge on the **same court as Yancey and Sean Perkins**
 - **Bowles v. Sabree plaintiffs are harmed parties in this network**
 
 ---
@@ -782,7 +788,7 @@ The man on your FBI wiretap now controls $7M+ in annual public school revenue.
 | Banks Connection | "Aliyah" in BLSA chapter at MSU Law with Banks | Book Ch.8 |
 | Campaign | $28,822 total ($80K per other sources) | TransparencyUSA |
 | Father | Eric Sabree — Wayne County Treasurer, most-sued county official, 40+ federal cases | See §6 |
-| Brother | Adam Sabree — Inkster 22nd District judge, ex-Metro Property Group counsel | See §6 |
+| Brother | Adam Sabree — **36th District Court** judge (NOT Inkster 22nd), ex-Metro Property Group counsel | See §6 |
 | Election | Third Sabree in institutional power: father = Treasurer, brother = judge, she = judge | |
 
 ### JUDGE 4: Denise Langford Morris — Oakland County CC (ret) → JAMS (P34884)
@@ -794,6 +800,8 @@ The man on your FBI wiretap now controls $7M+ in annual public school revenue.
 | Bar Status | P#34884, Active | MI State Bar |
 | 2010 SC race | Lost to Robert P. Young Jr. Campaign raised ~$250K (underreported, later amended). $800K in independent spending against her (NRA-linked). | TransparencyUSA |
 
+**⚡ 36th District Court Concentration: THREE network judges (Yancey, Adam Sabree, Sean Perkins) sit on the SAME court. This is not scattered influence — it is concentrated capture of a single judicial body. Any litigant in the 36th District Court has a 3-in-N chance of drawing a network judge.**
+
 ### JUDGE 5: Vonda Evans — Wayne County 3rd Circuit (ret) → Vonda's Law PLLC
 | Field | Detail | Source |
 |-------|--------|--------|
@@ -802,11 +810,13 @@ The man on your FBI wiretap now controls $7M+ in annual public school revenue.
 | Bar Status | Active, In Good Standing (licensed since 1990, Thomas M. Cooley Law School) | MI State Bar |
 | Banks Connection | 21-year mentor relationship. Deathbed visits. Graduation dinner. 2022 campaign endorsement. | Book Ch.9, Ch.12 |
 
-### JUDGE 6: Sean Perkins — Inkster 22nd District Court
+### JUDGE 6: Sean Perkins — 36th District Court (Detroit)
 | Field | Detail | Source |
 |-------|--------|--------|
-| Court | Inkster 22nd District (Room 535) | Court directory |
+| Court | **36th District Court** (Room 535) — appointed May 5, 2021 by Gov. Whitmer to replace Judge Pennie Millender. Won full term Nov 2022. Term ends Jan 1, 2029. | Ballotpedia, gov.michigan.gov |
+| Education | Wayne State University, Thomas M. Cooley Law School | 36thdistrictcourtmi.gov |
 | Banks Connection | Brother of **Todd Perkins** (Banks' attorney, 4 BKs, P55623) | Family connection |
+| 36th District Concentration | Sean Perkins sits on the **same court** as Tenisha Yancey AND Adam Sabree — 3 network judges on 1 court | Ballotpedia |
 | Conflict | Todd files lawsuits for Banks. Sean sits on the bench. Same family, both sides. | |
 
 ### JUDGE 7: Kelly A. Ramsey — Wayne County 3rd Circuit (Criminal Division)
@@ -819,26 +829,43 @@ The man on your FBI wiretap now controls $7M+ in annual public school revenue.
 | We Care Foster Care | Alexis is ED of We Care Foster Care, successor to "For The Seventh Generation" — an org Judge Ramsey **co-founded** | Legal News |
 
 ### The Judicial Map — Who Chairs What:
-| Judge | School Board Role | Court Division |
-|-------|------------------|----------------|
-| **Miller** | PCA Board **Chair** | 3rd Circuit |
-| **Yancey** | MacDowell Board **Chair** | 36th District |
-| **[Third judge?]** | Unknown — Clutch Justice says "three sitting judges" on school boards | Unknown |
+| Judge | School Board Role | Court | Term Ends |
+|-------|------------------|-------|-----------|
+| **Miller** | PCA Board **Chair** | 3rd Circuit | Jan 1, 2027 — **ON NOV 3 BALLOT** |
+| **Yancey** | MacDowell Board **Chair** | **36th District** | Jan 1, 2029 |
+| **Adam Sabree** | Board involvement via family | **36th District** | Jan 1, 2029 |
+| **Sean Perkins** | — | **36th District** | Jan 1, 2029 |
+| **Aliyah Sabree** | — | 3rd Circuit (Family Div) | Special election — **ON NOV 3 BALLOT** |
+| **[Third judge?]** | Unknown — Clutch Justice says "three sitting judges" on school boards | Unknown | Unknown |
 
 **Clutch Justice (Rita Williams, Sep 13, 2026) identified "three sitting judges" across
-both school boards. We have confirmed Miller (PCA) and Yancey (MacDowell). The third
-judge has not been publicly identified.**
+both school boards. We have confirmed Miller (PCA Chair) and Yancey (MacDowell Co-Chair).
+The third judge has NOT been publicly identified — the current board pages (Sep 2026) show
+only Miller and Yancey as sitting judges. Possible explanations: (1) a judge resigned from
+the board after Clutch Justice's reporting, (2) the third judge was on a prior board iteration,
+or (3) Adam Sabree or another network judge sat on a board but was unlisted. This remains a
+critical OSINT gap — Rita Williams may know the identity.**
+
+### ⚡ 36th District Court Concentration:
+**Three of the seven network judges — Yancey, Adam Sabree, and Sean Perkins — all sit on
+the 36th District Court.** This is the most congested court in Michigan, handling the
+highest volume of cases in the state. Any litigant in the 36th District Court has a
+meaningful probability of drawing a network judge. This is not scattered influence
+across the judiciary — it is concentrated capture of a single court.
+
+All three won their seats in the **same November 2022 election** (Sabree and Yancey in a
+2-seat race; Perkins in a 7-seat race). All three terms end **January 1, 2029**.
 
 ### Recusal Failure:
-All 7 judges above sit in Wayne County courts or Inkster 22nd District.
+All 7 judges sit in Wayne County courts (3rd Circuit or 36th District).
 Any case involving Banks, his schools, his entities, or his network members
 could land before one of these judges. **None has filed a recusal.**
 All have active JTC complaints or supplements filed or drafted.
 
 ### 🔴 REMAINING OSINT GAPS — JUDICIAL NETWORK:
 - [ ] Identity of third judge on school boards (Clutch Justice reference)
-- [ ] Adam Sabree + Sean Perkins term end dates / next elections
-- [ ] Kelly Ramsey term end date / next election
+- [x] ~~Adam Sabree + Sean Perkins term end dates~~ → **CONFIRMED: Both 36th District Court (NOT Inkster 22nd), both term ends Jan 1, 2029. Elected Nov 2022 same cycle as Yancey.**
+- [x] ~~Kelly Ramsey term end date~~ → **CONFIRMED: Won re-election Nov 2022, term ends Jan 1, 2029. Not on Nov 2026 ballot.**
 - [ ] Are Carl Ramsey and Tarajah Ramsey related to Judge Ramsey? (family tree)
 - [ ] Greenwalt's referral to Bar re: Miller OWI appearance — was it actually filed?
 - [ ] Miller's 2026 campaign filings: who's funding her re-election?
@@ -960,25 +987,34 @@ the network designed it to work.**
 |-------|--------|--------|
 | Owner | **Larry Thomas Jr.** | LinkedIn |
 | Entity | The Inner Link, LLC | LARA (need to pull) |
-| Location | Detroit/Greater Detroit Area | LinkedIn |
+| Location | **Southfield, MI** / Greater Detroit Area | LinkedIn, allpeople.com |
 | Operating Since | February 2004 (22 years) | LinkedIn |
 | Specialties | Graphic/web/logo design, printing, promotions | LinkedIn |
 | Core Market | Small business, nonprofits, faith-based organizations | LinkedIn |
 | Also Runs | "The Larry Thomas Group, LLC" — Certified Professional Coach | LinkedIn |
-| Connection | **Janelle D. Thomas (PHR)** — likely family member (same surname), connected to NAAAHR | LinkedIn |
+| Family Connection | **Janelle D. Thomas (PHR, CFMLA)** — **President, NAAAHR Metro Detroit** (National Association of African Americans in Human Resources). Inner Link does printing for NAAAHR events. Same surname = likely family member. | LinkedIn (NAAAHR posts, Dec 2025) |
 
-**$98K from 7 Banks-network committees to one vendor. Is Thomas a legitimate vendor
-at fair-market rates, or a pass-through? Standard campaign printing for these volumes
-would cost a fraction of $98K. LARA pull needed for entity details.**
+**$98K from 7 Banks-network committees to one vendor based in Southfield (suburban extraction
+ring). Is Thomas a legitimate vendor at fair-market rates, or a pass-through? Standard
+campaign printing for these volumes would cost a fraction of $98K. LARA pull needed for
+entity details.**
 
 ### Devin Hutchings — The Dark Money Bridge:
 | Field | Detail | Source |
 |-------|--------|--------|
 | Firm | DB Strategies LLC (Ypsilanti MI) | LinkedIn, Siviq.co |
 | Key Role | Chair, MI Deserves Better SuperPAC | TransparencyUSA |
-| Also | President, CPAN (Coalition Protecting Auto No-Fault) | LinkedIn |
+| Also: CPAN | **President, Coalition Protecting Auto No-Fault** (EIN 73-1709753) — 1 hr/week, $0 compensation (2020-2022) | Siviq.co, IRS 990 |
+| Also: MI Head Injury | **Director, Michigan Head Injury Providers Council** (EIN 38-2834650) — 1 hr/week, $0 compensation (2014-2021) | Siviq.co, IRS 990 |
+| Also: Housing | **President/Treasurer → VP/Secretary, Adult Comfort Living Housing Foundation Inc** (EIN 20-8087772) — housing for **male ex-offenders** in Wayne County, Taylor/Southgate/River Rouge/Romulus MI (2002-2014, 5 hrs/week, $0) | LinkedIn, taxexemptworld.com, WRAPS Resource Guide |
 | Banks Connection | Book Ack + Ch.13 — "first client" | Banks' book |
 | The Quid Pro Quo | Hutchings' auto insurance lobby → MI Deserves Better → $20K to Right Turn Project (Banks/Holland at Newcastle). Hutchings' SuperPAC → $37K to Inner Link Graphics. Meanwhile, Banks sat on **House Insurance Committee**. | TransparencyUSA, MLive ("secretive funds") |
+
+**⚡ HUTCHINGS/HOLLAND NEXUS:** Hutchings ran a foundation housing male ex-offenders
+in Wayne County. Holland IS a male ex-offender in Wayne County — discharged from MDOC
+"WITHOUT IMPROVEMENT" May 2024. Did Adult Comfort Living ever house Holland? Did Hutchings
+know Holland through the re-entry system before the political connection? The nonprofit's
+locations (River Rouge, Romulus) overlap with Holland's Middlebelt/Romulus property area.
 
 ### The Pipeline:
 ```
@@ -1027,10 +1063,12 @@ Holland as treasurer = perpetual noncompliance. This is a network-wide pattern.*
 
 ### 🔴 REMAINING OSINT GAPS — DARK MONEY:
 - [ ] LARA pull "The Inner Link, LLC" — formation date, registered agent, address
-- [ ] Larry Thomas Jr. ↔ Banks: personal connection? Social media cross-ref
-- [ ] "Voices of Women to Win" ($350 to ILG): who runs this committee?
-- [ ] Hutchings' full nonprofit portfolio: Adult Comfort Living Housing Foundation?
-- [ ] "Carol Banks" received $18K from Save Detroit Jobs — relation to Brian Banks?
+- [ ] Larry Thomas Jr. ↔ Banks: personal connection? Social media cross-ref. Janelle D. Thomas (NAAAHR President) = family?
+- [x] ~~"Voices of Women to Win" ($350 to ILG)~~ → **IDENTIFIED: Detroit PAC for women of color in local politics. Connected to Kalaya Long (volunteer per Metro Times). Minor network touchpoint — $350 only.**
+- [x] ~~Hutchings' nonprofit portfolio~~ → **CONFIRMED: 3 nonprofits — CPAN (auto lobby), MI Head Injury Providers Council, Adult Comfort Living Housing Foundation (male ex-offenders, Wayne County). Hutchings ran housing for ex-offenders in Romulus/River Rouge — overlaps with Holland's Middlebelt/Romulus property.**
+- [x] ~~"Carol Banks" $18K from Save Detroit Jobs~~ → **IDENTIFIED: NOT Brian Banks' relative. Carol Banks = chief of staff to Councilman Scott Benson. Home raided by FBI. Save Detroit Jobs ($105K from BCBSM, Moroun's Central Transport, Schostak PAC) later renamed "Detroit Leaders" and ran dark money opposing ML Elrick in 2021 council race. Separate network but interesting: the dark money group targeting Elrick is connected to Benson's staff, and Elrick is the journalist who has been covering Brian Banks for 14 years.**
+- [ ] Adult Comfort Living Housing Foundation: did it house Holland? River Rouge/Romulus locations overlap with Holland's Middlebelt property.
+- [ ] Save Detroit Jobs / Detroit Leaders: any crossover with Banks network donors or Inner Link?
 
 ---
 
@@ -1044,7 +1082,7 @@ Holland as treasurer = perpetual noncompliance. This is a network-wide pattern.*
 - **Function:** Charter Management Organization — manages both MacDowell and PCA
 - **ESP Revenue:** $3,936,712 (92.87% = salaries)
 
-### MacDowell Preparatory Academy — HOW BANKS GOT THE SCHOOL
+### MacDowell Preparatory Academy — FULL BOARD + HOW BANKS GOT THE SCHOOL
 - **Address:** 4201 W. Outer Drive, Detroit MI 48221
 - **Authorizer:** DPSCD (3% fee = ~$113K)
 - **Enrollment:** ~350-362 students (K-8)
@@ -1052,6 +1090,17 @@ Holland as treasurer = perpetual noncompliance. This is a network-wide pattern.*
 - **Building Loan:** $1M from Credit Union ONE, $719,737 balloon due June 2026
 - **Academic Performance:** **3% of students at grade-level math** (Clutch Justice, Sep 13, 2026)
 - **Per-Pupil Spending:** $15,217
+
+**MacDowell Board of Directors (from macdowellprep.com, retrieved Sep 2026):**
+| Position | Name | Day Job | Network Significance |
+|----------|------|---------|---------------------|
+| Board Chair | **Nicole Wells Stallworth** | Managing Director, Zero Gravity; CEO, The Children's Center | "Toni" in Banks' book — referred to Holland. Wrote BridgeMichigan op-ed defending charter board oversight. "Stallworth For MSU Board" PAC AG-referred Oct 2025. |
+| Board Chair | **Judge Tenisha Yancey** | Judge, 36th District Court | Sister = PCA School Leader. 2024 campaign → "Banks Strategy and Consultants." **Two "Board Chairs" listed — dual-chair structure or website error?** |
+| Board Vice Chair | **Dr. Caryn Reed-Hendon** | Manager, Office of Diversity, Henry Ford Medical Group | Investigate further |
+| Board Treasurer | **Dr. Tynisha McGee** | Wayne County Community College, Academic Associate | Investigate further |
+| Board Director | **Verkeydia Hall, Esq** | Owner, Crump Hall of Justice Law firm, 615 Griswold Ste 1300 | **SAME BUILDING as Todd Perkins' law office (615 Griswold Ste 1300)** |
+| Board Director | **Artesia Washington** | Unknown | Investigate further |
+| Board Director | **Attorney Kristine Longstreet** | Supervising Attorney, Neighborhood Defender Service | Investigate further |
 
 **Banks did not build this school. He inherited it.**
 
@@ -1075,19 +1124,35 @@ It dissolved the same year Banks took MacDowell.**
 That was Doug Ross's brand. Banks kept the sign. He kept the building.
 He kept the enrollment. He replaced the management with himself.
 
-### Purpose Charter Academy
+### Purpose Charter Academy — FULL BOARD IDENTIFIED
 - **Authorizer:** DPSCD (approved July 2025)
-- **Board Secretary:** Latisha Johnson (Detroit City Council District 4)
+- **Address:** 10101 E. Canfield Street, Detroit MI 48214
+
+| Position | Name | Day Job | Network Significance |
+|----------|------|---------|---------------------|
+| **Board Chair** | **Hon. Cylenthia LaToye Miller** | Judge, Wayne 3rd Circuit Court | **ON NOV 3 BALLOT.** Gun at DTW, dismissed infant murder. JTC complaints filed. |
+| **Vice Chair** | **Mr. Lamar Moreland** | **Assistant Attorney General, State of Michigan** | ⚡ The AG office that received Banks' campaign finance noncompliance referrals (Oct 2023, Apr 2025) has a staff member sitting on Banks' school board. **AGC Respondent — racketeering pattern.** |
+| **Secretary** | **Hon. Latisha Johnson** | Detroit City Council Member, District 4 | OFA dark money mailers (Holland officer). Campaign paid Inner Link Graphics ($850). |
+| **Treasurer** | **Mr. Devin Hutchings** | Founder, DH Strategies | ⚡ **THE DARK MONEY BRIDGE IS THE SCHOOL TREASURER.** Hutchings runs CPAN → MI Deserves Better → $20K to Right Turn Project (at Holland's property). Also ran Adult Comfort Living Housing Foundation for male ex-offenders in Wayne County (Holland = male ex-offender in Wayne County). |
+| **Asst. Treasurer** | **Mr. Major Clora** | President/CEO, Clora Funeral Home | Investigate further |
+
+**⚡ THE PCA BOARD IS THE NETWORK IN MINIATURE:**
+A sitting judge (Miller), an Assistant AG from the office that should be prosecuting Banks (Moreland),
+a city council member elected with dark money from Banks' network (Johnson), and the man who
+operates the dark money pipeline (Hutchings) — all sitting on the board of a school run by a
+convicted felon employing a drug trafficker. This is not oversight. This is the network governing itself.
+
 - **🔴 Board-Authorizer Conflict:** Dagnogo was ON the DPSCD board when PCA was voted in,
   then resigned to become Detroit Ombudsman (10-year term through 2035)
 
 ### Purpose Foundation
 - **Formed:** December 9, 2024 (30 days after Purpose Group LLC)
 - **LARA ID:** 803294855
-- **EIN:** 33-3537910 (501(c)(3))
+- **EIN:** 33-3537910 (501(c)(3), GivingFountain listing)
 - **Agent:** Brian Banks
 - **Address:** 1968 Severn Rd, GPW (Banks' home)
-- **Directors:** 4 on record (need LARA pull to identify)
+- **Directors:** **4 on record — ALL listed at 1968 Severn Road, GPW** (Banks' home address). Director names not visible in public LARA search — Kevin must screenshot LARA detail page to identify. (micompanyregistry.com confirms 4 director records)
+- **⚡ ALL 4 DIRECTORS AT ONE ADDRESS:** The fact that all 4 directors share Banks' personal home address suggests they may be household members, family, or nominee directors — not independent board members providing genuine governance oversight
 
 ### Opportunities For All Michigan
 - **EIN:** 87-2342269
@@ -1112,7 +1177,7 @@ operation** that uses Detroit's institutions as the mechanism.
 | **Joseph Holland** | PAC treasurer, nonprofit officer, trust successor | Detroit entities | **Harper Woods** (21456 Newcastle Rd) |
 | **Todd Perkins** | Banks' attorney | Detroit (615 Griswold) | Birmingham-area practice |
 | **Vonda Evans** | Retired judge, 2022 endorser | Wayne 3rd Circuit (retired) | **Southfield** (Vonda's Law PLLC) |
-| **Adam Sabree** | Judge, former Metro PG in-house counsel | Inkster 22nd District | Previously **Birmingham** (Metro Property Group) |
+| **Adam Sabree** | Judge, former Metro PG in-house counsel | **36th District Court** | Previously **Birmingham** (Metro Property Group / Woodward Law Group) |
 | **Metro Property Group** | RICO-accused fraud operation | Detroit foreclosed homes | **Dearborn** (offices) |
 
 ### The Dollar Flow:
@@ -1253,6 +1318,9 @@ The suburbs are the manor house.**
 | 13 | MECCA Development Corp | Nonprofit | Latisha Johnson | Active | PCA Board Secretary's org |
 | 14 | The Inner Link, LLC | Vendor | Larry Thomas Jr. | Active (since 2004) | $98,291 from 7 network committees |
 | 15 | Strong Women Lead PAC | PAC | Crystal Gant Mitchell | Active? | Dagnogo's PAC — paid Holland $2,000 |
+| 15a | Adult Comfort Living Housing Foundation | 501(c)(3) | EIN 20-8087772, Devin Hutchings (pres/treas 2013-14) | Active | Housing for male ex-offenders, Wayne County — Romulus/River Rouge. Hutchings = PCA Board Treasurer. |
+| 15b | Coalition Protecting Auto No-Fault (CPAN) | 501(c)(3) | EIN 73-1709753, Hutchings (president) | Active | Auto insurance lobby — feeds MI Deserves Better SuperPAC pipeline |
+| 15c | DH Strategies (DB Strategies LLC) | LLC | Devin Hutchings | Active | Ypsilanti MI — Hutchings' consulting firm |
 
 ### Sabree Dynasty Entities:
 | # | Entity | Type | Agent/Officer | Status | Key Fact |
@@ -1271,7 +1339,7 @@ The suburbs are the manor house.**
 ### Dissolved / Zombie Entities:
 | # | Entity | Type | EIN | Status | Key Fact |
 |---|--------|------|-----|--------|----------|
-| 22 | American Promise Schools / Promise Schools | 501(c)(3) | EIN 46-4341453 | **Zombie** — final 990 NOT filed as terminated; $829K net assets, $1.8M cash on last filing | Saul Green (former US Attorney) was Treasurer from founding through dissolution. $1.2M "federal income taxes" liability on a 501(c)(3). |
+| 22 | American Promise Schools / Promise Schools | 501(c)(3) | EIN 46-4341453 | **Zombie** — final 990 NOT filed as terminated; $829K net assets, $1.8M cash on last filing | **Saul Green** (former US Attorney, MIEDC) was Treasurer/Director from founding through dissolution. $1.2M "federal income taxes" liability on a 501(c)(3). CEO Erica Robertson paid $245K. Prepared by **Gregory Terrell & Company** (CPA, 613 Abbott Ste 320, Detroit 48226). Also managed **JRLA** and **Voyageur Academy**. |
 
 ### 🔴 REMAINING OSINT GAPS — ENTITIES:
 - [ ] Purpose Foundation: LARA pull for 4 director names (could be Holland, Perkins, judges)
@@ -1416,6 +1484,9 @@ The suburbs are the manor house.**
 | E5 | Detroit News — FBI investigating Sabree family land deals (Mar 2019) | Detroit News | Archived |
 | E6 | Detroit News — Sabree tax auction rule violations (Feb 2019) | Detroit News | Archived |
 | E7 | FOX 2 Detroit — Banks hired by Promise Schools (2019) | FOX 2 | Archived |
+| E8 | Nicole Wells Stallworth op-ed: "Michigan charter school boards ensure financial accountability" (BridgeMichigan) — defends charter board oversight while sitting on Banks' board | BridgeMichigan | Retrieved Sep 2026 |
+| E9 | PCA Board of Directors page — full board: Miller (Chair), Moreland (Vice Chair), Johnson (Secretary), Hutchings (Treasurer), Clora (Asst. Treasurer) | purposecharteracademy.com | Retrieved Sep 2026 |
+| E10 | MacDowell Board of Directors page — full board: Stallworth, Yancey, Reed-Hendon, McGee, Hall, Washington, Longstreet | macdowellprep.com | Retrieved Sep 2026 |
 
 ### Category F: Items Needing Acquisition (Pending)
 | # | Document | Source | Status | Priority |
@@ -1457,7 +1528,7 @@ The suburbs are the manor house.**
 - FBI wiretap reference (Elrick 2022) — was Banks a target or incidental?
 
 ### DEA Detroit (New referral)
-- BMF family nexus: Banks' step-aunt is Tonesa Welch (BMF D-22)
+- BMF family nexus: Banks' **blood aunt** is Tonesa Welch (BMF D-22) — confirmed half-nephew through shared father OD Banks
 - Holland: convicted drug trafficker now running school nonprofit finances
 - Banks endorsed Tonesa's 2026 book while running federally funded schools
 - Her son H. Corey Mills owns "Black Mafia Family LLC"
@@ -1479,8 +1550,8 @@ The suburbs are the manor house.**
 
 ### USAO Eastern District of Michigan (Cover letter)
 - You prosecuted USA v. Flenory et al (05-80955) — BMF
-- Tonesa Welch (D-22) is Banks' step-aunt
-- Her blood nephew (through father OD Banks) now runs charter schools with federal education funds
+- Tonesa Welch (D-22) is Banks' **blood aunt** — half-nephew through shared biological father OD Banks (confirmed in both published autobiographies)
+- Her nephew now runs charter schools with federal education funds
 - His financial officer is a convicted drug trafficker
 - His attorney (Perkins) has 4 personal bankruptcies
 - 28 total bankruptcies across the network
@@ -1548,5 +1619,5 @@ this reaches the level of formal investigation that triggers accountability.
 
 ---
 
-*Kevin Mok — September 18, 2026*
+*Kevin Mok — September 22, 2026*
 *"You each have jurisdiction over a piece of this. I have the map of all of it."*
