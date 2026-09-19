@@ -29,8 +29,8 @@
 ---
 
 **RE:** DEMAND FOR SETTLEMENT — Ingham County Case No. 26-4301
-**and related proceedings including PPO Case No. [___], Wayne County
-Case No. 26-108221-DC, and USPS OIG Investigations #174517, #202990, #208322**
+**and related proceedings including PPO Case No. [___] and
+USPS OIG Investigations #174517, #202990, #208322**
 
 ---
 
@@ -40,157 +40,172 @@ I write to you individually and collectively regarding the above-captioned
 matters. This letter constitutes a formal demand for resolution. You should
 consult an attorney before responding.
 
-## I. FACTUAL BACKGROUND
+## I. BACKGROUND
 
-Since approximately August 2026, you have individually and collectively
-engaged in a pattern of unlawful conduct directed at me and my minor
-children, including but not limited to:
+My brother, DaSean Mitchell, is the father of his daughters Sahana and
+Allanna. Your family — and particularly Shayla — has been involved in
+an ongoing custody dispute with DaSean in Wayne County (Case No.
+26-108221-DC). I have been assisting DaSean in investigating the
+circumstances surrounding his children's welfare and the people involved
+in their education. That investigation uncovered facts that endangered
+those children and the public at large.
+
+Your collective response to my lawful investigation was not to address
+the concerns raised. It was to retaliate against me personally.
+
+## II. WHAT YOU DID TO ME
 
 **Leon Smith:**
-- Intercepting certified restricted delivery mail sent to 20021 Dresden St
-  and 17370 Dresden St, using your position as a USPS mail carrier at
-  the Harper Woods station (18 U.S.C. § 1702, § 1708)
-- Forging signatures on USPS PS Form 3811 (certified mail green cards)
-  for mail that was not addressed to you (18 U.S.C. § 1017; MCL 750.248)
-- Physically assaulting me at 3409 Cornerstone Dr on September 2, 2026,
-  which was captured on Ring camera (MCL 750.81)
-- Text message: "Good luck" — sent after intercepting mail containing
-  legal documents, demonstrating knowledge and intent
-- Facilitating the concealment of my children at a school operated by
-  a convicted felon (Brian Banks, 8+ felony convictions) and staffed by
-  a convicted drug trafficker (Joseph Holland, MDOC #443789)
+- You intercepted certified restricted delivery mail that I sent to
+  addresses at 20021 Dresden St and 17370 Dresden St. You are a USPS
+  mail carrier at the Harper Woods station — the same station that
+  processes mail to these addresses. You used your federal position to
+  intercept my legal correspondence. (18 U.S.C. § 1702, § 1708)
+- You forged signatures on USPS PS Form 3811 (certified mail green
+  cards) for mail I sent. The signatures on the return receipts do not
+  match the purported signers. (18 U.S.C. § 1017; MCL 750.248)
+- You physically assaulted me on September 2, 2026, at 3409 Cornerstone
+  Dr. This assault was captured on Ring camera. (MCL 750.81)
+- You sent me a text message stating "Good luck" after intercepting my
+  legal mail — demonstrating your knowledge of the interception and
+  intent to intimidate.
+- Your actions were in retaliation for my assisting DaSean Mitchell
+  in lawful custody proceedings and investigating the school where his
+  daughters were enrolled.
 
 **Marquita Smith:**
-- Residing at 17370 Dresden St where intercepted mail was received
-- Signing for certified restricted delivery mail not addressed to you
-- Knowledge of and participation in the mail fraud pattern
-- Aiding and abetting Leon's conduct
+- You reside at 17370 Dresden St where my intercepted mail was received.
+- Your signature appears on certified mail green cards for restricted
+  delivery mail that was not addressed to you.
+- You knew of and participated in the mail fraud scheme.
 
 **Shayla Smith:**
-- Unilaterally enrolling our minor children at Purpose Charter Academy,
-  a school operated by convicted felon Brian Banks, without my knowledge
-  or custodial consent, thereby exposing them to a convicted drug
-  trafficker (Holland) who manages the school's finances and resides
-  at the superintendent's home
-- Filing a retaliatory Personal Protection Order against me in Wayne County
-  after being served as a defendant in Ingham County Case 26-4301 —
-  an abuse of process designed to create a false "aggressor" narrative
-- Filing a retaliatory emergency motion in Wayne County Case 26-108221-DC
-  that materially omits the September 2 assault by Leon Smith
-- Interfering with my parental rights, including blocking communications
-  about the children's welfare and safety
+- You enrolled DaSean's daughters at Purpose Charter Academy without
+  his custodial consent, exposing them to a school operated by convicted
+  felon Brian Banks (8+ felonies) and staffed by convicted drug
+  trafficker Joseph Holland (MDOC #443789).
+- After I served you as a defendant in this Ingham County action, you
+  filed a retaliatory Personal Protection Order against ME in Wayne
+  County — an abuse of process designed to create a false "Kevin is
+  the aggressor" narrative. The timing proves retaliation: no filing
+  before service, PPO filed immediately after.
+- You filed an emergency motion in Wayne County (26-108221-DC) that
+  materially omitted the September 2 assault by your father Leon,
+  which was captured on camera.
+- You coordinated with Brian Banks, who is not an attorney, to draft
+  legal documents and make legal decisions regarding custody and
+  school access — constituting Unauthorized Practice of Law (UPL).
 
 **Simone Smith:**
-- Signing for certified restricted delivery mail at 20021 Dresden St
-  that was not addressed to you (forged PS Form 3811, as documented
-  in USPS OIG investigation)
-- Providing logistical support for Shayla's retaliatory filings and
-  concealment of the children's enrollment at PCA
-- Filing bankruptcy (Case No. 26-49404) listing a false address (Dresden)
-  while carrying a mortgage in your name at 23324 Normandy, Eastpointe —
-  a potential false declaration under 18 U.S.C. § 152
-- Maintaining ongoing contact with my co-parent's legal representative
-  (DaSean Mitchell) through your minor son's relationship with DaSean,
-  while simultaneously assisting Shayla in adversarial litigation against me
-- Holding Shayla's college debt obligations in your name, creating
+- You signed for certified restricted delivery mail at 20021 Dresden
+  St that I sent and that was not addressed to you. Your forged
+  signature appears on USPS PS Form 3811, as documented in the USPS
+  OIG investigation.
+- You provided logistical and financial support for Shayla's retaliatory
+  filings and the concealment of the children's enrollment at PCA.
+- You filed bankruptcy (Case No. 26-49404) listing a false address
+  (Dresden) while carrying a mortgage in your name at 23324 Normandy,
+  Eastpointe — a potential false declaration under 18 U.S.C. § 152.
+- You hold Shayla's college debt obligations in your name, creating
   undisclosed financial entanglement that motivates your participation
-  in the concealment pattern
+  in the retaliation pattern.
+- Your son continues to call DaSean for male advice and guidance,
+  even as you actively assist Shayla in adversarial litigation against
+  DaSean and retaliation against me. This dual posture is noted.
 
-## II. CURRENT LEGAL EXPOSURE
+## III. CIVIL CONSPIRACY — YOUR EXPOSURE EXTENDS BEYOND CASE 4301
 
-You should be aware of the following pending matters:
+Your conduct was not independent. You acted in coordination with
+Brian Banks, who is the defendant in a separate suit I have filed:
+**Ingham County Case No. 26-4349 (Mok v. Banks).**
 
-1. **Ingham County Case 26-4301** — Civil suit naming Leon, Marquita,
-   and Shayla as defendants. **No answer has been filed.** Under MCR 2.108,
-   the deadline to answer has passed. A motion for default judgment will
-   be filed.
+Banks denied me access to DaSean's daughters' school while claiming
+to be an attorney — a legal decision made by a convicted felon with
+no law license. He told police on September 9, 2026, that he is
+"an attorney." He is not. He directed and facilitated your retaliation.
 
-2. **Ingham County PPOs** — Personal Protection Orders have been filed
-   against Leon, Marquita, Shayla, and Simone. Hearing is scheduled for
-   **September 29, 2026 at 1:30 PM** before Judge Koenig.
+Under Michigan law, **civil conspiracy** makes each conspirator liable
+for the acts of all others in furtherance of the conspiracy. *Advocacy
+Org. for Patients & Providers v Auto Club Ins Ass'n*, 257 Mich App 365
+(2003). Your connection to Banks — through Shayla's enrollment of the
+children at his school, through his drafting of Shayla's legal papers,
+through the coordinated retaliation — means you may be jointly and
+severally liable for the claims in Case 4349 as well.
 
-3. **USPS OIG Investigation** — Three active case numbers (#174517,
-   #202990, #208322) investigating Leon's mail interception and forgery
-   of PS Form 3811. This is a federal investigation. The penalties for
-   federal mail fraud include up to 5 years imprisonment per count
-   (18 U.S.C. § 1341) and up to 5 years for mail theft (18 U.S.C. § 1708).
+**Combined exposure across both cases: $790,000 (Case 4301) + up to
+$1,025,000 (Case 4349 via conspiracy) = up to $1,815,000.**
 
-4. **Wayne County Case 26-108221-DC** — Custody proceeding in which a
-   venue transfer motion will be filed given that all parties reside in
-   Ingham County or Macomb County, not Wayne County.
+## IV. LEVERAGE YOU SHOULD UNDERSTAND
 
-5. **Federal Packet Deployment** — On Monday, September 22, 2026, a
-   comprehensive intelligence packet is being submitted simultaneously
-   to FBI Detroit, DEA Detroit, IRS Criminal Investigation, DOE OIG,
-   USAO Eastern District of Michigan, FinCEN, Michigan Attorney General,
-   and the U.S. Trustee. This packet documents the network you are
-   participating in. Your names appear in it.
+In addition to these civil actions, the following proceedings are
+active or imminent:
 
-## III. DAMAGES
+1. **USPS OIG Investigations** (#174517, #202990, #208322) — federal
+   investigation of Leon's mail interception and forgery. Penalties:
+   up to 5 years imprisonment per count (18 U.S.C. § 1341, § 1708).
 
-Based on the conduct described above, I am entitled to compensatory and
-punitive damages against each of you, jointly and severally, including
-but not limited to:
+2. **Federal Packet Deployment** — On September 22, 2026, a comprehensive
+   intelligence packet documenting the Banks network is being submitted
+   simultaneously to FBI Detroit, DEA Detroit, IRS CI, DOE OIG, USAO
+   E.D. Mich., FinCEN, Michigan AG, and U.S. Trustee. Your names
+   appear in this packet as part of the network.
 
-- Mail fraud statutory damages
-- Forgery of federal documents
-- Assault and battery
-- Intentional infliction of emotional distress
-- Interference with parental rights
-- Conspiracy
-- Abuse of process (retaliatory filings)
-- Economic damages (loss of income during litigation, valued at $200/hour
-  for a senior software systems engineer — **this clock is running against
-  all of you, jointly and severally, and increases every day you litigate**)
-- Punitive damages
+3. **DaSean's custody case** (Wayne 26-108221-DC) — a venue transfer
+   motion will be filed. The facts of your retaliation against me
+   will be presented to the court as evidence of pattern and motive.
 
-**Current damages exposure (if resolved by default — October 2026): $790,000**
-**If contested for 12 months: $1,360,000**
-**If contested to trial: $1,930,000**
+4. **PPO hearing** — September 29, 2026, Judge Koenig, Ingham County,
+   1:30 PM. Personal Protection Orders have been filed against each
+   of you.
 
-These amounts increase with each passing month. Every day that you
-force me to spend on litigation rather than my professional work
-adds to your joint and several liability.
+5. **Default judgment is imminent** — Neither you nor Banks has filed
+   an answer in either Ingham case. The deadlines have passed.
 
-## IV. DEMAND
+## V. DAMAGES — THE CLOCK IS RUNNING
 
-I demand the following, to be completed within **fourteen (14) days**
-of receipt of this letter:
+My professional work — senior distributed systems engineering (Rust,
+3.6M lines of code, 47 active repositories, 12-node hardware cluster)
+— has been materially disrupted by the time I have been forced to spend
+on this litigation. My market rate is $200/hour. **This clock runs
+against all of you, jointly and severally, and it increases every day
+you force me to litigate.**
 
-### A. Custody Resolution
-1. Agree to a custody arrangement for the minor children that provides
-   me with equal or primary parenting time
-2. Immediately unenroll the children from Purpose Charter Academy
-3. Shayla dismisses the retaliatory Wayne County PPO with prejudice
-4. Shayla withdraws the emergency motion in Wayne County 26-108221-DC
-5. All parties consent to venue transfer of custody to Ingham County
+| Scenario | Your Exposure (Case 4301) | + Conspiracy (Case 4349) | Total |
+|----------|--------------------------|-------------------------|-------|
+| **Default (Oct 2026)** | **$790,000** | up to $1,025,000 | **$1,815,000** |
+| **If contested 12 months** | $1,360,000 | up to $1,595,000 | $2,955,000 |
+| **If contested to trial** | $1,930,000 | up to $2,165,000 | $4,095,000 |
 
-### B. Financial Resolution
-1. Payment of **$500,000** in settlement of all civil claims
-   (this is substantially below the assessed damages and reflects
-   an early-resolution discount that will not be available after
-   default judgment is entered)
+Every month you fight adds approximately $95,000 to your liability.
 
-### C. Conduct Requirements
+## VI. DEMAND
+
+I demand the following within **fourteen (14) days** of receipt:
+
+### A. Financial Resolution
+1. Payment of **$500,000** in settlement of all civil claims in
+   Case 4301 (this is substantially below assessed damages and reflects
+   an early-resolution discount that disappears after default judgment)
+
+### B. Conduct Requirements
 1. Leon Smith ceases all mail interception and any contact with me
-2. No further retaliatory filings by any Smith family member
-3. No contact with Brian Banks regarding this matter
-4. Full cooperation with USPS OIG investigation
-5. No destruction of evidence (text messages, emails, documents)
+2. Shayla dismisses the retaliatory Wayne County PPO against me with prejudice
+3. No further retaliatory filings by any Smith family member against me
+4. No contact with Brian Banks regarding this litigation
+5. Full cooperation with USPS OIG investigation
+6. No destruction of evidence (text messages, emails, documents)
+7. Shayla cooperates with DaSean on reasonable custody terms for
+   the children and their immediate unenrollment from PCA
 
-## V. CONSEQUENCES OF INACTION
-
-If I do not receive a substantive response within fourteen (14) days:
-
-1. I will proceed with default judgment motions in Ingham County
-   Case 26-4301, seeking the full assessed damages
-2. The PPO hearing will proceed on September 29
-3. The federal packet will be deployed as scheduled
-4. I will add Simone Smith as a named defendant in a supplemental
-   or separate action
-5. I will pursue punitive damages at the maximum available multiplier
-6. Discovery will be served seeking full financial records, text messages,
-   and communications with Brian Banks, Joseph Holland, and Todd Perkins
+### C. What Happens If You Don't Respond
+1. Default judgment motions filed in Case 4301
+2. PPO hearing proceeds September 29
+3. Federal packet deploys September 22
+4. Simone's bankruptcy false address filing referred to USTP
+5. Discovery served seeking all communications with Banks, Holland,
+   and Perkins
+6. Civil conspiracy claims asserted linking you to Case 4349
+7. Punitive damages pursued at maximum multiplier
 
 This letter is written without prejudice to any of my rights, remedies,
 or claims, all of which are expressly reserved.
@@ -203,7 +218,6 @@ kevin@kevmok.com
 
 ---
 
-*cc: DaSean Mitchell, Esq. (attorney for Kevin Mok in Wayne County custody)*
 *cc: File*
 
 ---

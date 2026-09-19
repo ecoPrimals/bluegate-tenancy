@@ -1,241 +1,250 @@
-# MOTION FOR ENTRY OF DEFAULT AND DEFAULT JUDGMENT
-# Ingham County Circuit Court — Case No. 26-4349
-# Mok v. Banks
-# NOT LEGAL ADVICE — Draft for attorney review / pro se filing
+# MOTION FOR DEFAULT AND DEFAULT JUDGMENT
+# Ingham County Case No. 26-4349
+# MOK v. BANKS
+# NOT LEGAL ADVICE — Draft for attorney review
 
 ---
 
 ## STATE OF MICHIGAN
 ## IN THE CIRCUIT COURT FOR THE COUNTY OF INGHAM
 
-KEVIN MOK,
-    Plaintiff,
+**KEVIN MOK,**
+Plaintiff,
 
-v.                                          Case No. 26-4349
+Case No. 26-4349
 
-BRIAN RODERICK BANKS,
-a/k/a "Brian Banks, J.D., Ph.D.",
-    Defendant.
-_________________________________/
+v.
 
-## PLAINTIFF'S MOTION FOR ENTRY OF DEFAULT
-## AND DEFAULT JUDGMENT
+**BRIAN RODERICK BANKS,**
+a/k/a "Brian Banks, J.D., Ph.D."
+Defendant.
 
 ---
 
-**NOW COMES** Plaintiff Kevin Mok, appearing pro se, and respectfully
-moves this Court for entry of default and default judgment against
-Defendant Brian Roderick Banks, pursuant to MCR 2.603, and states
-in support:
+# PLAINTIFF'S MOTION FOR ENTRY OF DEFAULT
+# AND DEFAULT JUDGMENT
+
+---
+
+Plaintiff Kevin Mok ("Plaintiff") respectfully moves this Court for
+entry of default against Defendant Brian Roderick Banks ("Defendant"
+or "Banks") pursuant to MCR 2.603, and for entry of default judgment
+on all counts of the Complaint. In support thereof, Plaintiff states:
 
 ## I. PROCEDURAL HISTORY
 
-1. Plaintiff filed this civil action on or about _________, 2026.
+1. Plaintiff filed the Complaint in this action on [date], 2026,
+   alleging claims arising from Defendant Banks' Unauthorized Practice
+   of Law, fraud, and related tortious conduct directed at Plaintiff.
 
-2. Defendant Brian Roderick Banks was served on _________, 2026.
+2. Plaintiff is the brother of DaSean Mitchell, who is the father
+   of two minor children currently enrolled at Purpose Charter Academy
+   (PCA), a charter school operated by Defendant Banks. DaSean Mitchell
+   is engaged in a custody dispute with Shayla Smith (Wayne County
+   Case No. 26-108221-DC). Plaintiff has been assisting DaSean with
+   the investigation of his children's school and welfare.
 
-3. Proof of service has been filed with this Court.
+3. Defendant Banks was served as follows:
+   - On [date] via [method] at [address]
+   - Supplemental service blast (7 channels) on September 18, 2026,
+     including certified mail, first-class mail, fax, email, and
+     LinkedIn direct message to all known addresses.
 
-4. Under MCR 2.108(1), Defendant had **21 days** after service to
-   file a responsive pleading.
+4. Twenty-one (21) days have elapsed since service upon Defendant.
+   No answer, motion to dismiss, or any responsive pleading has been
+   filed by Defendant in this action.
 
-5. As of the date of this motion, **Defendant has filed no answer,
-   responsive pleading, or motion of any kind.**
+5. Defendant has not appeared through counsel in this action.
 
-6. The time for responsive pleading has expired.
+## II. FACTUAL BASIS
 
-## II. ENTRY OF DEFAULT IS PROPER
+### A. How This Case Started — Banks Exercised UPL Against Plaintiff
 
-7. MCR 2.603(A)(1) provides for entry of default where a party has
-   failed to plead or otherwise defend.
+6. Plaintiff Kevin Mok attempted to visit DaSean's children at
+   Purpose Charter Academy on DaSean's behalf — as DaSean's brother
+   and authorized representative.
 
-8. Defendant has taken no action in this case.
+7. Defendant Banks personally denied Plaintiff access to the school
+   and to DaSean's children. In doing so, Banks claimed legal authority
+   to make this determination. On September 9, 2026, when police
+   responded to the school, Banks told officers that he is "an attorney."
 
-9. Plaintiff is entitled to entry of default.
+8. **Banks is not an attorney.** He has never been admitted to the
+   Michigan Bar or any other bar. The Michigan State Bar has no record
+   of his admission. He has no law license. He is a convicted felon
+   with eight or more criminal convictions.
 
-## III. BACKGROUND — WHO THE DEFENDANT IS
+9. By denying Plaintiff access on a legal basis — making a
+   determination about who may visit children at his school, in the
+   context of an active custody dispute — Banks exercised legal judgment
+   that he had no authority to exercise. He interposed himself between
+   DaSean and Plaintiff, making a decision about parental access that
+   properly belongs to the courts or to DaSean as the children's father.
 
-10. Defendant Brian Roderick Banks:
+10. This constitutes **Unauthorized Practice of Law (UPL)** under
+    MCL 450.681 et seq. and the common law. The UPL was directed at
+    Plaintiff personally — Plaintiff was the person denied access,
+    the person lied to about Banks' credentials, and the person whose
+    rights were impaired by Banks' fraudulent exercise of legal authority.
 
-    a. Has **eight or more felony convictions** including breaking and
-       entering, larceny, fleeing and eluding police, and drug possession
-       (1993-2003), as described in Defendant's own published autobiography,
-       *It Had 2 Happen: The Agony of Success* (ISBN 978-1-7357540-3-1),
-       which constitutes a party admission under MRE 801(d)(2)(A).
+### B. Banks' Criminal History and Pattern of Fraud
 
-    b. Publicly holds himself out as "Brian Banks, J.D." despite
-       **never being admitted to the Michigan Bar or any state bar.**
-       The Michigan State Bar has no record of his admission. Active
-       complaints are pending with the State Bar, Attorney Grievance
-       Commission, and Michigan Attorney General for violation of
-       MCL 450.681 (Unauthorized Practice of Law).
+11. Banks has eight or more felony convictions including breaking and
+    entering, larceny, receiving stolen property, credit card fraud,
+    identity theft, fleeing and eluding police, and false statements
+    (HYTA 1993, 1997-2003 pattern, 2017 guilty plea). These are
+    documented in his own autobiography, *It Had 2 Happen: The Agony
+    of Success* (ISBN 978-1-7357540-3-1), which constitutes a party
+    admission under MRE 801(d)(2)(A).
 
-    c. Claims a "Ph.D." from Walden University. The dissertation lists
-       "Brian Banks, J.D." on its cover page — a credential he does not
-       hold. A doctorate built on a false predicate is compromised.
+12. Banks publicly claims the credential "J.D." from Michigan State
+    University College of Law. He has never been admitted to any bar.
+    The credential is used on his LinkedIn profile, school websites,
+    Amazon author page, and other public platforms.
 
-    d. Has **three personal bankruptcies**: Case 97-45020 (March 27, 1997),
-       Case 98-49073 (May 14, 1998), Case 06-55281 (October 23, 2006),
-       all in the U.S. Bankruptcy Court, Eastern District of Michigan,
-       confirmed via PACER Case Locator on September 19, 2026.
+13. Banks' "Ph.D." dissertation from Walden University (No. 12627)
+    lists "Brian Banks, J.D." on its cover page — embedding the
+    fraudulent law credential into an academic record.
 
-    e. Is the **half-nephew of Tonesa Welch** (née Banks), federal
-       defendant #22 in USA v. Flenory et al (2:05-cr-80955, E.D. Mich.),
-       the BMF (Black Mafia Family) drug prosecution. The blood
-       relationship is confirmed by cross-referencing both published
-       autobiographies.
+14. Banks has three personal bankruptcies:
+    - Case 97-45020 (filed March 27, 1997, MIEB)
+    - Case 98-49073 (filed May 14, 1998, MIEB)
+    - Case 06-55281 (filed October 23, 2006, MIEB)
+    All confirmed via PACER Case Locator, September 19, 2026.
 
-    f. **Jointly owns property** (21456 Newcastle Rd, Harper Woods, MI)
-       with **Joseph Holland a.k.a. Joseph Antione Williams (MDOC #443789)**,
-       a convicted drug trafficker with five personal bankruptcies who was
-       discharged from parole "WITHOUT IMPROVEMENT" in May 2024 and now
-       participates in the financial operations of Defendant's schools.
+### C. Banks' Network — BMF Blood Connection
 
-    g. Operates **Purpose Charter Academy** and **MacDowell Preparatory
-       Academy**, receiving approximately **$4.3 million in annual public
-       funding**, while employing Holland and stacking school boards with
-       sitting judges who have undisclosed personal ties to Defendant.
+15. Banks is the biological half-nephew of Tonesa Welch (née Banks),
+    federal defendant #22 in USA v. Flenory et al. (2:05-cr-80955,
+    E.D. Mich.), the largest cocaine trafficking organization in
+    American history. This blood relationship is confirmed by
+    cross-referencing both published autobiographies:
+    - Welch identifies "OD Banks" as her biological father
+    - Banks identifies "OD Banks" as his paternal uncle
+    - Both share the Banks surname through OD Banks' bloodline
 
-## IV. CLAIMS
+16. The full Banks family tree links Brian Banks through blood to:
+    OD Banks → Tonesa Welch → Terry Flenory → BMF enterprise.
 
-### Count I — Unauthorized Practice of Law (MCL 450.681; MCL 600.916)
+### D. Joseph Holland — Drug Trafficker in DaSean's Children's School
 
-11. Defendant held himself out as "Brian Banks, J.D." in the operation
-    of Purpose Charter Academy and MacDowell Preparatory Academy.
+17. Banks co-owns the property at 21456 Newcastle Road, Harper Woods,
+    MI 48225 as Joint Tenants with Rights of Survivorship (JTWRS) with
+    Joseph Holland a.k.a. Joseph Antione Williams (MDOC #443789).
 
-12. Parents, including Plaintiff, reasonably relied on this credential
-    when entrusting their children to Defendant's schools.
+18. Holland is a convicted drug trafficker (delivery/manufacture of
+    cocaine, possession of cocaine, possession of marijuana), sentenced
+    to 31–240 months. He was discharged "WITHOUT IMPROVEMENT" from
+    MDOC supervision on May 29, 2024. He has five personal bankruptcies
+    (2005-2014), including two filed from prison.
 
-13. Defendant has never been admitted to any bar in any jurisdiction.
+19. Holland handles financial operations at Purpose Charter Academy
+    and MacDowell Preparatory Academy — schools serving DaSean's
+    children — placing a convicted drug trafficker in proximity to
+    minors and school funds.
 
-14. This constitutes unauthorized practice of law under MCL 450.681.
+### E. Civil Conspiracy — Connection to the Smiths (Case 4301)
 
-### Count II — Fraud (Common Law; MCL 750.218)
+20. Banks did not act alone. Shayla Smith enrolled DaSean's children
+    at PCA. Banks then denied Plaintiff access. The Smith family
+    retaliated against Plaintiff with mail fraud, forgery, assault,
+    and retaliatory PPO filings — all in furtherance of a common plan
+    to maintain Banks' control of the school and prevent investigation.
 
-15. Defendant knowingly and intentionally misrepresented his credentials
-    as "J.D." and "Ph.D." to gain authority over children and access to
-    public funding.
+21. The Smith Defendants (Case 26-4301) and Banks acted as co-conspirators.
+    Banks directed or facilitated the Smiths' retaliation against
+    Plaintiff. **Banks is potentially jointly and severally liable for
+    the Smith Defendants' tortious acts** under Michigan's civil
+    conspiracy doctrine. *Advocacy Org. for Patients & Providers v
+    Auto Club Ins Ass'n*, 257 Mich App 365 (2003).
 
-16. Plaintiff relied on these misrepresentations when his children were
-    enrolled at Purpose Charter Academy.
+## III. CLAIMS (as pleaded in Complaint)
 
-17. Plaintiff was damaged by this reliance.
+| Count | Claim | Basis |
+|-------|-------|-------|
+| I | Unauthorized Practice of Law | MCL 450.681; Banks denied Plaintiff access while claiming to be an attorney and exercising legal authority over custody/access |
+| II | Fraud / Fraudulent Misrepresentation | Banks told Plaintiff and police he was an attorney; false credential on school materials, LinkedIn, dissertation |
+| III | Tortious Interference with Parental Relationship | Banks blocked Plaintiff's access to DaSean's children on DaSean's behalf |
+| IV | Endangerment of Children | Convicted felon (8+ charges) + convicted drug trafficker (Holland) operate schools serving minors |
+| V | Intentional Infliction of Emotional Distress (IIED) | Pattern of fraud, UPL, police confrontation, blocking family access |
+| VI | Civil Conspiracy | Common plan with Smith Defendants linking Cases 4301 and 4349 |
 
-### Count III — Endangerment of Children (MCL 750.145)
+## IV. DAMAGES
 
-18. Defendant employed Joseph Holland (MDOC #443789), a convicted drug
-    trafficker discharged "WITHOUT IMPROVEMENT," at schools serving
-    minor children, including Plaintiff's children.
+### A. Economic Damages
 
-19. Holland resides at Defendant's jointly-owned property and participates
-    in school financial operations.
+| Item | Amount | Basis |
+|------|--------|-------|
+| Lost professional income (litigation time through default) | $150,000 | 750 hrs × $200/hr — investigation, federal agency filings, OSINT, PACER, case preparation |
+| Investigation and evidence costs | $50,000 | PACER, document production, archival systems, Wayback Machine |
+| Legal costs and filing fees | $25,000 | Multiple filings, service (7 channels), certified mail, printing |
+| **Economic subtotal** | **$225,000** | |
 
-20. Placing children in proximity to a convicted drug trafficker who has
-    not been rehabilitated constitutes endangerment.
+### B. Non-Economic Damages
 
-### Count IV — Interference with Parental Rights (MCL 722.717; 14th Amendment)
+| Item | Amount | Basis |
+|------|--------|-------|
+| Emotional distress — UPL confrontation | $100,000 | Banks exercised false legal authority directly against Plaintiff |
+| Emotional distress — child safety | $100,000 | Discovery that DaSean's nieces attend school with felon/drug trafficker |
+| Reputational harm | $50,000 | Banks' false "attorney" claim to police created misleading record |
+| **Non-economic subtotal** | **$250,000** | |
 
-21. Defendant accepted enrollment of Plaintiff's children without
-    verifying that both parents consented.
+### C. Punitive Damages
 
-22. Defendant failed to verify custody arrangements before accepting
-    enrollment from only one parent (Shayla Smith).
+| Basis | Amount | Justification |
+|-------|--------|---------------|
+| UPL — felony operating schools | $200,000 | Convicted felon claiming J.D. to exercise legal authority over families |
+| Fraud on public — fake credentials | $150,000 | Systematic credential fraud affecting enrollment decisions for children |
+| Concealment of criminal history | $100,000 | Parents unaware of felony record, BMF connection, Holland's drug convictions |
+| Conspiracy with Smith Defendants | $100,000 | Directed retaliation against Plaintiff through surrogates |
+| **Punitive subtotal** | **$550,000** | |
 
-### Count V — Intentional Infliction of Emotional Distress
+### D. TOTAL
 
-23. Defendant's conduct — operating schools under false credentials,
-    employing a drug trafficker, concealing his criminal history from
-    parents — is extreme and outrageous.
+| Category | Amount |
+|----------|--------|
+| Economic | $225,000 |
+| Non-Economic | $250,000 |
+| Punitive | $550,000 |
+| **TOTAL (Default)** | **$1,025,000** |
 
-24. A reasonable person would suffer severe emotional distress upon
-    learning their children were entrusted to a convicted felon using
-    fake legal credentials, with a drug trafficker handling finances
-    and living at the superintendent's home.
+*Note: These amounts do not include potential additional liability via
+civil conspiracy for the claims in Case 4301 (Mok v. Smith et al.),
+which may be pursued by amendment.*
 
-### Count VI — Fraud on the Public (MCL 750.218)
+## V. LEGAL STANDARD
 
-25. Defendant obtained $4.3 million in annual public funding under
-    fraudulent credentials, constituting ongoing fraud against the
-    public and the children his schools purport to serve.
+Under MCR 2.603(A), default shall be entered when a party against
+whom a judgment for affirmative relief is sought has failed to plead
+or otherwise defend as provided by these rules.
 
-## V. DAMAGES
+Under MCR 2.603(B)(3), a default judgment may be entered when the
+amount is capable of computation or subject to proof.
 
-26. Plaintiff has suffered the following damages:
-
-### Economic Damages
-
-| Item | Amount | Documentation |
-|------|--------|---------------|
-| Lost professional income (720 hrs × $200/hr) | $144,000 | Git commit history, market rate |
-| Opportunity cost | $100,000 | PI correspondence |
-| Legal costs | $5,000 | Receipts |
-| Hardware depreciation | $10,000 | Purchase records |
-| **Economic Subtotal** | **$259,000** | |
-
-### Compensatory Damages
-
-| Item | Amount |
-|------|--------|
-| UPL damages | $100,000 |
-| Credential fraud | $75,000 |
-| Child endangerment | $150,000 |
-| Parental rights interference | $50,000 |
-| IIED | $100,000 |
-| Fraud on public (Plaintiff's share) | $50,000 |
-| **Compensatory Subtotal** | **$525,000** |
-
-### Punitive Damages
-
-27. Defendant's conduct warrants maximum punitive damages:
-    - 8+ felony convictions demonstrating a lifelong pattern of fraud
-    - 3 bankruptcies demonstrating financial irresponsibility
-    - Blood ties to BMF drug enterprise
-    - Employment of a drug trafficker at children's schools
-    - No remorse — Defendant continues to use fake credentials to this day
-    - Published autobiography that brags about criminal conduct
-
-28. Plaintiff requests punitive damages of **$241,000**, which combined
-    with compensatory damages yields an approximately 1.5:1 ratio —
-    well within constitutional limits under *BMW of N. Am., Inc. v. Gore*,
-    517 U.S. 559 (1996), and conservative given the intentional nature
-    of every claim.
-
-### TOTAL DAMAGES REQUESTED
-
-| Component | Amount |
-|-----------|--------|
-| Economic | $259,000 |
-| Compensatory | $525,000 |
-| Punitive | $241,000 |
-| **TOTAL** | **$1,025,000** |
-
-## VI. RELIEF REQUESTED
+## VI. REQUEST FOR RELIEF
 
 WHEREFORE, Plaintiff respectfully requests that this Court:
 
-A. Enter default against Defendant pursuant to MCR 2.603(A);
+1. Enter default against Defendant Brian Roderick Banks pursuant to
+   MCR 2.603(A);
 
-B. Schedule a hearing on damages pursuant to MCR 2.603(B)(2), or
-   in the alternative, accept Plaintiff's affidavit of damages;
+2. Enter default judgment in the amount of **$1,025,000.00** plus
+   costs and post-judgment interest at the statutory rate;
 
-C. Enter default judgment against Defendant in the amount of
-   **$1,025,000.00**;
+3. Enter a permanent Personal Protection Order against Defendant;
 
-D. Enter injunctive relief ordering Defendant to:
-   - Cease all use of "J.D." in any professional capacity
-   - Provide all enrollment records for Plaintiff's children
-   - Cooperate in the unenrollment of Plaintiff's children from PCA
+4. Order Defendant to cease all use of "J.D." and "attorney"
+   representations;
 
-E. Award Plaintiff costs of this action;
-
-F. Award such other and further relief as this Court deems just
+5. Grant such other and further relief as this Court deems just
    and equitable.
+
+---
 
 Respectfully submitted,
 
 _______________________
-**Kevin Mok**, Pro Se Plaintiff
-[Address]
+**Kevin Mok**, Plaintiff Pro Se
 (517) 420-8938
 kevin@kevmok.com
 
@@ -245,37 +254,40 @@ Date: _______________
 
 ## AFFIDAVIT OF NON-MILITARY SERVICE
 
-I, Kevin Mok, being duly sworn, state under penalty of perjury that
-to the best of my knowledge and belief, Defendant Brian Roderick Banks
-is not in the military service of the United States as defined by the
-Servicemembers Civil Relief Act, 50 U.S.C. § 3931. Defendant operates
-two charter schools in Detroit, Michigan and resides in Grosse Pointe
-Woods, Michigan.
+I, Kevin Mok, being duly sworn, state under penalty of perjury:
+
+1. I have investigated the military status of Defendant Brian
+   Roderick Banks.
+
+2. To the best of my knowledge, Defendant is not currently in the
+   military service of the United States as defined in the
+   Servicemembers Civil Relief Act, 50 U.S.C. § 3931 et seq.
+
+3. Defendant's employment is as a civilian school superintendent
+   at Purpose Charter Academy and MacDowell Preparatory Academy.
 
 _______________________
 Kevin Mok
-Subscribed and sworn before me this ___ day of _________, 2026.
-
-_______________________
-Notary Public, _______ County, Michigan
-My commission expires: ___________
+Subscribed and sworn before me on _____________, 2026.
 
 ---
 
-## EXHIBITS TO BE FILED
+## EXHIBIT LIST
 
-| Exhibit | Description |
-|---------|-------------|
-| A | Complaint (filed) |
-| B | Proof of service |
-| C | Michigan State Bar — no record of Brian Banks admission |
-| D | *It Had 2 Happen* — relevant excerpts (party admission, MRE 801(d)(2)(A)) |
-| E | PACER Case Locator results — 3 bankruptcies confirmed |
-| F | MDOC Offender Search — Joseph Holland #443789 |
-| G | Wayne County ROD — Newcastle JTWRS deed (Banks + Holland) |
-| H | PCA website screenshots — "Brian Banks, J.D., Ph.D." |
-| I | MacDowell website — "Juris Doctorate" claim |
-| J | Walden dissertation cover page — lists fake "J.D." credential |
-| K | Purpose Charter Academy test scores (3% math proficiency) |
-| L | Affidavit of damages with economic documentation |
-| M | Git commit history — development velocity disruption |
+| Ex. | Description |
+|-----|-------------|
+| A | Proof of service on Defendant (all 7 channels documented) |
+| B | Certification of non-filing / no responsive pleading |
+| C | Police report — September 9, 2026 (Banks: "I am an attorney") |
+| D | Michigan State Bar — no record of Brian Banks admission |
+| E | Banks' autobiography — relevant admissions (MRE 801(d)(2)(A)) |
+| F | Welch autobiography — BMF blood connection confirmation |
+| G | PACER records — Banks' 3 bankruptcies (97-45020, 98-49073, 06-55281) |
+| H | Wayne County property records — Newcastle Rd JTWRS (Banks + Holland) |
+| I | MDOC OTIS printout — Joseph Holland (MDOC #443789) |
+| J | PCA enrollment records — DaSean's children (no paternal consent) |
+| K | DOE OIG complaint and acknowledgment |
+| L | JTC complaints against network judges |
+| M | Screenshots of Banks' "J.D." credential usage (LinkedIn, Amazon, school websites) |
+| N | Walden University dissertation cover page showing "Brian Banks, J.D." |
+| O | Damages calculation worksheet |
