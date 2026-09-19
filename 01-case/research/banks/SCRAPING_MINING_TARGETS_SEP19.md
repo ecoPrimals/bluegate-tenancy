@@ -106,6 +106,13 @@ These are long-form audio/video interviews that may contain useful admissions, n
 | Perkins party search (ALL) | ✅ Done | 3 MIEB BKs confirmed: 45986, 46764, 45209 |
 | Welch, Tonesa search (ALL) | ✅ Done | 7 cases: BMF (80955), CA prosecution (2208), 2 CA BKs, Teachers REA |
 | PCA, Purpose Foundation, OFA entity searches | ✅ Done | **ZERO results** — no federal litigation against any Banks entity |
+| **Smith family full doc mining** | ✅ Done Sep 19 | **MASSIVE haul — see PACER_FULL_MINING_REPORT_SEP19.md** |
+| Leon+Marquita joint BK 12-53099 (2012) | ✅ Mined | Leon SSN ×6961, City of Detroit sewage → USPS, 4 prior BKs back to 1995 |
+| Leon+Marquita joint BK 17-52263 (2017) | ✅ Mined | USPS Mail Carrier $5K/mo, Dresden $25K + vacant lot 17378, $43K tax lien, firearm |
+| Marquita solo BK 26-47542 (2026) | ✅ Mined | **PERJURY**: Dresden+$68K mortgage concealed. Team Quita Kids biz. Mario Smith = new spouse |
+| Marquita prior BK 22-42022 (2022) | ✅ Mined | **Filed with MARIO ANTWUN SMITH as spouse** — Marquita left Leon by 2022 |
+| Simone BK 26-49404 (2026) | ✅ Mined | SSN ×5193, Normandy Ave Eastpointe, Atty Ryan Moran (P70753), Rocket Mortgage |
+| **Bryant v. Miller 26-cv-10917** | ✅ Mined | **ANOTHER litigant suing Judge Miller** — §1983 structural conflict, 100-page complaint |
 
 ### 📸 PACER REMAINING — KEVIN MANUAL PULLS
 
@@ -117,8 +124,23 @@ These are long-form audio/video interviews that may contain useful admissions, n
 | 4 | 🟡 HIGH | **08-65982** (Holland BK #2, Oct 2008) | Schedule A/B | First post-Newcastle (QCD Jun 2007). Was it disclosed? |
 | 5 | 🟡 HIGH | **97-45020** (Banks BK #0, Mar 1997) | Docket + Petition | NEWLY DISCOVERED 3rd BK. What was Banks' situation at age ~25? |
 | 6 | 🟡 HIGH | **22-45209** (Perkins BK #3, Jun 2022) | Plan + Status | Active Ch.13. Shared attorney for Banks+Miller has ACTIVE BK |
-| 7 | ⚪ MEDIUM | **05-81655** (Holland BK #1, Oct 2005) | Schedule A/B | Pre-Newcastle baseline |
-| 8 | ⚪ MEDIUM | **05-80955** (USA v. Flenory, Oct 2005) | Docket | BMF case — Welch sentencing, plea docs |
+| 7 | 🟡 HIGH | **26-49404** (Simone BK, Aug 2026) | **Full schedules** (if filed after Sep 8 deadline) | Phone, email, employer, income, debts, any Dresden/Banks connections |
+| 8 | ⚪ MEDIUM | **05-81655** (Holland BK #1, Oct 2005) | Schedule A/B | Pre-Newcastle baseline |
+| 9 | ⚪ MEDIUM | **05-80955** (USA v. Flenory, Oct 2005) | Docket | BMF case — Welch sentencing, plea docs |
+| 10 | 🟡 NEW | **22-42022** (Mario+Marquita joint BK, 2022) | Full schedules | Who IS Mario Smith? His assets, debts, employer at the time |
+
+### 🔴 NEW PACER-DERIVED TARGETS (from Sep 19 mining)
+
+| # | Priority | Target | Why |
+|---|----------|--------|-----|
+| 1 | 🔴 | **Team Quita Kids** (EIN 41-3626992) | IRS EIN lookup — what IS this business? LLC + corporation in Eastpointe 2014–2025 |
+| 2 | 🔴 | **Mario Antwun Smith** identity | Who is he? Related to Leon? Marquita's new husband/partner since ≥2022 |
+| 3 | 🔴 | **Marquita SSN discrepancy** | 2012 BK = ×1038, 2026 BK = ×5485. Different last-4 + different middle name. Why? |
+| 4 | 🟡 | **Bryant v. Miller exhibits** (26-cv-10917) | 100-page complaint + exhibits re: Wayne County financial conflicts. Cross-ref with RICO subgraph |
+| 5 | 🟡 | **Foot Locker location** for Marquita | Which store? 10-year tenure as Manager. Service address |
+| 6 | 🟡 | **Leon+Marquita marriage status** | Are they legally divorced? If Marquita married Mario while still married to Leon = bigamy |
+| 7 | ⚪ | **Josephine Mager** (Marquita's landlord) | Any connection to Banks network? |
+| 8 | ⚪ | **17378 Dresden vacant lot** | Leon owns it per 2017 BK. Still on deed? Value? |
 
 **Instructions:** `tools/osint/results/pacer/KEVIN_CMECF_PULL_LIST_20260919_0742.md`
 **Login:** https://ecf.mieb.uscourts.gov/cgi-bin/login.pl
