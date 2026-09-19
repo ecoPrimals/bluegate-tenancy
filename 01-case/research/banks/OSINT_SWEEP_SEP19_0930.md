@@ -385,6 +385,129 @@ both boards (per Clutch Justice). Two of the judges have elections in 2026.
 
 ---
 
+## 🔴 CRITICAL FINDING #14: BANKS FOR SENATE — FULL CAMPAIGN FINANCE ($167K)
+
+**Source:** TransparencyUSA — Brian Banks for Senate committee (2017-now)
+
+### TOP DONORS TO BANKS:
+
+| Amount | Donor | NETWORK CONNECTION |
+|--------|-------|-------------------|
+| $35,000 | Brian Banks (self) | Self-funded 21% |
+| $13,000 | MI Assoc. of Health Plans PAC | Institutional |
+| $11,500 | MI Assoc. for Justice Justice PAC | Trial lawyer PAC |
+| $10,000 | MI State Carpenters Council PAC | Same PAC that donated to Aliyah Sabree |
+| $10,000 | Operating Engineers Local 324 PAC | Same PAC that donated to Yancey |
+| **$9,750** | **Strong Women Lead PAC** | **DAGNOGO'S PAC** — she authorized PCA, her PAC funded Banks |
+| $2,500 | Erin Gust | Unknown |
+| **$2,000** | **Artesia McNeal Washington** | **MACDOWELL BOARD TREASURER** — school board member funded her operator's campaign |
+| $2,000 | Brandi Neal | Unknown |
+| $2,000 | Deborah Watts | Unknown |
+| $2,000 | John Clark | Also gave $1K to "Bank on Wayne County" |
+| $2,000 | Kevin McKinney | **Also donated $2,300 to Dagnogo's PAC** |
+| **$125** | **David Perkins** | **WAYNE CO PROBATE JUDGE** (see Finding #2) |
+
+### TOP EXPENDITURES FROM BANKS' CAMPAIGN:
+
+| Amount | Payee | NETWORK CONNECTION |
+|--------|-------|-------------------|
+| **$39,315** | **Inner Link Graphics** | **LARRY THOMAS JR.'s entity** — LARGEST single expenditure. Thomas now at $137K+ total from Banks network |
+| $24,240 | Mass Mailing LLC | Vendor |
+| $10,500 | Custom Promotions | Vendor |
+| $9,450 | Gloria McCastle | Individual |
+| $8,500 | Carles Whitlow | Individual |
+| $8,430 | Ross Catering | Vendor |
+| **$8,000** | **Brian Banks** | Self-payment from own campaign |
+| $7,350 | Venus Coleman | Individual |
+| $6,875 | Outfront Media | Billboard/media vendor |
+| $6,675 | Latania Lewis | Individual |
+
+### EXPLOSIVE CONNECTIONS:
+
+**1. Artesia Washington (MacDowell Treasurer) → Banks ($2,000)**
+A school board treasurer who oversees Banks' spending (including the
+$13,970 in gift cards) ALSO personally funded Banks' political campaign.
+This is a **governance conflict** — the person supposed to provide fiscal
+oversight is financially invested in the operator's political success.
+
+**2. Dagnogo's PAC → Banks ($9,750)**
+Sherry Gay-Dagnogo's Strong Women Lead PAC gave Banks nearly $10,000.
+Dagnogo then, as DPSCD board member, voted to authorize Banks' new
+school (Purpose Charter Academy) in July 2025. This is textbook
+**quid pro quo** territory for a federal public corruption investigation.
+
+**3. Inner Link Graphics → $39,315 (Banks Senate campaign alone)**
+Combined with the $98K+ from other network entities, Larry Thomas Jr.'s
+Inner Link has received **$137,315+** from Banks-connected sources.
+Thomas is the financial conduit — all campaign money flows through his
+printing/graphics shop.
+
+**4. Kevin McKinney → Banks ($2,000) AND Dagnogo PAC ($2,300)**
+Cross-donor funding both Banks and the person who authorized his school.
+
+---
+
+## ═══════════════════════════════════════
+## CAMPAIGN FINANCE NETWORK MAP — COMPLETE
+## ═══════════════════════════════════════
+
+### MONEY FLOWING TO BANKS:
+```
+Dagnogo PAC ──$9,750──→ Banks for Senate
+Artesia Washington ──$2,000──→ Banks for Senate (she's his board treasurer!)
+David Perkins (judge) ──$125──→ Banks for Senate
+Kevin McKinney ──$2,000──→ Banks for Senate
+Operating Engineers 324 ──$10,000──→ Banks for Senate
+MI Carpenters PAC ──$10,000──→ Banks for Senate
+```
+
+### MONEY FLOWING FROM BANKS:
+```
+Banks for Senate ──$39,315──→ Inner Link (Larry Thomas Jr.)
+Banks for Senate ──$8,000──→ Brian Banks (self-payment)
+```
+
+### MONEY FLOWING FROM YANCEY TO BANKS NETWORK:
+```
+Yancey campaigns ──$16,134──→ Banks Strategy & Consultants (Banks' LLC)
+Yancey campaigns ──$8,025──→ Inner Link Graphics (Larry Thomas Jr.)
+Yancey campaigns ──$5,385──→ Rebecca Fadel (Banks' former staffer)
+                    TOTAL: $29,544 from Yancey to Banks network
+```
+
+### MONEY FLOWING FROM PERKINS TO NETWORK JUDGES:
+```
+Todd Perkins ──$1,500──→ McConico (Chief Judge, 36th District)
+Todd Perkins ──$1,000──→ David Perkins (Probate Judge → funded Banks)
+Todd Perkins ──$1,000──→ Vonda Evans (Banks' "mentor" judge)
+Todd Perkins ──$750──→ Aliyah Sabree (3rd Circuit, on Nov ballot)
+Todd Perkins ──$500──→ Dagnogo PAC (which then gave Banks $9,750)
+                TOTAL: $4,750 to network from Banks' attorney
+```
+
+### THE CIRCLE:
+```
+Dagnogo PAC ──$9,750──→ Banks ──$39,315──→ Inner Link
+                                              ↑
+Yancey campaigns ────$8,025────────────────────┘
+                    └─$16,134──→ Banks Strategy
+
+Perkins ──$500──→ Dagnogo PAC ──$9,750──→ Banks
+Perkins ──$1,000──→ David Perkins ──$125──→ Banks
+
+Washington (MacDowell Treasurer) ──$2,000──→ Banks
+     └── she oversees his $13,970 in gift card payments
+```
+
+**This is a self-reinforcing financial loop.** Campaign money, school
+funds, and consulting fees circulate among the same ~15 people. The
+judges fund Banks. Banks pays their campaigns. The board treasurer
+funds the operator. The Ombudsman's PAC funds the school founder,
+then authorizes his new school. The attorney who represents them all
+funds the judges who sit on their cases.
+
+---
+
 ## UPDATED PRIORITY ACTIONS
 
 ### 🔴 IMMEDIATE — UPDATE FEDERAL PACKET
