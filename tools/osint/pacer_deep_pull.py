@@ -32,6 +32,7 @@ CASES = [
     ("Simone Prior #2", "72077", "mieb", "Simone Smith — 2009"),
 
     # BANKS NETWORK
+    ("Banks BK #0", "45020", "mieb", "Brian Banks — 1997 — NEWLY DISCOVERED 3rd BK"),
     ("Banks BK #1", "49073", "mieb", "Brian Roderick Banks — 1998"),
     ("Banks BK #2", "55281", "mieb", "Brian Roderick Banks — 2006"),
     ("Banks Adversary", "2031", "mieb", "Derenobe and Banks — 2025 defendant"),

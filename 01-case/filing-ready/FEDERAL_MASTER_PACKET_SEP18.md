@@ -331,7 +331,7 @@ everything in this packet.** He has received a full evidence thumb drive.
 | Criminal Record | Guilty plea — false statements/financial condition (MCL 750.218, Feb 2017) | MI DOE, Elrick 2012/2022 |
 | Prior Record | Writing bad checks, credit card fraud (1998-2003) | MI DOE legislator record |
 | Oakland County | ~1999 case (charges unknown, attorney "Mr. Condino") | Banks' book Ch.2 |
-| BK History | **3 bankruptcies:** 97-45020, 98-49073, 06-55281 (all MIEB) | PACER Case Locator |
+| BK History | **3 bankruptcies:** 97-45020 (filed **Mar 27, 1997** as "Brian R. Banks"), 98-49073 (filed **May 14, 1998** as "Brian Roderick Banks"), 06-55281 (filed **Oct 23, 2006** as "Brian Roderick Banks") — all MIEB | PACER Case Locator + PCL search Sep 19, 2026 |
 | Claimed Credentials | "J.D., Michigan State University College of Law, 2010" — **NEVER ADMITTED TO ANY BAR** | State Bar roster: no record |
 | Actual Credentials | BS Criminal Justice (WSU 2004), MEd (WSU 2006), Ph.D. Public Policy (Walden 2022) | Walden Dissertation #12627 |
 | School Admin Cert | AD0000048782 — applied **Sep 1, 2022** (3 days AFTER school started), granted **Sep 2** | MI DOE, FOX 2 Detroit |
@@ -405,11 +405,11 @@ between what the school pays his company and what his company reports spending.
 ### Five Bankruptcies + Two Adversary Cases (All MIEB):
 | # | Case | Filed | Name Used | Status | Key Question |
 |---|------|-------|-----------|--------|-------------|
-| 1 | **05-81655** | 2005-10-13 | Joseph Holland, Jr. | Discharged | Pre-Newcastle QCD |
-| 2 | **08-65982** | 2008-10-24 | Joseph Holland | Discharged | 1st post-Newcastle — was it disclosed? |
-| 3 | **09-46072** | 2009-03-03 | Joseph Holland, Jr. | Discharged | **Post-arrest: Newcastle MUST be on Schedule A/B** ★ |
-| 4 | **14-46410** | 2014-04-13 | Joseph Holland, Jr. | Discharged | **Filed FROM PRISON — Newcastle disclosed?** ★★ |
-| 5 | **14-51632** | 2014-07-15 | Joseph Holland, Jr. | Discharged | **Filed FROM PRISON — 3 months after #4** ★★ |
+| 1 | **05-81655** | **2005-10-13** | Joseph Holland, Jr. | Discharged | Pre-Newcastle QCD — baseline (PACER confirmed Sep 19) |
+| 2 | **08-65982** | **2008-10-24** | Joseph Holland | Discharged | 1st post-Newcastle (QCD Jun 2007) — was it disclosed? (PACER confirmed) |
+| 3 | **09-46072** | **2009-03-03** | Joseph Holland, Jr. | Discharged | **Post-arrest (Feb 2009): Newcastle MUST be on Schedule A/B** ★ (PACER confirmed) |
+| 4 | **14-46410** | **2014-04-13** | Joseph Holland, Jr. | Discharged | **Filed FROM PRISON — Newcastle + Middlebelt disclosed?** ★★ (PACER confirmed) |
+| 5 | **14-51632** | **2014-07-15** | Joseph Holland, Jr. | Discharged | **Filed FROM PRISON — 3 months after #4** ★★ (PACER confirmed) |
 | 6 | 18-48263 | 2018-06-07 | John Thomas Dinardo, Jr. | — | Holland = **interested party** in Dinardo's BK |
 | 7 | 18-4413 | 2018-09-10 | Holland and Dinardo, Jr. | — | Holland **sued Dinardo** — adversary proceeding |
 
