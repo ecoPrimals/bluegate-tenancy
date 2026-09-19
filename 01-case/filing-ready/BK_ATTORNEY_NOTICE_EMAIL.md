@@ -1,6 +1,6 @@
 # EMAIL TO SMITH BANKRUPTCY ATTORNEYS
 ## Ready to Send — September 19, 2026
-## VERSION 2: Banks-siloed. Smith conduct only. No trustee tip-off.
+## VERSION 3: Polished. Both cases. Corrected timeline. OIG updated.
 
 ---
 
@@ -12,34 +12,33 @@
 | Ryan Moran, Esq. (P70753) | rmoran@moranlaw.com | Simone R. Smith — 26-49404-lsg (Ch.7) |
 
 ### BCC
-- Shayla Smith — [Shayla's email]
-- Kevin Mok — [Kevin's email for records]
+- Shayla Smith — smith.shayla2013@yahoo.com
+- Kevin Mok — mokkevin@msu.edu
 
 ### FROM
-Kevin Mok — [Kevin's email]
+Kevin Mok — mokkevin@msu.edu — (586) 453-7233
 
 ### SUBJECT LINE
 Notice to Counsel — Concealment of Assets and Pending Civil Litigation Against Your Clients (Smith Family)
 
 ---
 
-### CHANGES FROM V1 → V2
-- ❌ Removed: All Banks/BMF/PCA/MacDowell/UPL references
-- ❌ Removed: Case 4349 (Mok v. Banks) — separate silo
-- ❌ Removed: "Trustee Tammy Terry and US Trustee have been notified" — protect Cowley
-- ❌ Removed: Confirmation hearing dates (already passed Sep 14)
-- ✅ Added: June 17, 2025 custody filing date as timeline anchor
-- ✅ Added: Section III — Leon's USPS mail fraud (standalone, no Banks connection)
-- ✅ Added: SSN discrepancy (1038 vs 5485)
-- ✅ Added: BCC Shayla
-- ✅ Kept: Firearm, Lake Trust conflict, Mario Smith, education debt chain
+### CHANGES FROM V2 → V3
+- ✅ Fixed: Custody case dated June 17, **2026** (not 2025) — case# 26-108221-DC confirms 2026
+- ✅ Added: Both cases in opening paragraph and signature (Ingham 4301 + Wayne 26-108221-DC)
+- ✅ Added: DaSean Mitchell identified as Kevin's brother in custody matter
+- ✅ Updated: OIG complaints to #174517 and #178446 (per user update)
+- ✅ Split: Timeline into Phase 1 (June 2025 mortgage scheme) and Phase 2 (June-Aug 2026 custody + BK shield)
+- ✅ Staged: Wayne ROD docs already pulled (batch5), copied to email package
+- ✅ Filled: Phone, email, Shayla BCC
 
 ### STRATEGIC NOTES
-- The email presents the Smiths' conduct as STANDALONE fraud — no need for Banks context
+- The email presents the Smiths' conduct as STANDALONE fraud — no Banks context needed
 - Shayla on BCC sees everything her family's attorneys are being told
 - Not mentioning the trustee notification protects Cowley's investigation
-- The June 17 custody date as timeline anchor shows the mortgage scheme was coordinated with the custody grab
-- Leon's USPS fraud stands on its own — mail interception, forgery, three OIG cases
+- Two-phase timeline (2025 mortgage scheme → 2026 custody/BK shield) is stronger than single timeline
+- Leon's USPS fraud stands on its own — mail interception, forgery, OIG complaints
+- After sending: FORWARD (not BCC) to AUSA Cowley as separate FYI
 
 ---
 
@@ -51,12 +50,17 @@ See staged file: `C:\Users\mokke\Desktop\BK_ATTORNEY_EMAIL_PACKAGE\EMAIL_BODY.tx
 
 Staged at: `C:\Users\mokke\Desktop\BK_ATTORNEY_EMAIL_PACKAGE\`
 
-| Exhibit | File | Content |
-|---------|------|---------|
-| 1 | `EXHIBIT_1_Schedule_AB_Zero_Real_Estate.pdf` | Marquita's $0 real estate declaration |
-| 2 | `EXHIBIT_2_Petition_Roseville_Address.pdf` | Sworn address in Roseville, not Dresden |
-| 3 | `EXHIBIT_3_SOFA_Address_History.pdf` | Address history — no Dresden since 2022 |
-| 6 | `EXHIBIT_6_MC302_Mok_v_Smith.pdf` | Ingham County complaint cover (4301) |
-| 8a-d | `EXHIBIT_8a-d_StreetView_*.jpg` | Dresden lot absorption 2013→2026 |
-| — | **NEEDS MANUAL PULL** | Wayne ROD QCD Doc# 2025200597 |
-| — | **NEEDS MANUAL PULL** | Wayne ROD Mortgage Doc# 2025201292 |
+| Exhibit | File | Status |
+|---------|------|--------|
+| 1 | `EXHIBIT_1_Schedule_AB_Zero_Real_Estate.pdf` | Needs staging |
+| 2 | `EXHIBIT_2_Petition_Roseville_Address.pdf` | Needs staging |
+| 3 | `EXHIBIT_3_SOFA_Address_History.pdf` | Needs staging |
+| 6 | `EXHIBIT_6_MC302_Mok_v_Smith.pdf` | Needs staging |
+| 8a-d | `EXHIBIT_8a-d_StreetView_*.jpg` | Needs staging |
+| QCD | `WAYNE_ROD_QCD_Doc2025200597_Dresden.pdf` | ✅ Staged |
+| MTG | `WAYNE_ROD_MTG_Doc2025201292_LakeTrust68K.pdf` | ✅ Staged |
+
+### AFTER SENDING
+- [ ] Screenshot sent email → save to `02-evidence/`
+- [ ] Forward to AUSA Cowley with brief cover note
+- [ ] Log date/time in case chronology

@@ -536,5 +536,187 @@ funds the judges who sit on their cases.
 
 ---
 
+---
+
+## 🔴 CRITICAL FINDING — CBC WEEK POLITICAL NETWORKING (Added Sep 19, 4:30 PM)
+
+### Banks as Political Event Organizer — Congressional Black Caucus Week
+
+**Source:** Eventbrite (https://www.eventbrite.com/o/47714438313), BlackEvents.us
+
+A convicted felon with 8+ felony convictions is hosting political events for Michigan's Democratic nominees during Congressional Black Caucus Week in Washington, DC.
+
+### 2026 CBC Event — September 18, 2026
+
+| Field | Detail |
+|-------|--------|
+| **Event** | "Michigan CBC Reception & Party" |
+| **Organizer** | Brian Banks (Eventbrite profile: 212 followers, 6 events, 3yr hosting, 1.1K total attendees) |
+| **Venue** | Kitchen + Kocktails by Kevin Kelley, 1300 I St NW, Washington, DC 20005 |
+| **Date** | Friday, September 18, 2026, 7:00 PM – 11:59 PM |
+| **Ticket price** | $55.20 |
+| **Amenities** | Live DJ, complimentary food, 2-hour open bar |
+| **Theme** | "A Seat at the Table: Celebrating Historic Candidacies and Collective Progress" |
+| **Honoree** | **Hon. Donovan McKinney** — Michigan's 13th Congressional District Democratic nominee |
+| **Framing** | "Celebrate all Michigan's Democratic nominees" — positions Banks as patron/kingmaker |
+| **Source URLs** | https://www.eventbrite.com/e/tickets-at-the-door-michigan-cbc-reception-party-tickets-at-the-door-tickets-1998927506983 |
+| | https://www.blackevents.us/event/washington-michigan-cbc-reception-and-party-2026-09-18 |
+
+### 2025 CBC Event — Hyatt, Washington, DC
+
+| Field | Detail |
+|-------|--------|
+| **Event** | Michigan CBC mixer/reception (exact Eventbrite link TBD — in Kevin's existing screenshots) |
+| **Venue** | Hyatt, Washington, DC |
+| **Honoree** | **Sherry Gay-Dagnogo** — former State Rep, now DPSCD Ombudsman (through 2035) |
+| **Significance** | Dagnogo authorized PCA as school board member; now Ombudsman protecting Banks' schools from oversight; Banks honors her at his DC party |
+
+### Banks' Complete Eventbrite History — All 6 Events (2023–2026)
+
+**Source:** https://www.eventbrite.com/o/47714438313 (Brian Banks organizer profile)
+
+**WASHINGTON DC — ANNUAL CBC WEEK PARTIES (4 consecutive years):**
+
+| Year | Event | Venue | Date | Price | Notes |
+|------|-------|-------|------|-------|-------|
+| **2023** | Michigan CBC Party w/Chubb Rock | **Grand Hyatt Washington, DC** | Sep 22–23, 2023 | $55.20 | 2-DAY event; hired hip-hop artist Chubb Rock as entertainment |
+| **2024** | Michigan CBC Party — **SOLD OUT** | **Grand Hyatt Washington, DC** | Sep 13, 2024 | $55.20 | "2024 Community Hero Awards" — sold out, limited door tickets |
+| **2025** | Michigan's CBC After Glow Party | **Grand Hyatt Washington, DC** | Sep 26, 2025 | $56.15 | Gay-Dagnogo honored (per Kevin) |
+| **2026** | Michigan CBC Reception & Party | **Kitchen + Kocktails, DC** | Sep 18, 2026 | $55.20 | Honoring Donovan McKinney (MI-13 nominee); free food + 2hr open bar |
+
+**Source URLs:**
+- 2023: https://www.eventbrite.com/e/michigan-cbc-party-wchubb-rock-tickets-available-at-the-door-tickets-712493987697
+- 2024: https://www.eventbrite.com/e/michigan-cbc-party-sold-out-limited-tickets-at-the-door-tickets-999744000217
+- 2025: https://www.eventbrite.com/e/michigans-cbc-after-glow-party-gen-admission-tickets-only-at-door-tickets-1646216841889
+- 2026: https://www.eventbrite.com/e/tickets-at-the-door-michigan-cbc-reception-party-tickets-at-the-door-tickets-1998927506983
+
+**DETROIT — LOCAL EVENTS (2 events):**
+
+| Year | Event | Venue | Date | Price | Notes |
+|------|-------|-------|------|-------|-------|
+| **2026** | **Inaugural Black Tie Gala: Purpose Charter Academy School for Law & Pub Svc** | **Elevate at One Campus Martius**, Detroit | May 16, 2026 | **$161.90** | **SOLD OUT.** A $162/ticket black-tie gala at a premium downtown Detroit venue — FOR A CHARTER SCHOOL |
+| **2026** | Monday Night Praise with Purpose | Greater Emmanuel Institutional Church of God in Christ, Detroit | Aug 10, 2026 | $28.52 | "Purpose" branded — church/community event |
+
+**Source URLs:**
+- PCA Gala: https://www.eventbrite.com/e/inaugural-black-tie-gala-purpose-charter-academy-school-for-law-pub-svc-tickets-1979571244882
+- Monday Praise: https://www.eventbrite.com/e/monday-night-praise-tickets-available-at-the-door-tickets-1985098248298
+
+### The Spending Pattern — What This Means
+
+**4 consecutive years of Grand Hyatt / upscale DC events during CBC Week:**
+
+The Grand Hyatt Washington is a premium hotel in downtown DC. Private event space there during CBC Week — the highest-demand week of the year for that city — costs significant money. Estimated costs per year:
+
+| Cost element | Conservative estimate |
+|-------------|----------------------|
+| Venue rental (Grand Hyatt ballroom, CBC week premium) | $5,000–$15,000 |
+| Food & beverage (open bar, catering for 100+ guests) | $8,000–$30,000 |
+| Entertainment (Chubb Rock in 2023 = artist fee) | $5,000–$20,000 |
+| DJ, AV, production | $2,000–$5,000 |
+| Travel + lodging (Banks + team, DC for weekend) | $2,000–$5,000 |
+| **Estimated total per year** | **$20,000–$75,000** |
+| **4 years (2023–2026)** | **$80,000–$300,000** |
+
+Ticket revenue at $55 × [attendance] partially offsets, but a SOLD OUT event at the Grand Hyatt (2024) with free food and open bar is not breaking even at $55/head.
+
+**The PCA Gala is the smoking gun:**
+
+"Inaugural Black Tie Gala: Purpose Charter Academy School for Law & Pub Svc" — **$161.90 tickets** at **Elevate at One Campus Martius** (premium venue in the heart of downtown Detroit). This is a CHARTER SCHOOL running a black-tie gala at one of Detroit's most expensive event spaces. **SOLD OUT.**
+
+Questions for IRS/DOE OIG:
+- Where did the gala revenue go? PCA? Purpose Group LLC? Banks personally?
+- Were PCA staff used to organize the gala? (school employee time diverted to fundraising)
+- Is this reported on PCA's 990 or Purpose Group's financials?
+- Was the gala used to cultivate donors/political contacts for Banks' personal network?
+- "School for Law & Pub Svc" — the school is branded as "Law & Public Service" despite being run by a convicted felon who cannot practice law
+
+**The church event connects to the community power base:**
+
+Greater Emmanuel Institutional Church of God in Christ — "Monday Night Praise with Purpose." The "Purpose" branding ties it to Banks' school. $28.52 for a church praise event is not standard — this appears to be a ticketed community networking event leveraging church infrastructure.
+
+### Honoree Trail — Who Banks Elevates
+
+| Year | Honoree | Why it matters |
+|------|---------|---------------|
+| 2024 | "Community Hero Awards" (honorees TBD from screenshots) | Banks positions himself as award-giver |
+| 2025 | **Sherry Gay-Dagnogo** | Authorized PCA; now Ombudsman shielding Banks' schools; funded by Todd Perkins |
+| 2026 | **Hon. Donovan McKinney** | Incoming US Congressman for the district containing Banks' schools and Harper Woods |
+
+Banks isn't just attending these events. He's **hosting** them. He chooses who gets honored. He controls the platform. A convicted felon is the social chair of Michigan's Democratic establishment in Washington, DC.
+
+### Donovan McKinney — New Network Node
+
+| Field | Detail |
+|-------|--------|
+| **Full name** | Donavan McKinney |
+| **Age** | 34 |
+| **Office** | Michigan State Representative (since 2023); 2026 Democratic nominee, MI-13th Congressional District |
+| **Primary result** | Defeated incumbent Shri Thanedar, 51.9% (57,714) to 48.1% (53,494) on Aug 4, 2026 |
+| **District** | Wayne County — includes **Detroit, Grosse Pointes, Harper Woods**, Taylor, Romulus, Wyandotte, Lincoln Park, Allen Park |
+| **Background** | Former staffer in the **Michigan House** (where Banks was State Rep); SEIU organizer |
+| **Campaign message** | "No corporate PAC money" — yet honored at a party hosted by a convicted felon running charter schools on public funds |
+| **General election** | Heavily favored vs. Republican T.P. Nykoriak in solidly blue district |
+| **Sources** | https://ballotpedia.org/Michigan%27s_13th_Congressional_District_election,_2026_(August_4_Democratic_primary) |
+| | https://michigandems.com/mdp-congratulates-donavan-mckinney-on-becoming-the-democratic-nominee-in-mi-13/ |
+| | https://www.michiganpublic.org/politics-government/2026-08-05/donavan-mckinney-ousts-democratic-incumbent-shri-thanedar-in13th-congressional-district |
+
+### Key Network Overlaps
+
+| Connection | What it means |
+|------------|---------------|
+| McKinney was MI House staffer → Banks was MI House Rep (2012-2017) | Same institution, possible direct overlap or introductions through shared network |
+| McKinney's district includes **Harper Woods** | Leon Smith's USPS station territory; Banks' home address |
+| McKinney's district includes **Detroit** | MacDowell Prep, PCA, all Banks school operations |
+| McKinney ran on "no corporate PAC money" | Yet honored at event hosted by convicted felon who runs a $3.9M charter school CMO |
+| Banks hosting the NIGHT AFTER the official BUTD reception | Banks' party is the after-party for the main Michigan delegation event — he's inserted himself as the second-night host for the same crowd |
+
+### The BUTD Event — Context (Same Crowd, Night Before)
+
+The official Michigan delegation event was **"Motown Live: 2026 BUTD CBC Reception"** on Thursday Sep 17, 8-11 PM at Republic Square, DC. Organized by Brothers Under the Dome. ~700 attendees expected. Honored guests included:
+
+- Michigan's Congressional Delegation
+- **Wayne County Executive Warren C. Evans**
+- Wayne County Commission Chair Alisha Bell
+- Wayne County Sheriff Raphael Washington
+- **Detroit Mayor Mary Sheffield**
+- Detroit City Council President James Tate
+- Detroit Chief of Police Todd Bettison
+- 13th District Dem Party Chair Jonathan Kinloch
+
+Banks hosted his party the NEXT NIGHT at Kitchen + Kocktails — same city, same week, same crowd. He's positioned as the unofficial after-party host for the Michigan political establishment.
+
+### Gay-Dagnogo — The 2017 Quote
+
+When Banks resigned from the Michigan House in 2017 after pleading guilty to filing false financial statements, Gay-Dagnogo publicly defended him:
+
+> *"I'm sorely disappointed and stand by the decision he made to put his family and his mother first."*
+> *"I think the people lost in court today because Brian has been a fighter for Detroit Public Schools, for democracy, for affordable car insurance and for protecting auto no-fault."*
+> *"For him to have charges for a loan that was paid back in excess of what the original loan was is very disheartening."*
+
+**Source:** https://eu.dailycomet.com/story/news/local/michigan/wayne/2017/02/06/state-rep-brian-banks-resigns/97559676/
+
+Two years later, Gay-Dagnogo authorized PCA as a DPSCD school board member. She is now the Ombudsman through 2035 — protecting Banks' schools from oversight — and was HONORED at Banks' 2025 CBC party.
+
+### Financial Questions for Federal Packet
+
+| Question | Why it matters |
+|----------|---------------|
+| Who paid for Kitchen + Kocktails DC? | Upscale venue, free food, 2hr open bar, DJ = $15K-$50K+ |
+| Did PCA/Purpose Group funds flow to this event? | Banks' only known income: charter school public funds via Purpose Group LLC ($3.9M CMO) |
+| What were the ticket revenues ($55.20 × attendees)? | Eventbrite records exist — IRS can subpoena |
+| Were any school employees tasked with event logistics? | Misuse of educational staff for political purposes |
+| What did the 2025 Hyatt event cost? | Same questions apply to prior years |
+| Are these events reported on Banks' taxes? | Event income/expenses must be reported |
+| Is "Brian Banks" the Eventbrite organizer entity, or a registered event company? | Could be unreported business income |
+
+### For Federal Packet — Section Updates
+
+- **IRS CI (Form 3949-A):** CBC party spending = potential unreported income/expenses; source of funds question
+- **DOE OIG:** Charter school funds used for political event hosting?
+- **FBI:** Political access buying by convicted felon — pattern of inserting himself into Michigan's Democratic establishment
+- **FinCEN:** Cash flows from charter school → political events → political access
+
+---
+
 *Kevin Mok — September 19, 2026*
 *"Follow the money. It always leads back to the same names."*

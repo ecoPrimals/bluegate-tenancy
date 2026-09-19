@@ -120,7 +120,7 @@ learned to operate in the gaps between your jurisdictions.
 | **DOE OIG** | A charter school superintendent with bad test scores | That he's an 8-time felon with a fake J.D., that his financial officer is a convicted drug trafficker, that 3 sitting judges chair his school boards, and that the same CPA firm appears across network entities |
 | **FBI Detroit** | An old wiretap intercept from Operation Northern Hook | That the man on the wiretap now runs two schools worth $7M/yr in public funds, employs a BMF-connected drug trafficker, and has 6 judges providing institutional cover |
 | **DEA Detroit** | A closed BMF case (Tonesa Welch, D-22) from 2008 | That her blood nephew (through father OD Banks) is running federally funded schools with a convicted drug trafficker as financial officer, endorsed her book while receiving Title I funds, and **both sides published autobiographies confessing to their crimes** |
-| **IRS CI** | A dissolved charity (Right Turn Project) that never filed | That the same operator now controls a $5M charter school CMO, a new 501(c)(3), and a dark-money nonprofit — all registered at two addresses he shares with a convicted felon |
+| **IRS CI** | A dissolved charity (Right Turn Project) that never filed | That the same operator now controls a $5M charter school CMO, a new 501(c)(3), and a dark-money nonprofit — all at two addresses he shares with a convicted felon — AND has spent an estimated $68K–$280K over 4 years hosting political events at DC's Grand Hyatt and upscale restaurants during CBC Week, plus a sold-out $162/ticket black-tie gala in Detroit, all while his only income is public school funds |
 | **USAO** | Multiple Sabree foreclosure cases in your docket | That the Treasurer's son was in-house counsel for a RICO-accused fraud operation exploiting the same pipeline, then managed litigation for dad's office, and is now a judge |
 | **FinCEN** | SARs (if filed) from banks handling Banks/Holland accounts | That the underlying money flows through a charter school → private LLC → trust → HELOC pipeline, with a nominee felon handling cash across every entity |
 | **MI AG** | Campaign finance non-compliance referrals (PAC fines) | That the same network of noncompliant committees shares a vendor (Inner Link, $98K), a treasurer (Holland), and is run by a man who also controls two charter schools and a nonprofit |
@@ -184,7 +184,8 @@ the ability — and motive — to shield the enterprise from accountability.
 | **Lamar Moreland** | **Assistant Attorney General, State of Michigan** | Represents the state in legal matters; AG office received Banks' campaign finance noncompliance referrals | **PCA Board Vice Chair** — sits on a school board run by the man his own office has referrals against. AGC respondent for racketeering. | AGC complaint filed |
 | **Devin Hutchings** | Founder, DH Strategies; President, CPAN | Auto insurance lobby influence; ran ex-offender housing in Wayne County | **PCA Board Treasurer** — operates the dark money pipeline (MI Deserves Better → $20K → Right Turn Project at Holland's property) AND handles money for Banks' school. Also ran Adult Comfort Living Housing Foundation for male ex-offenders (Holland = male ex-offender). | No |
 | **Angelique Peterson-Mayberry** | DPSCD Board President | Authorized PCA (Banks' 2nd school, July 2025). Oversees all DPSCD charters. | Approved Banks' expansion despite DPSCD calling him "untenable" in 2019 | No |
-| **Victoria Dagnogo** | Detroit Ombudsman (10-year term through 2035) | Investigates citizen complaints against ALL city departments. Cannot be easily removed. | Was ON DPSCD board when PCA was voted in (Jul 2025), then RESIGNED → Ombudsman. Her campaign committee was AG-referred for failure-to-file. | AG referral (Oct 2023) |
+| **Victoria Dagnogo** | Detroit Ombudsman (10-year term through 2035) | Investigates citizen complaints against ALL city departments. Cannot be easily removed. | Was ON DPSCD board when PCA was voted in (Jul 2025), then RESIGNED → Ombudsman. Her campaign committee was AG-referred for failure-to-file. **Honored by Banks at 2025 CBC party in DC.** | AG referral (Oct 2023) |
+| **Donavan McKinney** | MI State Representative → 2026 Democratic nominee, MI-13th Congressional District | Incoming US Congressman for the district containing Banks' schools (Detroit) and Banks' home (Harper Woods) | **Honored by Banks at 2026 CBC party in DC.** Former MI House staffer (Banks was MI House Rep 2012-2017). Ran on "no corporate PAC money." District covers Detroit + Harper Woods. | None known — investigate contributions |
 
 ### TIER 2: JUDGES — SITTING ON THE BENCH, CURRENT JURISDICTION
 
@@ -1033,6 +1034,63 @@ Banks sits on House Insurance Committee
 (WHILE receiving Hutchings' money through a charity and vendor)
 ```
 
+### Political Event Spending — Congressional Black Caucus Week (2023–2026)
+
+Banks has hosted **four consecutive years** of private political events during Congressional Black Caucus Week in Washington, DC, plus additional events in Detroit. Source: Eventbrite organizer profile (https://www.eventbrite.com/o/47714438313).
+
+**DC Events — CBC Week (Annual):**
+
+| Year | Event | Venue | Ticket Price | Key Detail |
+|------|-------|-------|-------------|------------|
+| 2023 | Michigan CBC Party w/Chubb Rock | Grand Hyatt Washington, DC | $55.20 | 2-day event; hired hip-hop artist Chubb Rock |
+| 2024 | Michigan CBC Party — **SOLD OUT** | Grand Hyatt Washington, DC | $55.20 | "Community Hero Awards" |
+| 2025 | Michigan's CBC After Glow Party | Grand Hyatt Washington, DC | $56.15 | Honoree: **Sherry Gay-Dagnogo** (DPSCD Ombudsman) |
+| 2026 | Michigan CBC Reception & Party | Kitchen + Kocktails, DC | $55.20 | Honoree: **Hon. Donavan McKinney** (MI-13 nominee). Free food, 2hr open bar, DJ |
+
+**Detroit Events:**
+
+| Year | Event | Venue | Ticket Price | Key Detail |
+|------|-------|-------|-------------|------------|
+| 2026 | **Inaugural Black Tie Gala: PCA School for Law & Pub Svc** | **Elevate at One Campus Martius** | **$161.90** | **SOLD OUT.** Premium downtown Detroit venue. Charter school fundraiser at black-tie prices. |
+| 2026 | Monday Night Praise with Purpose | Greater Emmanuel IGCOC, Detroit | $28.52 | "Purpose" branded church event |
+
+**Estimated Spending (conservative):**
+
+| Cost Element | Per Event | 4 DC Events Total |
+|-------------|----------|-------------------|
+| Venue rental (Grand Hyatt / K+K, CBC week premium) | $5K–$15K | $20K–$60K |
+| Food + open bar (100+ guests) | $8K–$30K | $32K–$120K |
+| Entertainment (Chubb Rock 2023, DJs other years) | $2K–$20K | $8K–$80K |
+| Travel + lodging (Banks + support staff, DC weekend) | $2K–$5K | $8K–$20K |
+| **Estimated DC total (2023–2026)** | | **$68K–$280K** |
+| **PCA Gala (Elevate, sold out, $162/ticket)** | | **$15K–$50K+** |
+
+**Source of funds question:** Banks' only documented income sources are:
+1. Superintendent salary from MacDowell Prep (public school funds)
+2. Purpose Group LLC — the CMO taking $3.9M/year from PCA (public charter funds)
+3. Purpose Foundation — 501(c)(3) (public/donor funds)
+
+Ticket revenue at $55/head partially offsets costs, but a SOLD OUT Grand Hyatt event with open bar and a paid hip-hop artist does not break even at $55 × [attendance]. The gap between revenue and cost = money from somewhere else.
+
+**The political access pattern:**
+
+Banks — a convicted felon who cannot vote in many contexts — positions himself as the host/patron of Michigan's Democratic nominees during the most important political networking week of the year. He chooses the honorees:
+
+| Year | Honoree | What Banks Gets |
+|------|---------|----------------|
+| 2025 | **Sherry Gay-Dagnogo** (Ombudsman through 2035) | Oversight protection for his schools |
+| 2026 | **Donavan McKinney** (MI-13 Congressional nominee) | Incoming US Congressman for the district containing Banks' schools and his home |
+
+McKinney was a **Michigan House staffer** (Banks was MI House Rep 2012-2017). McKinney's district (MI-13) includes **Detroit** (Banks' schools) and **Harper Woods** (Banks' home address). McKinney ran on "no corporate PAC money" but was honored at a party hosted by a convicted felon operating a $3.9M charter school CMO.
+
+**Gay-Dagnogo quote defending Banks (2017 resignation):** *"I'm sorely disappointed and stand by the decision he made. Brian has been a fighter for Detroit Public Schools."* She then authorized PCA as a school board member, and now serves as the Ombudsman who handles complaints about Banks' schools — through 2035.
+
+**For IRS CI:** Are event costs reported on any return? Are they deducted as business expenses? Through which entity?
+**For DOE OIG:** Were PCA/MacDowell staff or funds used for event logistics?
+**For FBI:** Pattern of political access buying by convicted felon — inserting himself into Michigan's Democratic establishment annually.
+
+---
+
 ### Gift Card Self-Dealing ($13,970 — MacDowell Check Register FY 2023-24):
 | Date | Amount | Description | Source |
 |------|--------|-------------|--------|
@@ -1539,6 +1597,9 @@ The suburbs are the manor house.**
 - Gift card self-dealing ($9,945 per campaign finance records)
 - Purpose Foundation: registered Dec 2024 at Banks' home, 4 undisclosed directors
 - OFA Michigan: Holland as officer, dark money mailers, possible auto-revocation
+- **NEW — CBC Week political event spending:** 4 consecutive years (2023–2026) of private events at Grand Hyatt DC / Kitchen + Kocktails DC during Congressional Black Caucus Week. Estimated $68K–$280K total. Hired entertainment (Chubb Rock 2023). Free food and open bar. Source of funds unknown — Banks' only income is public school money.
+- **NEW — PCA Black Tie Gala:** $161.90/ticket, sold out, at Elevate (One Campus Martius, Detroit) — premium venue, May 2026. A charter school running a black-tie gala. Where did the revenue go? Through which entity?
+- **NEW — Eventbrite organizer profile:** Banks operates as event organizer with 6 events, 3 years, 1.1K total attendees. Ticket revenue, expenses, and profits across these events — are they reported on any return?
 
 ### DOE Office of Inspector General (Existing complaint — supplement)
 - Superintendent with fake J.D. running two federally funded schools

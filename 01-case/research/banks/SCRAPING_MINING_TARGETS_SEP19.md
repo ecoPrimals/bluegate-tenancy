@@ -217,6 +217,13 @@ These are long-form audio/video interviews that may contain useful admissions, n
 | 6 | thepurposegroupmichigan.com | ⚠️ Needs manual archive |
 | 7 | 855mikewins.com | ⚠️ Needs manual archive |
 | 8 | keepjudgemiller.com | ⚠️ Needs manual archive |
+| **9** | **eventbrite.com/o/47714438313** (Banks organizer profile) | 🔴 **ARCHIVE TODAY** |
+| **10** | **eventbrite.com/e/...tickets-1998927506983** (2026 CBC — McKinney) | 🔴 **ARCHIVE TODAY** |
+| **11** | **eventbrite.com/e/...tickets-999744000217** (2024 CBC — SOLD OUT) | 🔴 **ARCHIVE TODAY** |
+| **12** | **eventbrite.com/e/...tickets-712493987697** (2023 CBC w/Chubb Rock) | 🔴 **ARCHIVE TODAY** |
+| **13** | **eventbrite.com/e/...tickets-1646216841889** (2025 CBC After Glow) | 🔴 **ARCHIVE TODAY** |
+| **14** | **eventbrite.com/e/...tickets-1979571244882** (PCA Gala — $162 tix SOLD OUT) | 🔴 **ARCHIVE TODAY** |
+| **15** | **eventbrite.com/e/...tickets-1985098248298** (Monday Night Praise) | 🔴 **ARCHIVE TODAY** |
 
 **Checklist:** `01-case/strategy/active/WAYBACK_ARCHIVE_CHECKLIST_SEP18.md`
 
@@ -260,8 +267,20 @@ These are long-form audio/video interviews that may contain useful admissions, n
 12. **Oakland County Clerk** — Banks 1999 "Revelation Day" case
 13. **LARA** — Inner Link LLC, Promise Schools dissolution, OFA Michigan
 
+### 🔴 NEW — CBC / EVENTBRITE / FUNDRAISING MINING (Added Sep 19, 4:30 PM)
+14. **Eventbrite deep scrape** — All 6 Banks events: attendee counts, photos, descriptions, pricing tiers
+15. **Kitchen + Kocktails DC pricing** — Private event minimums for CBC week (evidence of spending level)
+16. **Grand Hyatt DC private event pricing** — 3 consecutive years of ballroom rentals during highest-demand week
+17. **Elevate at One Campus Martius pricing** — PCA Gala venue. What does a sold-out black-tie event at this venue cost?
+18. **"2024 Community Hero Awards"** — Who were the honorees? Screenshots from 2024 CBC event flyer visible in Eventbrite
+19. **Donavan McKinney campaign finance** — TransparencyUSA + FEC: Did Banks or Purpose Group contribute? Any connection?
+20. **McKinney MI House overlap** — Did McKinney overlap with Banks' legislative tenure (2012-2017) or staff network?
+21. **Chubb Rock booking fee** — What does it cost to book Chubb Rock for a private event? (2023 CBC evidence of spending)
+22. **Greater Emmanuel IGCOC** — Who is the pastor? Any Banks network connections? Why is Banks running ticketed events through a church?
+23. **PCA Gala revenue** — Where did ticket revenue go? PCA 990? Purpose Group? Check against audited financials
+
 ### ⚪ NEXT WEEK
-14. **Transcribe Hayes book** (if acquired)
+24. **Transcribe Hayes book** (if acquired)
 15. **Mine Perkins podcasts** for admissions (5+ sources identified)
 16. **Mara Shalhoup BMF book** (if budget allows)
 17. **Wayne ROD Sabree deep pull** (Kevin, time-intensive)
