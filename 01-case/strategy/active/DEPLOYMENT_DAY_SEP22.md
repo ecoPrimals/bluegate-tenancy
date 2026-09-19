@@ -15,6 +15,51 @@
 
 ---
 
+## PHASE 0: FORGEJO PUBLIC RECORD PUSH (Monday 7:00 AM)
+
+Push all filings to the self-hosted public record repository BEFORE contacting anyone.
+This establishes cryptographic timestamps (SHA-256 git hashes) proving when documents existed.
+
+**Repo:** https://git.primals.eco/publicRecord/detroit
+**Local clone:** `/home/sporegate/Development/detroit`
+
+```bash
+# SSH into server
+ssh sporegate@primals.eco
+cd ~/Development/detroit
+
+# Transfer staged files from Windows
+# (or scp from Windows: scp -r staged/* sporegate@primals.eco:~/Development/detroit/)
+
+# Commit each file with descriptive messages
+git add filings/2026-09-22_federal_master_packet.pdf
+git commit -m "filing: Federal Multi-Agency Intelligence Packet — Banks Network RICO pattern"
+git add filings/2026-09-22_journalist_briefing_packet.pdf
+git commit -m "filing: Journalist briefing packet — 7 investigative story angles"
+git add -A
+git commit -m "batch: all prior filings, evidence, correspondence"
+git push
+```
+
+**Verify public access:** https://git.primals.eco/publicRecord/detroit
+
+Staged files (8 total, 13.5 MB):
+| Category | File | Size |
+|----------|------|------|
+| filings | federal_master_packet.pdf | 144 KB |
+| filings | journalist_briefing_packet.pdf | 22 KB |
+| filings | oig_supplement_forgery.md | 9 KB |
+| filings | complaint_chain_master.md | 11 KB |
+| filings | motion_alternative_service.md | 12 KB |
+| evidence | oig_supplement_proof_package.pdf | 1.1 MB |
+| evidence | ring_exhibit_keyframes.pdf | 12.2 MB |
+| correspondence | banks_ppo_service_email.txt | 2 KB |
+
+**Why this matters:** Every journalist and agency can independently verify timestamps.
+`git log --oneline` shows immutable SHA-256 hashes for each filing.
+
+---
+
 ## PHASE 1: ONLINE PORTALS (Monday 8:00 AM)
 
 Submit simultaneously to all portals that accept online tips.
@@ -76,12 +121,21 @@ school money.
 Every claim is sourced from public records. I am available for an interview at your 
 convenience.
 
+The full evidence archive with cryptographic provenance is publicly available at:
+  https://git.primals.eco/publicRecord/detroit
+
+Anyone can clone it (git clone https://git.primals.eco/publicRecord/detroit.git).
+Every document has an immutable SHA-256 hash and timestamp. Deletions are visible
+in the git history. The repository is self-hosted on sovereign infrastructure — 
+no platform can take it down.
+
 Kevin Mok
 (517) 420-8938
 kevin@kevmok.com
 Signal preferred for sensitive communications
 
 Attachment: JOURNALIST_PACKET_SEP22.pdf (7 pages)
+Public Archive: https://git.primals.eco/publicRecord/detroit
 ```
 
 ---
