@@ -1588,7 +1588,10 @@ convicted felon employing a drug trafficker. This is not oversight. This is the 
   - **Treasurer:** JOSEPH HOLLAND JR — 1968 Severn Road, GPW 48236
   - **Director:** BRIAN BANKS — 1968 Severn Road, GPW 48236
 - **⚡ TWO CONVICTED FELONS RUN THIS NONPROFIT:** The entire "foundation" is controlled by exactly two people — both convicted felons — holding all four officer positions. Holland (drug conviction 2009) serves as both Secretary and Treasurer, providing zero financial oversight independence. Both list Banks' personal home as their address. There is no independent board governance whatsoever.
-- **Source:** LARA entity detail screenshot Aug 31 & Sep 14, 2026 (see `screenshots/lara/`)
+- **Articles of Incorporation (12/09/2024):** Signed by **Jehan Crump-Gibson** as "Attorney In Fact" on behalf of Brian Banks. Purpose stated: "To instill in youth skills necessary for careers in law or public service." Financing: "grants, government funding and donations." Non-stock, Directorship basis.
+- **2025 Annual Report:** Checked **"Yes"** to private foundation status — triggers stricter IRS rules (IRC §4940-4948) including self-dealing prohibitions (§4941) and 5% annual distribution requirements. Banks paying himself through this entity may violate private foundation self-dealing rules.
+- **2026 Annual Report (09/09/2026):** No changes to officers. Purpose expanded to generic "strengthening and supporting public charter schools."
+- **Source:** LARA entity detail screenshots Aug 31 & Sep 14, 2026 + downloaded PDF filings (see `screenshots/lara/`)
 
 ### Opportunities For All Michigan
 - **EIN:** 87-2342269
@@ -1736,7 +1739,7 @@ The suburbs are the manor house.**
 | # | Entity | Type | LARA/EIN | Agent/Officer | Status | Key Fact |
 |---|--------|------|----------|---------------|--------|----------|
 | 1 | Banks Strategy & Consultants LLC | LLC | LARA 802070120 | Banks | Active | Yancey paid $383.82 (2024) |
-| 2 | The Purpose Group LLC | CMO | LARA (Nov 2024) | Banks | Active | Takes $4.28M (72.67%) of school revenue |
+| 2 | The Purpose Group LLC | CMO | LARA 803295082 (Nov 2024) | Banks (agent) | Active (AR overdue 02/15/2026) | Takes $4.28M (72.67%) of school revenue. **Organized by Gary E. Perlmuter, Esq.** (Banks' attorney). Article V includes aggressive liability shield. |
 | 3 | Purpose Foundation | 501(c)(3) | EIN 33-3537910 / LARA 803294855 | Banks (President + sole Director), Holland Jr (Secretary + Treasurer) | Active (Dec 2024) | **Only 2 people hold all 4 positions — both convicted felons, both at 1968 Severn Rd** |
 | 4 | Purpose Charter Academy | Charter School | — | Banks (supt) | Active (Jul 2025) | DPSCD authorized; Miller = Board Chair |
 | 5 | MacDowell Preparatory Academy | Charter School | EIN 45-5238640, UEI Y2U3UFZ88M74 | Banks (supt) | Active | $967K deficit, 3% math, 0 employees on books |
@@ -1796,7 +1799,7 @@ The suburbs are the manor house.**
 
 ### 🔴 REMAINING OSINT GAPS — ENTITIES:
 - [x] Purpose Foundation: ✅ RESOLVED — Only 2 people: Banks (President/Director) + Holland Jr (Secretary/Treasurer). All at 1968 Severn Rd.
-- [ ] Purpose Group LLC: LARA pull for members/managers — entity detail shows "Member" management, no individuals listed
+- [x] Purpose Group LLC: ✅ PARTIALLY RESOLVED — Articles of Organization downloaded. Organized by Gary E. Perlmuter, Esq. Member-managed (Banks is sole member/agent). Aggressive liability shield in Article V.
 - [ ] OFA Michigan: LARA registration? IRS auto-revocation status?
 - [ ] The Inner Link LLC: LARA entity details
 - [ ] Promise Schools: did MI AG approve dissolution? (MCL 450.251)
@@ -1950,7 +1953,7 @@ The suburbs are the manor house.**
 | F2 | Banks BK 97-45020 (3rd BK) docket | PACER | **NOT YET PULLED** | 🔴 HIGH |
 | F3 | BMF docket 05-80955 (Welch) | PACER | **NOT YET PULLED** | 🟡 |
 | F4 | Purpose Foundation officers | LARA | ✅ **RESOLVED** — Banks (Pres/Dir) + Holland Jr (Sec/Treas) | ✅ |
-| F5 | Purpose Group LLC members | LARA | **Entity shows "Member" mgmt — need detail pull** | 🟡 |
+| F5 | Purpose Group LLC Articles | LARA | ✅ **RESOLVED** — Downloaded. Organized by Perlmuter. Banks sole member. | ✅ |
 | F6 | MacDowell Check Register 2024-25 | macdowellprep.com | **NEED KEVIN DOWNLOAD** | 🟡 |
 | F7 | ESP/CMO Contract | macdowellprep.com | **NEED KEVIN DOWNLOAD** | 🟡 |
 | ~~F8~~ | ~~ICHAT — Banks full criminal history~~ | MI ICHAT | **✅ PULLED Sep 20** — SID 2029469K, 6 pages, 9 convictions | ✅ DONE |

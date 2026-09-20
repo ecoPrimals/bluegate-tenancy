@@ -3,6 +3,46 @@
 
 ---
 
+## 🔥 CRITICAL FINDINGS FROM PDF FILINGS
+
+### NEW NAME: JEHAN CRUMP-GIBSON
+- Signed Purpose Foundation Articles of Incorporation as **"Attorney In Fact"** on behalf of Brian Banks
+- Filed December 4, 2024 (entity registered Dec 9, 2024)
+- **Who is this person?** Need OSINT — are they an actual attorney? Bar-admitted?
+
+### NEW NAME: GARY E. PERLMUTER, ESQ.
+- Signed The Purpose Group LLC Articles of Organization as **"Organizer"**
+- Filed November 1, 2024 (entity registered Nov 14, 2024)
+- Known: Gary Perlmuter is Banks' attorney — has his own bankruptcy history
+- Perlmuter organized the management company that takes 72.67% of school revenue
+
+### PURPOSE FOUNDATION — PRIVATE FOUNDATION
+- 2025 Annual Report checked **"Yes"** to: "Is the corporation a private foundation?"
+- Private foundations have stricter IRS rules (IRC §4940-4948) including:
+  - 5% annual distribution requirement
+  - Self-dealing prohibitions (IRC §4941) — Banks paying himself could violate this
+  - Excess business holdings rules
+  - No lobbying or political activity
+
+### PURPOSE FOUNDATION — STATED PURPOSE EVOLUTION
+- **Articles (Dec 2024):** "To instill in youth skills necessary for careers in law or public service"
+- **2025 AR (Dec 2025):** "raises funds and mobilizes resources to support Purpose Charter Academy and The Purpose Group's students and staff"
+- **2026 AR (Sep 2026):** "committed to strengthening and supporting public charter schools by providing financial resources"
+- Purpose has expanded from "law/public service youth skills" to generic "public charter school support" in under 2 years
+
+### PURPOSE GROUP LLC — LIABILITY SHIELD
+- Article V includes aggressive liability limitation:
+  - "NO MEMBER SHALL HAVE ANY LIABILITY TO THE COMPANY OR ITS MEMBERS FOR BREACH OF ANY DUTY"
+  - Only exceptions: unauthorized financial benefit, Section 308 liability, knowing violation of law, pre-effective acts
+- **Organized by Gary Perlmuter** — Banks' personal attorney set up the entity that takes the school's money
+
+### FINANCING PLAN (Purpose Foundation)
+- Articles state financing via: "grants, government funding and donations"
+- Non-stock, Directorship basis
+- No real property, no personal property at formation
+
+---
+
 ## SOURCE SCREENSHOTS (10 files)
 
 | File | Date | Content |
@@ -218,5 +258,50 @@ From the Individual Name search (Aug 31 screenshot), Banks appears on **9 entiti
 
 ---
 
+---
+
+## LARA PDF FILINGS ON DISK (15 files)
+
+*Source: Downloaded from LARA filing history pages, stored in `Documents\cases\evidence\banks-lara\`*
+*Copies now in `02-evidence\screenshots\lara\`*
+
+### Banks Strategy & Consultants LLC (9 PDFs)
+
+| File | Content | Key Detail |
+|------|---------|------------|
+| LARA_BANKS_STRATEGY_articles_endorsement_20170225.pdf | Articles of Organization | Filed 02/25/2017 |
+| LARA_BANKS_STRATEGY_annual_2018_agent.pdf | 2018 Annual Statement | Agent listed |
+| LARA_BANKS_STRATEGY_annual_2019_member.pdf | 2019 Annual Statement | Member listed |
+| LARA_BANKS_STRATEGY_annual_2020_manager.pdf | 2020 Annual Statement | Manager listed |
+| LARA_BANKS_STRATEGY_annual_2021_manager.pdf | 2021 Annual Statement | Manager listed |
+| LARA_BANKS_STRATEGY_annual_2022_member_LATE.pdf | 2022 Annual Statement | **LATE** — filed 04/10/2024 |
+| LARA_BANKS_STRATEGY_annual_2023_member_LATE.pdf | 2023 Annual Statement | **LATE** — filed 04/10/2024 |
+| LARA_BANKS_STRATEGY_annual_2024_member.pdf | 2024 Annual Statement | Filed 04/10/2024 (same day as restoration) |
+| LARA_BANKS_STRATEGY_annual_2025_self_20250721.pdf | 2025 Annual Statement | Filed 07/21/2025, self-signed |
+
+### Purpose Foundation (3 PDFs)
+
+| File | Content | Key Detail |
+|------|---------|------------|
+| LARA_PURPOSE_FOUNDATION_803294855_articles_20241209.pdf | Articles of Incorporation | Signed by **Jehan Crump-Gibson** as "Attorney In Fact" |
+| LARA_PURPOSE_FOUNDATION_803294855_annual_2025.pdf | 2025 Annual Report | **"Private foundation" = YES**. Purpose: support PCA + Purpose Group |
+| LARA_PURPOSE_FOUNDATION_803294855_annual_2026.pdf | 2026 Annual Report | Filed 09/09/2026. Same 2 officers. |
+
+### Purpose Group LLC (1 PDF)
+
+| File | Content | Key Detail |
+|------|---------|------------|
+| LARA_PURPOSE_GROUP_LLC_articles_20241114.pdf | Articles of Organization | Signed by **Gary E. Perlmuter, Esq.** as "Organizer". Aggressive liability shield in Article V. |
+
+### Other
+
+| File | Content |
+|------|---------|
+| LARA_search_results.pdf | LARA search results page |
+| LARA_profile_page.pdf | LARA profile page |
+
+---
+
 *Index created: September 20, 2026*
-*Sources: 10 LARA screenshots from Aug 30 – Sep 14, 2026*
+*Sources: 10 LARA screenshots + 15 LARA PDF filings from Aug 30 – Sep 14, 2026*
+*Also staged: COWLEY_DROP1_ATTACHMENTS, ELRICK_PRINT, PACKET_E_BANKS_LAWSUIT exhibits*
