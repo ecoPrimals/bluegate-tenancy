@@ -357,7 +357,7 @@ everything in this packet.** He has received a full evidence thumb drive.
 | Case | Court | Parties | Filed | Status | What It Proves |
 |------|-------|---------|-------|--------|----------------|
 | **2026-4301-CZ** | Ingham Circuit | Mok v. Smith, Smith, Smith, Smith (all 4) | Aug 2026 | **No answer filed by any defendant** | Civil conspiracy, assault, mail fraud, obstruction of service — the Smith family coordinated to evade legal process and protect Banks |
-| **2026-4349-CZ** | Ingham Circuit | Mok v. Banks | Aug 2026 | **No answer filed** | UPL — Banks denied parental access to PCA claiming to be a lawyer; exercised legal judgment while a convicted felon; civil conspiracy with the Smiths |
+| **2026-4349-CZ** | Ingham Circuit | Mok v. Banks | Aug 2026 | **No answer filed** | UPL — Banks denied parental access to PCA claiming to be a lawyer; exercised legal judgment while a convicted felon; civil conspiracy with the Smiths. **Originating incident:** DaSean Mitchell went to PCA to check on his daughter. Banks **blocked Mitchell from entering**, **intercepted the police escort Mitchell had brought**, and **refused to inform Mitchell whether his daughter was on the premises.** Banks then filed a retaliatory police report (GPW DPS #26-0909-0176) against Kevin Mok — who was **not even present** at the school. The man running a school under fraudulent credentials weaponized the police against the complainant's family for attempting to access a child's own school. |
 
 #### ALREADY FILED — Federal & State Complaints
 
@@ -487,6 +487,9 @@ everything in this packet.** He has received a full evidence thumb drive.
 | Dagnogo intervenes on PCA complaints | Structural conflict confirmed (DOE OIG, Court of Claims) |
 | Network members flee jurisdiction | Consciousness of guilt (FBI, USAO) |
 | No one responds to Ingham suits | **Defaults enter — findings of fact established as a matter of law** (all agencies) |
+| Local PD takes report from Banks but not from complainant's family | Institutional capture extends to local law enforcement (FBI) |
+
+**4. Local law enforcement is part of the pattern.** Banks filed a retaliatory police report (GPW DPS #26-0909-0176) against Kevin Mok — who was not present — after Banks blocked a father from entering his daughter's school and intercepted the father's police escort. Meanwhile, Leon Smith physically assaulted DaSean Mitchell on camera (Ring doorbell video, Sep 2, 2026). DaSean chose not to press charges at the scene to protect his children from witnessing an arrest. The assault video was emailed to DPD detectives. **No police report was filed against Leon. No action has been taken.** The network's man gets a police report filed on his behalf against someone not present; the family's assault victim gets silence. This is not oversight — it is the pattern operating at every level of government.
 
 **2. Default judgments are free evidence.** When Banks and the Smiths default (neither has answered in 30+ days), the court's findings of fact are established without contest. Your agencies can reference those findings — UPL, mail fraud, obstruction, civil conspiracy — as independently adjudicated facts.
 
@@ -1825,7 +1828,9 @@ The suburbs are the manor house.**
 
 4. **Physical Retaliation (Sep 2, 2026):** 12 days after the mail interception, Leon
    physically assaulted DaSean Mitchell at 20021 Dresden St. Captured on **Ring doorbell
-   camera.** Detroit Police Department Report **#26-0909-0176** filed.
+   camera.** DaSean chose not to press charges at the scene — an arrest in front of his
+   children was not in their interest. The assault video has been emailed to DPD detectives
+   at the relevant precinct. **No police report was filed against Leon. Their silence is noted.**
 
 ### Federal Violations:
 | Statute | Offense | Specific Conduct |
@@ -1850,7 +1855,7 @@ The suburbs are the manor house.**
 |------|-----------|------|
 | OIG Complaint Full Package | USPS OIG (#174517, #202990) | Aug 2026 |
 | OIG Supplement with Forgery Proof | USPS OIG (#208322) | Sep 17, 2026 |
-| Ring Doorbell Video + Keyframes | DPD (#26-0909-0176) | Sep 2, 2026 |
+| Ring Doorbell Video + Keyframes | Emailed to DPD detectives; no action taken | Sep 2, 2026 |
 | Signature Comparison Exhibits (B1-B3) | OIG + pending court filing | Compiled |
 | "Good Luck" Text Screenshots | OIG supplement | Sep 17, 2026 |
 | USPS Tracking 9589 — Leon DELIVERED confirmation | Evidence file | Aug 21, 2026 |
@@ -2049,7 +2054,7 @@ The suburbs are the manor house.**
 |---|----------|--------|--------|
 | B1 | OIG Complaint Full Package | USPS OIG #174517, #202990 | Filed |
 | B2 | OIG Supplement w/ Forgery Proof | USPS OIG #208322 | Filed Sep 17, 2026 |
-| B3 | Ring Doorbell Assault Video + Key Frames | DPD #26-0909-0176 | Captured |
+| B3 | Ring Doorbell Assault Video + Key Frames | Video emailed to DPD detectives; no action taken | Captured |
 | B4 | Signature Comparison Exhibits (B1-B3) | Wayne ROD vs. PS Form 3811 | Compiled |
 | B5 | Leon "Good Luck" Text Screenshots | Personal phone | Captured |
 | B6 | USPS Tracking 9589 — delivery confirmation | USPS | Captured |
@@ -2107,7 +2112,7 @@ The suburbs are the manor house.**
 | F6 | MacDowell Check Register 2024-25 | macdowellprep.com | **NEED KEVIN DOWNLOAD** | 🟡 |
 | F7 | ESP/CMO Contract | macdowellprep.com | **NEED KEVIN DOWNLOAD** | 🟡 |
 | ~~F8~~ | ~~ICHAT — Banks full criminal history~~ | MI ICHAT | **✅ PULLED Sep 20** — SID 2029469K, 6 pages, 9 convictions | ✅ DONE |
-| F9 | DPD Report #26-0909-0176 (assault) | 5th Precinct | **$10 cash** | 🔴 |
+| F9 | ~~DPD Report #26-0909-0176~~ | N/A | **REFRAMED — see below.** Report #26-0909-0176 was filed **BY Brian Banks AGAINST Kevin Mok** — a retaliatory filing by the man who (a) blocked DaSean Mitchell from entering his own daughter's school, (b) intercepted the police escort Mitchell had brought, and (c) refused to inform a father whether his daughter was on the premises. Despite Mok not being present at the school, Banks — the man running a school under fraudulent credentials — filed a police report on the complainant's brother. Mok declines to engage with a FOIA for a retaliatory filing and instead lists the report number publicly as evidence of the pattern. **Separately:** Leon Smith assaulted DaSean Mitchell on video (Ring doorbell, Sep 2, 2026). DaSean chose not to press charges at the scene to protect his children. Assault video emailed to DPD detectives. **No police report filed against Leon. No action taken on assault video. DPD detective silence = institutional complicity.** | ✅ REFRAMED |
 
 ---
 
