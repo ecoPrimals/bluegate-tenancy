@@ -130,8 +130,8 @@ PACER documents organized by case:
 - `PACER_FULL_MINING_REPORT_SEP19.md` — Contact/asset mining results
 - `BRYANT_V_MILLER_DEEP_ANALYSIS_SEP20.md` — Allied case analysis
 
-#### `02-evidence/pca-orientation/` — 2 files
-PCA orientation photos (IMG_5792, 5793).
+#### `02-evidence/pca-orientation/` — REMOVED (deduped)
+PCA orientation photos canonical in `filing-ready/exhibits/PACKET_E_BANKS_LAWSUIT/` as `O1_PCA_ORIENTATION_ARRIVAL.jpeg` and `O2_PCA_ORIENTATION_UNIFORM.jpeg`.
 
 #### `02-evidence/photos/` — 67 files
 Organized by date/event:
@@ -221,4 +221,6 @@ Utility scripts and tools.
 | LinkedIn PDFs | `_ARCHIVE/` (2 locations) | `filing-ready/exhibits/` | 2 | 17MB |
 | Image exhibits | `_ARCHIVE/` (3 locations) | `filing-ready/exhibits/` | 3 | 38MB |
 | OSINT briefs | `_ARCHIVE/` (4 locations) | `research/banks/` | 4 | ~0.1MB |
-| **Total** | | | **77** | **~63MB** |
+| PCA orientation | `pca-orientation/` | `filing-ready/exhibits/PACKET_E` (as O1/O2) | 2 | ~2MB |
+| PCA gala dupe | `screenshots-web/` | Same dir (PCA_black_tie kept) | 1 | ~0.1MB |
+| **Total** | | | **80** | **~65MB** |
