@@ -1,7 +1,7 @@
 # CASH FOR KIDS 2: OPERATION DETROIT PLANTATION
 # Federal Intelligence Packet — Full Network Map
 ## To: FBI Detroit, DEA Detroit, IRS CI Detroit, DOE OIG, USAO E.D. Mich., FinCEN, MI AG, USTP
-## From: Kevin Mok | (517) 420-8938
+## From: Kevin Mok | (586) 453-7233 | mokkevin@msu.edu
 ## Date: September 22, 2026
 
 ---
@@ -366,10 +366,36 @@ everything in this packet.** He has received a full evidence thumb drive.
 | **Sep 29** | PPO Hearing — Shayla Smith v. Kevin Mok | Ingham Circuit (Koenig) | Kevin's defense documents the retaliatory filing pattern. The exhibit package (Ring video, forged mail, OIG complaints, service costs, Facebook report) enters the public court record. If denied, PPO abuse becomes a counterclaim. |
 | **Oct 6-7** | **Default Judgment Motions** — Banks (4349) + Smiths (4301) | Ingham Circuit | **Neither defendant has answered.** Default establishes as findings of fact: Banks committed UPL, Smiths obstructed service, Leon committed mail fraud, Leon assaulted DaSean Mitchell. These become **collateral estoppel** in any subsequent proceeding. |
 | **Oct 9** | Custody Hearing — Mitchell v. Smith | Wayne County (Triplett) | DaSean's case. Kevin assists. Banks' UPL and the Smith family's coordination are relevant to custody fitness. Banks cannot appear as "counsel" because he is not one. |
-| **Oct 15** | **Federal § 1983 + Civil RICO** | **E.D. Michigan** | Names Banks, Miller, Yancey, A. Sabree, Ad. Sabree, E. Sabree, Dagnogo, Moreland, Stallworth in **personal capacity**. References Ingham defaults as predicate findings. Cites Bowles, Bryant, Fakhreddine, Belle, and Llewellyn-Jones. Every attorney in those existing cases becomes a de facto ally. **Your agencies will see your own defendants named in a private civil RICO complaint.** |
-| **Oct 15** | **Michigan Court of Claims** | Court of Claims (Lansing) | Names DPSCD, Ombudsman's Office, AG's Office, Wayne County Treasurer's Office in **official capacity**. Seeks injunctive relief: independent audit of PCA/MacDowell, removal of conflicted board members, review of Dagnogo appointment. **This is the institutional accountability track.** |
-| **Oct 16** | Courtesy copies to allied attorneys | N/A | Kavanaugh (Bowles), Bryant's counsel, and others receive Kevin's § 1983. They see the network map. They have professional interest in corroboration. |
-| **Oct 17** | Press notification | Elrick, Clutch Justice, WXYZ, Chalkbeat | Federal civil rights lawsuit against sitting judges — 17 days before Election Day. |
+| **Post-Oct 9** | **Federal § 1983 + Civil RICO** (planned) | **E.D. Michigan** | Names Banks, Miller, Yancey, A. Sabree, Ad. Sabree, E. Sabree, Dagnogo, Moreland, Stallworth in **personal capacity**. References Ingham defaults as predicate findings. Cites Bowles, Bryant, Fakhreddine, Belle, and Llewellyn-Jones. Every attorney in those existing cases becomes a de facto ally. **Your agencies will see your own defendants named in a private civil RICO complaint — unless you act first (see below).** |
+| **Post-Oct 9** | **Michigan Court of Claims** (planned) | Court of Claims (Lansing) | Names DPSCD, Ombudsman's Office, AG's Office, Wayne County Treasurer's Office in **official capacity**. Seeks injunctive relief: independent audit of PCA/MacDowell, removal of conflicted board members, review of Dagnogo appointment. **This is the institutional accountability track.** |
+| **Post-filing** | Courtesy copies to allied attorneys | N/A | Kavanaugh (Bowles), Bryant's counsel, and others receive Kevin's § 1983. They see the network map. They have professional interest in corroboration. |
+| **Post-filing** | Press notification | Elrick, Clutch Justice, WXYZ, Chalkbeat | Federal civil rights lawsuit against sitting judges — before Election Day. |
+
+> **⚠️ A NOTE TO FEDERAL PROSECUTORS:**
+>
+> I am a pro se litigant. I am also a former COIST analyst with an MS in Data
+> Science from Michigan State. I have the training to map this network and the
+> determination to litigate it. The § 1983 and civil RICO outlined above are
+> real — I have the complaint drafted and the filing fees ready.
+>
+> But I would rather your office take this than file it myself.
+>
+> A federal prosecutor has subpoena power, grand jury access, criminal RICO
+> (18 U.S.C. § 1962), wiretap authority, and the ability to freeze assets.
+> I have PACER, public records, and two autobiographies where the subjects
+> confessed their crimes in print. Your tools are better than mine.
+>
+> **If any agency reading this packet opens a formal investigation before I file,
+> I will cooperate fully as a complainant/witness.** I will share every document,
+> every transcript, every exhibit in my evidence archive. The Forgejo repository
+> at git.primals.eco/publicRecord/detroit is tamper-evident and timestamped.
+>
+> The window is before November 3. Two network judges are on the ballot. After
+> that, the institutional protection resets for 6 years.
+>
+> I am filing my state court actions regardless — those protect my rights and
+> DaSean Mitchell's children. But the RICO? That's yours if you want it.
+> The evidence is in this packet. The roadmap is above. The clock is ticking.
 
 #### WHY THIS MATTERS TO YOUR INVESTIGATION
 
