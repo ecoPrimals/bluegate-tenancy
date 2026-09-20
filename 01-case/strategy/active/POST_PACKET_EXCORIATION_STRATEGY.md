@@ -30,13 +30,49 @@ the network credibility. Without their names attached, the scheme doesn't work.
 
 ### Tier 2: Celebrity/Media Endorsers
 
-| Person | What They Did | Platform |
-|--------|---------------|----------|
-| **50 Cent / Curtis Jackson** | BMF TV series (Starz) — used the trademarked name, elevated the brand | National TV |
-| **Dave Hollister** | Performed at Banks' 2024 CBC Party (Grand Hyatt DC) | Eventbrite event — political fundraiser for convicted felon |
-| **Chubb Rock** | Performed at Banks' 2023 CBC Party (Grand Hyatt DC) | Same |
-| **Tweet** (R&B singer) | Performed at Banks' 2025 CBC After Glow Party | Same |
-| **DJ Jay Claxton** | Regular at Banks' CBC events | Same |
+| Person | What They Did | Platform | Approach |
+|--------|---------------|----------|----------|
+| **50 Cent / Curtis Jackson** | BMF TV series (Starz) — used the trademarked name, elevated the brand | National TV | **RESPECT.** Curtis came up hard and went legit. He gets a different conversation. See below. |
+| **Dave Hollister** | Performed at Banks' 2024 CBC Party (Grand Hyatt DC) | Eventbrite event — political fundraiser for convicted felon | Public — did you know who you were performing for? |
+| **Chubb Rock** | Performed at Banks' 2023 CBC Party (Grand Hyatt DC) | Same | Public |
+| **Tweet** (R&B singer) | Performed at Banks' 2025 CBC After Glow Party | Same | Public |
+| **DJ Jay Claxton** | Regular at Banks' CBC events | Same | Public |
+
+### ⚡ THE 50 CENT CONVERSATION — Respect, Not Attack
+
+Curtis Jackson is **not** the same as the others. He was a street-level dealer who took 9 bullets,
+went legit, built an empire, and uses his platform. He deserves a straight conversation, not an
+attack. The approach:
+
+**The Message:**
+> Curtis — I'm Kevin Mok, Army veteran. My brother DaSean served with me. His two young
+> daughters are enrolled at Purpose Charter Academy in Detroit — the school from the BMF
+> show you produced. The man running it is Brian Banks, Tonesa Welch's nephew through
+> their father OD Banks. He's a convicted felon with a fake law degree who's never been
+> admitted to the bar. His school has 3% math proficiency. He's paying himself $164K plus
+> $14K in gift cards from school funds. A convicted drug trafficker named Joseph Holland
+> manages his finances.
+>
+> The BMF brand that Corey Mills trademarked and you put on Starz? The same family is
+> using that brand recognition to run charter schools in Detroit that are failing Black
+> children. They're extracting millions from the same community BMF decimated with cocaine.
+> They wrote books glamorizing it. Neither Tonesa nor Banks named a single victim.
+>
+> You went legit. You built something real. These people are using the legitimacy you helped
+> create to cover for a new form of extraction against your people. DaSean's daughters
+> deserve better than 3% math proficiency from a school run by BMF's nephew.
+>
+> I'm not asking you to do anything specific. I'm telling you what your name is attached to.
+> You can reach me at (586) 453-7233.
+
+**Why 50 Cent Matters:**
+- He has 30M+ Instagram followers — one post changes everything
+- He's known for calling people out publicly when he learns he's been used
+- He already had a dispute with the Welch/Mills family over the BMF trademark
+- He knows what it means to come from the street and go legit — and he knows the
+  difference between real transformation and rebranding crime
+- If he learns that the BMF brand he elevated is being used to harm Detroit children,
+  his brand instinct will kick in — he won't want to be associated with that
 
 ### Tier 3: Political Endorsers / Honorary Hosts
 
@@ -84,23 +120,68 @@ the network credibility. Without their names attached, the scheme doesn't work.
 ## TRACK 2: MSU INSTITUTIONAL ACCOUNTABILITY — DEGREE REVOCATION
 
 ### Kevin Mok's Standing
-- **MSU alumnus** — degree holder, direct standing to complain about institutional reputation harm
+- **MSU alumnus** (M.S. Data Science) — degree holder, direct standing to complain about
+  institutional reputation harm
 - Banks' fraudulent use of "MSU College of Law, J.D." harms every MSU Law graduate
 - Kevin's own professional credentials (security clearance, federal work) are devalued when
   the same institution's name appears on a convicted felon's fraudulent credential claims
+- As a Spartan, watching MSU Law produce a network that captured Detroit's courts is personal
 
-### The MSU Law Connection Map
+### ⚡ THE MSU COLLEGE OF LAW PIPELINE TO CAPTURED COURTS
+
+Three of the network's key actors are MSU College of Law graduates. Two were **classmates.**
+One became a judge providing cover for the other's credential fraud:
+
+| Person | MSU Law Year | BLSA? | Bar Admitted? | Current Role | Problem |
+|--------|-------------|-------|---------------|-------------|---------|
+| **Judge Cylenthia Miller** | **JD 1996** (cum laude) | Unknown | **Yes** (MI 1996, AR 1997) | Wayne 3rd Circuit, PCA Board Chair | Banks' "mentor" — LinkedIn post: "I am so honored to serve as Chairperson... Way to lead, Brian Banks, J.D., Ph.D.!" A sitting judge publicly endorsing a fraudulent credential from her own law school. |
+| **Judge Aliyah Sabree** | **JD 2010** | **Yes — Executive Board** | **Yes** (MI, practicing) | 36th District → 3rd Circuit (Whitmer 2025 appt) | Banks' **CLASSMATE**. Same year, same BLSA chapter. She was on the executive board while he was a member. She passed the bar. He didn't. She now sits on the bench and has never reported his fraud. |
+| **Brian Banks** | **JD ~2010** (LEO Program) | **Yes — member** | **NO — NEVER ADMITTED** | Charter school superintendent using "J.D." everywhere | Admitted via LEO Program (conditional). Got a D in Contracts. Denied by Character & Fitness. Uses MSU's credential fraudulently for 14+ years. |
+
+**THE CLASSMATE PROBLEM:** Sabree and Banks sat in the same classrooms, joined the same
+BLSA chapter, and took the same bar exam. She passed and became a prosecutor and then a judge.
+He failed Character & Fitness and became a fraud. She has known for **16 years** that her classmate
+was not admitted to the bar — and said nothing while he used "J.D." to run for office, operate schools,
+and publish a book. Under MRPC 8.3, every lawyer who knows of another's professional misconduct
+**shall** report it. Sabree is not merely a classmate who looked the other way — she is a judge who
+violated her reporting obligation.
+
+**THE MENTOR PROBLEM:** Miller (class of 1996) mentored Banks while he was a student and after.
+She is now PCA Board Chair. She publicly called him "Brian Banks, J.D., Ph.D." — amplifying the
+fraud from MSU's own credential — while serving as a judge. She KNOWS he was never admitted
+because she mentored him through the process. Her endorsement of the fake J.D. is an MSU Law
+graduate actively enabling another MSU Law graduate's credential fraud.
+
+**THE BAKER COLLEGE NEXUS:** Both Miller and Banks were adjunct professors at Baker College.
+Miller taught Criminal Justice and Humanities at Baker College Allen Park (since 2012) and
+Jackson (since 2018). Banks taught Criminal Justice at Baker College — as a convicted felon
+with a fake J.D. who was never admitted to the bar. **They were colleagues at the same institution,
+teaching in the same department.** Miller — a sitting judge and MSU Law cum laude graduate —
+watched her mentee teach criminal justice under fraudulent credentials at the same college where
+she taught, and said nothing.
+
+### Additional MSU Law Connection Map
 
 | Person | MSU Connection | Current Problem |
 |--------|----------------|-----------------|
-| **Brian Banks** | MSU College of Law (JD, ~2010) via LEO Program | Uses "J.D." everywhere despite NEVER being admitted to any bar. Published a book, ran for office, operates two schools — all branded with MSU's credential. |
 | **Dean Connell Alsup** | Dean, MSU College of Law | Personally admitted Banks via LEO Program, hooded him at graduation. Was he aware of the felonies? (Banks says yes — Alsup reviewed his application.) |
 | **Mary Ferguson** | Director of Diversity Services, MSU College of Law | Recruited Banks and his friend Roeiah, set up the meeting with Dean Alsup |
 | **Rebecca Fadel, J.D.** | MSU Law alumna (implied by "J.D.") | Banks' legislative staff — thanked in acknowledgments. MSU Law alum working for a felon who fraudulently uses the same credential |
 | **Kyle Giallonardo, J.D.** | MSU Law alumnus (implied) | Same — legislative staff |
 | **Brian Schmidtke, Esq.** | MSU Law alumnus (implied) | Same — legislative staff |
-| **Judge Vonda Evans** | Present at Banks' law school graduation | 21-year mentor relationship; retired judge who endorsed Banks' credential fraud |
+| **Judge Vonda Evans** | Present at Banks' law school graduation (Cooley alum herself) | 21-year mentor relationship; retired judge who endorsed Banks' credential fraud |
 | **Walden University** | Banks' PhD (#12627) | Dissertation cover page lists "JD, Michigan State University College of Law, 2010" — **academic fraud in a published doctoral work** that amplifies the MSU credential fraud |
+
+### Banks as a Student — The Record Speaks
+
+From Banks' own book:
+- Admitted via **LEO Program** (conditional — for students who "need an extra push")
+- Got a **D in Contracts** — had to beg Professor Mulligan for a grade change
+- Needed extensive remediation from **Dean Alsup** during the program
+- Called **Judge Vonda Evans** crying about his grades
+- After graduation: **denied bar admission by Character & Fitness**
+- He doesn't demonstrate legal knowledge in any public statement — he doesn't know the law
+  because he never practiced it. He uses the credential as a brand, not a competence.
 
 ### Grounds for MSU Action
 
@@ -190,15 +271,69 @@ MSU Alumnus | (586) 453-7233 | mokkevin@msu.edu
 
 ---
 
-## TRACK 3: ADDITIONAL INSTITUTIONAL COMPLAINTS
+## TRACK 3: BAKER COLLEGE ACCREDITATION CHALLENGE
+
+Baker College is not a minor player — it is a nexus point in the network:
+
+**Baker College Faculty from the Banks Network:**
+| Person | Role at Baker | Period | Problem |
+|--------|--------------|--------|---------|
+| **Judge Cylenthia Miller** | Adjunct Professor, Criminal Justice + Humanities | Allen Park (2012–2020), Jackson (2018+) | Sitting judge teaching at the same institution as Banks while providing cover for his credential fraud |
+| **Brian Banks** | Adjunct Professor, Criminal Justice | Unknown dates (pre-2012 per his book) | Convicted felon with fake J.D. teaching **criminal justice** to college students. Never admitted to the bar. Teaching a subject he was convicted of violating. |
+
+**Two members of the same network taught at the same college in the same department.**
+Miller — a cum laude MSU Law graduate and sitting judge — was colleagues with Banks —
+a convicted felon she mentored who was never admitted to the bar. Neither Baker College
+nor Miller flagged that a person with fraudulent credentials was teaching criminal justice.
+
+### Accreditation Body: HLC (Higher Learning Commission)
+
+Baker College is accredited by the **Higher Learning Commission (HLC)**, the regional
+accreditor for institutions in the North Central region. HLC standards require:
+
+- **Criterion 2 (Integrity):** "The institution operates with integrity in its financial,
+  academic, human resources, and auxiliary functions."
+- **Criterion 3 (Teaching & Learning):** "The institution provides quality education,
+  wherever and however its offerings are delivered." This includes verification of
+  faculty credentials.
+- **Core Component 3.C:** "The institution has the faculty and staff needed for effective,
+  high-quality programs and student services." Faculty must have "appropriate
+  qualifications" for the courses they teach.
+
+### The Complaint to HLC:
+
+Baker College employed an adjunct professor of Criminal Justice who:
+1. Was a **convicted felon** (multiple felonies, including false statements)
+2. Claimed "J.D." credentials he was **never entitled to use** (denied bar admission)
+3. Was teaching **Criminal Justice** — the very system he was convicted of defrauding
+4. Was **simultaneously** on the faculty with a sitting judge (Miller) who knew of his
+   criminal record and fraudulent credentials and failed to report either to Baker
+   or to the State Bar
+
+**If Baker's credential verification process failed to catch a convicted felon teaching
+criminal justice under a fake law degree, what other faculty credentials have they
+failed to verify?** This is a systemic quality assurance failure that threatens
+Baker's HLC accreditation.
+
+### Execution:
+| When | Action |
+|------|--------|
+| **Post-packet (Oct 1)** | Formal complaint to HLC: hlcommission.org/complaints |
+| **Oct 1** | Letter to Baker College President and Provost |
+| **Oct 15** | Follow-up with HLC; concurrent media inquiry to education reporters |
+| **Ongoing** | Monitor Baker's response and any faculty credential audits |
+
+---
+
+## TRACK 4: ADDITIONAL INSTITUTIONAL COMPLAINTS
 
 | Institution | Target | Complaint |
 |-------------|--------|-----------|
-| **Baker College** | Banks was adjunct professor teaching criminal justice **as a convicted felon without bar admission** | Did Baker verify his credentials? Was he employed under the "J.D." misrepresentation? |
-| **Walden University** | Dissertation #12627 | Academic fraud — "JD" credential on cover page of doctoral work |
-| **NCSC (National Charter Schools Conference)** | Banks presented at conferences | Conference bios listed "Juris Doctor" — NCSC amplified the fraud |
-| **BLSA (Black Law Students Association)** | Banks was VP at MSU Law chapter; returned to speak | BLSA gave platform to a graduate who used the credential fraudulently |
-| **Amazon** | "It Had 2 Happen" by "Brian Banks, J.D." — ISBN 173575403X | Book sold under fraudulent professional credentials |
+| **Walden University** | Dissertation #12627 | Academic fraud — "JD, Michigan State University College of Law, 2010" on cover page of doctoral work. If Walden revokes the PhD, Banks loses BOTH "J.D." and "Dr." designations. |
+| **NCSC (National Charter Schools Conference)** | Banks presented at NCSC25 | Conference bios listed "Juris Doctor degree" — NCSC amplified the fraud to the national charter school community |
+| **BLSA (Black Law Students Association)** | Banks was VP at MSU Law chapter; returned to speak at MSU Law BLSA | BLSA gave platform to a graduate who used the credential fraudulently. His most recent speaking engagement at MSU Law BLSA is documented in his book's final chapter. |
+| **Amazon** | "It Had 2 Happen" by "Brian Banks, J.D." — ISBN 173575403X | Book sold under fraudulent professional credentials — request metadata correction or removal of "J.D." from author designation |
+| **LinkedIn** | Profile lists "Brian Banks, J.D., Ph.D." | Report as fraudulent professional credential claim |
 
 ---
 
