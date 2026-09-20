@@ -544,7 +544,7 @@ everything in this packet.** He has received a full evidence thumb drive.
 - **Feb 6, 2017:** Resigned immediately, pled guilty to misdemeanor false statement (felonies dropped). **By Feb 8** — 2 days later — was sending emails for his PAC fundraiser. Ticket prices: $50-$5,000.
 - **Feb 16, 2017:** Gov. Snyder called special election. Both Governor + SOS ruled Banks **ineligible** to run for his own seat.
 - **Succession chain:** Banks' HD-1 seat went to **Tenisha Yancey** (now MacDowell Board Chair, 36th District Court judge). Banks groomed his replacement, who is now one of his institutional protectors.
-- **2018:** Ran for State Senate (2nd District, Bert Johnson's seat after Johnson's federal indictment for corruption). Lost.
+- **2018:** Ran for State Senate (2nd District) — trying to fill the seat of **Sen. Bert Johnson (D-Highland Park)**, who was **federally indicted Apr 2017** for conspiracy and theft ($23K ghost employee scheme). FBI cooperating witness was **Glynis Thornton** — a DPS vendor who had already pled guilty to paying **kickbacks to a Detroit school principal** in the DPS/EAA corruption probe. Johnson pled guilty Mar 2, 2018, sentenced to 90 days. **Banks consistently seeks to fill seats vacated by indicted/convicted officials.** Banks lost to Adam Hollier (25.1%) and Abraham Aiyash (20.9%).
 - **2022:** Ran for Wayne County Commission (District 1). Lost to Tim Killeen 61.6%-38.1%.
 
 **TOTALS:**
@@ -1277,9 +1277,9 @@ All three won their seats in the **same November 2022 election** (Sabree and Yan
 Three core network actors are **MSU College of Law** graduates:
 | Person | MSU Law Year | Bar Status | Problem |
 |--------|-------------|------------|---------|
-| **Judge Miller** | JD 1996 (cum laude) | Admitted MI 1996 | Banks' "mentor." Publicly endorsed "Brian Banks, J.D., Ph.D." while PCA Board Chair. |
+| **Judge Miller** | JD 1996 (cum laude) | Admitted MI 1996 | Banks' "mentor." Publicly endorsed "Brian Banks, J.D., Ph.D." while PCA Board Chair. **⚡ 2012 quote (novilaw.com):** *"This is exactly the kind of person we want people to be, when they have made these mistakes. He's a poster child for what you want people to do. It becomes evident that this is a changed person."* — said about Banks while he was running under fraudulent legal credentials she knew were false. |
 | **Judge Aliyah Sabree** | JD 2010 | Admitted MI | Banks' **classmate** — same year, same BLSA chapter. She was on BLSA Executive Board. Never reported his C&F denial per MRPC 8.3. |
-| **Brian Banks** | JD ~2010 (LEO Program) | **NEVER ADMITTED** | Got a D in Contracts. Denied by C&F. Uses MSU credential fraudulently for 14+ years. |
+| **Brian Banks** | JD ~2010 (LEO Program) | **NEVER ADMITTED** | Got a D in Contracts. Denied by C&F. Uses MSU credential fraudulently for 14+ years. **On Mike Morse Law podcast, Banks confirmed on tape:** "Michigan lawyers have to go through a process called 'character and fitness' where they're vetted... Because of Brian's history, they would not let him be a licensed attorney in the state." Host asks "When are you giving it another shot?" — implying he hasn't given up. **Wayne County Sheriff Benny Napoleon endorsed Banks in 2012** believing he was a practicing attorney: "He's shocked. He was led to believe he was a practicing attorney, which would have required him to pass a character and fitness." (HuffPost, 2012) |
 
 **Both Miller and Banks were adjunct professors at Baker College** (Criminal Justice dept).
 Miller taught at Allen Park from **Aug 2012 – Jun 2020** (per LinkedIn: "7 years 10 months,"
@@ -1934,7 +1934,7 @@ The suburbs are the manor house.**
 ### Dissolved / Zombie Entities:
 | # | Entity | Type | EIN | Status | Key Fact |
 |---|--------|------|-----|--------|----------|
-| 22 | American Promise Schools / Promise Schools | 501(c)(3) | EIN 46-4341453 | **Zombie** — final 990 NOT filed as terminated; $829K net assets, $1.8M cash on last filing | **Saul Green** (former US Attorney, MIEDC) was Treasurer/Director from founding through dissolution. $1.2M "federal income taxes" liability on a 501(c)(3). CEO Erica Robertson paid $245K. Prepared by **Gregory Terrell & Company** (CPA, 613 Abbott Ste 320, Detroit 48226). Also managed **JRLA** and **Voyageur Academy**. |
+| 22 | American Promise Schools / Promise Schools | 501(c)(3) | EIN 46-4341453 | **Zombie** — final 990 NOT filed as terminated; $829K net assets, $1.8M cash on last filing. Retirement plan terminated (2021 Form 5500). | **Saul A. Green** — **former U.S. Attorney, E.D. Michigan (1994-2001, appointed by Clinton)**. First African American USAO in MI history. Currently Of Counsel at **Miller Canfield** (Detroit). Previously Detroit Deputy Mayor (2008-2011). Board member/Director since 2014 → Vice Chair → Treasurer. Also: Vera Institute, Common Justice, NAACP Life Member. UMich BA (1969) + UMich Law (1972). **Green oversaw Promise Schools during the period when Alexis Ramsey pushed Banks into the system.** CEO Erica Robertson paid $245K. $1.2M "federal income taxes" liability on a 501(c)(3). Prepared by **Gregory Terrell & Company** (CPA, 613 Abbott Ste 320, Detroit 48226). Also managed **JRLA** and **Voyageur Academy**. |
 
 ### ADDITIONAL BANKS LARA ENTITIES (from Individual Name search — 9 total results)
 
