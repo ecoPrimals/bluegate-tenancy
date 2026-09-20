@@ -567,6 +567,122 @@ Baker's HLC accreditation.
 
 ---
 
+---
+
+## TRACK 5: PUBLIC EVIDENCE LIBRARY — git.primals.eco/publicRecord/detroit
+
+### Architecture: Forgejo Backend + Public Website Frontend
+
+The Forgejo repository is the **tamper-proof, cryptographically-timestamped backend**.
+Every commit hash proves when each document was published. Every push proves the sequence
+of discovery. This is the evidentiary spine.
+
+The **public website** (hosted on ecoPrimals infrastructure) is the **SEO-optimized,
+human-readable front door**. It's what Google indexes. It's what journalists link.
+It's what fans find. It's what other harmed parties use to validate their own experiences.
+
+```
+┌─────────────────────────────────────────────────┐
+│       git.primals.eco/publicRecord/detroit       │
+│       (Forgejo — tamper-proof, git-signed)        │
+│                                                   │
+│  /filings/          — redacted federal packet     │
+│  /evidence/         — public-record exhibits      │
+│  /correspondence/   — attorney notices, demands   │
+│  /open-letters/     — the Open Letter Series      │
+│  /book-analysis/    — zero victims, zero remorse  │
+│  /network-map/      — endorser + power maps       │
+│  /damages/          — analysis framework          │
+│  /timeline/         — chronological event log     │
+└───────────────┬─────────────────────────────────┘
+                │ git pull / webhook
+                ▼
+┌─────────────────────────────────────────────────┐
+│    detroit.primals.eco (Public Website)           │
+│    (SEO-optimized, static site, ecoPrimals host)  │
+│                                                   │
+│  HOME:   "Cash for Kids 2: Operation Detroit      │
+│           Plantation — A Public Record"            │
+│                                                   │
+│  /open-letters/                                   │
+│    ├── to-curtis-jackson.html     ← SEO target    │
+│    ├── to-vivica-fox.html         ← SEO target    │
+│    ├── to-congresswoman-dingell.html              │
+│    ├── to-congresswoman-tlaib.html                │
+│    ├── to-donovan-mckinney.html                   │
+│    ├── to-kensington-publishing.html              │
+│    ├── to-msu-college-of-law.html                 │
+│    ├── to-baker-college-hlc.html                  │
+│    └── to-walden-university.html                  │
+│                                                   │
+│  /evidence/   — same structure, browsable          │
+│  /network/    — interactive power map              │
+│  /timeline/   — scrollable chronology              │
+│  /about/      — Kevin's background, DaSean's story │
+│  /validate/   — "verify everything yourself" links │
+└─────────────────────────────────────────────────┘
+```
+
+### The Open Letter Series
+
+Every staged communication (Track 1-4) gets published as an open letter on the public
+site **after it is sent to the recipient**. The sequence:
+
+1. **Send** the letter privately (DM, email, certified mail, congressional contact form)
+2. **Wait 72 hours** for response
+3. **Publish** the letter on the website as an "Open Letter" with a note:
+   "This letter was sent to [recipient] on [date] via [method]. As of [publish date],
+   no response has been received."
+4. If they DO respond: publish the response alongside, in full, for public record
+
+This means:
+- **50 Cent fans** searching "50 Cent BMF Detroit" or "Curtis Jackson BMF school" find the letter
+- **Vivica Fox fans** searching "Vivica Fox Tonesa Welch" find the letter
+- **Detroit parents** searching "Purpose Charter Academy" find the evidence library
+- **Journalists** searching any combination of names find sourced, timestamped material
+- **Other harmed parties** find a validated template for their own complaints
+- **Federal agents** find a public-facing version of the same packet they received
+
+### SEO Target Keywords (Dev Team Implements)
+
+| Page | Primary Keywords | Long-Tail Targets |
+|------|-----------------|-------------------|
+| Home | "Purpose Charter Academy Detroit", "Brian Banks Detroit schools" | "who runs Purpose Charter Academy", "Brian Banks convicted felon school" |
+| 50 Cent Letter | "50 Cent BMF Detroit school", "Curtis Jackson BMF family" | "BMF show school Detroit", "50 Cent BMF kids" |
+| Fox Letter | "Vivica Fox Tonesa Welch book", "Black Mafia Queen review" | "Vivica Fox foreword BMF", "Tonesa Welch victims" |
+| Dingell/Tlaib | "Congressional Black Caucus Brian Banks" | "CBC party Detroit convicted felon" |
+| McKinney | "Donovan McKinney MI-13 Brian Banks" | "McKinney CBC reception" |
+| MSU Letter | "MSU Law Brian Banks JD", "Michigan State law degree fraud" | "MSU College of Law credential fraud" |
+| Baker/HLC | "Baker College accreditation Brian Banks" | "HLC complaint Baker College" |
+| Evidence | "MacDowell Preparatory Academy Detroit" | "Joseph Holland drug trafficker charter school" |
+| Network Map | "Detroit charter school judges" | "Cylenthia Miller PCA Board" |
+| Book Analysis | "BMF book no victims", "It Had 2 Happen Brian Banks" | "Tonesa Welch zero accountability" |
+
+### What Makes This Different from a Blog
+
+1. **Git provenance**: Every document has a cryptographic hash. Tamper-evident.
+2. **Structured data**: Not opinion — sourced facts with public-record citations
+3. **Open source**: Anyone can clone the repo and verify independently
+4. **Litigation-grade**: The same material sent to federal agencies, now public
+5. **Self-updating**: New filings, responses, and developments get committed and auto-published
+6. **No editorializing**: The letters speak for themselves. The evidence speaks for itself.
+   Kevin's words are direct, cited, and verifiable. Not a hit piece — a public record.
+
+### Cross-Pollination: Public Site ↔ Federal Packet
+
+The public site and federal packet strengthen each other:
+
+| Direction | What Flows | Why It Matters |
+|-----------|-----------|----------------|
+| **Fed → Public** | Redacted packet sections, evidence index, network map | Public can validate what feds received. Pressure to act. |
+| **Public → Fed** | Open letters, responses (or non-responses), media coverage, new tips from harmed parties | Feds see the network reacting. New witnesses come forward. Political pressure builds. |
+| **Public → Harmed Parties** | Template complaints, evidence library, "validate yourself" links | Detroit parents, other litigants, other schools discover they're not alone |
+| **Harmed Parties → Public** | Their own stories, filed via contact form or Forgejo issue | Builds the case. Each new story is a new witness for feds. |
+| **Public → Media** | Pre-packaged, sourced, SEO-indexed story angles | Journalists get everything they need to run a story without FOIA delays |
+
+---
+
 *Prepared: September 20, 2026*
 *Execute: Post-federal-packet delivery (earliest Oct 1)*
 *"Every person who lent their name to this network chose the network over the community. They get named."*
+*"Every fact is cited. Every document is timestamped. Every letter is open. Verify everything."*
