@@ -94,6 +94,15 @@ detroit.primals.eco/
 │   ├── rod.html                — how to search Wayne County ROD
 │   └── transparency.html       — how to search campaign finance records
 │
+├── /wronged/                   WRONGED PARTIES REGISTER
+│   ├── index.html              — master list: institutions + individuals believed harmed by association
+│   ├── institutions/           — Pahara, NCC, Walden, MSU, Baker/HLC
+│   ├── individuals/            — Hutchings, Reed-Hendon, others
+│   └── methodology.html        — "assume good faith, reclassify with evidence, git tracks everything"
+│   NOTE: Default posture = wronged. If evidence shows active participation, page is updated.
+│         Git history preserves original assumption + reclassification reason permanently.
+│         Self-sorting mechanism: clean actors investigate and distance. Dirty ones stay silent.
+│
 ├── /contact/                   FOR HARMED PARTIES + MEDIA
 │   └── index.html              — secure contact form, PGP key option
 │
