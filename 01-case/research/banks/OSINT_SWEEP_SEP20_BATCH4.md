@@ -26,7 +26,20 @@
 |---------|------|---------------------|
 | **Knox** (first name TBD) | President, Detroit Leaders | Duggan's former ethics board appointee |
 | **Damian Mitchell** | Officer | District 3 candidate for Detroit Board of Police Commissioners |
-| **Kenneth Daniels** | Officer, former State Rep | **Charged in 2014 with helping buy a Mercedes-Benz for a convicted drug dealer** |
+| **Kenneth Robert Daniels** | Officer, former State Rep (Dist 5, 1999-2004) | **CONVICTED in federal court May 2014.** Structured $19K in financial transactions for drug kingpin **Carlos Powell** to buy a Mercedes. Powell operation: $21M laundered, 12kg cocaine, 30kg heroin, 1000 lbs marijuana. DEA press release confirms. **Sentenced: 1 year federal prison (Sep 2014).** Also served on Detroit Board of Education; appointed by **Kwame Kilpatrick** to Detroit Water & Sewerage Dept board. Ran for State Senate 2010 — lost to **Bert Johnson** (later indicted for ghost employees; same seat Banks tried to run for). |
+
+### Carlos Powell Drug Operation (Kenneth Daniels' Principal)
+- **Carlos and Eric Powell** — brothers who ran massive Detroit drug ring (2006-2010)
+- $21 million in cash seized (Jun-Nov 2010 alone)
+- 12 kg cocaine, 30 kg heroin, 1,000 lbs marijuana
+- Luxury fleet seized: Rolls Royce, 2 Bentleys, Ferrari, 4 Mercedes, Range Rover, 2 boats
+- 8 properties in Michigan and Georgia ($750K+)
+- Jewelry appraised at $800K+
+- Carlos, Eric Powell, and Earnest Proge Jr. **fled before verdict** — bench warrants issued
+- **Both Powell brothers sentenced to LIFE** (Oct 2014)
+- Judge: Stephen Murphy, E.D. Michigan
+- DEA case: dea.gov/press-releases/2014/05/12
+- **⚡ PATTERN: A former State Rep convicted of structuring transactions for a drug ring is now an officer of the dark money group that pushed Latisha Johnson onto Banks' PCA Board.**
 
 ### Donors to Save Detroit Jobs (2016)
 - Blue Cross Blue Shield of Michigan
