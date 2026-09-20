@@ -399,17 +399,34 @@ everything in this packet.** He has received a full evidence thumb drive.
 >
 > **It is exhausting. It is resource-intensive. And it is unsustainable.**
 >
-> I have the training to map this network. The Army taught me to build a
-> picture from partial data and brief it to decision-makers. Data science
-> gave me graph theory and network analysis. Five years in a BSL2 lab taught
-> me to trace contamination to its source. The methodology is identical
-> whether the subject is microbial, computational, or institutional.
+> But I need you to sit with what that means for a moment.
 >
-> But I am one person with PACER access, public records, and two books where
-> the subjects bragged about their crimes. **You have subpoena power, grand
-> jury access, criminal RICO (18 U.S.C. § 1962), wiretap authority, and the
-> ability to freeze assets.** Your tools are better than mine. This is better
-> for everyone — including me — if your office takes it.
+> One person — pro se, pro bono, in under a month — produced the document
+> you are reading. One person mapped the enterprise, cross-referenced the
+> court records, transcribed the books, traced the money flows, identified
+> the predicate acts, and delivered this packet to eight federal agencies
+> simultaneously. I did this with PACER, public records, and two books
+> where the subjects bragged about their crimes.
+>
+> **This network operated for 14 years across your jurisdictions.**
+> Every name in this packet has been in your systems. Banks has been in
+> news articles since 2012. Holland has been in MDOC since 2010. The Sabrees
+> have been in your court since 2019. Welch has been in your case files since
+> 2005. The campaign finance referrals have been on the AG's desk since 2023.
+> The school financials have been public on a website. The books are on Amazon.
+>
+> If one civilian with no subpoena power, no badge, and no budget could
+> connect all of this in 24 days — what does that tell you about what your
+> agencies could find with the tools you actually have?
+>
+> I am not saying this to embarrass anyone. I am saying it because the
+> network's survival depends on your silos. This document breaks the silo.
+> Now it's your turn.
+>
+> **You have subpoena power, grand jury access, criminal RICO
+> (18 U.S.C. § 1962), wiretap authority, and the ability to freeze assets.**
+> Your tools are better than mine. This is better for everyone — including
+> me — if your office takes it.
 >
 > The § 1983 and civil RICO outlined above are real. I have the complaints
 > drafted and the filing fees ready. I will file them if no agency acts.
