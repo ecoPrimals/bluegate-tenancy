@@ -23,7 +23,7 @@ the network credibility. Without their names attached, the scheme doesn't work.
 
 | Person | What They Did | Platform | Why It Matters |
 |--------|---------------|----------|----------------|
-| **Vivica A. Fox** | Wrote foreword for Tonesa Welch's BMF book, calling her "a beacon of hope and inspiration" | Kensington/Dafina (major NYC publisher), March 2026 | A-list celebrity lending her name to glamorize a convicted federal drug money launderer. Fox's foreword never mentions a single victim. She called a woman who helped run a quarter-billion-dollar cocaine empire "inspiring." |
+| **Vivica A. Fox** | Wrote foreword for Tonesa Welch's BMF book AND **directed "First Lady of BMF: The Tonesa Welch Story" (BET+)** — NAACP Image Award nomination for Outstanding Directing | Kensington/Dafina (March 2026) + BET+ film | Not just an endorser — she **directed the dramatization**. Fox turned a convicted drug money launderer's story into award-nominated entertainment. Neither the foreword nor the film mentions a single victim. |
 | **Judge Denise Langford Morris** (ret) | Wrote foreword for Banks' "It Had 2 Happen" — a book branded "Brian Banks, J.D." | True Vine Publishing, 2020 | The SENTENCING JUDGE who gave Banks probation for multiple felonies, then mentored him, then endorsed his book that fraudulently uses a legal credential. She KNEW he was never admitted to the bar. |
 | **Kensington Publishing Corp** | Published Welch's book, 900 Third Ave, New York NY 10022 | Major publisher | Published a convicted drug money launderer's glamorized memoir. Did they verify the "Dr." credential? Did their legal team review for Son of Sam implications? |
 | **True Vine Publishing** | Published Banks' book with "J.D." on every page | Small press | Published a book with fraudulent professional credentials on the cover, copyright page, and bio |
@@ -151,8 +151,16 @@ U.S. Army Veteran | COIST Analyst | Sandia Fellow | M.S. Data Science, MSU
 - The dual voice (Curtis/50) is honest: Kevin doesn't know his music, Kevin knows his story
 - DaSean's daughters make it personal in a way that bypasses celebrity handlers
 
-**Delivery:** DM via Instagram (public account), plus attempt to reach G-Unit Film & Television
-management. Include a link to the Forgejo public record for verification.
+**Delivery Channels (Confirmed Sep 20):**
+1. **Instagram DM** — 50 Cent's public account (30M+ followers)
+2. **G-Unit Film & Television** — 264 W. 40th Street, 15th Floor, New York, NY 10018
+   - Email: akurian@gunitfilmandtv.com
+   - Head of Development: Matthew Stein
+3. **General Counsel Steve Savva** — serves as GC for Curtis Jackson and all G-Unit entities.
+   Savva is also a member of the Association of Former Intelligence Officers (AFIO) —
+   Kevin's Army intelligence background may resonate.
+4. **Publicist Amanda Ruisi** — AKR Public Relations
+5. Include Forgejo link (git.primals.eco/publicRecord/detroit) for verification.
 
 ### Tier 3: Political Endorsers / Honorary Hosts
 
@@ -194,13 +202,27 @@ management. Include a link to the Forgejo public record for verification.
 
 ### STAGED LETTER: VIVICA A. FOX
 
-**Delivery:** Public social media (Instagram/X), plus letter to her management/publicist
+**Delivery Channels (Confirmed Sep 20):**
+1. **Agent:** Innovative Artists Agency — Brian Sacripanti, Jonathan Howard, Keionah Lee, Rob Cassandro
+   1505 10th St., Santa Monica, CA 90401
+2. **Manager:** Foxy Brown Productions — Darren Bond, PO Box 3538, Granada Hills, CA 91394
+   Phone: 818-280-6912, Email: tiberius125@aol.com
+3. **Publicist:** BJ Coleman — Coleman Entertainment Group / Image Elevators
+   814 S. Westgate Ave. #127, Los Angeles, CA 90049, abjcoleman@imageelevators.com
+4. **Social media** (Instagram/X) — public post
+
+**⚡ KEY DETAIL:** Fox **directed** "First Lady of BMF: The Tonesa Welch Story" (BET+)
+and received an **NAACP Image Award nomination** for it. She didn't just write the foreword —
+she directed the dramatization of Tonesa's story. This deepens her involvement significantly.
 
 > Ms. Fox,
 >
 > You wrote the foreword for Tonesa Welch's book "Black Mafia Queen," published
 > March 2026 by Kensington/Dafina. You called her "a beacon of hope and inspiration"
 > and "a testament to perseverance, resilience, and unwavering determination."
+>
+> You also directed "First Lady of BMF: The Tonesa Welch Story" for BET+, for
+> which you received an NAACP Image Award nomination for Outstanding Directing.
 >
 > Tonesa Welch co-founded a quarter-billion-dollar cocaine distribution empire
 > that devastated Black communities across Detroit and nationally. Her book's
@@ -219,12 +241,13 @@ management. Include a link to the Forgejo public record for verification.
 > gift cards from school funds. His financial officer is a convicted drug trafficker.
 > Six sitting judges protect the operation from the bench.
 >
-> You lent your name and celebrity to make this story aspirational. You helped
-> rebrand a drug empire as a tale of "resilience." The same community that
-> BMF's cocaine destroyed is now losing its children's education dollars to
-> BMF's nephew.
+> You didn't just lend your name — you directed the film. You turned a
+> convicted drug money launderer's story into award-nominated entertainment.
+> You helped rebrand a drug empire as a tale of "resilience." The same
+> community that BMF's cocaine destroyed is now losing its children's
+> education dollars to BMF's nephew.
 >
-> A beacon of hope for whom?
+> A beacon of hope for whom? Outstanding directing of what, exactly?
 >
 > Kevin Mok
 > U.S. Army Veteran | mokkevin@msu.edu
@@ -445,7 +468,7 @@ From Banks' own book:
 
 | When | Action | Who |
 |------|--------|-----|
-| **Post-packet (Oct 1)** | Letter to MSU College of Law Dean (current) | Kevin Mok, MSU alumnus |
+| **Post-packet (Oct 1)** | Letter to **Dean Michael Sant'Ambrogio**, MSU College of Law (msantamb@law.msu.edu) | Kevin Mok, MSU alumnus |
 | | Request: (1) investigation of Banks' application, (2) public statement on J.D. vs. bar admission, (3) referral to Walden re: dissertation fraud |
 | **Oct 1** | Letter to Walden University Provost/Academic Integrity | Kevin Mok |
 | | Request: (1) investigation of Dissertation #12627 cover page, (2) verification of "JD" credential claimed |
@@ -456,11 +479,13 @@ From Banks' own book:
 
 ### Letter Template (MSU College of Law)
 
-**To:** Dean, Michigan State University College of Law
-**From:** Kevin Mok, MSU alumnus
+**To:** Dean Michael Sant'Ambrogio, Michigan State University College of Law
+      648 N. Shaw Lane, East Lansing, MI 48824-1300
+      msantamb@law.msu.edu | (517) 432-6993
+**From:** Kevin Mok, MSU alumnus (M.S. Data Science)
 **Re:** Institutional Reputation — Graduate Brian Roderick Banks (JD ~2010, LEO Program)
 
-Dear Dean [Name],
+Dear Dean Sant'Ambrogio,
 
 I am an MSU alumnus writing to bring to your attention a matter of institutional reputation
 that directly affects every graduate of MSU College of Law.
