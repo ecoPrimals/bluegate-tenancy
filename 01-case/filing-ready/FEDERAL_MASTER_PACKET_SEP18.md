@@ -2,7 +2,7 @@
 # Federal Intelligence Packet — Full Network Map
 ## To: FBI Detroit, DEA Detroit, IRS CI Detroit, DOE OIG, USAO E.D. Mich., FinCEN, MI AG, USTP
 ## From: Kevin Mok | (586) 453-7233 | mokkevin@msu.edu
-## Date: September 22, 2026
+## Date: September 22, 2026 [Tuesday]
 
 ---
 
@@ -105,7 +105,7 @@ beneficiaries reside.
 
 Brian Roderick Banks is a convicted felon (false statements, 2017) who:
 
-- **Served 4 years** in the Michigan House of Representatives using fabricated credentials (claimed J.D. from MSU Law — never admitted to any bar)
+- **Served 4 years** in the Michigan House of Representatives using fabricated credentials (claimed J.D. from MSU Law — never admitted to any bar). **Filed from THREE DIFFERENT ADDRESSES across three terms** — Detroit PO Box (2013), Grosse Pointe PO Box (2015, same as PAC), Holland's Harper Woods property (2017). Deadline Detroit/FOX 2 reported he claimed to live in a Harper Woods house his landlord said was rented for his mother and brother, while he actually lived in a condo in District 2.
 - **Runs two charter schools** (MacDowell Prep, Purpose Charter Academy) serving ~400 Detroit children through a CMO he controls (The Purpose Group LLC)
 - **Lists "Brian Banks, J.D., Ph.D."** on official school websites, LinkedIn, and conference bios — the J.D. is a lie; the Ph.D. dissertation itself lists the fake J.D. on its cover page (Walden University #12627)
 - **Uses a convicted drug trafficker** (Joseph Holland Jr., MDOC #443789, discharged "WITHOUT IMPROVEMENT" May 2024) as treasurer of his PAC, officer of his nonprofit, and successor trustee of his living trust
@@ -200,11 +200,11 @@ the ability — and motive — to shield the enterprise from accountability.
 | Name | Position | Power | Network Role | Already Under Scrutiny? |
 |------|----------|-------|-------------|------------------------|
 | **Eric R. Sabree** | Wayne County Treasurer (since 2016) | Controls $2.2B+ in tax collections, chairs Land Bank, handles foreclosures | Endorsed Banks (2022), campaign donor overlap, dynasty below | **YES — 40+ federal cases as defendant. 6th Cir: "Wayne County violated the law. It did."** |
-| **Latisha Johnson** | Detroit City Council District 4 | Votes on city contracts, land use, ordinances | **PCA Board Secretary**, OFA dark money mailers (Holland's nonprofit), campaign paid Inner Link Graphics ($850) | No federal scrutiny known |
+| **Latisha Johnson** | Detroit City Council District 4 | Votes on city contracts, land use, ordinances | **PCA Board Secretary**, OFA dark money mailers (Holland's nonprofit — **confirmed by Deadline Detroit/Elrick**), campaign paid Inner Link Graphics ($850). Article also links to "Duggan-tied dark money groups." | No federal scrutiny known |
 | **Lamar Moreland** | **Assistant Attorney General, State of Michigan** | Represents the state in legal matters; AG office received Banks' campaign finance noncompliance referrals | **PCA Board Vice Chair** — sits on a school board run by the man his own office has referrals against. AGC respondent for racketeering. | AGC complaint filed |
 | **Devin Hutchings** | Founder, DH Strategies; President, CPAN | Auto insurance lobby influence; ran ex-offender housing in Wayne County | **PCA Board Treasurer** — operates the dark money pipeline (MI Deserves Better → $20K → Right Turn Project at Holland's property) AND handles money for Banks' school. Also ran Adult Comfort Living Housing Foundation for male ex-offenders (Holland = male ex-offender). | No |
-| **Angelique Peterson-Mayberry** | DPSCD Board President | Authorized PCA (Banks' 2nd school, July 2025). Oversees all DPSCD charters. | Approved Banks' expansion despite DPSCD calling him "untenable" in 2019 | No |
-| **Victoria Dagnogo** | Detroit Ombudsman (10-year term through 2035) | Investigates citizen complaints against ALL city departments. Cannot be easily removed. | Was ON DPSCD board when PCA was voted in (Jul 2025), then RESIGNED → Ombudsman. Her campaign committee was AG-referred for failure-to-file. **Honored by Banks at 2025 CBC party in DC.** | AG referral (Oct 2023) |
+| **Angelique Peterson-Mayberry** | DPSCD Board President (resigned Jul 2025 → appointed Wayne County Commissioner) | Authorized PCA (Banks' 2nd school, July 2025). Oversaw all DPSCD charters. **Voted to approve Banks' expansion, then stepped down from DPSCD board and moved to Wayne County Commission.** | Approved Banks' expansion despite DPSCD calling him "untenable" in 2019. Now has county-level power. | No |
+| **Sherry Gay-Dagnogo, M.Ed.** | Detroit Ombudsman (10-year term: Oct 6, 2025 – Oct 5, 2035, $199,500/yr salary) | Investigates citizen complaints against ALL city departments. Cannot be easily removed. | **Was ON DPSCD board when PCA was voted in (Jul 2025), then selected as Ombudsman Sep 30, 2025 (City Council 6-3 vote), resigned DPSCD board within 48 hours.** Previously MI State Rep (8th District) — overlapped with Banks in MI House. Her campaign committee ("Dagnogo For Jobs And Edu") was AG-referred for failure-to-file (Oct 2023). **Honored by Banks at 2025 CBC party in DC.** | AG referral (Oct 2023) |
 | **Donavan McKinney** | MI State Representative → 2026 Democratic nominee, MI-13th Congressional District | Incoming US Congressman for the district containing Banks' schools (Detroit) and Banks' home (Harper Woods) | **Honored by Banks at 2026 CBC party in DC.** Former MI House staffer (Banks was MI House Rep 2012-2017). Ran on "no corporate PAC money." District covers Detroit + Harper Woods. | None known — investigate contributions |
 
 ### TIER 2: JUDGES — SITTING ON THE BENCH, CURRENT JURISDICTION
@@ -284,7 +284,7 @@ litigation, or prosecution.** This packet connects them.
 
 | Case | Parties | Court | Status | Connection to Banks Network |
 |------|---------|-------|--------|---------------------------|
-| **Bowles v. Sabree** (20-cv-12838) | Bowles → Wayne County / Sabree | MIEDC | Active. 6th Cir vacated class cert Nov 2024, remanded. Dist ct denied MTD Jul 2026. | Sabree endorsed Banks. Dynasty includes 2 judges in network. Adam Sabree managed litigation for Treasurer's office = now a defendant. |
+| **Bowles v. Sabree** (20-cv-12838 / 23-cv-10973) | Bowles → Wayne County / Sabree | MIEDC (Judge Parker) | **Active — Jul 30, 2026 order.** 6th Cir (Kethledge, Stranch, Mathis, Nov 4, 2024): vacated class cert, remanded for rigorous Rule 23 analysis; Sabree immune personally but Wayne County remains. District court: allowed §1983 takings claim to proceed; ordered discovery production (Oct 22, 2017–Jul 17, 2020 foreclosures); **ordered Wayne County to inform former owners about pending class action when seeking waivers and provide Plaintiffs' counsel contact (Jason Thompson, Sommers Schwartz, (888) 235-3689).** Court admonished Wayne County not to "lead claimants to believe" waiver scope exceeds GPTA. Amended complaint adds 8 named plaintiffs representing different class groups. | Sabree endorsed Banks. Dynasty includes 2 judges in network. Adam Sabree managed litigation for Treasurer's office = now a defendant. **Wayne County now under court order to notify foreclosed homeowners about the lawsuit — direct evidence of ongoing unconstitutional conduct.** |
 | **Llewellyn-Jones v. Metro Property Group** (2:13-cv-11977) | Foreign investors → Metro Property Group LLC | MIEDC (Judge Lawson) | RICO-level fraud allegations. Forged leases, fake Section 8, foreign investor fraud. | **Adam Sabree was in-house counsel for Metro Property Group before becoming a judge.** Same foreclosure pipeline his father administers. |
 | **Fakhreddine v. Sabree** (26-1680, 26-1780) | Fakhreddine → Sabree | 6th Cir | Active appeals Sep 2026 | Same treasurer, same unconstitutional conduct |
 | **Belle v. Wayne** (26-11509) | Belle et al → Wayne County | MIEDC | Filed May 2026 | Sabree/Land Bank mechanism |
@@ -526,7 +526,14 @@ everything in this packet.** He has received a full evidence thumb drive.
 | 6 | **09/29/2003** | Grosse Pointe Woods DPS | **Check — NSF $500 or More** | MCL 750.1313C | **FELONY** | Wayne 3rd Circuit Criminal Div, CFN 0301186001 | **FOUND GUILTY** 12/17/2003 | 8 months conf |
 | 7 | **11/13/2003** | (related traffic stop) | DWLS | Ordinance Viol | Misdemeanor | 46th District Ct, CFN 033887420A | **PLED GUILTY** | F/C/R $395 |
 | 8 | **09/06/2004** | Eaton County Sheriff | **Check / No Account** + **Forgery** + **Uttering & Publishing** | MCL 750.131A1 + 750.248 + 750.249 | **FELONY** (×3) | 56th Circuit Ct (Eaton), CFN 04-020423-FH | Bench warrant 2005, **PLED GUILTY** 09/20/2007 | Jail |
-| 9 | **06/29/2016** | **MI AG Criminal Inv Div** | Uttering & Publishing (×2) + False Pretenses $1K-$20K | MCL 750.249 + 750.2184A | **FELONY** (×3 charged) | Wayne 3rd Circuit Criminal Div, CFN 16-6940-01-FH | Charges reduced → MCL 750.219 **MISDEMEANOR** False Statement. **PLED GUILTY** 02/06/2017 | F/C/R $5,228 + 12 mo probation |
+| 9 | **06/29/2016** | **MI AG Criminal Inv Div** | Uttering & Publishing (×2) + False Pretenses $1K-$20K | MCL 750.249 + 750.2184A | **FELONY** (×3 charged) | Wayne 3rd Circuit Criminal Div, CFN 16-6940-01-FH | Charges reduced → MCL 750.219 **MISDEMEANOR** False Statement. **PLED GUILTY** 02/06/2017. Resigned from MI House 02/06/2017. **Sentenced 02/17/2017: 1 day Wayne County Jail, time already served.** (ClickOnDetroit) | F/C/R $5,228 + 12 mo probation |
+
+**ADDITIONAL CIVIL/CRIMINAL HISTORY (not on ICHAT):**
+| # | Date | Case | Type | Detail | Outcome | Source |
+|---|------|------|------|--------|---------|--------|
+| A1 | May 2013 | **Tramaine Cotton v. Brian Banks**, COA 319001 | Civil — Elliott-Larsen | Banks' legislative aide sued for **sexual harassment** — alleged Banks demanded sexual favors, created hostile environment, fired Cotton after rejection. Banks claimed suspended license/bench warrant. | **Settled $11,950** + MI House paid **$85,622 to Dickinson Wright** = **$97,573 total taxpayer cost**. No discipline. | Detroit News, Free Press, MI COA |
+| A2 | 2010 | **IHI Consultants fraud** (underlying conduct for #9) | Criminal — fraud | Banks obtained **$7,500 loan** using **falsified pay stubs** created by a friend who owned IHI Consultants of Farmington Hills. She **testified in court** that Banks asked her to make fake paystubs and she complied. Loan reportedly for **MI Bar Exam review course** — exam he never passed. | Led to 2016 AG charges (#9 above). IHI owner's testimony = key evidence of fraud. | aggressivecriminaldefense.com |
+| A3 | 2012-2017 | **Multiple evictions** | Civil — landlord/tenant | Banks was evicted from his home in 2012, faced eviction 7 times in recent years, had 2 cars repossessed. | Continued pattern of financial irresponsibility while serving in MI House. | Washington Examiner |
 
 **TOTALS:**
 - **6 FELONY CONVICTIONS** (Uttering & Publishing ×2, Financial Transaction Device ×2, Bad Checks ×2)
@@ -536,7 +543,7 @@ everything in this packet.** He has received a full evidence thumb drive.
 - **Felony pattern spans 1999-2007** — eight years of continuous financial crime across Oakland, Wayne, and Eaton Counties
 - **2004 Eaton County:** Bench warrant issued 06/01/2005 — Banks was a fugitive for over 2 years before pleading guilty 09/20/2007
 - **2003 Grosse Pointe Woods:** Banks was committing check fraud in GPW — where he NOW lives and runs schools
-- **Oakland County "Revelation Day":** The 1999 Troy/Southfield cases are the Oakland County cases described in Banks' book. "Mr. Condino" was likely the Oakland County APA. All four felony charges pled out on the same day (10/23/2000) in the 6th Circuit.
+- **Oakland County "Revelation Day" — CONFIRMED (Sep 20):** The 1999 Troy/Southfield cases are the Oakland County cases Banks reframes in his book and on ALL his websites (macdowellprep.com, purposecharteracademy.com, chartercollab.org) as his "Revelation Day" — when an Oakland County Circuit Court **female judge** "acknowledged that she saw greatness within him." In reality: he was being **sentenced for four felonies** (Uttering & Publishing + Financial Transaction Device ×3 + NSF Checks). All four charges pled guilty 10/23/2000 in Oakland 6th Circuit. "Mr. Condino" was likely the Oakland County APA. **Banks has built his entire educational mythology on a felony sentencing hearing.**
 
 ### ⚡ PLEA REDUCTION & ACTUAL TIME SERVED ANALYSIS
 
@@ -597,7 +604,7 @@ everything in this packet.** He has received a full evidence thumb drive.
 | 5 | Walden Dissertation #12627 cover page | "JD, Michigan State University College of Law, 2010" — **academic fraud in a published doctoral work** | scholarworks.waldenu.edu/dissertations/12627 |
 | 6 | Amazon book listing | "Brian Banks J.D." | amazon.com (ISBN 173575403X) |
 | 7 | Power Voter | "Attorney, Law Firm of Rodnick, Unger and Kaner, Professional Corporation, **present**" — firm says he was a law clerk for a few months in 2012 | powervoter.us |
-| 8 | National Charter Collaborative | Cohort Three member with J.D. credentials | chartercollab.org/brian-banks/ |
+| 8 | National Charter Collaborative | "Former Manati Fellow" — bio: "Dr. Banks recounts his 'Revelation Day,' a pivotal moment when he stood before an Oakland County Circuit Court judge who recognized his potential." **NCC featured Banks in Apr 2026 Catalyst Series** on charter school advocacy. NCC 2026 Confluence: Oct 20-22, Atlanta. | chartercollab.org/brian-banks/, LinkedIn |
 | 9 | Pahara Institute | Fellow with J.D. credentials | pahara.org |
 
 ### The Shell Structure — Zero Employees on the Books:
@@ -622,8 +629,16 @@ between what the school pays his company and what his company reports spending.
 ### 🔴 REMAINING OSINT GAPS — BANKS:
 - [x] ~~Oakland County ~1999 case~~ → **RESOLVED via ICHAT: FOUR felony charges from Troy PD + Southfield PD, all in Oakland 6th Circuit (CFN 1999166401FH, 1999166402FH, 1999166403FH, 1999166404FH). Uttering & Publishing + Financial Transaction Device ×3 + NSF Checks. All pled guilty 10/23/2000-11/01/1999.**
 - [x] ~~Michigan ICHAT ($10)~~ → **PULLED Sep 20, 2026. SID 2029469K. 9 convictions (6 felony, 3 misdemeanor), 5 agencies, 5 courts, 1998-2017. Full table in Section 5.**
-- [ ] Banks' book: full mining for addresses, claims, "Revelation Day" judge identity
-- [ ] HD-1 candidate filing addresses from MI SOS (did he file from Detroit or GPW?)
+- [x] ~~Banks' book: "Revelation Day" judge identity~~ → **RESOLVED (Sep 20):** Confirmed via macdowellprep.com, purposecharteracademy.com, chartercollab.org, Washington Examiner. The "Revelation Day" was an **Oakland County Circuit Court judge** at the 1999 felony sentencing (CFN 1999166401-04FH). Banks reframes being sentenced for credit card fraud and bad checks as a "defining moment when [the judge] acknowledged that she saw greatness within him." The Oakland County cases: Uttering & Publishing + Financial Transaction Device ×3 + NSF Checks, all pled guilty 10/23/2000. **He uses his own felony sentencing as the founding mythology of his educational career.**
+- [x] ~~IHI Attorneys fraud~~ → **RESOLVED (Sep 20):** IHI Consultants of Farmington Hills was a firm **owned and operated by Banks' long-time friend** (female). During his 2016 preliminary examination, **the owner testified in court** that Banks asked her to create **falsified pay stubs** from her company so it appeared Banks worked there. **She complied.** Banks used the fake pay stubs to apply for a **$7,500 loan** in 2010, reportedly to pay for a **Michigan Bar Exam review course** — a bar exam he would never pass because he was denied by C&F due to his criminal history. The owner of IHI aided and abetted the fraud by knowingly creating false documents. (Source: aggressivecriminaldefense.com, ClickOnDetroit). **The loan fraud to study for a bar exam he could never be admitted to is the same pattern as his current use of the "J.D." credential.**
+- [x] ~~Cotton sexual harassment case~~ → **RESOLVED (Sep 20):** Tramaine Cotton v. Brian Banks, COA 319001 (published 3/26/2015, M.J. Kelly, J.). Cotton was Banks' legislative aide/driver, hired Feb 2013. **Alleged Banks demanded sexual favors**, created hostile work environment, fired Cotton after he rejected advances. Banks claimed Cotton was terminated for driving on suspended license. MI Court of Appeals: Speech/Debate Clause immunity does NOT apply to employment discrimination. **Settled for $11,950** + **$85,622 in legal fees to Dickinson Wright** — total cost to Michigan taxpayers: **$97,573.** No disciplinary action against Banks because "allegations were not proven in court" (they settled before trial). (Source: Detroit News, Detroit Free Press, MI COA)
+- [ ] Banks' book: full mining for remaining addresses, other claims
+- [x] ~~HD-1 candidate filing addresses from MI SOS~~ → **RESOLVED: THREE DIFFERENT ADDRESSES across three terms:**
+  - **2013-14 (97th Legislature):** PO Box 15644, **Detroit** MI 48215
+  - **2015-16 (98th Legislature):** PO Box 36416, **Grosse Pointe** MI 48236 — **SAME PO BOX as Bank on Banks PAC**
+  - **2017 (99th Legislature):** 21456 Newcastle Rd, **Harper Woods** MI 48225 — **HOLLAND'S PROPERTY ADDRESS**
+  - **⚡ Deadline Detroit (Elrick/FOX 2):** Banks claimed to live in a Harper Woods house that his landlord said was rented for his mother and brother. Public records indicate he lived in a condo in District 2, not District 1. Secretary of State Jocelyn Benson: "You have to reside at the address where you're registered to vote." Grounds for expulsion from House.
+  - **Source:** MI House Journals (2013-HJ-01-09-001.htm, 2015-HJ-01-14-001.htm, 2017-HJ-01-11-001.pdf)
 - [ ] Rodnick, Unger & Kaner: did firm notify Power Voter of false listing?
 
 ---
@@ -917,8 +932,8 @@ LLC invoices.
 | BMF D-22, money launderer | **Tonesa Welch** | Author, brand owner, speaking fees from BMF story | Yes — monetizing Detroit's drug destruction |
 | BMF family, felon | **Brian Banks** | Charter school superintendent, $164K salary + $14K gift cards + event revenue | Yes — extracting from Detroit children's education funds |
 | Drug trafficker | **Joseph Holland** | PAC treasurer, nonprofit officer, property co-owner with Banks | Yes — managing the financial pipeline |
-| BMF brand | **H. Corey Mills** (Welch's son) | Owner, **Black Mafia Family LLC** (trademarked 2015) | Yes — merchandising the brand of community destruction |
-| Sentencing judge turned patron | **Denise Langford Morris** | Retired — wrote foreword endorsing Banks' fake credentials | Ongoing — institutional capture continues via her endorsement |
+| BMF brand | **H. Corey Mills** (Welch's son) | Owner, **Black Mafia Family LLC** (trademarked 2015, CA BTRC, 13150 Saticoy St, North Hollywood CA 91605, NAICS 315000 Apparel mfg, started Jan 2016). Full name **Harold B. Mills** per USPTO TM Serial #86510833, opposition proceeding #91223151. | Yes — merchandising the brand of community destruction |
+| Sentencing judge turned patron | **Denise Langford Morris** | Retired Oakland County CC (1992-2022). Wrote foreword endorsing Banks' fake "J.D." credentials. **Possibly the "Revelation Day" judge** who sentenced Banks for felonies in 1999 — the only female African American judge on Oakland County Circuit at the time. Now at JAMS ($1K/hr mediation). NBA 2025 Hall of Fame inductee. | Ongoing — institutional capture continues via her endorsement and prestige |
 
 #### ⚡ NEITHER ACTOR HAS TAKEN RESPONSIBILITY
 
@@ -1099,9 +1114,19 @@ The man on your FBI wiretap now controls $7M+ in annual public school revenue.
 - [ ] **OD Banks** — full name, DOB, Detroit address, marriage records to Rose, death records. This maps the exact Brian ↔ Tonesa blood relationship.
 - [x] ~~**Joyce Banks** — is she Brian's mother?~~ → **CONFIRMED: MDOE legislator record + Wikipedia + Piglix all list "Parents: Joyce A. Banks." Joyce is OD Banks' daughter (with first wife Mary). Brian's mother carries the Banks surname.**
 - [ ] PACER 05-80955 full docket: sentencing docs, cooperation agreements
-- [ ] "Dr. Tonesa Welch, PhD": what doctorate? Where from? Institution not named in book — another credential fraud?
-- [ ] Spirit of Detroit award: who nominated a convicted BMF money launderer?
-- [ ] H. Corey Mills / "Black Mafia Family LLC": formation state (likely CA), address, activities
+- [x] ~~"Dr. Tonesa Welch, PhD": what doctorate? Where from?~~ → **OSINT Sep 20, 2026: NO DOCTORATE INSTITUTION FOUND.** Education: Cooley High School (Detroit) → Wayne County Community College (Business Administration, 2 years). "Dr." appears on Kensington/Penguin publisher bios but NO institution is cited ANYWHERE. Possible reference to "United Graduate College and Seminary" (unaccredited). **This is another credential fraud parallel to Banks — "Dr." title with no verifiable doctorate, exactly like Banks' "J.D." with no bar admission.** FOX 2 Detroit (Sep 2025) introduced her as "Dr. Tonesa Welch" without questioning the credential.
+- [ ] Spirit of Detroit award: who nominated a convicted BMF money launderer? (City Council testimonial resolutions are requested through individual Council offices — likely a network council member)
+- [x] ~~H. Corey Mills / "Black Mafia Family LLC": formation state, address, activities~~ → **RESOLVED (Sep 20, 2026):**
+  - **Full Legal Name:** Harold B. Mills (per USPTO trademark filing)
+  - **Entity:** Black Mafia Family, LLC
+  - **State:** California (LA Business Tax Registration Certificate, BTRC)
+  - **Address:** 13150 Saticoy Street, North Hollywood, CA 91605-3402
+  - **NAICS:** 315000 — Apparel Manufacturing
+  - **Start Date:** January 1, 2016
+  - **BTRC Account:** 0002910072-0001-8
+  - **Trademark:** Serial #86510833 for "BLACK MAFIA FAMILY" — filed under Harold Mills / Black Mafia Family LLC
+  - **Opposition:** Proceeding #91223151 (filed Aug 5, 2015) — opponent represented by Mikai J. Green, Greenlaw Virtual IP PC
+  - **Source:** opendatalacity.com, USPTO TTABVUE, kensingtonbooks.com, thehypemagazine.com
 - [x] ~~Darry Price (co-defendant with Tonesa in 18-3334)~~ → **IDENTIFIED: Tonesa's nephew, son of murdered brother Darry**
 - [x] ~~Sylent Heart~~ → **CONFIRMED: Co-founded with Corey at LA Film School, for children of incarcerated parents**
 - [x] ~~Kevin Thomas~~ → **IDENTIFIED: Youngest brother, son of Carol Thomas + Emerson Thomas**
@@ -1156,9 +1181,12 @@ The man on your FBI wiretap now controls $7M+ in annual public school revenue.
 ### JUDGE 4: Denise Langford Morris — Oakland County CC (ret) → JAMS (P34884)
 | Field | Detail | Source |
 |-------|--------|--------|
-| Career | Oakland CC Judge 30 years (1992-2022), now JAMS mediator/arbitrator | JAMS.com, ICLE |
-| Prior | **Assistant U.S. Attorney, E.D. Michigan** (Civil Division, 1989-1992) | JAMS bio |
+| Career | Oakland CC Judge 30 years (1992-2022), now JAMS mediator/arbitrator in Detroit. **First African American on Oakland County bench** (appointed 1992 by Gov. Engler). First female dean of court. First African American Chief Judge Pro Tempore. | JAMS.com, ICLE, ClickOnDetroit (Mar 2023) |
+| Education | JD, University of Detroit Mercy School of Law. MA cum laude, Wayne State University (Guidance & Counseling). | ICLE bio |
+| Prior | **Assistant U.S. Attorney, E.D. Michigan** (Civil Division). Asst. Oakland County Prosecutor (extensive felony criminal trial experience). | JAMS bio, ICLE |
+| Awards | **NBA 2025 Fred D. Gray Hall of Fame** inductee (Jul 31, 2025 ceremony at Hyatt Regency Chicago). | JAMS press release |
 | Banks Connection | Wrote foreword to Banks' book identifying him as "Brian Banks, J.D." | Published book |
+| **⚡ POSSIBLE "REVELATION DAY" JUDGE** | Langford Morris was on the **Oakland County Circuit Court from 1992-2022**, covering general criminal cases. The "Revelation Day" was a **female Oakland County Circuit Court judge** at Banks' 1999 felony sentencing. As the FIRST female African American judge on that court, she is a strong candidate for the judge who "saw greatness" in Banks while sentencing him for credit card fraud. **If confirmed, she sentenced him in 1999, then decades later wrote the foreword endorsing his fraudulent "J.D." credential — a credential she would have known was impossible because she sentenced the man who would later claim it.** Banks' book likely identifies her. | ICHAT + Book analysis |
 | Bar Status | P#34884, Active | MI State Bar |
 | 2010 SC race | Lost to Robert P. Young Jr. Campaign raised ~$250K (underreported, later amended). $800K in independent spending against her (NRA-linked). | TransparencyUSA |
 
@@ -1175,18 +1203,20 @@ The man on your FBI wiretap now controls $7M+ in annual public school revenue.
 ### JUDGE 6: Sean Perkins — 36th District Court (Detroit)
 | Field | Detail | Source |
 |-------|--------|--------|
-| Court | **36th District Court** (Room 535) — appointed May 5, 2021 by Gov. Whitmer to replace Judge Pennie Millender. Won full term Nov 2022. Term ends Jan 1, 2029. | Ballotpedia, gov.michigan.gov |
-| Education | Wayne State University, Thomas M. Cooley Law School | 36thdistrictcourtmi.gov |
-| Banks Connection | Brother of **Todd Perkins** (Banks' attorney, 4 BKs, P55623) | Family connection |
-| 36th District Concentration | Sean Perkins sits on the **same court** as Tenisha Yancey AND Adam Sabree — 3 network judges on 1 court | Ballotpedia |
-| Conflict | Todd files lawsuits for Banks. Sean sits on the bench. Same family, both sides. | |
+| Court | **36th District Court** (Room 535) — appointed May 5, 2021 by Gov. Whitmer to replace Judge B. Pennie Millender. Won full term Nov 2022 (55,443 votes). Term ends Jan 1, 2029. | Ballotpedia, Wikipedia, gov.michigan.gov |
+| Education | Wayne State University (BA, Political Science), Thomas M. Cooley Law School (JD) | 36thdistrictcourtmi.gov, Wikipedia |
+| Prior Career | **Perkins Law Group, PLLC** (Todd's firm) — felony/misdemeanor criminal, personal injury, no-fault civil, **bankruptcy cases**. Also UAW Local 387 benefits rep at Woodhaven Stamping (assembly line → Hi-Lo → Journeyman → Pipefitter). | Gov. Whitmer press release (May 5, 2021), Wikipedia |
+| Banks Connection | Brother of **Todd Perkins** (Banks' attorney, 4 BKs, P55623). **Wikipedia confirms: "His brother, Todd Perkins, is a Detroit attorney who heads Perkins Law Group."** Sean literally worked at Todd's firm before becoming a judge. | Wikipedia, Family connection |
+| 36th District Concentration | Sean Perkins sits on the **same court** as Tenisha Yancey AND Adam Sabree — 3 network judges on 1 court. **David A. Perkins PREVIOUSLY sat on this same court (2014-2018) before moving to Probate.** | Ballotpedia |
+| Memberships | Wayne County Defense Bar Association, Oakland County Bar Association, Black Women Lawyers Association of Michigan | Gov. Whitmer press release |
+| Conflict | Todd files lawsuits for Banks. Sean sits on the bench. Same family, both sides. Sean practiced bankruptcy law at Todd's firm — same area where the Holland serial-BK fraud occurs. | |
 
 ### JUDGE 7: Kelly A. Ramsey — Wayne County 3rd Circuit (Criminal Division)
 | Field | Detail | Source |
 |-------|--------|--------|
 | Career | Elected Nov 2016. Prior: 23+ years referee in Wayne CC Family Division/Juvenile. 5+ years Wayne County APA. | Legal News |
 | Banks Connection | Daughter **Alexis Ramsey** "strongly recommended on more than one occasion" that Promise Schools hire Banks | FOX 2 Detroit (2019); HP Board member Eban Morales quote |
-| Ramsey Cluster | Alexis (pushed Banks → Promise Schools) → Carl Ramsey (7th grade teacher at MacDowell) → Tarajah Ramsey (External Relations Officer at MacDowell since Jun 2021) | MacDowell website, LinkedIn |
+| Ramsey Cluster | Alexis (pushed Banks → Promise Schools) → **Carl Ramsey** (7th grade teacher at MacDowell — confirmed macdowellprep.com/about) → **Tarajah Ramsey** (External Relations Officer at MacDowell since Jun 2021, tramsey@macdowellprep.com — confirmed via LinkedIn + macdowellprep.com/clients). LinkedIn lists employer as "INTERNATIONAL PREPARATORY ACADEMY-MACDOWELL CAMPUS" (4 employees, -20% YoY). | MacDowell website, LinkedIn |
 | Alexis → Perkins | Alexis Ramsey appeared on Todd Perkins' podcast "Perkins for the People" (Mar 2026). Perkins was City Attorney for Highland Park where Alexis was school board president. | Podcast, BridgeDetroit |
 | We Care Foster Care | Alexis is ED of We Care Foster Care, successor to "For The Seventh Generation" — an org Judge Ramsey **co-founded** | Legal News |
 
@@ -1246,7 +1276,14 @@ All have active JTC complaints or supplements filed or drafted.
 - [x] ~~Kelly Ramsey term end date~~ → **CONFIRMED: Won re-election Nov 2022, term ends Jan 1, 2029. Not on Nov 2026 ballot.**
 - [ ] Are Carl Ramsey and Tarajah Ramsey related to Judge Ramsey? (family tree)
 - [ ] Greenwalt's referral to Bar re: Miller OWI appearance — was it actually filed?
-- [ ] Miller's 2026 campaign filings: who's funding her re-election?
+- [x] ~~Miller's 2026 campaign filings: who's funding her re-election?~~ → **PARTIALLY RESOLVED (Sep 20):**
+  - Campaign website: keepjudgemiller.com — "Your Accessible Judge"
+  - **Past endorsers include: Wayne County Treasurer Eric R. Sabree, UAW Region 1/1A, 14th + 13th Congressional Dist Dem Party, AFL-CIO, Wayne County Democratic Party Black Caucus, The Black Slate, Wayne County Executive Warren Evans, Fannie Lou Hamer PAC, Detroit Democratic Club, SEIU, Official Eastside Slate, DPL&SA, MI Democratic Future PAC, MI Regional Council of Carpenters, Laborers Local 911, MAPO, MI Teamsters Joint Council #43**
+  - **⚡ SABREE ENDORSEMENT CONFIRMED: Eric R. Sabree publicly endorsed Miller.** This is a direct documented connection: the Wayne County Treasurer endorsed the PCA Board Chair.
+  - Primary for Nov 3, 2026 was **canceled** — she advances unopposed to general.
+  - 16 incumbent seats on the ballot. Also on ballot: **Aliyah Sabree** (special election, incumbent).
+  - Actual campaign finance reports available at wccampaignfinance.com (Wayne County, 2 Woodward Ave Suite 502). Need manual pull.
+  - Source: keepjudgemiller.com, Ballotpedia
 
 ---
 
@@ -1284,8 +1321,11 @@ None has filed a recusal. None has disclosed the connections documented here.
 
 **Step 4: The alternative to the courts is the Ombudsman.**
 A resident who wants to complain about the system goes to the Detroit
-Ombudsman. That office is now held by Victoria Dagnogo — who authorized
-Banks' second school before taking the position. Her term runs through 2035.
+Ombudsman. That office is now held by **Sherry Gay-Dagnogo** — who sat on the
+DPSCD board when PCA was authorized (Jul 2025), then was selected as Ombudsman
+Sep 30, 2025 by City Council (6-3 vote) and resigned from DPSCD within 48 hours.
+She was a fellow MI State Rep (8th District) during Banks' House tenure (1st District).
+Her term runs through 2035. Salary: $199,500/year.
 
 ### The Result:
 Detroit residents are captive to a system where:
@@ -1305,7 +1345,7 @@ the network designed it to work.**
 
 ## 10. THE OMBUDSMAN PROBLEM: DAGNOGO'S GOLDEN PARACHUTE
 
-### Victoria (Sherry Gay-) Dagnogo — Detroit Ombudsman (10-year term through 2035)
+### Sherry Gay-Dagnogo, M.Ed. — Detroit Ombudsman (10-year term: Oct 6, 2025 – Oct 5, 2035)
 
 | Field | Detail | Source |
 |-------|--------|--------|
@@ -1521,22 +1561,40 @@ Holland as treasurer = perpetual noncompliance. This is a network-wide pattern.*
 | **Todd Perkins** | Judge Aliyah Sabree campaign | **$750** | Banks' attorney donates to Banks' MSU Law classmate's judicial campaign |
 | **TOTAL** | | **$3,375** | Perkins family funding the judges who oversee their client's network |
 
-**⚡ DAVID PERKINS IS A JUDGE TOO:** David Perkins is not just a donor — he sits on the
-**Wayne County Probate Court** (TransparencyUSA, $70K total campaign, 2018+2024 elections).
+**⚡ DAVID PERKINS IS A JUDGE TOO:** David A. Perkins is not just a donor — he sits on the
+**Wayne County Probate Court** as **Chief Judge Pro Tempore** (Courtroom 1301, (313) 224-5676).
+**Prior position: 36th District Court (2014-2018)** — the SAME court where Yancey, Adam Sabree,
+and Sean Perkins NOW sit. He was appointed to 36th District in Jan 2014, elected Nov 2014 and
+2016, then elected to Probate Court Nov 2018 and re-elected Nov 2024 (term ends 2031).
+Education: Rutgers (BA), Howard University (JD) — different lineage from Todd/Sean Perkins
+(Wayne State/Cooley). Previous firm: Law Offices of Dozier, Turner, Braceful & Perkins.
+Also served as: Wayne County Juvenile Court Referee (17 years), 30th District Court Magistrate,
+Assistant Corporation Counsel for Wayne County, Judge Advocate for MI National Guard.
+Member: D. Augustus Straker Bar Association (past president), Association of Black Judges of
+Michigan (past president), NAACP (lifetime), Kappa Alpha Psi, Detroit Tuskegee Airmen chapter.
+Board: Black United Fund, Reggie McKenzie Foundation. Adjunct professor at WCCCD.
+TransparencyUSA: $70K total campaign, 2018+2024 elections.
 His "Personal Contributions" section confirms a **$125 donation directly to Brian Banks'
 campaign** ("Brian Banks for Senate").
 
-**The Perkins map now shows FOUR family members across the system:**
+**The Perkins map now shows THREE confirmed members across the system:**
 | Person | Role | Network Function |
 |--------|------|-----------------|
-| **Todd Perkins** | Attorney (P55623, 4 BKs) | Banks' defense attorney, Miller's gun case attorney, Inkster City Attorney |
-| **Sean Perkins** | **36th District Court** judge | Sits on same court as Yancey + Adam Sabree |
-| **David Perkins** | **Wayne County Probate Court** judge | Donated $125 direct to Banks, $1,000 to McConico, $750 to Aliyah Sabree |
-| **Todd/David/Sean** | Family relationship unconfirmed | If brothers: attorney, 36th District judge, Probate judge, all connected to Banks network |
+| **Todd Perkins** | Attorney (P55623, 4 BKs), heads **Perkins Law Group, PLLC** | Banks' defense attorney, Miller's gun case attorney, Inkster City Attorney |
+| **Sean Perkins** | **36th District Court** judge (Room 535) | Sits on same court as Yancey + Adam Sabree. **Wikipedia confirms: brother of Todd Perkins.** Previously practiced at Perkins Law Group — handled criminal, civil, and **bankruptcy** cases. Appointed by Gov. Whitmer May 5, 2021. |
+| **David A. Perkins** | **Wayne County Probate Court, Chief Judge Pro Tempore** (Courtroom 1301) | Donated $125 direct to Banks, $1,000 to McConico, $750 to Aliyah Sabree. **Previously served on 36th District Court (2014-2018)** — left to take Probate seat. Different law school/university from Todd/Sean (Howard/Rutgers vs Cooley/Wayne State). Relationship to Todd/Sean NOT confirmed — likely not brothers but still a network donor and captured judge. |
+
+**⚡ CONFIRMED:** Todd and Sean Perkins ARE brothers (Wikipedia, Gov. Whitmer press release).
+Todd represents Banks in court. Sean sits on the bench of the same court.
+Sean practiced bankruptcy law at Todd's firm before becoming a judge — the same area where Holland's serial bankruptcy fraud occurs.
+
+**⚡ UNCONFIRMED:** David Perkins' relationship to Todd/Sean. Different educational background suggests NOT biological brothers, but STILL a network donor/participant.
 
 This means Wayne County has at minimum **4 network judges (Yancey, Adam Sabree, Sean
 Perkins, David Perkins)** plus **2 on the Nov 3 ballot (Miller, Aliyah Sabree)** = 6
-confirmed across two courts. David's Probate Court seat is a third captured bench.
+confirmed across THREE courts (36th District, 3rd Circuit, Probate). David's Probate Court
+seat is a third captured bench. All three 36th District judges (Yancey, Adam Sabree, Sean
+Perkins) won in the **same November 2022 election**.
 
 ### 🔴 REMAINING OSINT GAPS — DARK MONEY:
 - [ ] LARA pull "The Inner Link, LLC" — formation date, registered agent, address
@@ -1572,7 +1630,7 @@ confirmed across two courts. David's Probate Court seat is a third captured benc
 **MacDowell Board of Directors (from macdowellprep.com, retrieved Sep 2026):**
 | Position | Name | Day Job | Network Significance |
 |----------|------|---------|---------------------|
-| Board Chair | **Nicole Wells Stallworth** | Managing Director, Zero Gravity; CEO, The Children's Center | "Toni" in Banks' book — referred to Holland. Wrote BridgeMichigan op-ed defending charter board oversight. "Stallworth For MSU Board" PAC AG-referred Oct 2025. |
+| Board Chair | **Nicole Wells Stallworth** | CEO, The Children's Center; Managing Director, Zero Gravity; prev. VP Public Advocacy, Planned Parenthood of Michigan | **Board member since 2012** (original charter). "Toni" in Banks' book — referred to Holland. Wrote BridgeMichigan op-ed (Jun 2023) defending charter board oversight while Banks ran her school under fraudulent credentials. **She championed the "self-management" shift** (dropping Promise Schools) that put Banks in full control. Quoted: "As a board, we decided to make a change and go to self-management, which turned out to be the better option." Named #MICharter Hero by MAPSA (Apr 2023). "Stallworth For MSU Board" PAC AG-referred Oct 2025. |
 | Board Chair | **Judge Tenisha Yancey** | Judge, 36th District Court | Sister = PCA School Leader. 2024 campaign → "Banks Strategy and Consultants." **Two "Board Chairs" listed — dual-chair structure or website error?** |
 | Board Vice Chair | **Dr. Caryn Reed-Hendon** | Manager, Office of Diversity, Henry Ford Medical Group | Investigate further |
 | Board Treasurer | **Dr. Tynisha McGee** | Wayne County Community College, Academic Associate | Investigate further |
@@ -1587,13 +1645,13 @@ confirmed across two courts. David's Probate Court seat is a third captured benc
 | 2012 | SABIS Educational Systems | Charter first authorized by DPS. Named "International Preparatory Academy - MacDowell Campus." SABIS calls it "a Takeover School" — 400 students. |
 | ~2017 | American Promise Schools | Doug Ross (former MI state senator, Clinton Asst. Sec. of Labor) takes over management through his nonprofit CMO. |
 | 2019 | Promise Schools (same org) | HP Board President Alexis Ramsey "strongly suggests on more than one occasion" that Promise Schools hire Banks. CEO Melissa Hamann hires him for <$10K. Says she'd "consider hiring Banks again." |
-| 2019 | DPSCD | DPSCD independently rejects Banks: his background was **"untenable."** |
+| 2019 | DPSCD | DPSCD independently rejects Banks: his background was **"untenable."** Asst. Supt. Chrystal Wilson: "more detailed information regarding Mr. Banks' background was realized that made it untenable for the district to move forward." (FOX 2 / Elrick) |
 | Jan 2021 | — | Melissa Hamann leaves Promise Schools. |
 | Jul 2022 | Self-managed | MacDowell board drops Promise Schools. Goes "self-managed." |
 | Aug 2022 | — | JRLA (the other Promise Schools school) joins Phalen Leadership Academies — a legitimate national operator. |
 | Sep 1, 2022 | Brian Banks | Banks applies for administrator permit **3 DAYS AFTER school started.** Granted NEXT DAY. Board voted unanimously to hire him. |
 | Nov 2024 | Purpose Group LLC | Banks forms his own CMO. Now takes $3.9M of $4.9M revenue. |
-| Jul 2025 | DPSCD authorizes PCA | Same DPSCD that called Banks "untenable" now authorizes his SECOND school. |
+| Jul 2025 | DPSCD authorizes PCA | Same DPSCD that called Banks "untenable" now authorizes his SECOND school. **DPSCD website (detroitk12.org) still lists Banks as Superintendent, "Management Company: Self-Managed."** When asked by Elrick (2023) about Banks running MacDowell, Wilson said: "The District does not select, hire or determine who should lead authorized charter schools." But DPSCD's own site says it "contracts with charter schools and monitors them to ensure they are financially sound, meet their academic goals and follow state and federal requirements." |
 
 **Promise Schools (EIN 46-4341453) — no longer on IRS tax-exempt list.
 It dissolved the same year Banks took MacDowell.**
@@ -1608,7 +1666,7 @@ He kept the enrollment. He replaced the management with himself.
 
 | Position | Name | Day Job | Network Significance |
 |----------|------|---------|---------------------|
-| **Board Chair** | **Hon. Cylenthia LaToye Miller** | Judge, Wayne 3rd Circuit Court | **ON NOV 3 BALLOT.** Gun at DTW, dismissed infant murder. JTC complaints filed. |
+| **Board Chair** | **Hon. Cylenthia LaToye Miller** | Judge, Wayne 3rd Circuit Court | **ON NOV 3 BALLOT (Nov 3, 2026 — primary canceled).** Gun at DTW, dismissed infant murder. JTC complaints filed. Her campaign website (keepjudgemiller.com) lists **Wayne County Treasurer Eric R. Sabree** as a past endorser — the same Sabree whose son Adam is a network judge and whose daughter Aliyah is also on the Nov 3 ballot. Miller previously served on **36th District Court** (2006-2019) before 3rd Circuit appointment. |
 | **Vice Chair** | **Mr. Lamar Moreland** | **Assistant Attorney General, State of Michigan** | ⚡ The AG office that received Banks' campaign finance noncompliance referrals (Oct 2023, Apr 2025) has a staff member sitting on Banks' school board. **AGC Respondent — racketeering pattern.** |
 | **Secretary** | **Hon. Latisha Johnson** | Detroit City Council Member, District 4 | OFA dark money mailers (Holland officer). Campaign paid Inner Link Graphics ($850). |
 | **Treasurer** | **Mr. Devin Hutchings** | Founder, DH Strategies | ⚡ **THE DARK MONEY BRIDGE IS THE SCHOOL TREASURER.** Hutchings runs CPAN → MI Deserves Better → $20K to Right Turn Project (at Holland's property). Also ran Adult Comfort Living Housing Foundation for male ex-offenders in Wayne County (Holland = male ex-offender in Wayne County). |
@@ -1640,10 +1698,18 @@ convicted felon employing a drug trafficker. This is not oversight. This is the 
 - **2026 Annual Report (09/09/2026):** No changes to officers. Purpose expanded to generic "strengthening and supporting public charter schools."
 - **Source:** LARA entity detail screenshots Aug 31 & Sep 14, 2026 + downloaded PDF filings (see `screenshots/lara/`)
 
-### Opportunities For All Michigan
+### Opportunities For All Michigan — FULL PROFILE (OSINT Sep 20, 2026)
 - **EIN:** 87-2342269
-- **Officer:** JOSEPH HOLLAND JR. (convicted drug trafficker)
+- **Officer:** JOSEPH HOLLAND JR. (convicted drug trafficker, MDOC #443789)
 - **Address:** PO Box 361183, Grosse Pointe MI 48236
+- **Tax Status:** Tax-exempt organization, files Form 990-N only (e-Postcard, gross receipts under $25K)
+- **Last Filing Visible:** Tax Year 2021 (period: Jan 1 - Dec 31, 2021)
+- **⚡ NO VISIBLE FILINGS FOR 2022, 2023, OR 2024** — under IRC § 6033(j), three consecutive missed filings triggers automatic revocation. If unfiled, OFA's tax-exempt status should have been revoked or is imminent.
+- **Not Terminated** per IRS records (as of Sep 20, 2026)
+- **No Website** listed
+- **Activity:** Produced dark money political mailers for Latisha Johnson's council campaign — **CONFIRMED by Deadline Detroit (Elrick):** "Another dark money group, Opportunity For All Michigan, is also sending mailers on her behalf." Article also links Johnson's race to "Duggan-tied dark money groups." Source: deadlinedetroit.com/articles/28989
+- **⚡ IRS CI NOTE:** A convicted drug trafficker (discharged "WITHOUT IMPROVEMENT" May 2024) is the sole listed officer of a nonprofit that stopped filing in 2021 but continued producing political mailers. The same drug trafficker is simultaneously treasurer of two PACs (Bank on Banks, Purpose Foundation) and successor trustee of a $93,700 HELOC trust — all for Brian Banks.
+- **Source:** eintaxid.com, IRS TEOS
 - **Last filing:** 2021 (990-N e-Postcard)
 - **Dark money activity:** Sent mailers for Latisha Johnson (2021 council race)
 - **May be approaching auto-revocation** (no filing 2022-2024?)
@@ -1818,7 +1884,7 @@ The suburbs are the manor house.**
 ### BMF / Welch Entities:
 | # | Entity | Type | Agent/Officer | Status | Key Fact |
 |---|--------|------|---------------|--------|----------|
-| 19 | Black Mafia Family LLC | LLC | H. Corey Mills (Tonesa's son) | Active? | Commoditizing the BMF brand |
+| 19 | Black Mafia Family, LLC | LLC (California) | **Harold B. Mills** (H. Corey Mills, Tonesa's son) | Active (LA BTRC since Jan 2016) | 13150 Saticoy St, North Hollywood CA 91605. NAICS 315000 (Apparel). TM Serial #86510833. Opposition #91223151. |
 | 20 | Sylent Heart | Nonprofit | Tonesa Welch | Active | "For children of incarcerated parents" |
 | 21 | Teachers REA, LLC | RE Company | Unknown | CA litigation | Welch defendant in 18-3334 (CACDC) |
 
@@ -1847,11 +1913,37 @@ The suburbs are the manor house.**
 ### 🔴 REMAINING OSINT GAPS — ENTITIES:
 - [x] Purpose Foundation: ✅ RESOLVED — Only 2 people: Banks (President/Director) + Holland Jr (Secretary/Treasurer). All at 1968 Severn Rd.
 - [x] Purpose Group LLC: ✅ PARTIALLY RESOLVED — Articles of Organization downloaded. Organized by Gary E. Perlmuter, Esq. Member-managed (Banks is sole member/agent). Aggressive liability shield in Article V.
-- [ ] OFA Michigan: LARA registration? IRS auto-revocation status?
-- [ ] The Inner Link LLC: LARA entity details
+- [x] ~~OFA Michigan: LARA registration? IRS auto-revocation status?~~ → **RESOLVED (Sep 20, 2026):**
+  - **EIN 87-2342269**, PO Box 361183, Grosse Pointe MI 48236
+  - **Officer: Joseph Holland Jr.** (convicted drug trafficker)
+  - Tax-exempt org — only files Form 990-N (e-Postcard, gross receipts under $25K)
+  - **Last tax year on record: 2021** — NO filings visible for 2022, 2023, or 2024
+  - **⚡ IRS auto-revocation risk:** Under IRC § 6033(j), orgs that fail to file 990-N for 3 consecutive years are auto-revoked. If 2022-2024 were not filed, revocation should have occurred or be imminent. **IRS CI note: a drug trafficker running a nonprofit that stopped filing in 2021 while continuing to produce political mailers.**
+  - Not terminated per IRS records
+  - Source: eintaxid.com, IRS TEOS
+- [x] ~~The Inner Link LLC: LARA entity details~~ → **RESOLVED (Sep 20, 2026):**
+  - Owner: **Larry Thomas Jr.** — confirmed via LinkedIn, Apple Podcasts, Expertise.com
+  - Entity: "The Inner Link, LLC" — registered in Michigan, operating since Feb 2004 (22 years)
+  - Address: **17515 W Nine Mile Rd, Suite 100, Southfield MI 48075**
+  - Business: Graphic/web/logo design, printing, promotions, branding
+  - Core market: small businesses, nonprofits, faith-based organizations
+  - Also runs: "The Larry Thomas Group, LLC" — Certified Professional Coach (since Feb 2013)
+  - LARA entity ID: **STILL NEEDED** — not found in web search; requires MiBusiness Registry Portal search
+  - Source: LinkedIn (larrythomasjr), Expertise.com, Apple Podcasts
 - [ ] Promise Schools: did MI AG approve dissolution? (MCL 450.251)
-- [ ] Woodward Law Group: current status, any other officers?
-- [ ] Black Mafia Family LLC: formation state, address, activities
+- [x] ~~Woodward Law Group: current status, any other officers?~~ → **RESOLVED (Sep 20, 2026):**
+  - **LARA ID: 801902111**, Status: **ACTIVE**
+  - Type: Domestic Professional Limited Liability Company
+  - Organized: 01/27/2014
+  - Address: 135 N Old Woodward Ave, **Birmingham MI 48009**
+  - Registered Agent: **James A. Murray III** (not Adam Sabree)
+  - Prior address used: 2910 E Jefferson Ave, Detroit MI 48207
+  - Adam Sabree was an attorney at this firm before his judicial appointment (Jan 2023)
+  - His campaign site (votesabree.com): "My legal career began as in-house counsel for a real estate company and has transitioned into my own legal practice at the Woodward Law Group, PLLC."
+  - Full name confirmed: **Adam Ibn-ramadan Sabree**, Bar #P26003826
+  - Education: Caldwell University (BA) + Michigan State University College of Law (JD)
+  - Source: michigan-company.com, lawyerlegion.com, votesabree.com, 36thdistrictcourtmi.gov
+- [x] ~~Black Mafia Family LLC: formation state, address, activities~~ → **RESOLVED (Sep 20):** California LLC, BTRC 0002910072-0001-8, 13150 Saticoy St, North Hollywood CA 91605. Harold B. Mills (owner). NAICS 315000 (Apparel). Started Jan 2016. TM Serial #86510833.
 
 ---
 
