@@ -205,7 +205,7 @@ the ability — and motive — to shield the enterprise from accountability.
 | **Devin Hutchings** | Founder, DH Strategies; President, CPAN | Auto insurance lobby influence; ran ex-offender housing in Wayne County | **PCA Board Treasurer** — operates the dark money pipeline (MI Deserves Better → $20K → Right Turn Project at Holland's property) AND handles money for Banks' school. Also ran Adult Comfort Living Housing Foundation for male ex-offenders (Holland = male ex-offender). | No |
 | **Angelique Peterson-Mayberry** | DPSCD Board President (resigned Jul 2025 → appointed Wayne County Commissioner) | Authorized PCA (Banks' 2nd school, July 2025). Oversaw all DPSCD charters. **Voted to approve Banks' expansion, then stepped down from DPSCD board and moved to Wayne County Commission.** | Approved Banks' expansion despite DPSCD calling him "untenable" in 2019. Now has county-level power. | No |
 | **Sherry Gay-Dagnogo, M.Ed.** | Detroit Ombudsman (10-year term: Oct 6, 2025 – Oct 5, 2035, $199,500/yr salary) | Investigates citizen complaints against ALL city departments. Cannot be easily removed. | **Was ON DPSCD board when PCA was voted in (Jul 2025), then selected as Ombudsman Sep 30, 2025 (City Council 6-3 vote), resigned DPSCD board within 48 hours.** Previously MI State Rep (8th District) — overlapped with Banks in MI House. Her campaign committee ("Dagnogo For Jobs And Edu") was AG-referred for failure-to-file (Oct 2023). **Honored by Banks at 2025 CBC party in DC.** | AG referral (Oct 2023) |
-| **Donavan McKinney** | MI State Representative → 2026 Democratic nominee, MI-13th Congressional District | Incoming US Congressman for the district containing Banks' schools (Detroit) and Banks' home (Harper Woods) | **Honored by Banks at 2026 CBC party in DC.** Former MI House staffer (Banks was MI House Rep 2012-2017). Ran on "no corporate PAC money." District covers Detroit + Harper Woods. | None known — investigate contributions |
+| **Donavan McKinney** | MI State Representative → 2026 Democratic nominee, MI-13th Congressional District ($1.37M raised) | Incoming US Congressman for the district containing Banks' schools (Detroit) and Banks' home (Harper Woods) | **Honored by Banks at 2026 CBC party in DC.** Former MI House Legislative Director (Jan 2013–Mar 2015) during Banks' tenure (2013–2017). MI state campaign paid **$2,200 to "Darryl Banks Jr."** (TransparencyUSA). Ran on "no corporate PAC money" — but honored at party hosted by convicted felon. | FEC filings public. $91K from PACs, $577K unitemized individual contributions. |
 
 ### TIER 2: JUDGES — SITTING ON THE BENCH, CURRENT JURISDICTION
 
@@ -513,7 +513,7 @@ everything in this packet.** He has received a full evidence thumb drive.
 | Claimed Credentials | "J.D., Michigan State University College of Law, 2010" — **NEVER ADMITTED TO ANY BAR** | State Bar roster: no record |
 | Actual Credentials | BS Criminal Justice (WSU 2004), MEd (WSU 2006), Ph.D. Public Policy (Walden 2022) | Walden Dissertation #12627 |
 | School Admin Cert | AD0000048782 — applied **Sep 1, 2022** (3 days AFTER school started), granted **Sep 2** | MI DOE, FOX 2 Detroit |
-| FBI Wiretap | Caught on FBI wiretap with man later convicted of bribing public officials | Elrick, Free Press, Aug 2022 |
+| FBI Wiretap (Operation Northern Hook) | Caught on FBI wiretap (2016) with **Gaspar Fiore** — owner of Boulevard & Trumbull Towing, later pled guilty to **conspiracy to commit federal program bribery** (USAO E.D. Mich.). FBI Special Agent **Robert Beeckman** wrote in 2016 affidavit: **"Fiore is involved in bid-rigging with legislator Banks."** Intercepted calls (May 5 & May 26, 2016): Banks told Fiore re MDOT contract — "MDOT said you have a mighty force behind you... They said: 'We don't want to mess with that force.'" Banks reassured: "You good." Fiore's daughter helped write MDOT budget amendment ensuring his company won a multimillion-dollar contract. **Banks' major campaign backers also included Republican "Matty" Moroun (Detroit International Bridge Co.), Rizzo Environmental Services, and Reynolds American.** Rizzo was also ensnared in the FBI corruption probe. | Detroit Free Press (Dec 2017 unsealed wiretaps), Wikipedia cites [50]; Elrick 2022 |
 | Book | "It Had 2 Happen: The Agony of Success" (ISBN 978-1-7357540-3-1) — 184-page party admission under MRE 801(d)(2)(A) / FRE 801(d)(2)(A) | Amazon; in evidence |
 | Residency Fraud | Listed "Grosse Pointe" as residence while representing HD-1 (Detroit) in 98th Legislature (2015-16) | MI DOE legislator details |
 
@@ -536,7 +536,16 @@ everything in this packet.** He has received a full evidence thumb drive.
 |---|------|------|------|--------|---------|--------|
 | A1 | May 2013 | **Tramaine Cotton v. Brian Banks**, COA 319001 | Civil — Elliott-Larsen | Banks' legislative aide sued for **sexual harassment** — alleged Banks demanded sexual favors, created hostile environment, fired Cotton after rejection. Banks claimed suspended license/bench warrant. | **Settled $11,950** + MI House paid **$85,622 to Dickinson Wright** = **$97,573 total taxpayer cost**. No discipline. | Detroit News, Free Press, MI COA |
 | A2 | 2010 | **IHI Consultants fraud** (underlying conduct for #9) | Criminal — fraud | Banks obtained **$7,500 loan** using **falsified pay stubs** created by a friend who owned IHI Consultants of Farmington Hills. She **testified in court** that Banks asked her to make fake paystubs and she complied. Loan reportedly for **MI Bar Exam review course** — exam he never passed. | Led to 2016 AG charges (#9 above). IHI owner's testimony = key evidence of fraud. | aggressivecriminaldefense.com |
-| A3 | 2012-2017 | **Multiple evictions** | Civil — landlord/tenant | Banks was evicted from his home in 2012, faced eviction 7 times in recent years, had 2 cars repossessed. | Continued pattern of financial irresponsibility while serving in MI House. | Washington Examiner |
+| A3 | 2012-2017 | **7 evictions, $47,809.84 civil judgments** | Civil — landlord/tenant | 2012 primary: evicted from 19239 Berden, Harper Woods (landlord Michele Wood took him to court 3× for bad checks + nonpayment). 2012 general: evicted from 20927 Fleetwood, Harper Woods (bounced 2 checks to landlord Dan Sylvester). **7 total evictions during legislative career.** Also: 2 cars repossessed. $47,809.84 in civil judgments since first election. | Pattern of serial financial fraud — bad checks used to defraud landlords, same MO as his criminal convictions. | Washington Examiner, Wikipedia cites [33-36] |
+
+**POLITICAL CAREER (for context — how an 8-time felon built institutional capture):**
+- **2012:** Won HD-1 Democratic primary by 96 votes over Scott Benson. Grosse Pointe Democrats **refused to endorse** him.
+- **2013-2017:** MI State Representative, HD-1. Elected **Chair of the Detroit Caucus** — enlisted help from **Mayor Mike Duggan** and Lansing interest groups. Raised **$140,545** (2nd most of all challengers). Major backers included Republican **"Matty" Moroun** (Detroit International Bridge Co.), **Rizzo Environmental Services** (later ensnared in FBI corruption probe), **Reynolds American**, and **Gaspar Fiore** (later pled guilty to federal bribery conspiracy).
+- **Feb 6, 2017:** Resigned immediately, pled guilty to misdemeanor false statement (felonies dropped). **By Feb 8** — 2 days later — was sending emails for his PAC fundraiser. Ticket prices: $50-$5,000.
+- **Feb 16, 2017:** Gov. Snyder called special election. Both Governor + SOS ruled Banks **ineligible** to run for his own seat.
+- **Succession chain:** Banks' HD-1 seat went to **Tenisha Yancey** (now MacDowell Board Chair, 36th District Court judge). Banks groomed his replacement, who is now one of his institutional protectors.
+- **2018:** Ran for State Senate (2nd District, Bert Johnson's seat after Johnson's federal indictment for corruption). Lost.
+- **2022:** Ran for Wayne County Commission (District 1). Lost to Tim Killeen 61.6%-38.1%.
 
 **TOTALS:**
 - **6 FELONY CONVICTIONS** (Uttering & Publishing ×2, Financial Transaction Device ×2, Bad Checks ×2)
@@ -608,7 +617,9 @@ everything in this packet.** He has received a full evidence thumb drive.
 | 6 | Amazon book listing | "Brian Banks J.D." | amazon.com (ISBN 173575403X) |
 | 7 | Power Voter | "Attorney, Law Firm of Rodnick, Unger and Kaner, Professional Corporation, **present**" — firm says he was a law clerk for a few months in 2012 | powervoter.us |
 | 8 | National Charter Collaborative | "Former Manati Fellow" — bio: "Dr. Banks recounts his 'Revelation Day,' a pivotal moment when he stood before an Oakland County Circuit Court judge who recognized his potential." **NCC featured Banks in Apr 2026 Catalyst Series** on charter school advocacy. NCC 2026 Confluence: Oct 20-22, Atlanta. | chartercollab.org/brian-banks/, LinkedIn |
-| 9 | Pahara Institute | Fellow with J.D. credentials | pahara.org |
+| 9 | Pahara Institute | **Selected Feb 20, 2025 for 2025 Pahara Fellowship cohort.** Attended Lone Rock Retreat (Bailey, CO) twice: May 2025 + Oct 2025. Bio lists "Juris Doctor, with a concentration in Criminal Law, from Michigan State University College of Law." — **credential fraud embedded in a national fellowship application.** He posted on LinkedIn about "identity, intersectionality, and leadership" while running a school at 3% math proficiency. | pahara.org/fellow/brian-banks, LinkedIn posts (May 24, Oct 25, 2025) |
+| 10 | Purpose Charter Academy website | Bio repeats full credential fraud: "Juris Doctor from Michigan State University College of Law" | purposecharteracademy.com/ourfounder |
+| 11 | LinkedIn | Headline: "Educator \| Pahara Cohort \| Manati Fellow Cohort 3 \| Author \| School Founder \| Superintendent \| Consultant \| Legislator" — lists "J.D., Ph.D." after name across all posts | linkedin.com/in/brian-banks-j-d-ph-d-1a1357335 |
 
 ### The Shell Structure — Zero Employees on the Books:
 MacDowell reports **$0 in personnel expenditures** (MacDowell BudgetTransPersonnelRpt-24-25.pdf).
@@ -794,15 +805,25 @@ If Newcastle and/or Middlebelt were not disclosed, that is federal bankruptcy fr
 > "This case is not about whether Wayne County violated the law. It did."
 > — Judge Nalbandian, 6th Circuit
 
-### 🔴🔴 FBI INVESTIGATION (2019):
+### 🔴🔴 FBI INVESTIGATION (2019 — status unknown):
 - Detroit News (Mar 15, 2019): "The FBI is looking into land deals by the family
-  of Wayne County Treasurer Eric Sabree"
-- Sabree formed **U.S. Development Services LLC** (2002) — wife bought 3 Harper Woods
-  homes at 2011 tax auction while Sabree was deputy treasurer RUNNING the auction
-- County rules BANNED family members from bidding
-- 10 family properties owed $29,000 in delinquent taxes — paid off 10 DAYS after
-  Detroit News inquired
-- Son **Adam Sabree** listed as auction bidder in 2017
+  of Wayne County Treasurer Eric Sabree" — FBI Special Agent **Mara Schneider** "neither
+  confirmed nor denied the existence of an investigation"
+- Sabree formed **U.S. Development Services LLC** (2002) — wife **Badriyyah** bought 3 Harper Woods
+  homes at 2011 tax auction while Sabree was deputy treasurer **coordinating the sale**
+- County rules **BANNED** family members from bidding — violation confirmed by Detroit News
+- 10 family properties owed **$29,000 in delinquent taxes** — paid off **10 DAYS** after
+  Detroit News inquired. One property **should have been auctioned** per 3-year delinquency
+  rule but wasn't (Sabree: "error")
+- Son **Yusuf Sabree** lives in one of the Harper Woods homes; son Adam listed as auction bidder in 2017
+- **The land seizure play:** Sabree **personally sued a private owner** to seize a property as "blighted."
+  A year later, **his wife bought it for $500** at auction. He was listed on the deed of sale as
+  the person who prepared it. (Sabree: "I don't remember.")
+- Wayne County ethics complaint filed by County Exec **Warren Evans** — **DISMISSED 5-1** (Jul 2019)
+  on technicality (2012 ordinance didn't apply to 2011 purchases; Sabree "didn't know" about son's bidding)
+- **Current status unknown.** FBI investigation outcome never publicly reported.
+  No indictment. No exoneration. The pattern continued.
+- Sources: Detroit News (Feb 12, Mar 15, Jul 10, 2019); Metro Times (Jul 10, 2019)
 - FBI investigated allegation that interest/penalties WAIVED on son's delinquent properties
 - Ethics board dismissed complaint 5-1 — chair dissented over missing documents
 
@@ -1261,11 +1282,15 @@ Three core network actors are **MSU College of Law** graduates:
 | **Brian Banks** | JD ~2010 (LEO Program) | **NEVER ADMITTED** | Got a D in Contracts. Denied by C&F. Uses MSU credential fraudulently for 14+ years. |
 
 **Both Miller and Banks were adjunct professors at Baker College** (Criminal Justice dept).
-Miller taught at Allen Park (2012–2020) and Jackson (2018+). Banks taught Criminal Justice
-as a convicted felon with a fake JD who was never admitted to the bar. They were colleagues
-in the same department at the same institution. Miller — a sitting judge and MSU Law cum
-laude graduate — watched her mentee teach criminal justice under fraudulent credentials
-and said nothing.
+Miller taught at Allen Park from **Aug 2012 – Jun 2020** (per LinkedIn: "7 years 10 months,"
+Department: Education, Level: Specialist). She is **NOT in the 2025-26 Baker College Faculty Directory**
+(the current CJ faculty is Ryan Strong, BA + MS Michigan State). Baker College press release
+(2019) confirmed: "Baker College Adjunct Professor Appointed to 3rd Circuit Court" and called
+her "an adjunct professor of criminal justice and humanities."
+Banks taught Criminal Justice as a convicted felon with a fake JD who was never admitted
+to the bar. They were colleagues in the same department at the same institution. Miller —
+a sitting judge and MSU Law cum laude graduate — watched her mentee teach criminal justice
+under fraudulent credentials and said nothing.
 
 ### Recusal Failure:
 All 7 judges sit in Wayne County courts (3rd Circuit or 36th District).
@@ -1506,7 +1531,7 @@ Banks — a convicted felon who cannot vote in many contexts — positions himse
 
 McKinney was a **Michigan House staffer** (Banks was MI House Rep 2012-2017). McKinney's district (MI-13) includes **Detroit** (Banks' schools) and **Harper Woods** (Banks' home address). McKinney ran on "no corporate PAC money" but was honored at a party hosted by a convicted felon operating a $3.9M charter school CMO.
 
-**⚡ NEW (Sep 20):** McKinney's 2024 MI state campaign records show a **$2,283 payment to "Darryl Banks Jr."** The relationship between Darryl Banks Jr. and Brian Banks has not been established, but the surname coincidence warrants investigation. McKinney also served as MI House Legislative Director (Jan 2013 – Mar 2015), overlapping with Banks' tenure as State Representative (Jan 2013 – Feb 2017) — they worked in the same building.
+**⚡ CONFIRMED (Sep 20):** McKinney's MI State House campaign (2020 cycle, TransparencyUSA) shows a **$2,200 payment to "Darryl Banks Jr."** as a payee — this is a *disbursement* (campaign spending), not a donation. The relationship between Darryl Banks Jr. and Brian Banks has not been established, but the surname match + payment direction (McKinney paying Banks) warrants investigation. McKinney also served as MI House Legislative Director (Jan 2013 – Mar 2015), overlapping with Banks' tenure as State Representative (Jan 2013 – Feb 2017) — they worked in the same building. Source: transparencyusa.org/mi/candidate/donavan-mckinney-can/payees
 
 **Gay-Dagnogo quote defending Banks (2017 resignation):** *"I'm sorely disappointed and stand by the decision he made. Brian has been a fighter for Detroit Public Schools."* She then authorized PCA as a school board member, and now serves as the Ombudsman who handles complaints about Banks' schools — through 2035.
 
@@ -1537,7 +1562,7 @@ an unexplained payment from school funds to an individual. (Clutch Justice)
 | Payee | Amount | Notes | Why It Matters |
 |-------|--------|-------|----------------|
 | **Martin Luna** | **$70,333** | Single largest non-ESP payee in FY23-24 | Hidden payroll? Not listed as staff. No personnel expenditure report entry. |
-| **Attorney Meihn** | **$9,647.20** | Legal fees from school operating account | What legal work? For the school or for Banks personally? |
+| **Gregory M. Meihn, Esq.** | **$9,647.20** (FY23-24) + **$13,500** (FY18-19) = **$23,147+ confirmed** | Attorney at Gordon Rees Scully Mansukhani, Detroit office (employment/education law). Previously at Foley & Mansfield. Three FY23-24 payments: $4K (Jan 17), $647.20 (Jun 13), $5K retainer (Jun 26). FY18-19: $2,500 Foley & Mansfield + $3K + $2K + $6K to Meihn directly. **MacDowell issued School Board Attorney RFP in Jul 2025 to rebid the position.** Per Clutch Justice: "the multi-year payment history makes [the question of Meihn's role] a reasonable question for MacDowell to answer rather than an idle one." Meanwhile, the board already has TWO practicing attorneys as directors (Hall + one other). | What legal work for $23K+? Why rebid if board has two lawyers? For the school or for Banks personally? |
 | **Yecart Accounting** | **$50,000** (~$5K/month) | Annual bookkeeping | NOT the auditor (Alan C. Young). Two accounting firms — one for books, one for audit. |
 | **Detroit Athletic Club** | **$1,694** | Private club membership/event | School funds paying for private social club membership — personal benefit |
 
@@ -1630,7 +1655,9 @@ Perkins) won in the **same November 2022 election**.
 - **Enrollment:** ~350-362 students (K-8)
 - **FY 2024-25 Deficit:** -$967,964
 - **Building Loan:** $1M from Credit Union ONE, $719,737 balloon due June 2026
-- **Academic Performance:** **3% of students at grade-level math** (vs. 35% state average). **10-14% reading** (vs. 45% state average). **6-9% science.** Statewide rank: **1,443 of 1,488 elementary schools — bottom 3%.** (Clutch Justice Sep 13, 2026; SchoolDigger; U.S. News Education; PublicSchoolReview)
+- **Academic Performance:** **3% of students at grade-level math** (vs. 35% state average). **10-14% reading** (vs. 45% state average). **6-9% science.** Statewide rank: **1,443 of 1,488 elementary schools — bottom 3%.** That's ~11 students proficient in math and ~36-51 in reading out of 362 total. (Clutch Justice Sep 13, 2026; SchoolDigger; U.S. News Education; PublicSchoolReview)
+- **⚡ MANDATORY CLOSURE TRIGGER — MCL 380.507:** Michigan law requires charter schools ranked in the **bottom 5% statewide for three consecutive years** to close. MacDowell is in the **bottom 3%** in 2024-25. **Has this provision been triggered? Has MDE ever evaluated MacDowell against this threshold?** This is a direct question for MDE and DPSCD. (Clutch Justice flagged this as an open question, Sep 13, 2026.)
+- **⚡ AUTHORIZER SUSPENSION — MCL 380.502:** The state superintendent can **suspend DPSCD's authority to issue new charter contracts** if DPSCD is not providing appropriate continuing oversight of schools it already authorizes. DPSCD authorized PCA under the same operator whose existing school is in the bottom 3%. This is a legitimate basis for formal inquiry to MDE.
 - **Chronic Absenteeism:** **41.7%** (2024-25) — down from **72.5%** (2021-22). State average: 28%.
 - **Per-Pupil Spending:** $15,217 ($71 federal + $15,145 state/local)
 - **Historical Math Proficiency Trend (showing DECLINE under Banks' management):**
@@ -1644,11 +1671,11 @@ Perkins) won in the **same November 2022 election**.
 **MacDowell Board of Directors (from macdowellprep.com, retrieved Sep 2026):**
 | Position | Name | Day Job | Network Significance |
 |----------|------|---------|---------------------|
-| Board Chair | **Nicole Wells Stallworth** | CEO, The Children's Center; Managing Director, Zero Gravity; prev. VP Public Advocacy, Planned Parenthood of Michigan | **Board member since 2012** (original charter). "Toni" in Banks' book — referred to Holland. Wrote BridgeMichigan op-ed (Jun 2023) defending charter board oversight while Banks ran her school under fraudulent credentials. **She championed the "self-management" shift** (dropping Promise Schools) that put Banks in full control. Quoted: "As a board, we decided to make a change and go to self-management, which turned out to be the better option." Named #MICharter Hero by MAPSA (Apr 2023). "Stallworth For MSU Board" PAC AG-referred Oct 2025. |
-| Board Chair | **Judge Tenisha Yancey** | Judge, 36th District Court | Sister = PCA School Leader. 2024 campaign → "Banks Strategy and Consultants." **Two "Board Chairs" listed — dual-chair structure or website error?** |
-| Board Vice Chair | **Dr. Caryn Reed-Hendon** | Manager, Office of Diversity, Henry Ford Medical Group | Investigate further |
-| Board Treasurer | **Dr. Tynisha McGee** | Wayne County Community College, Academic Associate | Investigate further |
-| Board Director | **Verkeydia Hall, Esq** | Owner, Crump Hall of Justice Law firm, 615 Griswold Ste 1300 | **SAME BUILDING as Todd Perkins' law office (615 Griswold Ste 1300)** |
+| Board Chair | **Nicole Wells Stallworth** | CEO, The Children's Center; Managing Director, Zero Gravity; prev. VP Public Advocacy, Planned Parenthood of Michigan; MSU Fellow (Institute for Social Research & Public Policy) | **Board member since 2012** (original charter). "Toni" in Banks' book — referred to Holland. Wrote BridgeMichigan op-ed (Jun 2023) defending charter board oversight while Banks ran her school under fraudulent credentials. **She championed the "self-management" shift** (dropping Promise Schools) that put Banks in full control. Quoted: "As a board, we decided to make a change and go to self-management, which turned out to be the better option." Named #MICharter Hero by MAPSA (Apr 2023). "Stallworth For MSU Board" PAC AG-referred Oct 2025. **⚡ INFLATED CLAIMS:** Aug 2024 LinkedIn post credited Banks with "20% attendance increase and 30% proficiency gains post-independence." Per Clutch Justice: "working backward implies a prior rate near 2.3%, which on 362 students is a move from roughly 8 proficient students to roughly 11, a gain of about 3 children." This claim was cited by DPSCD to justify authorizing PCA — Banks' second school. |
+| Board Chair | **Judge Tenisha Yancey** | Judge, 36th District Court | Sister = PCA School Leader. 2024 campaign → "Banks Strategy and Consultants." **Two "Board Chairs" listed — Clutch Justice (Sep 13, 2026) confirmed this anomaly: "MacDowell's own board of directors page currently lists her as the school's Board Chair, alongside Judge Yancey, who is also listed there as Board Chair. Whether that reflects a title in transition, a co-chair arrangement, or something else is not established."** |
+| Board Vice Chair | **Dr. Caryn Reed-Hendon, Ph.D.** | Manager, Health Advancement & Professional Excellence, Henry Ford Medical Group (Dec 2024–present). Previously: Founding Director of DEI at Lawrence Technological University; Director of DEI at Oakland University WB School of Medicine (10 yrs). Ph.D. Educational Leadership, Oakland University (2013). BA UMich. MA Eastern Michigan. Sigma Gamma Rho. **Crain's Notable Leaders in DEI 2023.** Oakland University Graduate School Advisory Board. | DEI professional orbit. No direct network flag, but part of the same Detroit education-to-governance pipeline. |
+| Board Treasurer | **Artesia Washington** (per current macdowellprep.com board page) OR **Dr. Tynisha McGee, EdD** (per prior listing) | Washington: Executive Director, Irvine Neuro Rehabilitation LLC. McGee: Now **District Dean in Educational Affairs, WCCCD** (promoted from Academic Associate). EdD Community College Leadership, Kansas State (defended Mar 2024). MBA Nonprofit Management from **Lawrence Technological University** (2012-2015) — **same institution where Reed-Hendon was DEI Director.** BS History, Texas College. Alpha Kappa Alpha. Jack and Jill of America. UNCF. | Board composition appears to be in transition. Two people listed in different sources for the same role. |
+| Board Director | **Verkeydia S. Hall, Esq** | JD, University of Detroit Mercy School of Law (2018). Attorney at Scarfone & Geen P.C. (civil defense, Madison Heights). Owner, Verkeydia S. Hall Law (estate planning). Registered agent of Crump Hall of Justice Law Firm PLLC (LARA filed Jun 28, 2019), **615 Griswold Ste 1300, Detroit MI 48226.** | **⚡ SAME BUILDING (615 Griswold Ste 1300) as Todd Perkins' law office AND Culpepper & Kinney** (attorneys at same suite include William Culpepper, Joseph Humphrey Jr.). **Otis Culpepper** defended Major Clora Jr. in his 2024 murder acquittal — same Culpepper surname at same address as a MacDowell board director's law firm. |
 | Board Director | **Artesia Washington** | Unknown | Investigate further |
 | Board Director | **Attorney Kristine Longstreet** | Supervising Attorney, Neighborhood Defender Service | Investigate further |
 
@@ -1684,7 +1711,7 @@ He kept the enrollment. He replaced the management with himself.
 | **Vice Chair** | **Mr. Lamar Moreland** | **Assistant Attorney General, State of Michigan** | ⚡ The AG office that received Banks' campaign finance noncompliance referrals (Oct 2023, Apr 2025) has a staff member sitting on Banks' school board. **AGC Respondent — racketeering pattern.** |
 | **Secretary** | **Hon. Latisha Johnson** | Detroit City Council Member, District 4 | OFA dark money mailers (Holland officer). Campaign paid Inner Link Graphics ($850). |
 | **Treasurer** | **Mr. Devin Hutchings** | Founder, DH Strategies | ⚡ **THE DARK MONEY BRIDGE IS THE SCHOOL TREASURER.** Hutchings runs CPAN → MI Deserves Better → $20K to Right Turn Project (at Holland's property). Also ran Adult Comfort Living Housing Foundation for male ex-offenders in Wayne County (Holland = male ex-offender in Wayne County). |
-| **Asst. Treasurer** | **Mr. Major Clora** | President/CEO, Clora Funeral Home | Investigate further |
+| **Asst. Treasurer** | **Major Clora Jr.** | President/Founder, Clora Funeral Home (3 locations: Detroit East, Detroit West, River Rouge). Youngest funeral home owner in MI (2008). Cass Tech HS + Wayne State Mortuary Science. Omega Psi Phi. Second Ebenezer Church. | **⚡ ACQUITTED of second-degree murder Apr 2024** — shot and killed cousin Michael Walker (Aug 10, 2020) outside funeral home. Jury found justifiable homicide/self-defense (attorney: Otis Culpepper). Provides voter transportation infrastructure (limo fleet to polls on Election Day). So the PCA board now includes: a sitting judge, an AAG from the office that should be prosecuting Banks, a city council member elected with dark money, a dark money pipeline operator, AND a man acquitted of killing a family member. |
 
 **⚡ THE PCA BOARD IS THE NETWORK IN MINIATURE:**
 A sitting judge (Miller), an Assistant AG from the office that should be prosecuting Banks (Moreland),
@@ -1868,7 +1895,7 @@ The suburbs are the manor house.**
 | # | Entity | Type | LARA/EIN | Agent/Officer | Status | Key Fact |
 |---|--------|------|----------|---------------|--------|----------|
 | 1 | Banks Strategy & Consultants LLC | LLC | LARA 802070120 | Banks | Active | Yancey paid $383.82 (2024) |
-| 2 | The Purpose Group LLC | CMO | LARA 803295082 (Nov 2024) | Banks (agent) | Active (AR overdue 02/15/2026) | Takes $4.28M (72.67%) of school revenue. **Organized by Gary E. Perlmuter, Esq.** (Banks' attorney). Article V includes aggressive liability shield. |
+| 2 | The Purpose Group LLC | CMO | LARA 803295082 (Nov 2024) | Banks (agent) | Active (AR overdue 02/15/2026) | Takes $4.28M (72.67%) of school revenue. **Organized by Gary E. Perlmuter, Esq.** — business/RE attorney at Joelson Rosenberg (prev. Perlmuter Law P.C.), 30665 Northwestern Hwy Ste 200, **Farmington Hills** MI 48334. UMich BA + Wayne State JD cum laude. AV-rated. Registered agent for multiple MI LLCs. Article V includes aggressive liability shield. Banks used a Farmington Hills attorney (not Detroit) to structure his extraction vehicle. |
 | 3 | Purpose Foundation | 501(c)(3) | EIN 33-3537910 / LARA 803294855 | Banks (President + sole Director), Holland Jr (Secretary + Treasurer) | Active (Dec 2024) | **Only 2 people hold all 4 positions — both convicted felons, both at 1968 Severn Rd** |
 | 4 | Purpose Charter Academy | Charter School | — | Banks (supt) | Active (Jul 2025) | DPSCD authorized; Miller = Board Chair |
 | 5 | MacDowell Preparatory Academy | Charter School | EIN 45-5238640, UEI Y2U3UFZ88M74 | Banks (supt) | Active | $967K deficit, 3% math, 0 employees on books |
