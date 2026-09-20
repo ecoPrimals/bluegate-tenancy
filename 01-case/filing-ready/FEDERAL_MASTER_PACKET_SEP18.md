@@ -379,7 +379,7 @@ everything in this packet.** He has received a full evidence thumb drive.
 > Company Intelligence Support Team (COIST) analyst, a Sandia National
 > Laboratories Fellow (2024, 1 of 11 selected nationally), and I hold an M.S.
 > in Data Science and a B.S. in Microbiology from Michigan State University.
-> I have a TS-eligible background with zero criminal history — not a traffic
+> I have a TS-eligible background with zero criminal history — nothing more than a traffic
 > ticket, not a misdemeanor, nothing. My full CV is available on request.
 >
 > I am doing this because DaSean Mitchell is my brother. We served together.
