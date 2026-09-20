@@ -41,6 +41,24 @@
 > This packet gives every agency the complete map — every name, every entity,
 > every money flow, every connection — so you can coordinate or act independently.
 > The evidence chain starts with a custody case and ends at the Black Mafia Family.
+>
+> **WHAT THIS DOCUMENT IS:**
+> This packet is being delivered to all eight agencies simultaneously, via email,
+> fax, and certified mail with return receipt. A timestamped, cryptographically
+> verifiable copy is archived at git.primals.eco/publicRecord/detroit. Every
+> source cited in this document is a public record — PACER, Wayne County ROD,
+> LARA, IRS TEOS, published books available on Amazon, school websites, LinkedIn
+> profiles, and news articles going back to 2012. One person assembled this in
+> under a month from materials that have been available to your agencies for years.
+>
+> As of the date above, this document constitutes **notice** to every recipient.
+> The network map, the evidence citations, the RICO elements, and the election
+> timeline are now in your possession. Every agency that receives this packet
+> will know that every other agency received it too. The silo is broken — not
+> by inter-agency coordination, but by a single complainant who put it all
+> in one place.
+>
+> What happens next is your decision. But it is now a decision on the record.
 
 ---
 
