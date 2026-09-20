@@ -288,6 +288,7 @@ litigation, or prosecution.** This packet connects them.
 | **Llewellyn-Jones v. Metro Property Group** (2:13-cv-11977) | Foreign investors → Metro Property Group LLC | MIEDC (Judge Lawson) | RICO-level fraud allegations. Forged leases, fake Section 8, foreign investor fraud. | **Adam Sabree was in-house counsel for Metro Property Group before becoming a judge.** Same foreclosure pipeline his father administers. |
 | **Fakhreddine v. Sabree** (26-1680, 26-1780) | Fakhreddine → Sabree | 6th Cir | Active appeals Sep 2026 | Same treasurer, same unconstitutional conduct |
 | **Belle v. Wayne** (26-11509) | Belle et al → Wayne County | MIEDC | Filed May 2026 | Sabree/Land Bank mechanism |
+| **Bryant v. Miller** (26-cv-10917) | Jeremiah Levi Bryant → Judge Cylenthia Miller et al | MIEDC | Filed May 2026 — pro se § 1983 (100-page complaint) | Attacks Miller's structural court-funding conflicts ($200M bonds, LGBS $13.7M bounty contract). 9 defendants. Cites MI Judicial Council Task Force admission: courts have "perverse incentives" to retain more cases. **Zero Banks network overlap in defendants, but directly challenges the same judge.** Useful gov't admission about court capture. (PACER Sep 20 deep analysis) |
 | **USA v. Flenory et al** (05-80955) | USA → BMF (Tonesa Welch D-22) | MIEDC | Convicted 2008 | Banks' blood aunt (father OD Banks). Son owns "Black Mafia Family LLC." Banks endorsed her 2026 book. **Both wrote autobiographies confessing crimes.** |
 | **Metro T. Properties v. Wayne** (23-11457) | Metro T. → Wayne County | MIEDC | Active | Possible Sabree entity — investigate |
 
@@ -1065,6 +1066,7 @@ The man on your FBI wiretap now controls $7M+ in annual public school revenue.
 | Sister | **Dr. Chalena Yancey Beasley** = PCA School Leader — confirmed via dissertation dedication | Walden dissertation |
 | 2024 Campaign | **SOLE expenditure: $383.82 to "Banks Strategy and Consultants"** (Banks' LLC). Sole contribution: $383.82 from Yancey herself. Her ONLY financial activity was paying Banks. | TransparencyUSA |
 | Campaign → Inner Link | $8,025 total to Inner Link Graphics | TransparencyUSA |
+| ROD Analysis (Sep 20) | 21 Wayne ROD records analyzed. No direct Banks network instruments found. Suspicious sequence: tax forfeiture → HELOC → QCD → quick $200K sale on Alcoy property. Harper Woods residence 0.3 mi from Banks' Newcastle. Jaylen Gregory Yancey co-party on multiple instruments. Acquired $268K condo at 300 River Place while retaining other property. | Wayne ROD, OSINT Batch 1 |
 
 ### JUDGE 3: Aliyah Sabree — Wayne County 3rd Circuit (Family Division)
 **ON BALLOT NOVEMBER 3, 2026 (special election). Sabree dynasty member.**
@@ -1072,7 +1074,7 @@ The man on your FBI wiretap now controls $7M+ in annual public school revenue.
 | Field | Detail | Source |
 |-------|--------|--------|
 | Division | Family Division — hears custody cases involving Detroit children | Wayne County courts |
-| Banks Connection | "Aliyah" in BLSA chapter at MSU Law with Banks | Book Ch.8 |
+| Banks Connection | **MSU Law classmate (JD 2010, same year as Banks)**. Both members of BLSA — Aliyah served on Executive Board while Banks was a member. She passed the bar; he was denied on C&F. She has known for 16 years he was never admitted and never reported per MRPC 8.3. | Book Ch.8, MSU Law records |
 | Campaign | $28,822 total ($80K per other sources) | TransparencyUSA |
 | Father | Eric Sabree — Wayne County Treasurer, most-sued county official, 40+ federal cases | See §6 |
 | Brother | Adam Sabree — **36th District Court** judge (NOT Inkster 22nd), ex-Metro Property Group counsel | See §6 |
@@ -1142,6 +1144,22 @@ across the judiciary — it is concentrated capture of a single court.
 
 All three won their seats in the **same November 2022 election** (Sabree and Yancey in a
 2-seat race; Perkins in a 7-seat race). All three terms end **January 1, 2029**.
+
+### ⚡ THE MSU LAW / BAKER COLLEGE NEXUS (Added Sep 20):
+
+Three core network actors are **MSU College of Law** graduates:
+| Person | MSU Law Year | Bar Status | Problem |
+|--------|-------------|------------|---------|
+| **Judge Miller** | JD 1996 (cum laude) | Admitted MI 1996 | Banks' "mentor." Publicly endorsed "Brian Banks, J.D., Ph.D." while PCA Board Chair. |
+| **Judge Aliyah Sabree** | JD 2010 | Admitted MI | Banks' **classmate** — same year, same BLSA chapter. She was on BLSA Executive Board. Never reported his C&F denial per MRPC 8.3. |
+| **Brian Banks** | JD ~2010 (LEO Program) | **NEVER ADMITTED** | Got a D in Contracts. Denied by C&F. Uses MSU credential fraudulently for 14+ years. |
+
+**Both Miller and Banks were adjunct professors at Baker College** (Criminal Justice dept).
+Miller taught at Allen Park (2012–2020) and Jackson (2018+). Banks taught Criminal Justice
+as a convicted felon with a fake JD who was never admitted to the bar. They were colleagues
+in the same department at the same institution. Miller — a sitting judge and MSU Law cum
+laude graduate — watched her mentee teach criminal justice under fraudulent credentials
+and said nothing.
 
 ### Recusal Failure:
 All 7 judges sit in Wayne County courts (3rd Circuit or 36th District).
@@ -1369,6 +1387,8 @@ Banks — a convicted felon who cannot vote in many contexts — positions himse
 
 McKinney was a **Michigan House staffer** (Banks was MI House Rep 2012-2017). McKinney's district (MI-13) includes **Detroit** (Banks' schools) and **Harper Woods** (Banks' home address). McKinney ran on "no corporate PAC money" but was honored at a party hosted by a convicted felon operating a $3.9M charter school CMO.
 
+**⚡ NEW (Sep 20):** McKinney's 2024 MI state campaign records show a **$2,283 payment to "Darryl Banks Jr."** The relationship between Darryl Banks Jr. and Brian Banks has not been established, but the surname coincidence warrants investigation. McKinney also served as MI House Legislative Director (Jan 2013 – Mar 2015), overlapping with Banks' tenure as State Representative (Jan 2013 – Feb 2017) — they worked in the same building.
+
 **Gay-Dagnogo quote defending Banks (2017 resignation):** *"I'm sorely disappointed and stand by the decision he made. Brian has been a fighter for Detroit Public Schools."* She then authorized PCA as a school board member, and now serves as the Ombudsman who handles complaints about Banks' schools — through 2035.
 
 **For IRS CI:** Are event costs reported on any return? Are they deducted as business expenses? Through which entity?
@@ -1394,6 +1414,20 @@ untraceable, fungible, no audit trail.**
 Also: **$1,000 to "Rafeal Camper"** with memo "Prayers to you and your fam" —
 an unexplained payment from school funds to an individual. (Clutch Justice)
 
+### Additional Check Register Anomalies (Deep Mining Sep 20):
+| Payee | Amount | Notes | Why It Matters |
+|-------|--------|-------|----------------|
+| **Martin Luna** | **$70,333** | Single largest non-ESP payee in FY23-24 | Hidden payroll? Not listed as staff. No personnel expenditure report entry. |
+| **Attorney Meihn** | **$9,647.20** | Legal fees from school operating account | What legal work? For the school or for Banks personally? |
+| **Yecart Accounting** | **$50,000** (~$5K/month) | Annual bookkeeping | NOT the auditor (Alan C. Young). Two accounting firms — one for books, one for audit. |
+| **Detroit Athletic Club** | **$1,694** | Private club membership/event | School funds paying for private social club membership — personal benefit |
+
+**⚡ MANAGEMENT FEE GAP:** Purpose Group LLC bills MacDowell ~$4.28M/year as the ESP (CMO).
+MacDowell's total revenue is ~$4.9M. Staff costs are $3.94M. The remaining **~$348K** is
+unaccounted management fees. These check register entries — Luna ($70K), Meihn ($9.6K),
+Yecart ($50K), Detroit Athletic Club ($1.7K), plus gift cards ($14K) — account for
+~$145K. **The remaining ~$203K in management fees has no public documentation.**
+
 ### AG Failure-to-File Referrals (Network-Wide):
 | Committee | ID | Treasurer | AG Referral | Source |
 |-----------|-----|-----------|-------------|--------|
@@ -1405,9 +1439,25 @@ an unexplained payment from school funds to an individual. (Clutch Justice)
 **Every political entity connected to Banks is noncompliant.
 Holland as treasurer = perpetual noncompliance. This is a network-wide pattern.**
 
+### ⚡ Perkins Family → Network Judge Donations (TransparencyUSA, Sep 19-20):
+| Donor | Recipient | Amount | Why It Matters |
+|-------|-----------|--------|----------------|
+| **Todd Perkins** | Chief Judge William McConico campaign | **$1,500** | Banks' attorney donates to the Chief Judge overseeing the court where Banks network operates |
+| **David Perkins** | Chief Judge William McConico campaign | **$1,000** | Second Perkins donating to same judge |
+| **David Perkins** | **Brian Banks campaign** (direct) | **$125** | Confirmed direct financial link between Perkins family and Banks |
+| **Todd Perkins** | Judge Aliyah Sabree campaign | **$750** | Banks' attorney donates to Banks' MSU Law classmate's judicial campaign |
+| **TOTAL** | | **$3,375** | Perkins family funding the judges who oversee their client's network |
+
+**Note:** Todd and David Perkins — relationship not confirmed as brothers (OSINT gap),
+but surname + donation pattern to the same network judges strongly implies family.
+Todd is Banks' attorney (P55623, 4 personal BKs). Sean Perkins is a 36th District judge.
+If all three are brothers: one is the network's attorney, one is a judge on the network's
+court, and one is a financial donor to the network's judicial allies.
+
 ### 🔴 REMAINING OSINT GAPS — DARK MONEY:
 - [ ] LARA pull "The Inner Link, LLC" — formation date, registered agent, address
 - [ ] Larry Thomas Jr. ↔ Banks: personal connection? Social media cross-ref. Janelle D. Thomas (NAAAHR President) = family?
+- [ ] **Todd / David Perkins family relationship** — confirm brothers? If so, three Perkins family members occupy all three roles: attorney (Todd), judge (Sean), donor (David)
 - [x] ~~"Voices of Women to Win" ($350 to ILG)~~ → **IDENTIFIED: Detroit PAC for women of color in local politics. Connected to Kalaya Long (volunteer per Metro Times). Minor network touchpoint — $350 only.**
 - [x] ~~Hutchings' nonprofit portfolio~~ → **CONFIRMED: 3 nonprofits — CPAN (auto lobby), MI Head Injury Providers Council, Adult Comfort Living Housing Foundation (male ex-offenders, Wayne County). Hutchings ran housing for ex-offenders in Romulus/River Rouge — overlaps with Holland's Middlebelt/Romulus property.**
 - [x] ~~"Carol Banks" $18K from Save Detroit Jobs~~ → **IDENTIFIED: NOT Brian Banks' relative. Carol Banks = chief of staff to Councilman Scott Benson. Home raided by FBI. Save Detroit Jobs ($105K from BCBSM, Moroun's Central Transport, Schostak PAC) later renamed "Detroit Leaders" and ran dark money opposing ML Elrick in 2021 council race. Separate network but interesting: the dark money group targeting Elrick is connected to Benson's staff, and Elrick is the journalist who has been covering Brian Banks for 14 years.**
@@ -1762,6 +1812,7 @@ The suburbs are the manor house.**
 | Tonya Bowles | Lead plaintiff, 5+ years fighting Sabree | Via attorney Kevin Kavanaugh |
 | Fadi Fakhreddine | Active 6th Circuit appellant vs Sabree | Via court filings |
 | Kevin Kavanaugh | Bowles' attorney (Ray M. Toma, PC) | Public record |
+| Jeremiah Levi Bryant | Pro se plaintiff suing Judge Miller (§ 1983, 26-cv-10917). Now has counsel via Budzell (Nolan?). 100-page complaint attacking court-funding conflicts. | Via counsel or court filings |
 
 ---
 
