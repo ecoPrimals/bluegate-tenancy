@@ -188,18 +188,46 @@ After filing, you send each attorney a courtesy copy: *"FYI — I filed a § 198
 
 ---
 
-## TIMING — THE SEQUENCE
+## TIMING — THE SEQUENCE (State + Federal Notification Aligned)
 
-| Date | Action | Court | Purpose |
-|------|--------|-------|---------|
-| **Oct 6-7** | Default judgments entered — Banks (4349) + Smiths (4301) | Ingham Circuit | Establishes findings of fact |
-| **Oct 15** | File § 1983 complaint | E.D. Michigan | References Ingham defaults as predicate findings; names all Tier 1 + Tier 2 defendants |
-| **Oct 15** | File Court of Claims complaint | MI Court of Claims (Lansing) | Names DPSCD, Ombudsman, AG's Office, Treasurer |
-| **Oct 16** | Courtesy copies to Kavanaugh (Bowles), Bryant attorney, others | N/A | Activate allied attorneys |
-| **Oct 17** | Press: Elrick, Clutch Justice, WXYZ, Chalkbeat | N/A | § 1983 filing is newsworthy — federal civil rights case against sitting judges |
-| **Nov 3** | ELECTION DAY — Miller + Aliyah Sabree on ballot | N/A | Voters see active federal lawsuit against candidates |
+| Date | Action | Court / Agency | Purpose | Federal Notification |
+|------|--------|---------------|---------|---------------------|
+| **Sep 22** | Federal Master Packet deployed (8 agencies) | FBI, DEA, IRS CI, DOE OIG, USAO, FinCEN, MI AG, USTP | Desilo the network — every agency gets the full map | **THIS IS THE NOTIFICATION** — Sec 4a tells each agency what state filings are pending and when to watch |
+| **Sep 29** | PPO Hearing (Shayla v. Mok) | Ingham Circuit (Koenig) | Defense documents retaliatory pattern; exhibits enter public record | Outcome supplement to FBI, USAO — retaliatory filing evidence strengthens civil conspiracy |
+| **Sep 30** | DaSean responds to emergency custody motion | Wayne County (Triplett) | Ring camera + assault omission + Banks UPL | Outcome to DOE OIG, USAO — Banks' UPL enters another court's record |
+| **Oct 6-7** | **Default Judgment Motions** — Banks (4349) + Smiths (4301) | Ingham Circuit | **Establishes findings of fact as a matter of law** | **CRITICAL SUPPLEMENT** to all agencies: "UPL, mail fraud, obstruction, and civil conspiracy are now adjudicated facts — available for your investigations" |
+| **Oct 9** | Custody Hearing — Mitchell v. Smith | Wayne County (Triplett) | DaSean's case; Banks cannot appear as "counsel" | Supplement to DOE OIG — Banks' UPL directly harming a family in custody proceeding |
+| **Oct 15** | **File § 1983 + Civil RICO** | **E.D. Michigan** | Names all Tier 1 + Tier 2 defendants; references defaults as predicate findings; cites 5 existing E.D. Mich cases | **Full complaint copy to every agency** — "Your defendants are now named in a federal civil rights + RICO complaint. The enterprise map is in your court." |
+| **Oct 15** | **File Court of Claims** | MI Court of Claims (Lansing) | Names DPSCD, Ombudsman, AG's Office, Treasurer; seeks injunctive audit | Copy to DOE OIG, IRS CI — "Audit request filed. If granted, findings go directly to you." |
+| **Oct 15** | BK Attorney Response Deadline (~30 days from Sep 19 notice) | N/A | Sandweiss/Moran must have acted by now | **Supplement to USTP**: "Here is what the BK attorneys did — amend (confirms fraud), withdraw (client lied), or ignore (potential complicity)" |
+| **Oct 16** | Courtesy copies to allied attorneys (Kavanaugh, Bryant, others) | N/A | Activate de facto allies | N/A — but notify USAO that existing plaintiffs are being informed |
+| **Oct 17** | Press: Elrick, Clutch Justice, WXYZ, Chalkbeat | N/A | § 1983 filing = newsworthy — 17 days before election | N/A — public pressure track runs parallel |
+| **Oct 24** | Pre-Election Impact Brief | FBI, MI AG, JTC | "Here is what voters don't know about Miller and Aliyah Sabree — 10 days out" | Final pre-election supplement to agencies with election jurisdiction |
+| **Nov 3** | **ELECTION DAY** — Miller + Aliyah Sabree on ballot | N/A | Voters decide with active federal lawsuit on the record | If either wins: supplement to JTC — "Voters chose without full information; JTC remains the accountability mechanism" |
 
-**Why wait until after defaults:** The Ingham default judgments establish, as a matter of law, that Banks committed UPL, that the Smiths obstructed service, that Leon committed mail fraud, etc. Those findings become **collateral estoppel** in the federal case — the defendants already lost on those facts and can't relitigate them.
+### The Feedback Loop
+
+```
+  STATE FILINGS                    FEDERAL PACKET
+  ─────────────                    ──────────────
+  Ingham defaults ──────────────→ "Adjudicated facts" supplement to 8 agencies
+                                         │
+  § 1983 complaint ←──────────────── References defaults as collateral estoppel
+       │
+       └───→ E.D. Mich docket ──→ Allied attorneys see it, corroborate
+                                         │
+  Court of Claims ──────────────→ Audit request → findings feed DOE/IRS
+       │
+       └───→ Injunctive relief ──→ Board removal = network weakened
+                                         │
+  BK attorneys amend/withdraw ──→ USTP supplement: "fraud confirmed"
+                                         │
+  Each agency receives ←──────── Updates from EVERY court, not just "their" piece
+```
+
+**The principle:** Every state court filing generates a federal notification. Every federal agency receives updates from courts they wouldn't normally monitor. The desilo isn't just the initial packet — it's a **continuing obligation** to keep every agency informed of every development, in every court, in real time. They've never had this before. No complainant has ever connected the dots across courts for them. Now one does.
+
+**Why wait until after defaults for § 1983:** The Ingham default judgments establish, as a matter of law, that Banks committed UPL, that the Smiths obstructed service, that Leon committed mail fraud, etc. Those findings become **collateral estoppel** in the federal case — the defendants already lost on those facts and can't relitigate them.
 
 ---
 

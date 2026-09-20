@@ -50,6 +50,7 @@
 2. **⚡ HOW SILOING ENABLED THIS — Why You Need One Packet, Not Eight**
 3. **⚡ POWER MAP — Who Has Institutional Power to Protect This Enterprise**
 4. **⚡ ALREADY IN YOUR SYSTEMS — Active Investigations & Prosecutions**
+   - 4a. Complainant's Active Litigation — What I've Already Filed and What's Coming
 5. The Principal: Brian Roderick Banks + Operational Core (Banks/Holland Unit)
 6. The Sabree Dynasty (Active Federal Litigation + FBI Scrutiny)
 7. BMF/Drug Nexus (Your Own Case, USAO)
@@ -319,6 +320,78 @@ litigation, or prosecution.** This packet connects them.
 
 **Elrick has been covering Banks for 14 years. He can corroborate virtually
 everything in this packet.** He has received a full evidence thumb drive.
+
+### COMPLAINANT'S ACTIVE LITIGATION — WHAT I'VE ALREADY FILED AND WHAT'S COMING
+
+> I am not waiting for your agencies to act. I am litigating this network
+> across multiple courts simultaneously. Every filing generates evidence.
+> Every response — or non-response — from the network confirms the pattern.
+> What follows is my litigation footprint so you can:
+> 1. **Cross-reference** your own investigations with my real-time findings
+> 2. **Monitor network responses** to my filings as evidence of coordination
+> 3. **Time your own actions** to maximize effectiveness (especially before Nov 3)
+> 4. **Use my defaults and findings** as independent corroboration
+
+#### ALREADY FILED — Active State Court Cases
+
+| Case | Court | Parties | Filed | Status | What It Proves |
+|------|-------|---------|-------|--------|----------------|
+| **2026-4301-CZ** | Ingham Circuit | Mok v. Smith, Smith, Smith, Smith (all 4) | Aug 2026 | **No answer filed by any defendant** | Civil conspiracy, assault, mail fraud, obstruction of service — the Smith family coordinated to evade legal process and protect Banks |
+| **2026-4349-CZ** | Ingham Circuit | Mok v. Banks | Aug 2026 | **No answer filed** | UPL — Banks denied parental access to PCA claiming to be a lawyer; exercised legal judgment while a convicted felon; civil conspiracy with the Smiths |
+
+#### ALREADY FILED — Federal & State Complaints
+
+| Agency | Filing | Date | Status |
+|--------|--------|------|--------|
+| **USPS OIG** | Case #174517 — mail interception (Leon Smith) | Aug 2026 | Open, assigned |
+| **USPS OIG** | Case #202990 — initial reference | Aug 2026 | Open |
+| **USPS OIG** | Case #208322 — forgery supplement with signature analysis | Sep 17, 2026 | Filed |
+| **JTC** | 11 filings across 6 judges (Miller, Yancey, A. Sabree, Ad. Sabree, Perkins, Langford Morris) | Aug 31 – Sep 19 | Open; Round 3 book supplements mailed Sep 19 |
+| **MI AGC** | Bar complaints: Perkins (P55623), Moreland (AAG) | Sep 2026 | Open |
+| **FBI** | tips.fbi.gov referral | Sep 13, 2026 | Submitted |
+| **DOE OIG** | oighotline.ed.gov | Sep 2026 | Submitted |
+
+#### ALREADY SERVED — Notifications to Adverse Counsel
+
+| Date | Recipient | Subject | Significance |
+|------|-----------|---------|-------------|
+| Sep 19, 2026 | **Stuart Sandweiss** (counsel for Marquita Smith, BK 26-47542-mlo) | Notice of concealed Dresden property, $68K Lake Trust mortgage, SSN discrepancy, coordinated BK/custody timeline | Attorney is now on notice under MRPC 3.3 — must investigate. Will either amend schedules (confirming concealment) or withdraw (collapsing the BK). Either outcome is evidence for your agencies. |
+| Sep 19, 2026 | **Ryan Moran** (counsel for Simone Smith, BK 26-49404-lsg) | Same notice re: family coordination, education debt chain, Smith family pattern | Same MRPC 3.3 obligation. Two attorneys independently forced to investigate the same family. |
+| Sep 18, 2026 | **Brian Banks** (direct, 7 channels) | PPO service — full exhibit package | Served via certified mail, fax (2 numbers), email, LinkedIn, in-person attempt, and posting. Banks was in Washington DC attending his own CBC party. He will respond — or default. |
+
+#### NEAR-TERM FILINGS — What Agencies Should Watch For
+
+| Target Date | Action | Court | What It Generates |
+|-------------|--------|-------|-------------------|
+| **Sep 29** | PPO Hearing — Shayla Smith v. Kevin Mok | Ingham Circuit (Koenig) | Kevin's defense documents the retaliatory filing pattern. The exhibit package (Ring video, forged mail, OIG complaints, service costs, Facebook report) enters the public court record. If denied, PPO abuse becomes a counterclaim. |
+| **Oct 6-7** | **Default Judgment Motions** — Banks (4349) + Smiths (4301) | Ingham Circuit | **Neither defendant has answered.** Default establishes as findings of fact: Banks committed UPL, Smiths obstructed service, Leon committed mail fraud, Leon assaulted DaSean Mitchell. These become **collateral estoppel** in any subsequent proceeding. |
+| **Oct 9** | Custody Hearing — Mitchell v. Smith | Wayne County (Triplett) | DaSean's case. Kevin assists. Banks' UPL and the Smith family's coordination are relevant to custody fitness. Banks cannot appear as "counsel" because he is not one. |
+| **Oct 15** | **Federal § 1983 + Civil RICO** | **E.D. Michigan** | Names Banks, Miller, Yancey, A. Sabree, Ad. Sabree, E. Sabree, Dagnogo, Moreland, Stallworth in **personal capacity**. References Ingham defaults as predicate findings. Cites Bowles, Bryant, Fakhreddine, Belle, and Llewellyn-Jones. Every attorney in those existing cases becomes a de facto ally. **Your agencies will see your own defendants named in a private civil RICO complaint.** |
+| **Oct 15** | **Michigan Court of Claims** | Court of Claims (Lansing) | Names DPSCD, Ombudsman's Office, AG's Office, Wayne County Treasurer's Office in **official capacity**. Seeks injunctive relief: independent audit of PCA/MacDowell, removal of conflicted board members, review of Dagnogo appointment. **This is the institutional accountability track.** |
+| **Oct 16** | Courtesy copies to allied attorneys | N/A | Kavanaugh (Bowles), Bryant's counsel, and others receive Kevin's § 1983. They see the network map. They have professional interest in corroboration. |
+| **Oct 17** | Press notification | Elrick, Clutch Justice, WXYZ, Chalkbeat | Federal civil rights lawsuit against sitting judges — 17 days before Election Day. |
+
+#### WHY THIS MATTERS TO YOUR INVESTIGATION
+
+**1. Every filing is a pressure test.** The network MUST respond — and every response is evidence:
+
+| If the network does this... | ...it proves this for your agency |
+|-----------------------------|----------------------------------|
+| Banks hires Perkins to respond | Perkins' $15,168 campaign finance trail to network judges becomes exhibit material (IRS CI, FBI) |
+| Judges discuss Kevin's cases with each other | Judicial misconduct — coordination response to a litigant (JTC, FBI) |
+| Anyone scrubs websites | Spoliation — all pages already archived via Wayback Machine (FBI, DOE OIG) |
+| Smiths contact Banks about the BK email | Evidence of civil conspiracy (USTP, FBI) |
+| BK attorneys amend schedules | Confirms concealment of assets — original filing was fraudulent (USTP) |
+| BK attorneys withdraw | Client lied to counsel, BK collapses, no discharge protection (USTP, IRS CI) |
+| Dagnogo intervenes on PCA complaints | Structural conflict confirmed (DOE OIG, Court of Claims) |
+| Network members flee jurisdiction | Consciousness of guilt (FBI, USAO) |
+| No one responds to Ingham suits | **Defaults enter — findings of fact established as a matter of law** (all agencies) |
+
+**2. Default judgments are free evidence.** When Banks and the Smiths default (neither has answered in 30+ days), the court's findings of fact are established without contest. Your agencies can reference those findings — UPL, mail fraud, obstruction, civil conspiracy — as independently adjudicated facts.
+
+**3. The bankruptcy track feeds USTP directly.** Sandweiss and Moran now have a duty to investigate. Their response (amend, withdraw, or ignore) tells USTP whether the attorneys were complicit or deceived. The Smith family's coordinated BK filings (Marquita Jul 25, Simone Aug 18, both 2026) within weeks of Shayla's June 17 custody grab and the June 24 QCD/mortgage scheme — that's a pattern only visible when you desilo.
+
+**4. The election is the deadline.** Miller and Aliyah Sabree are on the ballot November 3. Every filing before that date changes the information available to voters. Every agency action before that date has maximum impact. After November 3, any newly elected/retained judges are protected for 6 years. The window is 45 days.
 
 ---
 
@@ -1584,12 +1657,14 @@ The suburbs are the manor house.**
 - BMF family connection (Tonesa Welch in your system)
 - 21-year judicial grooming pipeline documented in Banks' own book
 - FBI wiretap reference (Elrick 2022) — was Banks a target or incidental?
+- **ACTIVE LITIGATION CROSS-REF:** Complainant's § 1983 + Civil RICO (filing Oct 15) names all network actors. Default judgments (Oct 6-7) will establish UPL, mail fraud, and civil conspiracy as adjudicated findings of fact. Monitor network coordination responses — any cross-defendant communication proves the enterprise element. Ingham 2026-4301-CZ and 2026-4349-CZ are generating real-time evidence of obstruction, process evasion, and retaliatory filings.
 
 ### DEA Detroit (New referral)
 - BMF family nexus: Banks' **blood aunt** is Tonesa Welch (BMF D-22) — confirmed half-nephew through shared father OD Banks
 - Holland: convicted drug trafficker now running school nonprofit finances
 - Banks endorsed Tonesa's 2026 book while running federally funded schools
 - Her son H. Corey Mills owns "Black Mafia Family LLC"
+- **ACTIVE LITIGATION CROSS-REF:** Both autobiographies (Banks' "It Had 2 Happen" + Welch's "Bleu Diamondz BMF") have been transcribed and analyzed. Banks confirms the blood relationship through father OD Banks. Welch's book details BMF financial operations, prison coordination, and the "October pattern" of network disruptions. Both are party admissions under FRE 801(d)(2)(A). Complainant's civil RICO complaint (Oct 15) includes the BMF nexus as a predicate enterprise element.
 
 ### IRS Criminal Investigation Detroit (New referral — Form 3949-A)
 - Right Turn Project: 501(c)(3) at convicted felon's property, $0 reported, $20K received
@@ -1597,9 +1672,10 @@ The suburbs are the manor house.**
 - Gift card self-dealing ($9,945 per campaign finance records)
 - Purpose Foundation: registered Dec 2024 at Banks' home, 4 undisclosed directors
 - OFA Michigan: Holland as officer, dark money mailers, possible auto-revocation
-- **NEW — CBC Week political event spending:** 4 consecutive years (2023–2026) of private events at Grand Hyatt DC / Kitchen + Kocktails DC during Congressional Black Caucus Week. Estimated $68K–$280K total. Hired entertainment (Chubb Rock 2023). Free food and open bar. Source of funds unknown — Banks' only income is public school money.
-- **NEW — PCA Black Tie Gala:** $161.90/ticket, sold out, at Elevate (One Campus Martius, Detroit) — premium venue, May 2026. A charter school running a black-tie gala. Where did the revenue go? Through which entity?
-- **NEW — Eventbrite organizer profile:** Banks operates as event organizer with 6 events, 3 years, 1.1K total attendees. Ticket revenue, expenses, and profits across these events — are they reported on any return?
+- **CBC Week political event spending:** 4 consecutive years (2023–2026) of private events at Grand Hyatt DC / Kitchen + Kocktails DC during Congressional Black Caucus Week. Estimated $68K–$280K total. Hired entertainment (Chubb Rock 2023). Free food and open bar. Source of funds unknown — Banks' only income is public school money.
+- **PCA Black Tie Gala:** $161.90/ticket, sold out, at Elevate (One Campus Martius, Detroit) — premium venue, May 2026. A charter school running a black-tie gala. Where did the revenue go? Through which entity?
+- **Eventbrite organizer profile:** Banks operates as event organizer with 6 events, 3 years, 1.1K total attendees. Ticket revenue, expenses, and profits across these events — are they reported on any return?
+- **ACTIVE LITIGATION CROSS-REF:** Smith family bankruptcy filings (Marquita 26-47542-mlo, Simone 26-49404-lsg) conceal a Dresden property transferred via QCD (Doc# 2025200597) same day as a $68K Lake Trust mortgage (Doc# 2025201292). BK attorneys notified Sep 19 — their amendment or withdrawal will confirm concealment. Default judgment motions (Oct 6-7) in Ingham cases may establish asset concealment as adjudicated fact. Court of Claims filing (Oct 15) seeks independent financial audit of Banks' schools — audit results feed directly to your investigation.
 
 ### DOE Office of Inspector General (Existing complaint — supplement)
 - Superintendent with fake J.D. running two federally funded schools
@@ -1608,6 +1684,7 @@ The suburbs are the manor house.**
 - Purpose Group LLC (CMO) takes $3.9M of $4.9M revenue
 - Convicted drug trafficker (Holland) as officer of associated nonprofit
 - Banks endorsed BMF member's book while receiving Title I/IDEA funds
+- **ACTIVE LITIGATION CROSS-REF:** Court of Claims complaint (Oct 15) targets DPSCD for authorizing PCA despite knowing Banks' record, and names Dagnogo's structural conflict (authorized PCA → became Ombudsman). If the Court grants injunctive relief (independent audit, conflicted board member removal), the findings feed directly to your investigation. Banks' own book confesses to the credential fraud that enabled his school authorization — it's a party admission. Default in Ingham 2026-4349-CZ (Oct 6-7) establishes Banks' UPL as adjudicated fact.
 
 ### USAO Eastern District of Michigan (Cover letter)
 - You prosecuted USA v. Flenory et al (05-80955) — BMF
@@ -1616,12 +1693,14 @@ The suburbs are the manor house.**
 - His financial officer is a convicted drug trafficker
 - His attorney (Perkins) has 4 personal bankruptcies
 - 28 total bankruptcies across the network
+- **ACTIVE LITIGATION CROSS-REF:** Complainant's § 1983 (Oct 15) will be filed in your court. It cites 5 existing E.D. Mich cases against the same network defendants (Bowles, Fakhreddine, Belle, Bryant, Llewellyn-Jones). The complaint establishes that a single RICO enterprise connects what your court has been processing as isolated cases. Complainant has already forwarded the BK attorney notification to AUSA Cowley for coordination with the US Trustee investigation.
 
 ### FinCEN (New — Suspicious Activity)
 - Charter school → LLC → HELOC → Trust pipeline
 - Cash-handling through nominee Holland (5 BKs, drug conviction)
 - Right Turn Project: $0 reported revenue, $20K+ received
 - Inner Link Graphics: $98K from 7 committees to single vendor
+- **ACTIVE LITIGATION CROSS-REF:** Smith family BK filings reveal a June 24, 2025 QCD + $68K mortgage scheme on a property not disclosed to the bankruptcy court. The financial pipeline runs: USPS paycheck (Leon) → QCD transfer (Leon to Leon+Marquita) → Lake Trust Credit Union mortgage ($68K) → concealment in BK (Marquita, Jul 2026). Parallel pipeline through Banks: per-pupil funding → Purpose Group LLC → Banks Trust → HELOC. Monitor both pipelines for SARs from Lake Trust CU and Banks' banking institutions.
 
 ### Michigan Attorney General (Supplement to existing UPL referral)
 - Bank on Banks + Bank on Wayne County: AG failure-to-file referrals
@@ -1629,12 +1708,14 @@ The suburbs are the manor house.**
 - Purpose Foundation: Check if registered for charitable solicitation
 - Banks' book as 184-page confession of knowing bar admission was required
 - Walden dissertation lists fake J.D. on cover page
+- **ACTIVE LITIGATION CROSS-REF:** Complainant's Court of Claims filing (Oct 15) names your office — specifically, AAG Lamar Moreland's dual role as PCA Board Vice Chair while employed by the AG. Your office received Banks' campaign finance noncompliance referrals in Oct 2023 and Apr 2025 while Moreland was governing Banks' school. This structural conflict is a named claim. Separately, Banks' default in Ingham 2026-4349-CZ (Oct 6-7) will establish UPL as adjudicated fact — strengthening your existing referral.
 
 ### US Trustee (New — Bankruptcy fraud referral)
 - Holland BK fraud: Newcastle JTWRS not disclosed on Schedule A/B?
 - Banks 97-45020: Previously unknown 3rd BK
 - Perkins: 4 BKs while practicing law as Banks' attorney
 - Network-wide pattern: 28 bankruptcies across 7 individuals
+- **ACTIVE LITIGATION CROSS-REF:** Complainant notified BK attorneys Sandweiss (Marquita, 26-47542) and Moran (Simone, 26-49404) on Sep 19 of the concealed Dresden property and $68K mortgage. Under MRPC 3.3, they must investigate and either amend or withdraw. Their response is your evidence: amendment = confirmation of original fraud; withdrawal = client deceived counsel; silence = potential attorney complicity. AUSA Cowley has been forwarded the notification email. Marquita's Schedule A/B omits the Dresden property entirely — the QCD (Doc# 2025200597) and mortgage (Doc# 2025201292) are Wayne County ROD public records dated June 24, 2025.
 
 ### ⚠️ TIME-SENSITIVE: ELECTION DEADLINES
 
@@ -1678,7 +1759,27 @@ this reaches the level of formal investigation that triggers accountability.
 ### Phase 4: Phone Follow-Up (Sep 30)
 - Call each agency to confirm receipt, get case/reference numbers
 
+### Phase 5: Litigation Update Supplements (Ongoing)
+
+> This packet is a living document. As my state and federal filings proceed,
+> I will send targeted supplements to each agency with developments relevant
+> to your jurisdiction. You don't need to chase me — I'll bring it to you.
+
+| Date | Supplement | Agencies Notified |
+|------|-----------|-------------------|
+| **Oct 6-7** | Default Judgment — Findings of Fact (Banks UPL, Smith mail fraud, civil conspiracy) | FBI, USAO, DOE OIG, USTP, MI AG |
+| **Oct 9** | Custody Hearing Outcome — Banks UPL exposed in family court | DOE OIG, USAO, MI AG |
+| **Oct 15** | § 1983 + Court of Claims Filed — Complaint copies | FBI, USAO, DOE OIG, IRS CI (all agencies) |
+| **Oct 15** | BK Attorney Response Summary — Did they amend, withdraw, or stonewall? | USTP, IRS CI, FBI |
+| **Ongoing** | OSINT sweeps — new financial records, entity filings, Eventbrite evidence, campaign finance links | IRS CI, FinCEN, FBI |
+| **Pre-Nov 3** | Election Impact Brief — What voters need to know about Miller + A. Sabree | MI AG, JTC, FBI |
+
+**My contact for supplements:**
+Kevin Mok | (586) 453-7233 | mokkevin@msu.edu
+Forgejo Public Record: git.primals.eco/publicRecord/detroit (tamper-evident, cryptographically timestamped)
+
 ---
 
 *Kevin Mok — September 22, 2026*
-*"You each have jurisdiction over a piece of this. I have the map of all of it."*
+*"You each have jurisdiction over a piece of this. I have the map of all of it.*
+*I am not waiting for you to act. I am litigating. But every finding I generate is yours to use."*
