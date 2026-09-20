@@ -244,17 +244,18 @@ From the Individual Name search (Aug 31 screenshot), Banks appears on **9 entiti
 
 ---
 
-## ALSO CAPTURED (Related, Not LARA)
+## ALSO CAPTURED IN SAME BATCHES (Related, Not LARA)
 
-| Screenshot | Content |
-|------------|---------|
-| Screenshot 2026-08-31 182245.png | Kevin's DPSCD Complaint email re: PCA/Banks |
-| Screenshot 2026-08-31 182317.png | USPS OIG Hotline Complaint #174517 (mail fraud) |
-| Screenshot 2026-08-31 182330.png | USPS OIG Delivery Control response (forwarded to MI-1) |
-| Screenshot 2026-09-14 083154.png | MiBusiness Registry Portal update notice |
-| Screenshot 2026-09-14 083236.png | Michigan MiTN campaign finance search page |
-| Screenshot 2026-09-14 083448.png | Bank on Banks committee profile (active since 2016) |
-| Screenshot 2026-09-14 083458.png | Bank on Banks addresses, Joseph Holland treasurer |
+| Screenshot | Content | Note |
+|------------|---------|------|
+| Screenshot 2026-08-31 182245.png | Kevin's DPSCD Complaint email re: PCA/Banks | Correspondence |
+| Screenshot 2026-08-31 182317.png | USPS OIG Hotline Complaint #174517 (mail fraud) | Complaint proof |
+| Screenshot 2026-08-31 182330.png | USPS OIG Delivery Control response (forwarded to MI-1) | Complaint proof |
+| Screenshot 2026-09-07 053901.png | Leonard T. Smith Obituary (Aug 30, 1937 – Aug 21, 2017) | ⚠️ **NOT Leon's father** — name overlap from property research. Roseville resident. Found while tracing Smith property records. |
+| Screenshot 2026-09-14 083154.png | MiBusiness Registry Portal update notice | LARA context |
+| Screenshot 2026-09-14 083236.png | Michigan MiTN campaign finance search page | Campaign finance |
+| Screenshot 2026-09-14 083448.png | Bank on Banks committee profile (active since 2016) | Campaign finance |
+| Screenshot 2026-09-14 083458.png | Bank on Banks addresses, Joseph Holland treasurer | Campaign finance |
 
 ---
 

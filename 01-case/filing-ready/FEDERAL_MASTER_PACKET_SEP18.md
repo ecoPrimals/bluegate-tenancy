@@ -538,6 +538,53 @@ everything in this packet.** He has received a full evidence thumb drive.
 - **2003 Grosse Pointe Woods:** Banks was committing check fraud in GPW — where he NOW lives and runs schools
 - **Oakland County "Revelation Day":** The 1999 Troy/Southfield cases are the Oakland County cases described in Banks' book. "Mr. Condino" was likely the Oakland County APA. All four felony charges pled out on the same day (10/23/2000) in the 6th Circuit.
 
+### ⚡ PLEA REDUCTION & ACTUAL TIME SERVED ANALYSIS
+
+| # | Original Charges | What He Pled To | Max Statutory Penalty | Actual Sentence | Est. Time Served |
+|---|-----------------|-----------------|----------------------|-----------------|-----------------|
+| 1 | Fraudulent Activities (ordinance) | Fraudulent Checks (misd) | 93 days | **F/C/R $1,025 only** | **0 days** |
+| 2 | Fraudulent Activities (felony) | Uttering & Publishing (MCL 750.249) — **14-year felony** | 14 years | County jail + 1yr 3mo probation + F/C/R $7,530 | **Unknown jail days — no prison** |
+| 3 | Fraudulent Activities (felony) | Financial Transaction Device (MCL 750.1570) — **4-year felony** | 4 years | F/C/R $0 (consolidated w/ #2) | **0 additional** |
+| 4 | Fraudulent Activities (felony) | Financial Transaction Device (MCL 750.1570) — **4-year felony** | 4 years | F/C/R $0 (consolidated w/ #2) | **0 additional** |
+| 5 | Fraudulent Activities (felony) | NSF Checks 3-in-10 (MCL 750.131a(2)) — **2-year felony** | 2 years | 1 yr probation + F/C/R $160 | **0 days** |
+| 6 | Fraudulent Activities (felony) | NSF Check $500+ (MCL 750.131(3c)) — **felony, up to 2 years** | 2 years | **FOUND GUILTY** — 8 months confinement | **≤8 months** (only conviction at trial) |
+| 7 | Traffic Offense (ordinance) | DWLS (misd) | 93 days | F/C/R $395 | **0 days** |
+| 8 | Forgery + Check/No Account + Uttering & Publishing (**3 felonies**) | Check/No Account (MCL 750.131a(1)) — **2-year felony** | 2+14+14 = **30 years combined** | Bench warrant (fugitive 2+ yrs), then "JAIL-MN" (minimum) | **Unknown — some jail** |
+| 9 | **AG arrest:** Uttering & Publishing ×2 + False Pretenses $1K-$20K (**3 felonies**, habitual offender) | **PLED DOWN TO MISDEMEANOR:** False Statement (MCL 750.219) | Orig: 14+14+5 = **33 years**; Habitual: could **double** | **1 DAY confinement** + 12 mo probation + F/C/R $5,228 | **1 DAY** |
+
+### ⚡ THE MATH OF IMPUNITY
+
+| Metric | Value |
+|--------|-------|
+| Total felony charges filed against Banks | **≥12** (across all cases) |
+| Total felony convictions | **6** |
+| Maximum combined statutory exposure (felonies only) | **≥50 years prison** |
+| Maximum with habitual offender enhancement (2017 case alone) | **Up to 66 years** |
+| **Actual confirmed incarceration** | **≤8 months + 1 day + unknown county jail days** |
+| Total fines/costs/restitution | **~$14,338** |
+| Total probation | **~4+ years** (across all cases) |
+| Years of active criminal conduct | **9** (1998-2007) |
+| Years as fugitive (bench warrant) | **2+** (2005-2007, Eaton County) |
+| Time between last felony arrest and running for State House | **~8 years** (2007 → 2014 campaign) |
+| Time between AG arrest and conviction | **8 months** (Jun 2016 → Feb 2017) |
+| Sentence for the AG case (3 felonies → 1 misdemeanor) | **1 day** |
+
+> 🔥 **THE PATTERN:** Every single case follows the same trajectory — felony charges filed,
+> then pled down to lesser offenses with minimal consequences. The 2017 AG case is the
+> most egregious: the Michigan Attorney General investigated and arrested Banks on **three
+> felony charges** (two counts of Uttering & Publishing, one count of False Pretenses) and
+> charged him as a **habitual offender** — which could have doubled his sentence to decades.
+> Instead, all three felonies were **reduced to a single misdemeanor** with **ONE DAY** of
+> confinement. Within two years of this "conviction," Banks was running a charter school
+> receiving millions in public funds.
+
+> **FOR THE FEDS:** The question is not just "how did Banks get away with this?" but
+> **who helped reduce these charges?** The 2017 plea agreement in Wayne 3rd Circuit
+> (16-6940-01-FH) reduced 3 felonies with habitual enhancement to 1 misdemeanor with
+> 1 day served. The assigned judge and prosecutor in that case should be identified.
+> Compare to the Eaton County case where he was actually held (8 months) — the only
+> jurisdiction outside the Wayne/Oakland network.
+
 **⚡ THIS IS THE MAN RUNNING TWO CHARTER SCHOOLS THAT RECEIVE $4.9M IN PUBLIC FUNDS AND SERVE 400 CHILDREN.**
 
 ### Credential Fraud Locations (Active — All Archived to Wayback Machine):

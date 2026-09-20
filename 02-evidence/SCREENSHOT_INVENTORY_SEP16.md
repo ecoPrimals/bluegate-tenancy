@@ -1258,6 +1258,100 @@ All remaining `Screenshot 2025-*` and `Screenshot 2026-01` through `2026-07-*` P
 
 Includes pass 1 (Sep 7–15), batch 2 (Sep 1–6 + partial Aug), batch 3 (remainder Aug 2026), and batch 4 (pre–Aug 2026). Source folder: `C:\Users\mokke\Pictures\Screenshots`.
 
+---
+
+## BATCH 5: Sep 19–20, 2026 (39 files)
+*Inventoried: Sep 20, 2026 8:30 AM*
+
+### 2026-09-20
+
+| Filename | Date | Category | Description (≈10 words) | Move? |
+|----------|------|----------|---------------------------|-------|
+| Screenshot 2026-09-20 074513.png | 2026-09-20 | CRIMINAL_RECORD | ICHAT background search form Brian Banks race Black male | Yes → `screenshots-court/` |
+
+### 2026-09-19 — Evening (6:00 PM)
+
+| Filename | Date | Category | Description (≈10 words) | Move? |
+|----------|------|----------|---------------------------|-------|
+| Screenshot 2026-09-19 181033.png | 2026-09-19 | CORRESPONDENCE | BK attorney email as sent — full email body visible | Yes → `screenshots-misc/` |
+| Screenshot 2026-09-19 181004.png | 2026-09-19 | CORRESPONDENCE | Email sent list: Cowley USTP, Shayla BCC, all emails | Yes → `screenshots-misc/` |
+
+### 2026-09-19 — Afternoon (Eventbrite + PPO research)
+
+| Filename | Date | Category | Description (≈10 words) | Move? |
+|----------|------|----------|---------------------------|-------|
+| Screenshot 2026-09-19 162746.png | 2026-09-19 | WEB_CAPTURE | Banks Eventbrite profile — all 6 events grid view | Yes → `screenshots-web/` |
+| Screenshot 2026-09-19 162118.png | 2026-09-19 | WEB_CAPTURE | Banks CBC 2026 Eventbrite detail honoring McKinney free food | Yes → `screenshots-web/` |
+| Screenshot 2026-09-19 155112.png | 2026-09-19 | PERSONAL | Kevin Mok LinkedIn header — Sandia Fellow Veteran ecoPrimals | Yes → `screenshots-misc/` |
+| Screenshot 2026-09-19 152436.png | 2026-09-19 | TEXT_MESSAGE | Text thread zoomed — demand letter thumbnail visible | Yes → `screenshots-misc/` |
+| Screenshot 2026-09-19 152433.png | 2026-09-19 | TEXT_MESSAGE | Text thread — continued conversation with Smiths | Yes → `screenshots-misc/` |
+| Screenshot 2026-09-19 152428.png | 2026-09-19 | TEXT_MESSAGE | Text to Smiths — DARVO article + demand + "Despicable" response | Yes → `screenshots-misc/` |
+| Screenshot 2026-09-19 152424.png | 2026-09-19 | TEXT_MESSAGE | Text thread — "Draft Deadline is tmw night" message | Yes → `screenshots-misc/` |
+| Screenshot 2026-09-19 152020.png | 2026-09-19 | TEXT_MESSAGE | Text messages to Smiths continued | Yes → `screenshots-misc/` |
+| Screenshot 2026-09-19 151221.png | 2026-09-19 | TEXT_MESSAGE | Text thread with Smiths — messages and responses | Yes → `screenshots-misc/` |
+| Screenshot 2026-09-19 151159.png | 2026-09-19 | TEXT_MESSAGE | Text thread detail — small capture | Yes → `screenshots-misc/` |
+| Screenshot 2026-09-19 151152.png | 2026-09-19 | TEXT_MESSAGE | Full text thread — DARVO + demand letter + "Despicable" | Yes → `screenshots-misc/` |
+| Screenshot 2026-09-19 151143.png | 2026-09-19 | TEXT_MESSAGE | Text message — demand letter sent to Smiths | Yes → `screenshots-misc/` |
+| Screenshot 2026-09-19 150128.png | 2026-09-19 | RESEARCH | DARVO research — additional page or related content | Yes → `screenshots-web/` |
+| Screenshot 2026-09-19 145818.png | 2026-09-19 | RESEARCH | DARVO manipulation strategy article — PPO defense research | Yes → `screenshots-web/` |
+
+### 2026-09-19 — Morning (Dresden Street View + PACER + Smith BK)
+
+| Filename | Date | Category | Description (≈10 words) | Move? |
+|----------|------|----------|---------------------------|-------|
+| Screenshot 2026-09-19 103504.png | 2026-09-19 | PROPERTY | Dresden St Google Street View — vacant lot and house 2026 | Yes → `screenshots-web/` |
+| Screenshot 2026-09-19 103455.png | 2026-09-19 | PROPERTY | Dresden St Google Street View — vacant lot and house 2022 | Yes → `screenshots-web/` |
+| Screenshot 2026-09-19 103445.png | 2026-09-19 | PROPERTY | Dresden St Google Street View — vacant lot and house 2018 | Yes → `screenshots-web/` |
+| Screenshot 2026-09-19 103428.png | 2026-09-19 | PROPERTY | Dresden St Google Street View — vacant lot and house 2013 | Yes → `screenshots-web/` |
+| Screenshot 2026-09-19 102150.png | 2026-09-19 | COURT_RECORD | PACER document or BK schedule detail | Yes → `screenshots-court/` |
+| Screenshot 2026-09-19 101251.png | 2026-09-19 | COURT_RECORD | PACER BK document — Marquita Smith case detail | Yes → `screenshots-court/` |
+| Screenshot 2026-09-19 101048.png | 2026-09-19 | COURT_RECORD | PACER BK document — schedule or docket entry | Yes → `screenshots-court/` |
+| Screenshot 2026-09-19 101012.png | 2026-09-19 | COURT_RECORD | PACER BK document — Marquita Smith summary page | Yes → `screenshots-court/` |
+| Screenshot 2026-09-19 100959.png | 2026-09-19 | COURT_RECORD | PACER BK document detail | Yes → `screenshots-court/` |
+| Screenshot 2026-09-19 100952.png | 2026-09-19 | COURT_RECORD | PACER BK document detail | Yes → `screenshots-court/` |
+| Screenshot 2026-09-19 100848.png | 2026-09-19 | COURT_RECORD | PACER BK document detail | Yes → `screenshots-court/` |
+| Screenshot 2026-09-19 100743.png | 2026-09-19 | COURT_RECORD | PACER maintenance notice — small capture | Yes → `screenshots-court/` |
+| Screenshot 2026-09-19 100727.png | 2026-09-19 | FINANCIAL | Marquita Smith BK 26-47542-mlo Schedule Summary — $129,706 liabilities, $8,732 income | Yes → `screenshots-court/` |
+| Screenshot 2026-09-19 100642.png | 2026-09-19 | COURT_RECORD | PACER BK docket or document list | Yes → `screenshots-court/` |
+| Screenshot 2026-09-19 100559.png | 2026-09-19 | COURT_RECORD | PACER BK case or search result | Yes → `screenshots-court/` |
+| Screenshot 2026-09-19 100114.png | 2026-09-19 | COURT_RECORD | PACER Case Locator — maintenance notice banner Sep 18-20 | Yes → `screenshots-court/` |
+
+### 2026-09-19 — Early Morning (Leon Smith Facebook + Forgejo)
+
+| Filename | Date | Category | Description (≈10 words) | Move? |
+|----------|------|----------|---------------------------|-------|
+| Screenshot 2026-09-19 074024.png | 2026-09-19 | TECHNICAL | Forgejo git.primals.eco repo structure — more detail | Keep for reference |
+| Screenshot 2026-09-19 074018.png | 2026-09-19 | TECHNICAL | Forgejo git.primals.eco repo setup instructions — git clone workflow | Keep for reference |
+| Screenshot 2026-09-19 072523.png | 2026-09-19 | SOCIAL_MEDIA | Leon Smith Facebook — older posts, property/lifestyle | Yes → `screenshots-web/` |
+| Screenshot 2026-09-19 072509.png | 2026-09-19 | SOCIAL_MEDIA | Leon Smith Facebook — detail or continuation | Yes → `screenshots-web/` |
+| Screenshot 2026-09-19 072500.png | 2026-09-19 | SOCIAL_MEDIA | Leon Smith Facebook posts Oct-Nov 2015 — "nephews" "proud" | Yes → `screenshots-web/` |
+| Screenshot 2026-09-19 072433.png | 2026-09-19 | SOCIAL_MEDIA | Leon Smith Facebook Jan 2016 — old vs new car + house photo | Yes → `screenshots-web/` |
+
+## Batch 5 — category summary
+
+| Category | Count |
+|----------|-------|
+| COURT_RECORD | 13 |
+| TEXT_MESSAGE | 9 |
+| WEB_CAPTURE / SOCIAL_MEDIA | 8 |
+| PROPERTY | 4 |
+| CORRESPONDENCE | 2 |
+| FINANCIAL | 1 |
+| CRIMINAL_RECORD | 1 |
+| PERSONAL / TECHNICAL | 3 (keep) |
+| **TOTAL** | **39** (+ 2 kept in place) |
+
+### 🔥 KEY NEW EVIDENCE IN BATCH 5:
+1. **Marquita Smith BK Summary (100727):** Total liabilities $129,706.69, income $8,732.74/mo — Case 26-47542-mlo
+2. **Leon Smith Facebook (072433):** Jan 2016 showing new car (Chrysler 300?) + house — lifestyle evidence during period of concealed assets
+3. **Dresden Street View series (103428-103504):** 4 years showing vacant lot absorption into Smith property
+4. **Text messages to Smiths (151143-152436):** 9 screenshots showing DARVO article, demand letter, and "Despicable" response — PPO defense evidence
+5. **Emails sent (181004-181033):** Proof of BK attorney email dispatch including Cowley forward
+6. **Banks CBC Eventbrite (162118, 162746):** Full profile + 2026 event detail honoring McKinney
+7. **ICHAT search form (074513):** Proof of ICHAT pull for Banks on Sep 20, 2026
+
+---
+
 ## Notes
 
 1. **Duplicates:**
