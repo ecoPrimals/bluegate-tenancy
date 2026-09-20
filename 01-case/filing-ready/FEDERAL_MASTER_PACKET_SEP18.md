@@ -1349,8 +1349,11 @@ the network designed it to work.**
 
 | Field | Detail | Source |
 |-------|--------|--------|
-| Current | Detroit Ombudsman (appointed Sep 2025, term through 2035) | City of Detroit |
-| Previous | DPSCD Board Member (was ON board when PCA authorized, Jul 2025) | Chalkbeat, BridgeDetroit |
+| Current | Detroit Ombudsman (selected Sep 30, 2025 by City Council 6-3 vote, term Oct 6, 2025 – Oct 5, 2035, salary $199,500/year) | detroitmi.gov, BridgeDetroit, Chalkbeat, MI Chronicle |
+| Previous | DPSCD Board Member (was ON board when PCA authorized, Jul 2025) → resigned within 48 hours of Ombudsman appointment. Replaced Bruce Simpson. | Chalkbeat, BridgeDetroit |
+| Previous | MI State Representative, 8th District (overlapped with Banks' 1st District tenure) | MI House records |
+| Education | B.S. + M.Ed. (Instructional Technology), Wayne State University | detroitmi.gov |
+| **⚡ PUBLIC DEFENDER OF BANKS ACROSS MULTIPLE LEGAL EVENTS** | ① 2015: Organized education tour where Banks participated. ② 2015: Both declined to vote to expel Reps. Courser/Gamrat — Banks and Gay-Dagnogo took same stance on "due process." ③ **2016: PUBLICLY RALLIED for Banks** when AG Schuette filed felony charges. Quote: "These attacks will not be tolerated. Who was allowed to go through the records and find this? I believe it was his opponent." ④ **2017: Defended Banks' plea deal.** Quote: "For him to have charges for a loan that was paid back in excess of what the original loan was is very disheartening... Brian has been a fighter for Detroit Public Schools." ⑤ **2020: Sought Kwame Kilpatrick clemency** from Trump at White House — pattern of defending convicted officials. | Detroit News, FOX 2, MI Chronicle, Detroit Free Press, IndeStar |
 | Previous | MI House of Representatives | MI Legislature |
 | Campaign Committee | "Dagnogo For Jobs And Edu" (ID 515680, treas. Crystal Gant Mitchell) | MI SOS |
 | AG Referral | **Referred to MI AG for failure to file** (Oct 2023) — same pattern as Banks' PACs | MI SOS referral list |
@@ -1624,8 +1627,16 @@ Perkins) won in the **same November 2022 election**.
 - **Enrollment:** ~350-362 students (K-8)
 - **FY 2024-25 Deficit:** -$967,964
 - **Building Loan:** $1M from Credit Union ONE, $719,737 balloon due June 2026
-- **Academic Performance:** **3% of students at grade-level math** (Clutch Justice, Sep 13, 2026)
-- **Per-Pupil Spending:** $15,217
+- **Academic Performance:** **3% of students at grade-level math** (vs. 35% state average). **10-14% reading** (vs. 45% state average). **6-9% science.** Statewide rank: **1,443 of 1,488 elementary schools — bottom 3%.** (Clutch Justice Sep 13, 2026; SchoolDigger; U.S. News Education; PublicSchoolReview)
+- **Chronic Absenteeism:** **41.7%** (2024-25) — down from **72.5%** (2021-22). State average: 28%.
+- **Per-Pupil Spending:** $15,217 ($71 federal + $15,145 state/local)
+- **Historical Math Proficiency Trend (showing DECLINE under Banks' management):**
+  - 2013-2014: 5-10% (pre-Banks, under SABIS/Promise Schools)
+  - 2015-2018: 4-6% (under Promise Schools)
+  - 2019: 8% (Banks arrives via Alexis Ramsey recommendation)
+  - 2021-2022: 5% (Banks as superintendent, post-COVID)
+  - 2023-2025: **3%** (all-time low under Banks' full control + Purpose Group LLC as CMO)
+  - **Math proficiency has DROPPED 70% since Banks took control** (10% → 3%)
 
 **MacDowell Board of Directors (from macdowellprep.com, retrieved Sep 2026):**
 | Position | Name | Day Job | Network Significance |
