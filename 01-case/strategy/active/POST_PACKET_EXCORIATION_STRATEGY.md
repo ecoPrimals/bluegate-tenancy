@@ -38,41 +38,121 @@ the network credibility. Without their names attached, the scheme doesn't work.
 | **Tweet** (R&B singer) | Performed at Banks' 2025 CBC After Glow Party | Same | Public |
 | **DJ Jay Claxton** | Regular at Banks' CBC events | Same | Public |
 
-### ⚡ THE 50 CENT CONVERSATION — Respect, Not Attack
+### ⚡ THE 50 CENT / CURTIS JACKSON LETTER — Two Voices, One Message
 
-Curtis Jackson is **not** the same as the others. He was a street-level dealer who took 9 bullets,
-went legit, built an empire, and uses his platform. He deserves a straight conversation, not an
-attack. The approach:
+Curtis Jackson is **not** the same as the others. He grew up in South Jamaica, Queens. He dealt
+crack as a teenager. He took 9 bullets and survived. Then he went legit — for real — and built
+an empire worth hundreds of millions. He deserves a straight conversation from one man to another.
 
-**The Message:**
-> Curtis — I'm Kevin Mok, Army veteran. My brother DaSean served with me. His two young
-> daughters are enrolled at Purpose Charter Academy in Detroit — the school from the BMF
-> show you produced. The man running it is Brian Banks, Tonesa Welch's nephew through
-> their father OD Banks. He's a convicted felon with a fake law degree who's never been
-> admitted to the bar. His school has 3% math proficiency. He's paying himself $164K plus
-> $14K in gift cards from school funds. A convicted drug trafficker named Joseph Holland
-> manages his finances.
->
-> The BMF brand that Corey Mills trademarked and you put on Starz? The same family is
-> using that brand recognition to run charter schools in Detroit that are failing Black
-> children. They're extracting millions from the same community BMF decimated with cocaine.
-> They wrote books glamorizing it. Neither Tonesa nor Banks named a single victim.
->
-> You went legit. You built something real. These people are using the legitimacy you helped
-> create to cover for a new form of extraction against your people. DaSean's daughters
-> deserve better than 3% math proficiency from a school run by BMF's nephew.
->
-> I'm not asking you to do anything specific. I'm telling you what your name is attached to.
-> You can reach me at (586) 453-7233.
+**The approach:** Write to BOTH. Curtis the professional gets the facts. 50 Cent — the man who
+grew up like DaSean and the people of Detroit being victimized — gets the appeal.
 
-**Why 50 Cent Matters:**
-- He has 30M+ Instagram followers — one post changes everything
+Kevin's honest framing: "I live under a rock musically. I know of you and that's really it.
+I couldn't name a single song. I'm not writing because I'm a fan. I'm writing because my
+brother's daughters are in a school run by people you've worked with, and those children
+are being failed."
+
+---
+
+**DRAFT: Letter to Curtis Jackson / 50 Cent**
+
+Mr. Jackson,
+
+I'll be straight with you. Musically, I live under a rock. I couldn't name a single
+one of your songs. I'm not writing as a fan. I'm writing as a U.S. Army veteran
+whose brother served with me, and whose two young daughters are in danger.
+
+My name is Kevin Mok. I served in Army intelligence. My brother DaSean Mitchell
+served with me. His two little girls are enrolled at Purpose Charter Academy in
+Detroit — the school run by Brian Banks, Tonesa Welch's nephew.
+
+I know you produced the BMF show. I know you had disputes with the family over
+the trademark. What you may not know is what the BMF family is doing right now,
+today, in Detroit, to children.
+
+**To Curtis, the professional:**
+
+Brian Banks — Tonesa's half-nephew through their shared father OD Banks — runs
+two charter schools in Detroit serving ~400 children. 99.2% Black. 90.9% qualify
+for free lunch. His school's math proficiency rate is **3%**. Three percent.
+
+Banks claims a law degree ("J.D.") from Michigan State University. He was never
+admitted to the bar. He was denied on Character & Fitness. He uses the fake
+credential on his school website, his book, his LinkedIn, his doctoral dissertation,
+and a national charter school conference bio. He has been committing unauthorized
+practice of law for 14 years.
+
+His financial officer is Joseph Holland — a three-time convicted felon (drug
+trafficking, discharged from MDOC "WITHOUT IMPROVEMENT" May 2024). Holland
+is the treasurer of Banks' political action committee, an officer of his nonprofit,
+and the successor trustee of his living trust. They live together at 1968 Severn Rd
+in Grosse Pointe Woods.
+
+Banks pays himself $164,000 per year, plus $13,970 in "staff gift cards" written
+to himself from school funds. A single check in December 2023 was for $9,945.
+There is no board approval on record. The school's operating company — Purpose
+Group LLC, which Banks controls — bills $4.28 million per year. The school's
+total revenue is $4.9 million. Staff costs are $3.94 million. The remaining
+~$348,000 disappears into "management fees."
+
+Banks runs these schools while six sitting judges — including two who are his
+MSU Law classmates and mentors — sit on his boards and protect the enterprise
+from their benches. One of those judges, Cylenthia Miller, is PCA Board Chair.
+She posted on LinkedIn: "Way to lead, Brian Banks, J.D., Ph.D.!"
+
+I have referred all of this to eight federal agencies simultaneously: FBI, DEA,
+IRS Criminal Investigation, Department of Education OIG, the US Attorney's
+Office (your BMF prosecutors), FinCEN, the Michigan Attorney General, and the
+US Trustee. The packet is called "Cash for Kids 2: Operation Detroit Plantation."
+
+**To 50 — the man who grew up like DaSean:**
+
+DaSean grew up hard. He served his country. He came home. He had two daughters
+with a woman whose family enrolled those girls at Banks' school — the school run
+by BMF's nephew, chaired by a judge, financed by a drug trafficker.
+
+When DaSean tried to exercise his parental rights, Banks denied him access to
+the school building, claiming to be a lawyer. He's not a lawyer. He's a convicted
+felon who made a legal decision about a veteran's children.
+
+The BMF brand that Corey Mills trademarked — the brand your show put in front of
+millions of people — is being used to legitimize a charter school operation that
+extracts millions from Detroit while giving Black children a 3% chance at math.
+
+Tonesa wrote a book. Her opening line: "The high that my cocaine empire sold
+our customers only lasted twenty minutes… but the euphoria from the Birkin
+bags their money bought me lingered." She named zero victims. Banks wrote a
+book. He named zero victims. Neither one has taken any responsibility for the
+communities they destroyed.
+
+You came from the same streets. Different city, same exploitation. You went legit.
+They didn't — they just changed what they're selling. The community is still the
+product. The money still flows out. The children still suffer.
+
+I am not asking you for money, endorsement, or anything specific. I am telling
+you what the BMF name — a name your platform elevated — is attached to right
+now, today, in Detroit. DaSean's daughters are in that building.
+
+What you do with this information is your choice.
+
+Respectfully,
+Kevin Mok
+U.S. Army Veteran | COIST Analyst | Sandia Fellow | M.S. Data Science, MSU
+(586) 453-7233 | mokkevin@msu.edu
+
+---
+
+**Why This Matters Strategically:**
+- 50 Cent has 30M+ Instagram followers — one post changes everything
 - He's known for calling people out publicly when he learns he's been used
 - He already had a dispute with the Welch/Mills family over the BMF trademark
 - He knows what it means to come from the street and go legit — and he knows the
   difference between real transformation and rebranding crime
-- If he learns that the BMF brand he elevated is being used to harm Detroit children,
-  his brand instinct will kick in — he won't want to be associated with that
+- The dual voice (Curtis/50) is honest: Kevin doesn't know his music, Kevin knows his story
+- DaSean's daughters make it personal in a way that bypasses celebrity handlers
+
+**Delivery:** DM via Instagram (public account), plus attempt to reach G-Unit Film & Television
+management. Include a link to the Forgejo public record for verification.
 
 ### Tier 3: Political Endorsers / Honorary Hosts
 
@@ -104,16 +184,166 @@ attack. The approach:
 - Financial flows
 
 **Phase 2 (Oct 1-Nov 3 — election window):**
-- Direct outreach to Vivica A. Fox via social media — "You called a convicted drug money
-  launderer who helped destroy Detroit a 'beacon of hope.' She named zero victims in 400 pages.
-  You endorsed that."
-- Contact Kensington Publishing's legal department re: Michigan Son of Sam law (MCL 780.768)
+- Vivica Fox, Kensington, Dingell, Tlaib, McKinney — all staged letters below
 - Journalist packet to Elrick (Free Press), Clutch Justice, local Detroit media
-- Contact Dingell's and Tlaib's Congressional offices — "Did you know your honorary host is
-  a convicted felon running charter schools with 3% math proficiency?"
-- Contact McKinney's campaign — same question
+- 50 Cent / Curtis Jackson — staged letter above
 
 **Phase 3 (Post-election):** Broader media push, national outlets, education policy reporters
+
+---
+
+### STAGED LETTER: VIVICA A. FOX
+
+**Delivery:** Public social media (Instagram/X), plus letter to her management/publicist
+
+> Ms. Fox,
+>
+> You wrote the foreword for Tonesa Welch's book "Black Mafia Queen," published
+> March 2026 by Kensington/Dafina. You called her "a beacon of hope and inspiration"
+> and "a testament to perseverance, resilience, and unwavering determination."
+>
+> Tonesa Welch co-founded a quarter-billion-dollar cocaine distribution empire
+> that devastated Black communities across Detroit and nationally. Her book's
+> opening line: "The high that my cocaine empire sold our customers only lasted
+> twenty minutes… but the euphoria from the Birkin bags their money bought me
+> lingered as long as that soft leather was hanging on my shoulder."
+>
+> In 400 pages, Tonesa names zero victims. Zero communities destroyed. Zero
+> families torn apart by addiction. Zero children who lost parents. She wrote
+> one sentence about "accountability" in the dedication, then spent the rest
+> glamorizing $20,000 shopping sprees, Birkin bags, mansions, and private jets.
+>
+> Her nephew Brian Banks — connected through their shared father OD Banks —
+> now runs two charter schools in Detroit. 99.2% Black enrollment. 3% math
+> proficiency. He pays himself $164,000 per year plus $14,000 in self-approved
+> gift cards from school funds. His financial officer is a convicted drug trafficker.
+> Six sitting judges protect the operation from the bench.
+>
+> You lent your name and celebrity to make this story aspirational. You helped
+> rebrand a drug empire as a tale of "resilience." The same community that
+> BMF's cocaine destroyed is now losing its children's education dollars to
+> BMF's nephew.
+>
+> A beacon of hope for whom?
+>
+> Kevin Mok
+> U.S. Army Veteran | mokkevin@msu.edu
+
+---
+
+### STAGED LETTER: CONGRESSWOMEN DINGELL & TLAIB
+
+**Delivery:** Congressional office contact forms + direct email to district offices
+
+> Congresswoman [Dingell / Tlaib],
+>
+> On September 13, 2024, you served as an honorary host of the "Michigan CBC Party"
+> at the Grand Hyatt Washington DC, organized by Brian Banks via Eventbrite.
+>
+> I am writing to inform you of who Brian Banks is:
+>
+> - A convicted felon (People v. Banks, Oakland County, 1999 — multiple felonies
+>   including identity theft, credit card fraud, and fencing stolen goods)
+> - He claims a law degree ("J.D.") from MSU College of Law but was NEVER
+>   admitted to the Michigan Bar or any state bar
+> - He is the superintendent of two Detroit charter schools (MacDowell Prep and
+>   Purpose Charter Academy) with a 3% math proficiency rate — serving 400
+>   children who are 99.2% Black and 90.9% free lunch eligible
+> - His financial officer is Joseph Holland, a three-time convicted felon
+>   (drug trafficking), discharged from MDOC "WITHOUT IMPROVEMENT" in May 2024
+> - He is the half-nephew of Tonesa Welch (BMF Defendant #22 in USA v. Flenory
+>   et al, 2:05-cr-80955, prosecuted by the USAO E.D. Michigan)
+> - His 2024 CBC event included free food and open bar. His only documented
+>   income is from public charter school funds.
+>
+> Your name on this event provided political legitimacy to a convicted felon
+> who is extracting public education dollars from Detroit's most vulnerable
+> children. I have referred this matter to eight federal agencies, including
+> the FBI, DEA, IRS Criminal Investigation, and the US Attorney's office
+> that originally prosecuted BMF.
+>
+> I respectfully request that your office:
+> 1. Issue a statement clarifying your association with this event
+> 2. Decline future association with Banks or his affiliated entities
+> 3. Support any federal investigation into this network
+>
+> The full evidence packet is available at git.primals.eco/publicRecord/detroit.
+>
+> Respectfully,
+> Kevin Mok
+> U.S. Army Veteran | (586) 453-7233 | mokkevin@msu.edu
+
+---
+
+### STAGED LETTER: HON. DONOVAN McKINNEY (MI-13 Nominee)
+
+**Delivery:** Campaign email / official contact
+
+> Representative McKinney,
+>
+> On September 18, 2026, Brian Banks organized a CBC Week reception in your
+> honor at Kitchen + Kocktails, Washington DC, themed "A Seat at the Table:
+> Celebrating Historic Candidacies." You were given "special recognition"
+> for your "historic Democratic nomination in Michigan's 13th Congressional
+> District."
+>
+> I am writing to inform you of who Brian Banks is and to ask whether your
+> campaign was aware of his background before accepting this honor.
+>
+> [Same biographical facts as Dingell/Tlaib letter]
+>
+> Additionally, your 2024 Michigan state campaign records show a $2,283
+> payment to "Darryl Banks Jr." The relationship between Darryl Banks Jr.
+> and Brian Banks has not been established, but the surname coincidence
+> warrants your campaign's review.
+>
+> You served in the Michigan House as a Legislative Director from Jan 2013
+> to Mar 2015 — overlapping with Brian Banks' tenure as State Representative
+> (Jan 2013 – Feb 2017). You worked in the same building. I respectfully ask
+> whether you were aware of his criminal record and fraudulent credentials
+> during that period.
+>
+> The full evidence packet is available at git.primals.eco/publicRecord/detroit.
+>
+> Respectfully,
+> Kevin Mok
+
+---
+
+### STAGED LETTER: KENSINGTON PUBLISHING CORP
+
+**Delivery:** Legal department, 900 Third Avenue, New York, NY 10022
+
+> Kensington Publishing Corp.
+> Attn: Legal Department
+> 900 Third Avenue
+> New York, NY 10022
+>
+> Re: Michigan Crime Victim's Rights Act (MCL 780.768) — Welch, Tonesa
+>     "Black Mafia Queen" (ISBN 978-1-4967-5276-5, Dafina, March 2026)
+>
+> Dear Counsel,
+>
+> I am writing to bring to your attention potential liability under Michigan's
+> Crime Victim's Rights Act, MCL 780.768, commonly known as Michigan's
+> "Son of Sam" law.
+>
+> Your author, Tonesa Welch (federal conviction: USA v. Flenory et al,
+> 2:05-cr-80955, E.D. Mich.), is profiting from a published account of
+> her participation in a criminal enterprise (BMF) that was prosecuted
+> by the United States Attorney's Office. The book details her role in
+> cocaine distribution, money laundering, and related activities.
+>
+> Additionally, the author's credential "Dr. Tonesa Welch, PhD" appears
+> on the copyright page. The institution conferring this doctorate is not
+> stated anywhere in the book. I respectfully request that your legal
+> department verify this credential.
+>
+> I have referred the broader network to eight federal agencies. The
+> matter is documented at git.primals.eco/publicRecord/detroit.
+>
+> Respectfully,
+> Kevin Mok
 
 ---
 
