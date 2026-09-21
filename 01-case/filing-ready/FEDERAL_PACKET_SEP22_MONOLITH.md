@@ -961,22 +961,40 @@ Holland directly from campaign committees. For what services?**
    received post-filing. Trustee objected. Rhodes dismissed for **"lack of good faith"**
    on the record in open court.
 
-8. **Holland BK3 Amended Schedule F (14-51632, Doc 19, pulled Sep 20):**
-   $117,149.41 in unsecured debt — 25 creditors including:
-   - $33,000+ student loans (Federal + Sallie Mae + Nelnet)
-   - $31,147 Americredit (auto loan deficiency — Audi pattern repeats from BK1)
-   - $13,748 Michigan First CU default
-   - **$6,844 EVICTION JUDGMENT** (Kai Wicker-Brown, Case 12-305137-LT) — the man
-     who controls Banks' real estate portfolio was himself evicted
-   - $5,541 Wells Fargo auto deficiency
-   - $4,250 Wayne State University unpaid tuition
-   - $592 payday loan (First Cash / Checksmart)
-   - **No Banks listed as codebtor** on Schedule F (unsecured only)
+8. **🔥 Holland BK3 SCHEDULE A — CONCEALMENT OF ASSETS (14-51632, Doc 1, pulled Sep 20):**
 
-**REMAINING BK QUESTION:** Schedule A (real property) for 14-51632 — did Holland disclose
-Newcastle + Middlebelt? The amended Schedule F (Doc 19) only covers unsecured creditors.
-Schedule A is in the original filing docs (1-8), not in Doc 19. BK4 (14-46410) had NO schedules filed.
-The 2014 address was 20307 Lochmoor, Harper Woods — different from Newcastle.
+   **SCHEDULE A — REAL PROPERTY: "None" — VALUE: $0.00**
+
+   Holland swore under penalty of perjury that he owned NO real property.
+   But he jointly owned 21456 Newcastle Rd with Banks (JTWRS since June 2007, QCD #2007402847).
+   **He disclosed Newcastle at $65,000 in BK1 (09-46072, 2009) — then concealed it in BK3 (2014).**
+
+   | BK1 (09-46072, March 2009) | BK3 (14-51632, July 2014) |
+   |---------------------------|--------------------------|
+   | Schedule A: Newcastle at $65,000 | **Schedule A: "None" — $0.00** |
+   | Schedule H: Banks = codebtor on deed | **Schedule H: "No codebtors" — box checked** |
+   | Schedule I: Banks pays $1,900/mo | **Schedule I: $0 from Banks — erased** |
+   | **DISMISSED** for bad faith | **DISCHARGED — $110,305 wiped** |
+
+   **Holland erased every trace of Banks from BK3.** Same property, same ownership,
+   same man — and the court discharged $110,305.41 in debts without knowing he owned
+   joint real property with the man who was paying his household expenses.
+
+   **This is 18 U.S.C. § 152(1) (concealment of assets) + § 152(3) (false oath).**
+   Both are federal felonies punishable by up to 5 years imprisonment.
+
+   **Attorney: John Z. Kallabat** (P-49891, Kallabat & Associates, Bingham Farms) —
+   either knew about Newcastle and assisted the concealment, or failed to perform
+   due diligence on a client with 4 prior bankruptcies.
+
+9. **BK3 Amended Schedule F (Doc 19): $117,149.41 in unsecured debt — 25 creditors:**
+   - $33,000+ student loans, $31,147 auto deficiency, $13,748 credit union
+   - **$6,844 EVICTION JUDGMENT** (Kai Wicker-Brown, Case 12-305137-LT)
+   - $5,541 Wells Fargo, $4,250 Wayne State tuition, $592 payday loan
+
+10. **BK3 Schedule I: Employer = Auto Club Services (AAA)** — 5 years.
+    The same AAA that paid the $15,450 severance that got him caught in BK1.
+    Monthly gross: $2,786.29 / Take-home: $1,822.11. No Banks income listed.
 
 ### Right Turn Project — The Dark Money Charity
 | Field | Detail | Source |
@@ -1007,7 +1025,7 @@ The 2014 address was 20307 Lochmoor, Harper Woods — different from Newcastle.
 - [x] ~~PACER Schedules A/B (09-46072)~~ → **✅ PULLED Sep 20. Newcastle disclosed at $65K. Banks = co-debtor on deed. Dismissed for bad faith.**
 - [x] ~~PACER 97-45020 (Banks BK1)~~ → **✅ FOUND Sep 20. Case ID 345250. Address 13303 Corbett, Detroit. PRO SE. Judge Rhodes. Dismissed. ARCHIVED at FRC.**
 - [x] ~~Holland BK count~~ → **✅ FIVE confirmed** via cover sheet (05-81655, 08-65982, 09-46072, 14-46410, 14-51632)
-- [ ] **PACER Schedules A/B (14-51632)**: Only DISCHARGED case — did he disclose Newcastle + Middlebelt?
+- [x] ~~PACER Schedules A/B (14-51632)~~ → **🔥 PULLED Sep 20. SCHEDULE A = "None" ($0.00). Newcastle CONCEALED. Banks ERASED from Schedule H. $110,305 discharged on false oath. 18 U.S.C. § 152.**
 - [ ] Lisa Cudworth full identification: Wayne ROD, social media, Holland/Banks family tree
 - [ ] Newcastle current ROD status: still JTWRS or transferred?
 - [ ] LARA search: "Joseph Holland" AND "Joseph Williams" as agent/officer — any other entities?
@@ -2528,11 +2546,19 @@ The suburbs are the manor house.**
 - **ACTIVE LITIGATION CROSS-REF:** Complainant's Court of Claims filing (Oct 15) names your office — specifically, AAG Lamar Moreland's dual role as PCA Board Vice Chair while employed by the AG. Your office received Banks' campaign finance noncompliance referrals in Oct 2023 and Apr 2025 while Moreland was governing Banks' school. This structural conflict is a named claim. Separately, Banks' default in Ingham 2026-4349-CZ (Oct 6-7) will establish UPL as adjudicated fact — strengthening your existing referral.
 
 ### US Trustee (New — Bankruptcy fraud referral)
-- **✅ CONFIRMED (Sep 20):** Holland BK1 (09-46072) Schedules pulled. Newcastle WAS disclosed at $65K (underwater by $72K). Banks listed as co-debtor on deed, NOT on mortgage. Banks paid $10K in 2008, then stopped 2 months before filing. Trustee caught $15,450 post-filing severance → dismissed for "lack of good faith."
+- **🔥 CONFIRMED (Sep 20): CONCEALMENT OF ASSETS IN BK3 (14-51632, DISCHARGED).**
+  Holland swore under penalty of perjury on Schedule A that he owned **"None"** — zero real property.
+  But he jointly owned 21456 Newcastle Rd with Banks (JTWRS since June 2007, QCD #2007402847).
+  **He disclosed Newcastle at $65,000 in BK1 (09-46072, 2009) — then concealed it in BK3 (2014).**
+  Schedule H (Codebtors): **"No codebtors"** — Banks erased (was on Schedule H in BK1).
+  Schedule I: **$0 from Banks** — erased (was $1,900/mo in BK1).
+  **Result: $110,305.41 in debts discharged on a false oath.**
+  **This is 18 U.S.C. § 152(1) (concealment) + § 152(3) (false oath) — federal felonies, 5 years each.**
+  Attorney: John Z. Kallabat (P-49891, Kallabat & Associates, Bingham Farms).
+- **✅ CONFIRMED:** Holland BK1 (09-46072) Schedules pulled. Newcastle WAS disclosed at $65K (underwater by $72K). Banks listed as co-debtor on deed, NOT on mortgage. Banks paid $10K in 2008, then stopped 2 months before filing. Trustee caught $15,450 post-filing severance → dismissed for "lack of good faith."
 - **✅ CONFIRMED:** Holland BK2 (14-46410) = pure automatic stay abuse: filed bare petition, NEVER submitted schedules/SOFA/creditor matrix. Dismissed in 11 days.
 - **✅ CONFIRMED:** Holland had FIVE bankruptcies (cover sheet lists all). Re-filed BK3 three months after BK2.
 - **✅ CONFIRMED:** Banks BK1 (97-45020): Address 13303 Corbett, Detroit. PRO SE. Judge Steven W. Rhodes — SAME JUDGE as Holland BK1. Also dismissed. Archived at FRC.
-- **REMAINING:** Holland BK3 (14-51632, DISCHARGED) — did he disclose Newcastle in the case that was actually discharged?
 - Perkins: 4 BKs while practicing law as Banks' attorney
 - Network-wide pattern: 28 bankruptcies across 7 individuals
 - **ACTIVE LITIGATION CROSS-REF:** Complainant notified BK attorneys Sandweiss (Marquita, 26-47542) and Moran (Simone, 26-49404) on Sep 19 of the concealed Dresden property and $68K mortgage. Under MRPC 3.3, they must investigate and either amend or withdraw. Their response is your evidence: amendment = confirmation of original fraud; withdrawal = client deceived counsel; silence = potential attorney complicity. AUSA Cowley has been forwarded the notification email. Marquita's Schedule A/B omits the Dresden property entirely — the QCD (Doc# 2025200597) and mortgage (Doc# 2025201292) are Wayne County ROD public records dated June 24, 2025.
