@@ -217,7 +217,7 @@ Holland directly from campaign committees. For what services?**
 **Newcastle Rd (21456/21553, Harper Woods):**
 | Date | Event | Instrument | Source |
 |------|-------|------------|--------|
-| Pre-2007 | Holland owns solo | TBD | ROD |
+| Pre-2007 | Holland owns solo | Unknown — pre-QCD instrument | ROD |
 | Jun 1, 2007 | QCD → Banks + Holland JTWRS — **$1 consideration** | #2007402847 | Wayne ROD |
 | Present | Status unknown — still jointly held? | **NEED CURRENT** | |
 
