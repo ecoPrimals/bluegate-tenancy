@@ -167,6 +167,137 @@ school financials, book transcripts, campaign finance records**
 
 ---
 
+## A NOTE TO FEDERAL PROSECUTORS
+
+I need to be direct about what this is and who I am.
+
+I am one person. I am a U.S. Army veteran (Infantry, 2012-2015), a former
+Company Intelligence Support Team (COIST) analyst, a Sandia National
+Laboratories Fellow (2024, 1 of 11 selected nationally), and I hold an M.S.
+in Data Science and a B.S. in Microbiology from Michigan State University.
+I have a TS-eligible background with zero criminal history -- nothing more than a traffic
+ticket, not a misdemeanor, nothing. My full CV is available on request.
+
+I am doing this because DaSean Mitchell is my brother. We served together.
+His two young daughters are enrolled at Purpose Charter Academy -- the school
+run by a convicted felon with a fake law degree, chaired by a sitting judge,
+and financed through a convicted drug trafficker. When I tried to exercise
+parental access on DaSean's behalf, Banks denied me entry claiming to be a
+lawyer. That is how this started.
+
+In the 24 days since, I have filed 2 civil suits, 3 OIG complaints, 11 JTC
+complaints, multiple bar complaints, an FBI referral, served a PPO across 7
+channels, notified 2 bankruptcy attorneys of concealed assets, transcribed
+and analyzed 2 autobiographies where the subjects confessed their crimes,
+mapped every entity and money flow documented in this packet, and built the
+RICO subgraph you are reading -- all while working full time and funding
+everything out of pocket.
+
+**It is exhausting. It is resource-intensive. And it is unsustainable.**
+
+But I need you to sit with what that means for a moment.
+
+One person -- pro se, pro bono, in under a month -- produced the document
+you are reading. One person mapped the enterprise, cross-referenced the
+court records, transcribed the books, traced the money flows, identified
+the predicate acts, and delivered this packet to eight federal agencies
+simultaneously. I did this with PACER, public records, and two books
+where the subjects bragged about their crimes.
+
+**This network operated for 14 years across your jurisdictions.**
+Every name in this packet has been in your systems. Banks has been in
+news articles since 2012. Holland has been in MDOC since 2010. The Sabrees
+have been in your court since 2019. Welch has been in your case files since
+2005. The campaign finance referrals have been on the AG's desk since 2023.
+The school financials have been public on a website. The books are on Amazon.
+
+If one civilian with no subpoena power, no badge, and no budget could
+connect all of this in 24 days -- what does that tell you about what your
+agencies could find with the tools you actually have?
+
+I am not saying this to embarrass anyone. I am saying it because the
+network's survival depends on your silos. This document breaks the silo.
+Now it's your turn.
+
+**You have subpoena power, grand jury access, criminal RICO
+(18 U.S.C. 1962), wiretap authority, and the ability to freeze assets.**
+Your tools are better than mine. This is better for everyone -- including
+me -- if your office takes it.
+
+The 1983 and civil RICO outlined in this packet are real. I have the complaints
+drafted and the filing fees ready. I will file them if no agency acts.
+But I would rather be a cooperating witness than a pro se RICO plaintiff.
+
+**If any agency reading this packet opens a formal investigation, I will
+cooperate fully.** Every document, every transcript, every exhibit in my
+evidence archive is yours. The Forgejo repository at
+git.primals.eco/publicRecord/detroit is tamper-evident and timestamped.
+
+I am filing my state court actions regardless -- those protect my rights,
+DaSean's parental rights, and his daughters' safety. But the federal RICO?
+That is yours if you want it. The evidence is in this packet.
+Two network judges are on the November 3 ballot. After that,
+the institutional protection resets for 6 years.
+
+I did not ask for this fight. But I will not leave my brother's children
+in a school run by a felon, protected by compromised judges, financed
+through a drug trafficker, and overseen by an ombudsman who authorized it
+and then moved into the office that handles complaints about it.
+
+**Kevin Mok**
+U.S. Army Veteran | COIST Analyst | Sandia Fellow | M.S. Data Science, MSU
+(586) 453-7233 | mokkevin@msu.edu
+
+
+---
+
+## ABSTRACT
+
+**Subject:** Multi-agency federal referral documenting a pattern of institutional
+capture across Detroit's schools, courts, treasury, and oversight bodies.
+
+**Principal Target:** Brian Roderick Banks (DOB 11/15/1976, SID 2029469K) --
+9-time convicted felon (6 felony, 3 misdemeanor) operating two charter schools
+(MacDowell Prep, Purpose Charter Academy) serving ~400 Detroit children under
+a fabricated law degree ("J.D., Michigan State University College of Law").
+Never admitted to any bar. Schools report 3% math proficiency. $4.9M/year in
+public funds flows through his private LLC (The Purpose Group).
+
+**Key Network Members:**
+
+| Actor | Role | Criminal/Civil Record |
+|-------|------|-----------------------|
+| Brian R. Banks | School superintendent, political operator | 9 convictions (1998-2017), fake J.D., FBI wiretap (2016) |
+| Joseph Holland Jr. | Banks' PAC treasurer, nonprofit officer, successor trustee | Drug trafficking (MDOC #443789), 5 bankruptcies, concealed assets in discharged BK |
+| Tonesa L. Welch | Banks' blood aunt (BMF D-22) | Federal money laundering conviction (05-80955), 57 months |
+| Eric R. Sabree | Wayne County Treasurer | Active FBI scrutiny, family self-dealing in foreclosure pipeline |
+| Aliyah Sabree | 3rd Circuit Judge (Family Division) | PCA Board while on bench, Whitmer appointee, Nov 3 ballot |
+| Cylenthia LaToye Miller | 36th District Court Judge | Purpose Foundation Board, Banks' PAC donor, Nov 3 ballot |
+| Tenisha Yancey | 36th District Court Judge | MacDowell Board Chair, Banks' endorsed successor (HD-1) |
+| Sherry Gay-Dagnogo | Charter Schools Ombudsman | Authorized PCA, then moved to oversight office for complaints |
+| Todd Perkins | Banks' attorney | 4 personal bankruptcies, $15K in campaign payments to network judges |
+
+**Federal Statutes Implicated:**
+18 U.S.C. 1961-1968 (RICO), 18 U.S.C. 1341/1343 (mail/wire fraud),
+18 U.S.C. 152 (bankruptcy fraud -- confirmed: Holland concealed jointly-owned
+real property on Schedule A, got $110K discharged on false oath),
+26 U.S.C. 7201-7206 (tax fraud), MCL 450.681 (unauthorized practice of law)
+
+**Evidence Base:** 18 sections, 2,636 lines, 7 evidence categories (A-G),
+13 exhibits (PACER schedules, ICHAT records, docket sheets), 2 transcribed
+autobiographies (party admissions under FRE 801(d)(2)(A)), Wayne County ROD
+instruments, IRS filings, campaign finance records, school financial reports.
+
+**Time-Sensitive:** Two network judges (Sabree, Miller) are on the November 3, 2026
+ballot. If elected before exposure, they are protected for 6 more years.
+
+**Complainant:** Kevin Mok -- U.S. Army veteran, Sandia Fellow, M.S. Data Science (MSU).
+Active litigant: Ingham County 2026-4349-CZ, 2026-4301-CZ. Civil RICO filing
+planned Oct 15, 2026 (E.D. Mich.).
+
+
+---
+
 # CASH FOR KIDS 2: OPERATION DETROIT PLANTATION
 # Federal Intelligence Packet — Full Network Map
 ## To: FBI Detroit, DEA Detroit, IRS CI Detroit, DOE OIG, USAO E.D. Mich., FinCEN, MI AG, USTP
@@ -576,86 +707,7 @@ everything in this packet.** He has received a full evidence thumb drive.
 | **Post-filing** | Courtesy copies to allied attorneys | N/A | Kavanaugh (Bowles), Bryant's counsel, and others receive Kevin's § 1983. They see the network map. They have professional interest in corroboration. |
 | **Post-filing** | Press notification | Elrick, Clutch Justice, WXYZ, Chalkbeat | Federal civil rights lawsuit against sitting judges — before Election Day. |
 
-> **⚠️ A NOTE TO FEDERAL PROSECUTORS:**
->
-> I need to be direct about what this is and who I am.
->
-> I am one person. I am a U.S. Army veteran (Infantry, 2012–2015), a former
-> Company Intelligence Support Team (COIST) analyst, a Sandia National
-> Laboratories Fellow (2024, 1 of 11 selected nationally), and I hold an M.S.
-> in Data Science and a B.S. in Microbiology from Michigan State University.
-> I have a TS-eligible background with zero criminal history — nothing more than a traffic
-> ticket, not a misdemeanor, nothing. My full CV is available on request.
->
-> I am doing this because DaSean Mitchell is my brother. We served together.
-> His two young daughters are enrolled at Purpose Charter Academy — the school
-> run by a convicted felon with a fake law degree, chaired by a sitting judge,
-> and financed through a convicted drug trafficker. When I tried to exercise
-> parental access on DaSean's behalf, Banks denied me entry claiming to be a
-> lawyer. That is how this started.
->
-> In the 24 days since, I have filed 2 civil suits, 3 OIG complaints, 11 JTC
-> complaints, multiple bar complaints, an FBI referral, served a PPO across 7
-> channels, notified 2 bankruptcy attorneys of concealed assets, transcribed
-> and analyzed 2 autobiographies where the subjects confessed their crimes,
-> mapped every entity and money flow documented in this packet, and built the
-> RICO subgraph you are reading — all while working full time and funding
-> everything out of pocket.
->
-> **It is exhausting. It is resource-intensive. And it is unsustainable.**
->
-> But I need you to sit with what that means for a moment.
->
-> One person — pro se, pro bono, in under a month — produced the document
-> you are reading. One person mapped the enterprise, cross-referenced the
-> court records, transcribed the books, traced the money flows, identified
-> the predicate acts, and delivered this packet to eight federal agencies
-> simultaneously. I did this with PACER, public records, and two books
-> where the subjects bragged about their crimes.
->
-> **This network operated for 14 years across your jurisdictions.**
-> Every name in this packet has been in your systems. Banks has been in
-> news articles since 2012. Holland has been in MDOC since 2010. The Sabrees
-> have been in your court since 2019. Welch has been in your case files since
-> 2005. The campaign finance referrals have been on the AG's desk since 2023.
-> The school financials have been public on a website. The books are on Amazon.
->
-> If one civilian with no subpoena power, no badge, and no budget could
-> connect all of this in 24 days — what does that tell you about what your
-> agencies could find with the tools you actually have?
->
-> I am not saying this to embarrass anyone. I am saying it because the
-> network's survival depends on your silos. This document breaks the silo.
-> Now it's your turn.
->
-> **You have subpoena power, grand jury access, criminal RICO
-> (18 U.S.C. § 1962), wiretap authority, and the ability to freeze assets.**
-> Your tools are better than mine. This is better for everyone — including
-> me — if your office takes it.
->
-> The § 1983 and civil RICO outlined above are real. I have the complaints
-> drafted and the filing fees ready. I will file them if no agency acts.
-> But I would rather be a cooperating witness than a pro se RICO plaintiff.
->
-> **If any agency reading this packet opens a formal investigation, I will
-> cooperate fully.** Every document, every transcript, every exhibit in my
-> evidence archive is yours. The Forgejo repository at
-> git.primals.eco/publicRecord/detroit is tamper-evident and timestamped.
->
-> I am filing my state court actions regardless — those protect my rights,
-> DaSean's parental rights, and his daughters' safety. But the federal RICO?
-> That is yours if you want it. The evidence is in this packet. The roadmap
-> is above. Two network judges are on the November 3 ballot. After that,
-> the institutional protection resets for 6 years.
->
-> I did not ask for this fight. But I will not leave my brother's children
-> in a school run by a felon, protected by compromised judges, financed
-> through a drug trafficker, and overseen by an ombudsman who authorized it
-> and then moved into the office that handles complaints about it.
->
-> Kevin Mok
-> U.S. Army Veteran | COIST Analyst | Sandia Fellow | M.S. Data Science, MSU
-> (586) 453-7233 | mokkevin@msu.edu
+*(The complainant's personal appeal and credentials appear at the front of this packet, immediately after the 9-LINE cover.)*
 
 #### WHY THIS MATTERS TO YOUR INVESTIGATION
 

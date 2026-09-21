@@ -16,7 +16,8 @@ DEPLOY.mkdir(exist_ok=True)
 DOWNLOADS = Path(r"C:\Users\mokke\Downloads")
 
 SECTIONS = [
-    "COVER_9LINE.md", "00_HEADER.md", "01_EXECUTIVE_SUMMARY.md",
+    "COVER_9LINE.md", "00A_APPEAL.md", "00B_ABSTRACT.md",
+    "00_HEADER.md", "01_EXECUTIVE_SUMMARY.md",
     "02_SILOING.md", "03_POWER_MAP.md", "04_ACTIVE_INVESTIGATIONS.md",
     "05_BANKS_PRINCIPAL.md", "06_SABREE_DYNASTY.md", "07_BMF_NEXUS.md",
     "08_JUDGES.md", "09_COURT_CAPTURE.md", "10_OMBUDSMAN_DAGNOGO.md",
@@ -201,6 +202,8 @@ def build_toc_html():
     """Build a Table of Contents page."""
     toc_entries = [
         ("Cover", "9-LINE Federal Referral"),
+        ("Appeal", "A Note to Federal Prosecutors"),
+        ("Abstract", "Synopsis -- Targets, Statutes, Evidence"),
         ("Header", "Packet Header and Sender"),
         ("1", "Executive Summary -- The Network in One Page"),
         ("2", "HOW SILOING ENABLED THIS"),
