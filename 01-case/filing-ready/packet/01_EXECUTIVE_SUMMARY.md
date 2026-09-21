@@ -20,7 +20,7 @@ Brian Roderick Banks is a convicted felon (false statements, 2017) who:
 - **Runs two charter schools** (MacDowell Prep, Purpose Charter Academy) serving ~400 Detroit children through a CMO he controls (The Purpose Group LLC)
 - **Lists "Brian Banks, J.D., Ph.D."** on official school websites, LinkedIn, and conference bios — the J.D. is a lie; the Ph.D. dissertation itself lists the fake J.D. on its cover page (Walden University #12627)
 - **Uses a convicted drug trafficker** (Joseph Holland Jr., MDOC #443789, discharged "WITHOUT IMPROVEMENT" May 2024) as treasurer of his PAC, officer of his nonprofit, and successor trustee of his living trust
-- **Is the nephew of Tonesa Welch through blood father OD Banks** (BMF Defendant #22, 2:05-cr-80955), whom he endorsed in her 2026 book while running federally funded schools — Welch's book confirms the Banks surname is paternal bloodline, not marriage
+- **Is the half-nephew of Tonesa Welch** (BMF Defendant, 2:05-cr-80955) **through their shared father/grandfather OD Banks** (BMF associate, not a charged defendant), whom he endorsed in her 2026 book while running federally funded schools — Welch's book confirms the Banks surname is paternal bloodline, not marriage
 - **Has 3 personal bankruptcies**, his treasurer has 5, his attorney has 4 — 28 total across the network
 - **Ran a dark-money charity** (Right Turn Project) at Holland's property address (21456 Newcastle Rd — held as JTWRS by Banks and Holland) while simultaneously receiving $20,000 from an auto insurance SuperPAC and sitting on the House Insurance Committee
 - **Has $14,500 in unpaid campaign finance fines** — referred to the MI AG for failure to file in both Oct 2023 and Apr 2025

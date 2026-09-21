@@ -93,8 +93,18 @@
 | CM/ECF URL | `https://ecf.mied.uscourts.gov/cgi-bin/DktRpt.pl?224378` |
 
 **⚠️ This is the CRIMINAL court (MIED), not bankruptcy (MIEB).**
-Kevin needs to log into `ecf.mied.uscourts.gov` separately.
-Key target: Find which defendant # is "OD Banks" / "Odis Banks" to get his legal name + sentencing docs.
+Kevin logged into MIED and searched — **Case ID "22-4378" does NOT work in CM/ECF query.**
+Use case number **`05-80955`** or **`05-cr-80955`** instead of PACER Case ID.
+
+### ✅ BMF Defendant List (43 defendants — pulled Sep 20):
+Key defendants confirmed: **Tonesa Lynette Welch** (closed 06/30/2008),
+**Marlon Terrell Welch** (closed 05/21/2007), Terry Williams, Demetres Flenory (main).
+
+**⚠️ OD BANKS IS NOT A NAMED DEFENDANT.** No "Banks" appears in the 43-defendant list.
+OD Banks was a BMF *associate* referenced in testimony/wiretaps, NOT a formally charged
+defendant. **Adjust packet framing accordingly:** Banks is Tonesa Welch's half-nephew
+through shared father OD Banks — OD Banks is a known BMF associate, not a convicted
+co-defendant. The family connection is still confirmed through both published autobiographies.
 
 **Note**: 05-80955 in MIEB bankruptcy = Louis Robert Young (unrelated). The BMF case is in MIED criminal.
 

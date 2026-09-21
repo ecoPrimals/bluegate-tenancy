@@ -200,12 +200,14 @@ court hearings, and the November 3 election — all converge in October 2026.
 | **Half-Sister** | **Joyce Banks** — OD's daughter with first wife Mary. **Confirmed: Brian Banks' mother.** Banks' book Ch.1: "my mother, Joyce." | Banks book Ch.1 + Welch book Acknowledgments |
 | **Brothers** | Ernest Welch, Darry (murdered Oct 31, 2003), Kevin Thomas (youngest, Emerson's son) | Book throughout |
 | **Father's Other Family** | OD Banks married to **Rose**; children include **Jackie**, **Kim** — Tonesa's half-sisters. "My dad had a big family." | Book Ch.3 + Banks book Ch.1 |
-| BMF Case | USA v. Flenory et al, 2:05-cr-80955 (MIEDC), **Defendant #22** | PACER |
+| BMF Case | USA v. Flenory et al, 2:05-cr-80955 (MIED). Tonesa = named defendant (closed 06/30/2008). | PACER (43-defendant list pulled Sep 20) |
+| Also defendant | **Marlon Terrell Welch** — Tonesa's eldest son (closed 05/21/2007). Two Welches in the same case. | PACER defendant list |
 | BOP # | 32373-112 | BOP Inmate Locator |
 | Conviction | Money laundering (BMF enterprise) — confesses in detail in book | PACER + Book |
 | Sentence | 57 months, June 20, 2008 (Judge Avern Cohn) | PACER |
 | Released | ~2012 (early release via RDAP drug treatment program) | BOP + Book |
 | CA Case | USA v. Welch, 05-2208 (CACDC) — California prosecution component | PACER |
+| **OD Banks** | **NOT a named defendant** in the 43-defendant BMF case (PACER search Sep 20). BMF associate referenced in family narratives but not formally charged. | PACER defendant list (complete) |
 | CA Bankruptcies | 08-16922 (Sep 2008), 09-13518 (Mar 2009) — **post-BMF conviction** | PACER |
 | Post-Prison RE | Teachers REA, LLC v. **Darry Price** et al, 18-3334 (CACDC) | PACER |
 | **Darry Price ID'd** | Darry Price = **Tonesa's nephew** (son of her murdered brother Darry). Book: "My nephew Darry called and woke me up to break the news" of his father's murder. | Book Ch.14, line 1919 |
