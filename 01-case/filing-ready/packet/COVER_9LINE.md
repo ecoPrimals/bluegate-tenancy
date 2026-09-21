@@ -88,7 +88,7 @@ Harper Woods, Birmingham, Southfield, Dearborn.
 - Aliyah Sabree — Wayne 3rd Circuit special election (father = most-sued county official)
 
 **If either wins before exposure, they are protected for 6 more years.**
-⚠️ 44 days to election. Action before Nov 3 has different impact than action after.
+⚠️ 43 days to election. Action before Nov 3 has different impact than action after.
 
 ---
 
@@ -148,7 +148,7 @@ school financials, book transcripts, campaign finance records**
 
 ---
 
-**Kevin Mok — September 22, 2026**
+**Kevin Mok — September 21, 2026**
 **(586) 453-7233 | mokkevin@msu.edu**
 
 > *In a MEDEVAC, the 9-line gets a helicopter in the air before the medic*

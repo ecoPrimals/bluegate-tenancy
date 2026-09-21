@@ -8,7 +8,7 @@ learned to operate in the gaps between your jurisdictions.
 
 | Agency | What You See | What You Don't See |
 |--------|-------------|-------------------|
-| **DOE OIG** | A charter school superintendent with bad test scores | That he's an 8-time felon with a fake J.D., that his financial officer is a convicted drug trafficker, that 3 sitting judges chair his school boards, and that the same CPA firm appears across network entities |
+| **DOE OIG** | A charter school superintendent with bad test scores | That he's a 9-time felon with a fake J.D., that his financial officer is a convicted drug trafficker, that 3 sitting judges chair his school boards, and that the same CPA firm appears across network entities |
 | **FBI Detroit** | An old wiretap intercept from Operation Northern Hook | That the man on the wiretap now runs two schools worth $7M/yr in public funds, employs a BMF-connected drug trafficker, and has 6 judges providing institutional cover |
 | **DEA Detroit** | A closed BMF case (Tonesa Welch, D-22) from 2008 | That her blood nephew (through father OD Banks) is running federally funded schools with a convicted drug trafficker as financial officer, endorsed her book while receiving Title I funds, and **both sides published autobiographies confessing to their crimes** |
 | **IRS CI** | A dissolved charity (Right Turn Project) that never filed | That the same operator now controls a $5M charter school CMO, a new 501(c)(3), and a dark-money nonprofit — all at two addresses he shares with a convicted felon — AND has spent an estimated $68K–$280K over 4 years hosting political events at DC's Grand Hyatt and upscale restaurants during CBC Week, plus a sold-out $162/ticket black-tie gala in Detroit, all while his only income is public school funds |

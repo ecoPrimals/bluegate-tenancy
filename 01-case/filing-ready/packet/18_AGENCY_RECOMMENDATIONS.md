@@ -105,7 +105,7 @@ Two network judges are on the ballot **November 3, 2026**:
 | **Aliyah Sabree** | Wayne 3rd Circuit special election | Family Division — hears custody cases involving Detroit children. Father is the most-sued county official in Michigan. She is the third Sabree in institutional power (father = Treasurer, brother = judge, she = judge). |
 
 **If either wins before this network is exposed, they are protected for another
-6-year term.** The JTC process is slow. The election is 46 days away.
+6-year term.** The JTC process is slow. The election is 43 days away.
 
 Any action your agency takes before November 3 has a different impact than
 any action taken after. The voters of Wayne County deserve to know before
@@ -116,11 +116,11 @@ this reaches the level of formal investigation that triggers accountability.
 
 ## DELIVERY PROTOCOL
 
-### Phase 1: Digital (Week of Sep 22)
+### Phase 1: Digital (Week of Sep 21)
 - **Email** to every agency with this packet as PDF attachment
 - **Online portals:** tips.fbi.gov, dea.gov/submit-tip, IRS Form 3949-A, oighotline.ed.gov
 
-### Phase 2: Fax Blitz (Sep 22-23)
+### Phase 2: Fax Blitz (Sep 21)
 | Agency | Fax Number |
 |--------|-----------|
 | FBI Detroit | (313) 965-2006 |
@@ -131,7 +131,7 @@ this reaches the level of formal investigation that triggers accountability.
 | USTP Detroit | (313) 226-7952 |
 | MI AG | (517) 241-7074 |
 
-### Phase 3: Certified Mail (Sep 23-24)
+### Phase 3: Certified Mail (Sep 22-23)
 - Same packet, hardcopy with exhibits, sent certified to all agencies
 
 ### Phase 4: Phone Follow-Up (Sep 30)
@@ -158,7 +158,7 @@ Forgejo Public Record: git.primals.eco/publicRecord/detroit (tamper-evident, cry
 
 ---
 
-*Kevin Mok — September 22, 2026*
+*Kevin Mok — September 21, 2026*
 *"You each have jurisdiction over a piece of this. I have the map of all of it.*
 *I am not waiting for you to act. I am litigating. But every finding I generate is yours to use."*
 

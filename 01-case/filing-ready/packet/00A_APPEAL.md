@@ -16,7 +16,7 @@ and financed through a convicted drug trafficker. When I tried to exercise
 parental access on DaSean's behalf, Banks denied me entry claiming to be a
 lawyer. That is how this started.
 
-In the 24 days since, I have filed 2 civil suits, 3 OIG complaints, 11 JTC
+In the 25 days since, I have filed 2 civil suits, 3 OIG complaints, 11 JTC
 complaints, multiple bar complaints, an FBI referral, served a PPO across 7
 channels, notified 2 bankruptcy attorneys of concealed assets, transcribed
 and analyzed 2 autobiographies where the subjects confessed their crimes,
@@ -43,7 +43,7 @@ have been in your court since 2019. Welch has been in your case files since
 The school financials have been public on a website. The books are on Amazon.
 
 If one civilian with no subpoena power, no badge, and no budget could
-connect all of this in 24 days -- what does that tell you about what your
+connect all of this in 25 days -- what does that tell you about what your
 agencies could find with the tools you actually have?
 
 I am not saying this to embarrass anyone. I am saying it because the

@@ -2,7 +2,7 @@
 # Federal Intelligence Packet — Full Network Map
 ## To: FBI Detroit, DEA Detroit, IRS CI Detroit, DOE OIG, USAO E.D. Mich., FinCEN, MI AG, USTP
 ## From: Kevin Mok | (586) 453-7233 | mokkevin@msu.edu
-## Date: September 22, 2026 [Tuesday]
+## Date: September 21, 2026 [Monday]
 
 ---
 

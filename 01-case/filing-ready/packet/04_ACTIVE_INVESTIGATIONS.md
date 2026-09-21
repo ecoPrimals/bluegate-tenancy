@@ -21,7 +21,7 @@ litigation, or prosecution.** This packet connects them.
 | Entity | Treasurer | AG Referral | Connection |
 |--------|-----------|-------------|-----------|
 | Bank on Banks for Michigan | **Holland** (drug trafficker) | Oct 2023, Apr 2025 | Banks' PAC, $14.5K fines |
-| Bank on Wayne County | **Banks** (8-time felon) | Oct 2023 | Banks' WC Commissioner campaign |
+| Bank on Wayne County | **Banks** (9-time felon) | Oct 2023 | Banks' WC Commissioner campaign |
 | Dagnogo For Jobs And Edu | Crystal Gant Mitchell | Oct 2023 | Dagnogo = current Detroit Ombudsman |
 | Stallworth For MSU Board | Heather Ricketts | Oct 2025 | Network orbit |
 
@@ -134,13 +134,13 @@ everything in this packet.** He has received a full evidence thumb drive.
 | No one responds to Ingham suits | **Defaults enter — findings of fact established as a matter of law** (all agencies) |
 | Local PD takes report from Banks but not from complainant's family | Institutional capture extends to local law enforcement (FBI) |
 
-**4. Local law enforcement is part of the pattern.** Banks filed a retaliatory police report (GPW DPS #26-0909-0176) against Kevin Mok — who was not present — after Banks blocked a father from entering his daughter's school and intercepted the father's police escort. Meanwhile, Leon Smith physically assaulted DaSean Mitchell on camera (Ring doorbell video, Sep 2, 2026). DaSean chose not to press charges at the scene to protect his children from witnessing an arrest. The assault video was emailed to DPD detectives. **No police report was filed against Leon. No action has been taken.** The network's man gets a police report filed on his behalf against someone not present; the family's assault victim gets silence. This is not oversight — it is the pattern operating at every level of government.
+**2. Local law enforcement is part of the pattern.** Banks filed a retaliatory police report (GPW DPS #26-0909-0176) against Kevin Mok — who was not present — after Banks blocked a father from entering his daughter's school and intercepted the father's police escort. Meanwhile, Leon Smith physically assaulted DaSean Mitchell on camera (Ring doorbell video, Sep 2, 2026). DaSean chose not to press charges at the scene to protect his children from witnessing an arrest. The assault video was emailed to DPD detectives. **No police report was filed against Leon. No action has been taken.** The network's man gets a police report filed on his behalf against someone not present; the family's assault victim gets silence. This is not oversight — it is the pattern operating at every level of government.
 
-**2. Default judgments are free evidence.** When Banks and the Smiths default (neither has answered in 30+ days), the court's findings of fact are established without contest. Your agencies can reference those findings — UPL, mail fraud, obstruction, civil conspiracy — as independently adjudicated facts.
+**3. Default judgments are free evidence.** When Banks and the Smiths default (neither has answered in 30+ days), the court's findings of fact are established without contest. Your agencies can reference those findings — UPL, mail fraud, obstruction, civil conspiracy — as independently adjudicated facts.
 
-**3. The bankruptcy track feeds USTP directly.** Sandweiss and Moran now have a duty to investigate. Their response (amend, withdraw, or ignore) tells USTP whether the attorneys were complicit or deceived. The Smith family's coordinated BK filings (Marquita Jul 25, Simone Aug 18, both 2026) within weeks of Shayla's June 17 custody grab and the June 24 QCD/mortgage scheme — that's a pattern only visible when you desilo.
+**4. The bankruptcy track feeds USTP directly.** Sandweiss and Moran now have a duty to investigate. Their response (amend, withdraw, or ignore) tells USTP whether the attorneys were complicit or deceived. The Smith family's coordinated BK filings (Marquita Jul 25, Simone Aug 18, both 2026) within weeks of Shayla's June 17 custody grab and the June 24 QCD/mortgage scheme — that's a pattern only visible when you desilo.
 
-**4. The election is the deadline.** Miller and Aliyah Sabree are on the ballot November 3. Every filing before that date changes the information available to voters. Every agency action before that date has maximum impact. After November 3, any newly elected/retained judges are protected for 6 years. The window is 45 days.
+**5. The election is the deadline.** Miller and Aliyah Sabree are on the ballot November 3. Every filing before that date changes the information available to voters. Every agency action before that date has maximum impact. After November 3, any newly elected/retained judges are protected for 6 years. The window is 43 days.
 
 ---
 

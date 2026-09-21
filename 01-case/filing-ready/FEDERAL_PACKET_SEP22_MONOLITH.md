@@ -88,7 +88,7 @@ Harper Woods, Birmingham, Southfield, Dearborn.
 - Aliyah Sabree — Wayne 3rd Circuit special election (father = most-sued county official)
 
 **If either wins before exposure, they are protected for 6 more years.**
-⚠️ 44 days to election. Action before Nov 3 has different impact than action after.
+⚠️ 43 days to election. Action before Nov 3 has different impact than action after.
 
 ---
 
@@ -148,7 +148,7 @@ school financials, book transcripts, campaign finance records**
 
 ---
 
-**Kevin Mok — September 22, 2026**
+**Kevin Mok — September 21, 2026**
 **(586) 453-7233 | mokkevin@msu.edu**
 
 > *In a MEDEVAC, the 9-line gets a helicopter in the air before the medic*
@@ -185,7 +185,7 @@ and financed through a convicted drug trafficker. When I tried to exercise
 parental access on DaSean's behalf, Banks denied me entry claiming to be a
 lawyer. That is how this started.
 
-In the 24 days since, I have filed 2 civil suits, 3 OIG complaints, 11 JTC
+In the 25 days since, I have filed 2 civil suits, 3 OIG complaints, 11 JTC
 complaints, multiple bar complaints, an FBI referral, served a PPO across 7
 channels, notified 2 bankruptcy attorneys of concealed assets, transcribed
 and analyzed 2 autobiographies where the subjects confessed their crimes,
@@ -212,7 +212,7 @@ have been in your court since 2019. Welch has been in your case files since
 The school financials have been public on a website. The books are on Amazon.
 
 If one civilian with no subpoena power, no badge, and no budget could
-connect all of this in 24 days -- what does that tell you about what your
+connect all of this in 25 days -- what does that tell you about what your
 agencies could find with the tools you actually have?
 
 I am not saying this to embarrass anyone. I am saying it because the
@@ -302,7 +302,7 @@ planned Oct 15, 2026 (E.D. Mich.).
 # Federal Intelligence Packet — Full Network Map
 ## To: FBI Detroit, DEA Detroit, IRS CI Detroit, DOE OIG, USAO E.D. Mich., FinCEN, MI AG, USTP
 ## From: Kevin Mok | (586) 453-7233 | mokkevin@msu.edu
-## Date: September 22, 2026 [Tuesday]
+## Date: September 21, 2026 [Monday]
 
 ---
 
@@ -445,7 +445,7 @@ learned to operate in the gaps between your jurisdictions.
 
 | Agency | What You See | What You Don't See |
 |--------|-------------|-------------------|
-| **DOE OIG** | A charter school superintendent with bad test scores | That he's an 8-time felon with a fake J.D., that his financial officer is a convicted drug trafficker, that 3 sitting judges chair his school boards, and that the same CPA firm appears across network entities |
+| **DOE OIG** | A charter school superintendent with bad test scores | That he's a 9-time felon with a fake J.D., that his financial officer is a convicted drug trafficker, that 3 sitting judges chair his school boards, and that the same CPA firm appears across network entities |
 | **FBI Detroit** | An old wiretap intercept from Operation Northern Hook | That the man on the wiretap now runs two schools worth $7M/yr in public funds, employs a BMF-connected drug trafficker, and has 6 judges providing institutional cover |
 | **DEA Detroit** | A closed BMF case (Tonesa Welch, D-22) from 2008 | That her blood nephew (through father OD Banks) is running federally funded schools with a convicted drug trafficker as financial officer, endorsed her book while receiving Title I funds, and **both sides published autobiographies confessing to their crimes** |
 | **IRS CI** | A dissolved charity (Right Turn Project) that never filed | That the same operator now controls a $5M charter school CMO, a new 501(c)(3), and a dark-money nonprofit — all at two addresses he shares with a convicted felon — AND has spent an estimated $68K–$280K over 4 years hosting political events at DC's Grand Hyatt and upscale restaurants during CBC Week, plus a sold-out $162/ticket black-tie gala in Detroit, all while his only income is public school funds |
@@ -613,7 +613,7 @@ litigation, or prosecution.** This packet connects them.
 | Entity | Treasurer | AG Referral | Connection |
 |--------|-----------|-------------|-----------|
 | Bank on Banks for Michigan | **Holland** (drug trafficker) | Oct 2023, Apr 2025 | Banks' PAC, $14.5K fines |
-| Bank on Wayne County | **Banks** (8-time felon) | Oct 2023 | Banks' WC Commissioner campaign |
+| Bank on Wayne County | **Banks** (9-time felon) | Oct 2023 | Banks' WC Commissioner campaign |
 | Dagnogo For Jobs And Edu | Crystal Gant Mitchell | Oct 2023 | Dagnogo = current Detroit Ombudsman |
 | Stallworth For MSU Board | Heather Ricketts | Oct 2025 | Network orbit |
 
@@ -726,13 +726,13 @@ everything in this packet.** He has received a full evidence thumb drive.
 | No one responds to Ingham suits | **Defaults enter — findings of fact established as a matter of law** (all agencies) |
 | Local PD takes report from Banks but not from complainant's family | Institutional capture extends to local law enforcement (FBI) |
 
-**4. Local law enforcement is part of the pattern.** Banks filed a retaliatory police report (GPW DPS #26-0909-0176) against Kevin Mok — who was not present — after Banks blocked a father from entering his daughter's school and intercepted the father's police escort. Meanwhile, Leon Smith physically assaulted DaSean Mitchell on camera (Ring doorbell video, Sep 2, 2026). DaSean chose not to press charges at the scene to protect his children from witnessing an arrest. The assault video was emailed to DPD detectives. **No police report was filed against Leon. No action has been taken.** The network's man gets a police report filed on his behalf against someone not present; the family's assault victim gets silence. This is not oversight — it is the pattern operating at every level of government.
+**2. Local law enforcement is part of the pattern.** Banks filed a retaliatory police report (GPW DPS #26-0909-0176) against Kevin Mok — who was not present — after Banks blocked a father from entering his daughter's school and intercepted the father's police escort. Meanwhile, Leon Smith physically assaulted DaSean Mitchell on camera (Ring doorbell video, Sep 2, 2026). DaSean chose not to press charges at the scene to protect his children from witnessing an arrest. The assault video was emailed to DPD detectives. **No police report was filed against Leon. No action has been taken.** The network's man gets a police report filed on his behalf against someone not present; the family's assault victim gets silence. This is not oversight — it is the pattern operating at every level of government.
 
-**2. Default judgments are free evidence.** When Banks and the Smiths default (neither has answered in 30+ days), the court's findings of fact are established without contest. Your agencies can reference those findings — UPL, mail fraud, obstruction, civil conspiracy — as independently adjudicated facts.
+**3. Default judgments are free evidence.** When Banks and the Smiths default (neither has answered in 30+ days), the court's findings of fact are established without contest. Your agencies can reference those findings — UPL, mail fraud, obstruction, civil conspiracy — as independently adjudicated facts.
 
-**3. The bankruptcy track feeds USTP directly.** Sandweiss and Moran now have a duty to investigate. Their response (amend, withdraw, or ignore) tells USTP whether the attorneys were complicit or deceived. The Smith family's coordinated BK filings (Marquita Jul 25, Simone Aug 18, both 2026) within weeks of Shayla's June 17 custody grab and the June 24 QCD/mortgage scheme — that's a pattern only visible when you desilo.
+**4. The bankruptcy track feeds USTP directly.** Sandweiss and Moran now have a duty to investigate. Their response (amend, withdraw, or ignore) tells USTP whether the attorneys were complicit or deceived. The Smith family's coordinated BK filings (Marquita Jul 25, Simone Aug 18, both 2026) within weeks of Shayla's June 17 custody grab and the June 24 QCD/mortgage scheme — that's a pattern only visible when you desilo.
 
-**4. The election is the deadline.** Miller and Aliyah Sabree are on the ballot November 3. Every filing before that date changes the information available to voters. Every agency action before that date has maximum impact. After November 3, any newly elected/retained judges are protected for 6 years. The window is 45 days.
+**5. The election is the deadline.** Miller and Aliyah Sabree are on the ballot November 3. Every filing before that date changes the information available to voters. Every agency action before that date has maximum impact. After November 3, any newly elected/retained judges are protected for 6 years. The window is 43 days.
 
 ---
 
@@ -779,7 +779,7 @@ everything in this packet.** He has received a full evidence thumb drive.
 | A2 | 2010 | **IHI Consultants fraud** (underlying conduct for #9) | Criminal — fraud | Banks obtained **$7,500 loan** using **falsified pay stubs** created by a friend who owned IHI Consultants of Farmington Hills. She **testified in court** that Banks asked her to make fake paystubs and she complied. Loan reportedly for **MI Bar Exam review course** — exam he never passed. | Led to 2016 AG charges (#9 above). IHI owner's testimony = key evidence of fraud. | aggressivecriminaldefense.com |
 | A3 | 2012-2017 | **7 evictions, $47,809.84 civil judgments** | Civil — landlord/tenant | 2012 primary: evicted from 19239 Berden, Harper Woods (landlord Michele Wood took him to court 3× for bad checks + nonpayment). 2012 general: evicted from 20927 Fleetwood, Harper Woods (bounced 2 checks to landlord Dan Sylvester). **7 total evictions during legislative career.** Also: 2 cars repossessed. $47,809.84 in civil judgments since first election. | Pattern of serial financial fraud — bad checks used to defraud landlords, same MO as his criminal convictions. | Washington Examiner, Wikipedia cites [33-36] |
 
-**POLITICAL CAREER (for context — how an 8-time felon built institutional capture):**
+**POLITICAL CAREER (for context — how a 9-time felon built institutional capture):**
 - **2012:** Won HD-1 Democratic primary by 96 votes over Scott Benson. Grosse Pointe Democrats **refused to endorse** him.
 - **2013-2017:** MI State Representative, HD-1. Elected **Chair of the Detroit Caucus** — enlisted help from **Mayor Mike Duggan** and Lansing interest groups. Raised **$140,545** (2nd most of all challengers). Major backers included Republican **"Matty" Moroun** (Detroit International Bridge Co.), **Rizzo Environmental Services** (later ensnared in FBI corruption probe), **Reynolds American**, and **Gaspar Fiore** (later pled guilty to federal bribery conspiracy).
 - **Feb 6, 2017:** Resigned immediately, pled guilty to misdemeanor false statement (felonies dropped). **By Feb 8** — 2 days later — was sending emails for his PAC fundraiser. Ticket prices: $50-$5,000.
@@ -2625,7 +2625,7 @@ Two network judges are on the ballot **November 3, 2026**:
 | **Aliyah Sabree** | Wayne 3rd Circuit special election | Family Division — hears custody cases involving Detroit children. Father is the most-sued county official in Michigan. She is the third Sabree in institutional power (father = Treasurer, brother = judge, she = judge). |
 
 **If either wins before this network is exposed, they are protected for another
-6-year term.** The JTC process is slow. The election is 46 days away.
+6-year term.** The JTC process is slow. The election is 43 days away.
 
 Any action your agency takes before November 3 has a different impact than
 any action taken after. The voters of Wayne County deserve to know before
@@ -2636,11 +2636,11 @@ this reaches the level of formal investigation that triggers accountability.
 
 ## DELIVERY PROTOCOL
 
-### Phase 1: Digital (Week of Sep 22)
+### Phase 1: Digital (Week of Sep 21)
 - **Email** to every agency with this packet as PDF attachment
 - **Online portals:** tips.fbi.gov, dea.gov/submit-tip, IRS Form 3949-A, oighotline.ed.gov
 
-### Phase 2: Fax Blitz (Sep 22-23)
+### Phase 2: Fax Blitz (Sep 21)
 | Agency | Fax Number |
 |--------|-----------|
 | FBI Detroit | (313) 965-2006 |
@@ -2651,7 +2651,7 @@ this reaches the level of formal investigation that triggers accountability.
 | USTP Detroit | (313) 226-7952 |
 | MI AG | (517) 241-7074 |
 
-### Phase 3: Certified Mail (Sep 23-24)
+### Phase 3: Certified Mail (Sep 22-23)
 - Same packet, hardcopy with exhibits, sent certified to all agencies
 
 ### Phase 4: Phone Follow-Up (Sep 30)
@@ -2678,7 +2678,7 @@ Forgejo Public Record: git.primals.eco/publicRecord/detroit (tamper-evident, cry
 
 ---
 
-*Kevin Mok — September 22, 2026*
+*Kevin Mok — September 21, 2026*
 *"You each have jurisdiction over a piece of this. I have the map of all of it.*
 *I am not waiting for you to act. I am litigating. But every finding I generate is yours to use."*
 
