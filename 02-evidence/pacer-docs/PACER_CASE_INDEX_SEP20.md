@@ -96,9 +96,20 @@
 Kevin logged into MIED and searched — **Case ID "22-4378" does NOT work in CM/ECF query.**
 Use case number **`05-80955`** or **`05-cr-80955`** instead of PACER Case ID.
 
-### ✅ BMF Defendant List (43 defendants — pulled Sep 20):
-Key defendants confirmed: **Tonesa Lynette Welch** (closed 06/30/2008),
-**Marlon Terrell Welch** (closed 05/21/2007), Terry Williams, Demetres Flenory (main).
+### ✅ BMF Defendant List (42 numbered + main case — pulled Sep 20 from MIED CM/ECF):
+| D# | Name | Closed |
+|----|------|--------|
+| Main | USA v. Flenory et al (DML-RSW) | 08/05/2011 |
+| 1 | Terry Lee Flenory | 09/16/2008 |
+| 2 | Demetrius Edward Flenory ("Big Meech") (DML-RSW) | 09/16/2008 |
+| 8 | Brian Ronell Garrett | 10/14/2008 |
+| **22** | **Tonesa Lynette Welch** | **06/30/2008** |
+| 26 | Jacob Arabov ("Jacob the Jeweler") | 06/30/2008 |
+| 32 | Charles Edward Flenory | 04/02/2008 |
+| **41** | **Marlon Terrell Welch** | **05/21/2007** |
+| 42 | Damon Euin Thomas | 10/15/2008 |
+
+*(Full 42-defendant list in screenshots. OD Banks NOT among them.)*
 
 **⚠️ OD BANKS IS NOT A NAMED DEFENDANT.** No "Banks" appears in the 43-defendant list.
 OD Banks was a BMF *associate* referenced in testimony/wiretaps, NOT a formally charged
