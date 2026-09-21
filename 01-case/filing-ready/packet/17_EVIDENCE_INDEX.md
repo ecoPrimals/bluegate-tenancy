@@ -66,18 +66,36 @@
 | E9 | PCA Board of Directors page — full board: Miller (Chair), Moreland (Vice Chair), Johnson (Secretary), Hutchings (Treasurer), Clora (Asst. Treasurer) | purposecharteracademy.com | Retrieved Sep 2026 |
 | E10 | MacDowell Board of Directors page — full board: Stallworth, Yancey, Reed-Hendon, McGee, Hall, Washington, Longstreet | macdowellprep.com | Retrieved Sep 2026 |
 
-### Category F: Items Needing Acquisition (Pending)
+### Category F: Items Needing Acquisition
 | # | Document | Source | Status | Priority |
 |---|----------|--------|--------|----------|
-| F1 | Holland BK Schedules A/B (cases 3-5) | PACER | **NOT YET PULLED** | 🔴 CRITICAL — $27-45 |
-| F2 | Banks BK 97-45020 (3rd BK) docket | PACER | **NOT YET PULLED** | 🔴 HIGH |
-| F3 | BMF docket 05-80955 (Welch) | PACER | **NOT YET PULLED** | 🟡 |
-| F4 | Purpose Foundation officers | LARA | ✅ **RESOLVED** — Banks (Pres/Dir) + Holland Jr (Sec/Treas) | ✅ |
-| F5 | Purpose Group LLC Articles | LARA | ✅ **RESOLVED** — Downloaded. Organized by Perlmuter. Banks sole member. | ✅ |
+| ~~F1~~ | ~~Holland BK Schedules A/B (09-46072)~~ | PACER | **✅ PULLED Sep 20** — 30pg Schedules A-J + SOFA. Banks on deed, $10K payments, $15,450 post-filing income. | ✅ DONE |
+| F1a | Holland BK3 Schedules A/B (14-51632) | PACER | **NOT YET PULLED** — only discharged case. Did he disclose Newcastle? | 🟡 |
+| ~~F2~~ | ~~Banks BK 97-45020 (3rd BK) docket~~ | PACER | **✅ FOUND Sep 20** — Case ID 345250. 13303 Corbett, Detroit. PRO SE. Judge Rhodes. ARCHIVED at FRC. | ✅ DONE |
+| F3 | BMF docket 05-cr-80955 (USA v. Flenory) | PACER (MIED) | **LOCATED** — Case ID 224378. 43 defendants, 2899 docs. Kevin needs MIED login. | 🟡 |
+| ~~F4~~ | ~~Purpose Foundation officers~~ | LARA | **✅ RESOLVED** — Banks (Pres/Dir) + Holland Jr (Sec/Treas) | ✅ |
+| ~~F5~~ | ~~Purpose Group LLC Articles~~ | LARA | **✅ RESOLVED** — Downloaded. Organized by Perlmuter. Banks sole member. | ✅ |
 | F6 | MacDowell Check Register 2024-25 | macdowellprep.com | **NEED KEVIN DOWNLOAD** | 🟡 |
 | F7 | ESP/CMO Contract | macdowellprep.com | **NEED KEVIN DOWNLOAD** | 🟡 |
-| ~~F8~~ | ~~ICHAT — Banks full criminal history~~ | MI ICHAT | **✅ PULLED Sep 20** — SID 2029469K, 6 pages, 9 convictions | ✅ DONE |
-| F9 | ~~DPD Report #26-0909-0176~~ | N/A | **REFRAMED — see below.** Report #26-0909-0176 was filed **BY Brian Banks AGAINST Kevin Mok** — a retaliatory filing by the man who (a) blocked DaSean Mitchell from entering his own daughter's school, (b) intercepted the police escort Mitchell had brought, and (c) refused to inform a father whether his daughter was on the premises. Despite Mok not being present at the school, Banks — the man running a school under fraudulent credentials — filed a police report on the complainant's brother. Mok declines to engage with a FOIA for a retaliatory filing and instead lists the report number publicly as evidence of the pattern. **Separately:** Leon Smith assaulted DaSean Mitchell on video (Ring doorbell, Sep 2, 2026). DaSean chose not to press charges at the scene to protect his children. Assault video emailed to DPD detectives. **No police report filed against Leon. No action taken on assault video. DPD detective silence = institutional complicity.** | ✅ REFRAMED |
+| ~~F8~~ | ~~ICHAT — Banks full criminal history~~ | MI ICHAT | **✅ PULLED Sep 20** — SID 2029469K, 6 pages, 9 convictions | ✅ |
+| F9 | DPD Report #26-0909-0176 | N/A | **REFRAMED** — Retaliatory filing BY Banks AGAINST Kevin Mok. Mok declines to FOIA. Report number listed publicly as evidence of the pattern. Assault video emailed to DPD detectives — no action taken. | ✅ REFRAMED |
+| F10 | Holland BK 05-81655 + 08-65982 dockets | PACER | **NOT YET PULLED** — earliest two BKs. Pre-Newcastle baseline. | 🟡 |
+| F11 | Simone BK 26-49404 schedules | PACER | **NOT YET PULLED** — Kevin has MIEB access | 🟡 |
+
+### Category G: PACER Evidence Pulled Sep 20 (NEW)
+| # | Document | Source | Status |
+|---|----------|--------|--------|
+| G1 | Holland BK1 Schedules A-J + SOFA (30 pages, 09-46072 Doc #20) | PACER MIEB | ✅ Downloaded (show_temp (7).pdf) |
+| G2 | Holland BK1 Ch.13 Plan (6 pages, 09-46072 Doc #18) | PACER MIEB | ✅ Downloaded (show_temp (5).pdf) |
+| G3 | Holland BK1 Form 22C (8 pages, 09-46072 Doc #19) | PACER MIEB | ✅ Downloaded (show_temp (6).pdf) |
+| G4 | Holland BK1 Confirmation Hearing Statement (09-46072 Doc #40) | PACER MIEB | ✅ Downloaded (show_temp (8).pdf) |
+| G5 | Holland BK1 Order of Reassignment — reveals prior BK 08-65982 (Doc #6) | PACER MIEB | ✅ Downloaded (show_temp (4).pdf) |
+| G6 | Holland BK2 Notice of Dismissal (14-46410 Doc #25) | PACER MIEB | ✅ Downloaded (show_temp (2).pdf) |
+| G7 | Holland BK2 Deficient Filing Notice (14-46410 Doc #10) | PACER MIEB | ✅ Downloaded (show_temp (3).pdf) |
+| G8 | Holland BK3 Petition Cover Sheet — lists all 5 prior cases (14-51632 Doc #5) | PACER MIEB | ✅ Downloaded (show_temp.pdf) |
+| G9 | Holland BK1 batch download (09-46072-swr.zip) | PACER MIEB | ✅ Downloaded |
+| G10 | Holland BK2 batch download (14-46410-mar.zip) | PACER MIEB | ✅ Downloaded |
+| G11 | Holland BK3 batch download (14-51632-mar.zip) | PACER MIEB | ✅ Downloaded |
 
 ---
 

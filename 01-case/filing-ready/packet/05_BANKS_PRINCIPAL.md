@@ -239,14 +239,41 @@ Holland directly from campaign committees. For what services?**
 | Oct 29, 2025 | PSCU HELOC — $93,700 | ROD #2025307267 |
 | Nov 7, 2025 | Certificate of Trust: Holland = 1st Successor Trustee | ROD #2025307266 |
 
-### 🔴 BANKRUPTCY FRAUD THEORY (18 U.S.C. § 152)
-Holland held Newcastle as JTWRS with Banks since June 2007. He filed BK three
-times AFTER that date (2009, April 2014, July 2014 — last two from prison).
-**Schedule A/B requires disclosure of ALL real property interests.**
-If Newcastle and/or Middlebelt were not disclosed, that is federal bankruptcy fraud.
+### ✅ BANKRUPTCY FINDINGS — CONFIRMED (PACER Pull Sep 20, 2026)
 
-**⚠️ PACER PULL NEEDED:** Cases 09-46072, 14-46410, 14-51632 — Schedule A/B, SOFA, Petition
-**Estimated cost: ~$27-45 in PACER fees. This is the cheapest federal crime we can prove or disprove.**
+**All schedules for 09-46072 have been pulled and analyzed. Key confirmations:**
+
+1. **Banks IS on the deed — NOT the mortgage.** Schedule H (Codebtors) states under oath:
+   *"Brian Banks, 21553 New Castle Road — Individual is not on the mortgage however;
+   shares interest in the property and disclosed on the deed"*
+
+2. **Newcastle WAS disclosed** on Schedule A: valued at $65,000 with $137,400 in liens
+   (underwater by $72,400). Listed as "Joint tenant" ownership.
+
+3. **Banks paid Holland's household expenses**, then stopped:
+   - SOFA: $10,000 from "Co-owner/Roommate - Brian Banks" in 2008
+   - Form 22C: $833.33/mo Sep–Dec 2008, then $0 in Jan–Feb 2009
+   - Schedule I claims $1,900/mo from Banks — **discrepancy with actual payment history**
+
+4. **BK2 (14-46410) = pure automatic stay abuse**: Holland filed a bare petition,
+   **never filed a single required document** (no schedules, no SOFA, no matrix),
+   and the case was dismissed 11 days later. He re-filed BK3 three months later.
+
+5. **Five total BKs confirmed** from BK3 cover sheet (not three):
+   05-81655 (2005, Ch.7, discharged), 08-65982 (2008, Ch.13, dismissed),
+   09-46072 (2009, Ch.13, dismissed for bad faith), 14-46410 (2014, Ch.7, dismissed),
+   14-51632 (2014, Ch.7, discharged)
+
+6. **Banks' 1997 BK (97-45020)**: Address **13303 Corbett, Detroit MI 48213**.
+   PRO SE. Same judge (Steven W. Rhodes) as Holland BK1. Also dismissed.
+
+7. **Holland's dismissal reason**: Trustee caught $15,450.24 in AAA severance
+   received post-filing. Trustee objected. Rhodes dismissed for **"lack of good faith"**
+   on the record in open court.
+
+**REMAINING BK QUESTION:** Schedules A/B for 14-51632 (the case that was DISCHARGED) —
+did Holland disclose Newcastle + Middlebelt? BK4 (14-46410) had NO schedules filed.
+The 2014 address was 20307 Lochmoor, Harper Woods — different from Newcastle.
 
 ### Right Turn Project — The Dark Money Charity
 | Field | Detail | Source |
@@ -274,8 +301,10 @@ If Newcastle and/or Middlebelt were not disclosed, that is federal bankruptcy fr
 - If Holland had assets/debts owed to him, why was he simultaneously filing his own BKs?
 
 ### 🔴 REMAINING OSINT GAPS — HOLLAND:
-- [ ] **PACER Schedules A/B** (cases 3-5): Did he disclose Newcastle + Middlebelt? ($27-45)
-- [ ] **PACER 97-45020** (Banks' newly discovered 3rd BK): docket + petition
+- [x] ~~PACER Schedules A/B (09-46072)~~ → **✅ PULLED Sep 20. Newcastle disclosed at $65K. Banks = co-debtor on deed. Dismissed for bad faith.**
+- [x] ~~PACER 97-45020 (Banks BK1)~~ → **✅ FOUND Sep 20. Case ID 345250. Address 13303 Corbett, Detroit. PRO SE. Judge Rhodes. Dismissed. ARCHIVED at FRC.**
+- [x] ~~Holland BK count~~ → **✅ FIVE confirmed** via cover sheet (05-81655, 08-65982, 09-46072, 14-46410, 14-51632)
+- [ ] **PACER Schedules A/B (14-51632)**: Only DISCHARGED case — did he disclose Newcastle + Middlebelt?
 - [ ] Lisa Cudworth full identification: Wayne ROD, social media, Holland/Banks family tree
 - [ ] Newcastle current ROD status: still JTWRS or transferred?
 - [ ] LARA search: "Joseph Holland" AND "Joseph Williams" as agent/officer — any other entities?

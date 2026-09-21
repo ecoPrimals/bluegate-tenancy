@@ -84,3 +84,50 @@ Rocket Mortgage and student loans on creditor list. Schedules due Mon Sep 8.
 | `C:\Users\mokke\Documents\leon_marquita_joint_PACER\` | 5 PDFs + 1 .py | Original `show_temp` names |
 
 *Do not delete originals until rename verification is complete.*
+
+---
+
+## holland_banks_sep20/ — Holland & Banks Bankruptcy Research (Sep 20 2026)
+
+### Analysis Files (in pacer-docs/):
+| File | Lines | Description |
+|------|:-----:|-------------|
+| `PACER_CASE_INDEX_SEP20.md` | ~120 | Master case index: all 5 Holland BKs + 3 Banks BKs + BMF criminal |
+| `HOLLAND_BK1_09-46072_DOCKET.md` | ~110 | Full 52-entry docket with annotations and priority doc list |
+| `HOLLAND_BK_SCHEDULES_ANALYSIS_SEP20.md` | ~200 | ⭐ Deep analysis of all schedules: Banks on deed, payment discrepancy, 5 BKs confirmed |
+| `PACER_FULL_MINING_REPORT_SEP19.md` | 470 | Prior session's PACER research |
+
+### Downloaded PDFs (in C:\Users\mokke\Downloads\):
+| File | Source Case | Content |
+|------|------------|---------|
+| `09-46072-swr.zip` | Holland BK1 | Batch download — Schedules A-J (30pg), Ch.13 Plan (6pg), Form 22C (8pg), more |
+| `14-46410-mar.zip` | Holland BK2 | Batch download — Notice of Dismissal, Deficient Filing notice |
+| `14-51632-mar.zip` | Holland BK3 | Batch download — Cover Sheet (lists all 5 BKs), Party list |
+| `14-51632-mar (1).zip` | Holland BK3 | Duplicate batch download |
+| `show_temp.pdf` | 14-51632 Doc 5 | ⭐ BK Petition Cover Sheet — LISTS ALL 5 PRIOR CASES |
+| `show_temp (1).pdf` | 14-51632 Doc 8 | 1 page (content minimal) |
+| `show_temp (2).pdf` | 14-46410 Doc 25 | ⭐ NOTICE OF DISMISSAL — failed to file ANY documents |
+| `show_temp (3).pdf` | 14-46410 Doc 10 | Deficient Filing notice — signature mismatch + missing docs |
+| `show_temp (4).pdf` | 09-46072 Doc 6 | ORDER OF REASSIGNMENT — reveals prior case 08-65982 |
+| `show_temp (5).pdf` | 09-46072 Doc 18 | ⭐ CHAPTER 13 PLAN — $1,819.61/mo, surrender Audi, Newcastle mortgage arrears |
+| `show_temp (6).pdf` | 09-46072 Doc 19 | ⭐ FORM 22C — Banks paid $833/mo then STOPPED. AAA income details. |
+| `show_temp (7).pdf` | 09-46072 Doc 20 | ⭐⭐ SCHEDULES A-J + SOFA (30 PAGES) — Banks on deed, all assets, full financial picture |
+| `show_temp (8).pdf` | 09-46072 Doc 40 | Confirmation Hearing Statement — Trustee objection: "lack of good faith, $15,450 post-filing" |
+
+### Case ID Reference (for future PACER queries):
+| Case | PACER Case ID | CM/ECF URL | Court |
+|------|--------------|-----------|-------|
+| Holland BK1: 09-46072 | 555561 | `ecf.mieb.uscourts.gov/cgi-bin/DktRpt.pl?555561` | MIEB |
+| Holland BK2: 14-46410 | 786430 | `DktRpt.pl?786430` | MIEB |
+| Holland BK3: 14-51632 | 793768 | `DktRpt.pl?793768` | MIEB |
+| Banks BK1: 97-45020 | 345250 | `DktRpt.pl?345250` | MIEB |
+| BMF Criminal: 05-cr-80955 | 224378 | `ecf.mied.uscourts.gov/cgi-bin/DktRpt.pl?224378` | MIED |
+
+### Key Findings Summary:
+1. ✅ Banks ON THE DEED at Newcastle — NOT on mortgage (Schedule H, under oath)
+2. ✅ Holland had FIVE bankruptcies (cover sheet confirms all)
+3. ✅ BK2 was pure automatic stay abuse (no docs ever filed)
+4. ✅ Banks paid $10K to Holland in 2008, then stopped before BK filing
+5. ✅ Banks & Holland both had BKs before Judge Steven W. Rhodes
+6. ✅ Banks' 1997 address: 13303 Corbett, Detroit MI 48213
+7. ✅ Holland dismissed for "lack of good faith" — $15,450 severance post-filing

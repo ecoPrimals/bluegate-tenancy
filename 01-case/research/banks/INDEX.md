@@ -1,14 +1,14 @@
 # Research Index — Banks Network OSINT
 
 **Last updated:** September 20, 2026
-**Total:** 62 files, ~24,000 lines
+**Total:** 64 files, ~24,400 lines
 
 This index organizes the research files by topic. Many files contain overlapping data from
 sequential scrape rounds — the packet sections are the authoritative synthesis.
 
 ---
 
-## OSINT Sweep Results (14 files, ~7,200 lines)
+## OSINT Sweep Results (16 files, ~7,600 lines)
 *Sequential scrape dumps. Earlier ones are largely absorbed into the packet.*
 
 | File | Lines | Date | Key Findings |
@@ -22,6 +22,8 @@ sequential scrape rounds — the packet sections are the authoritative synthesis
 | OSINT_SWEEP_SEP20_BATCH2 | 435 | Sep 20 | Miller/Perkins/Hutchings deep profiles |
 | OSINT_SWEEP_SEP20_BATCH3 | 374 | Sep 20 | Washington AFC violations, Luna ghost payroll |
 | OSINT_SWEEP_SEP20_BATCH4 | 141 | Sep 20 | Carol Banks/Benson FBI, Daniels conviction, Promise Schools 990 |
+| OSINT_SWEEP_SEP20_BATCH5 | ~150 | Sep 20 | Johnson vs Elrick, Longstreet NDS, Adult Comfort Living |
+| OSINT_SWEEP_SEP20_BATCH6 | ~220 | Sep 20 | **FINAL**: Inner Link = Larry Thomas Jr, Eastside Slate = Carol Banks, Miller endorsed by Sabree, Moreland triple-confirmed, Promise Schools auto-revoked |
 | SEARCH_MATRIX | 367 | Mid-Sep | Search term planning |
 | SCRAPE_RESULTS_SEP16 | 358 | Sep 16 | Earlier scrape round |
 | BOOK_OSINT_VALIDATION | 288 | Sep 16 | Cross-referencing book claims against public records |
