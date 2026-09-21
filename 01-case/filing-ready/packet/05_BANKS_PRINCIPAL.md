@@ -271,8 +271,21 @@ Holland directly from campaign committees. For what services?**
    received post-filing. Trustee objected. Rhodes dismissed for **"lack of good faith"**
    on the record in open court.
 
-**REMAINING BK QUESTION:** Schedules A/B for 14-51632 (the case that was DISCHARGED) —
-did Holland disclose Newcastle + Middlebelt? BK4 (14-46410) had NO schedules filed.
+8. **Holland BK3 Amended Schedule F (14-51632, Doc 19, pulled Sep 20):**
+   $117,149.41 in unsecured debt — 25 creditors including:
+   - $33,000+ student loans (Federal + Sallie Mae + Nelnet)
+   - $31,147 Americredit (auto loan deficiency — Audi pattern repeats from BK1)
+   - $13,748 Michigan First CU default
+   - **$6,844 EVICTION JUDGMENT** (Kai Wicker-Brown, Case 12-305137-LT) — the man
+     who controls Banks' real estate portfolio was himself evicted
+   - $5,541 Wells Fargo auto deficiency
+   - $4,250 Wayne State University unpaid tuition
+   - $592 payday loan (First Cash / Checksmart)
+   - **No Banks listed as codebtor** on Schedule F (unsecured only)
+
+**REMAINING BK QUESTION:** Schedule A (real property) for 14-51632 — did Holland disclose
+Newcastle + Middlebelt? The amended Schedule F (Doc 19) only covers unsecured creditors.
+Schedule A is in the original filing docs (1-8), not in Doc 19. BK4 (14-46410) had NO schedules filed.
 The 2014 address was 20307 Lochmoor, Harper Woods — different from Newcastle.
 
 ### Right Turn Project — The Dark Money Charity
