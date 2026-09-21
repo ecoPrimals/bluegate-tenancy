@@ -78,11 +78,19 @@
 - **ACTIVE LITIGATION CROSS-REF:** Complainant's Court of Claims filing (Oct 15) names your office — specifically, AAG Lamar Moreland's dual role as PCA Board Vice Chair while employed by the AG. Your office received Banks' campaign finance noncompliance referrals in Oct 2023 and Apr 2025 while Moreland was governing Banks' school. This structural conflict is a named claim. Separately, Banks' default in Ingham 2026-4349-CZ (Oct 6-7) will establish UPL as adjudicated fact — strengthening your existing referral.
 
 ### US Trustee (New — Bankruptcy fraud referral)
-- **✅ CONFIRMED (Sep 20):** Holland BK1 (09-46072) Schedules pulled. Newcastle WAS disclosed at $65K (underwater by $72K). Banks listed as co-debtor on deed, NOT on mortgage. Banks paid $10K in 2008, then stopped 2 months before filing. Trustee caught $15,450 post-filing severance → dismissed for "lack of good faith."
+- **🔥 CONFIRMED (Sep 20): CONCEALMENT OF ASSETS IN BK3 (14-51632, DISCHARGED).**
+  Holland swore under penalty of perjury on Schedule A that he owned **"None"** — zero real property.
+  But he jointly owned 21456 Newcastle Rd with Banks (JTWRS since June 2007, QCD #2007402847).
+  **He disclosed Newcastle at $65,000 in BK1 (09-46072, 2009) — then concealed it in BK3 (2014).**
+  Schedule H (Codebtors): **"No codebtors"** — Banks erased (was on Schedule H in BK1).
+  Schedule I: **$0 from Banks** — erased (was $1,900/mo in BK1).
+  **Result: $110,305.41 in debts discharged on a false oath.**
+  **This is 18 U.S.C. § 152(1) (concealment) + § 152(3) (false oath) — federal felonies, 5 years each.**
+  Attorney: John Z. Kallabat (P-49891, Kallabat & Associates, Bingham Farms).
+- **✅ CONFIRMED:** Holland BK1 (09-46072) Schedules pulled. Newcastle WAS disclosed at $65K (underwater by $72K). Banks listed as co-debtor on deed, NOT on mortgage. Banks paid $10K in 2008, then stopped 2 months before filing. Trustee caught $15,450 post-filing severance → dismissed for "lack of good faith."
 - **✅ CONFIRMED:** Holland BK2 (14-46410) = pure automatic stay abuse: filed bare petition, NEVER submitted schedules/SOFA/creditor matrix. Dismissed in 11 days.
 - **✅ CONFIRMED:** Holland had FIVE bankruptcies (cover sheet lists all). Re-filed BK3 three months after BK2.
 - **✅ CONFIRMED:** Banks BK1 (97-45020): Address 13303 Corbett, Detroit. PRO SE. Judge Steven W. Rhodes — SAME JUDGE as Holland BK1. Also dismissed. Archived at FRC.
-- **REMAINING:** Holland BK3 (14-51632, DISCHARGED) — did he disclose Newcastle in the case that was actually discharged?
 - Perkins: 4 BKs while practicing law as Banks' attorney
 - Network-wide pattern: 28 bankruptcies across 7 individuals
 - **ACTIVE LITIGATION CROSS-REF:** Complainant notified BK attorneys Sandweiss (Marquita, 26-47542) and Moran (Simone, 26-49404) on Sep 19 of the concealed Dresden property and $68K mortgage. Under MRPC 3.3, they must investigate and either amend or withdraw. Their response is your evidence: amendment = confirmation of original fraud; withdrawal = client deceived counsel; silence = potential attorney complicity. AUSA Cowley has been forwarded the notification email. Marquita's Schedule A/B omits the Dresden property entirely — the QCD (Doc# 2025200597) and mortgage (Doc# 2025201292) are Wayne County ROD public records dated June 24, 2025.

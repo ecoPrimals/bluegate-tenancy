@@ -154,7 +154,7 @@ co-defendant. The family connection is still confirmed through both published au
 | 2 | 08-65982-swr | 13 | 10/24/2008 | — | **DISMISSED** |
 | 3 | 09-46072-swr | 13 | 03/03/2009 | 14 months | **DISMISSED — Lack of Good Faith** |
 | 4 | 14-46410-mar | 7 | 04/13/2014 | 16 days | **DISMISSED — No Docs Filed** |
-| 5 | 14-51632-mar | 7 | 07/15/2014 | 4 months | **DISCHARGED** |
+| 5 | 14-51632-mar | 7 | 07/15/2014 | 4 months | **DISCHARGED — 🔥 SCHEDULE A = "None" (Newcastle CONCEALED)** |
 
 **Five bankruptcies in 9 years. Three dismissed (one for bad faith, one for filing nothing). BK4 was pure automatic stay abuse.**
 
