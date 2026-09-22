@@ -92,7 +92,7 @@ Active documents only. Fossilized docs are in `fossilRecord/` with their epoch R
 | DEFAULT-BANKS | DEFAULT_JUDGMENT_MOTION_4349_BANKS.md | filing-ready | CIV-BANKS | file Oct 6 |
 | DEFAULT-SMITHS | DEFAULT_JUDGMENT_MOTION_4301_SMITHS.md | filing-ready | CIV-SMITHS | file Oct 7 |
 | VENUE-XFER | MOTION_CHANGE_VENUE_WAYNE_TO_INGHAM.md | filing-ready | CUSTODY | file before Oct 9 |
-| CONSOLIDATE | MOTION_CONSOLIDATION_INGHAM.md | filing-ready | CIV-BANKS, CIV-SMITHS | file after Sep 29 |
+| CONSOLIDATE | MOTION_CONSOLIDATION_INGHAM.md | filing-ready | CIV-BANKS, CIV-SMITHS | file after Sep 29. NOTE: consolidates 2 civils + cross-refs PPOs for judicial notice — NOT consolidating PPOs. Re-examine scope post-hearing. |
 | DEMAND-BANKS | DEMAND_LETTER_BANKS_SEP19.md | filing-ready | CIV-BANKS | mail Sep 26 |
 | DEMAND-SMITHS | DEMAND_LETTER_SMITHS_SEP19.md | filing-ready | CIV-SMITHS | mail Sep 26 |
 | NOTICE-ALL | NOTICE_AND_DEMAND_ALL_PARTIES_SEP22.md | filing-ready | CIV-BANKS, CIV-SMITHS | mail Sep 26 / post Sep 27-28 |

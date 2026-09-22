@@ -13,7 +13,7 @@ Organized by temporal epoch for the intelligence accumulation narrative.
 | SHAYLA | Shayla Smith | Defendant, mother | 2026-06-01 | Custody filing | Enrolled children at PCA without consent. Filed retaliatory PPO in Wayne. |
 | LEON | Leon Smith | Defendant, USPS employee | 2026-08-01 | Service attempts | Intercepted certified mail. Assaulted DaSean Sep 2. Text: "see you in court." |
 | MARQUITA | Marquita Smith | Defendant | 2026-08-01 | Service attempts | Named in lease at 17370 Dresden. Coordinated evasion. |
-| SIMONE | Simone Smith | Defendant | 2026-08-01 | Service attempts | Named at Dresden address. Coordinated evasion. |
+| SIMONE | Simone Smith | Defendant | 2026-08-01 | Service attempts | Named at Dresden address. Coordinated evasion. BK: filed Ch.13 first (got nothing), then Ch.7 (26-49404-lsg, Aug 24 2026). Owns 21734 Normandy, Eastpointe but lists Dresden in BK. |
 | HOLLAND | Joseph Holland Jr. | Defendant, PCA finance | 2026-08-20 | OTIS/LEIN | MDOC #443789. Drug trafficking. "Discharged WITHOUT IMPROVEMENT." Handles PCA finances. |
 | DASEAN | DaSean Mitchell | Petitioner, father | 2026-06-01 | Brother | Kevin's brother. Father of Sahana + Allanna. Filed PPOs and custody counter-claim. |
 | KEVIN | Kevin Mok | Plaintiff, witness, expert | always | Self | Military intelligence, data science, scientific background. Dual role across all cases. |

@@ -134,7 +134,7 @@ civil conspiracy. This is the documented pattern, not isolated conduct.
 
 ### E. Simone — Bankruptcy Fraud, Knowledge, Support
 
-19. Active Ch.13 (Case 26-49404, MIEB; 341 meeting Sep 17). Listed
+19. Active Ch.7 (Case 26-49404-lsg, MIEB; originally filed Ch.13, got nothing, converted to Ch.7; 341 meeting Sep 17). Listed
     Dresden while mortgaged at 21734 Normandy Ave, Eastpointe
     ($106,215, Jun 2023 — Macomb ROD Doc# 202300053348). Potential
     18 U.S.C. § 152. Knowledge of interception. Holds Shayla's

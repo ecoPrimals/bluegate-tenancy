@@ -106,7 +106,7 @@ I, Kevin Mok, being duly sworn, depose and state as follows:
 
 #### Simone R. Smith (26-4434-PH — Stalking PPO)
 
-17. Simone owns property at 21734 Normandy Ave, Eastpointe MI 48021 (Macomb County ROD Doc# 202300053348, $106,215 mortgage, June 2023). Her active Chapter 13 bankruptcy (Case 26-49404, MIEB) lists Dresden St rather than her actual mortgaged residence — a potential violation of 18 U.S.C. § 152.
+17. Simone owns property at 21734 Normandy Ave, Eastpointe MI 48021 (Macomb County ROD Doc# 202300053348, $106,215 mortgage, June 2023). Her active Chapter 7 bankruptcy (Case 26-49404-lsg, MIEB — originally filed as Ch.13, converted to Ch.7 after getting nothing) lists Dresden St rather than her actual mortgaged residence — a potential violation of 18 U.S.C. § 152.
 
 #### Leon A. Smith (26-4436-PH — Stalking PPO)
 

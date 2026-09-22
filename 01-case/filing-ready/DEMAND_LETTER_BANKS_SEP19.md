@@ -42,7 +42,7 @@ machine are the same.
 | **Leon Smith** | USPS mail carrier; intercepted and forged certified mail; USPS OIG #174517, #202990, #208322 | Defendant — Case 4301; PPO filed; no answer |
 | **Shayla Smith** | DaSean's ex; enrolled children at PCA without consent; retaliatory PPO against Kevin; Facebook report | Defendant — Case 4301; no answer |
 | **Marquita Smith** | Leon's wife; 5 bankruptcies; knowledge of mail fraud | Defendant — Case 4301; no answer |
-| **Simone Smith** | Shayla's sister; active Ch.13 bankruptcy (false address); holds Shayla's college debt | Defendant — Case 4301; no answer |
+| **Simone Smith** | Shayla's sister; active Ch.7 bankruptcy (26-49404-lsg; false address — filed Ch.13 first, got nothing, converted to Ch.7); holds Shayla's college debt | Defendant — Case 4301; no answer |
 | **Todd Perkins** (P55623) | Your attorney; brother of Judge Sean Perkins; defended Judge Miller; 3 bankruptcies | Bar complaint filed; potential defendant |
 | **Judge Cylenthia Miller** | 3rd Cir.; PCA Board Chair; DTW gun arrest; your "mentor" and "big sister" | JTC complaint filed; ON NOV 3 BALLOT |
 | **Judge Tenisha Yancey** | 36th Dist.; MacDowell Board Chair; campaign paid your LLC; sister runs PCA | JTC complaint filed |
