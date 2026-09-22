@@ -14,7 +14,7 @@
 | Case No. | Caption | Judge | Type |
 |----------|---------|-------|------|
 | 2026-4349-CZ | Mok v. Banks et al. | Hon. Stokes | UPL/fraud/civil conspiracy |
-| 26-00000044435-PH | Mitchell v. Banks | Hon. Koenig | Personal Protection Order |
+| 26-0000004435-PH | Mitchell v. Banks | Hon. Koenig | Personal Protection Order |
 
 ### RESPONDENT:
 
@@ -202,7 +202,7 @@ Date: September __, 2026
 **ORDER AUTHORIZING ALTERNATIVE SERVICE ON BRIAN RODERICK BANKS**
 **AND DEEMING PRIOR SERVICE EFFECTIVE**
 
-Case Nos.: 2026-4349-CZ; 26-00000044435-PH
+Case Nos.: 2026-4349-CZ; 26-0000004435-PH
 
 The Court, having considered Plaintiff/Petitioner's Motion for Alternative Service, the attached exhibits documenting seven (7) independent channels of service attempted on September 18, 2026, and being otherwise fully informed:
 

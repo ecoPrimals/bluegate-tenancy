@@ -112,3 +112,4 @@ Active documents only. Fossilized docs are in `fossilRecord/` with their epoch R
 | COVER-EMAIL | COVER_EMAIL_8AGENCY.md | filing-ready | — | agency cover |
 | BK-ATTY | BK_ATTORNEY_NOTICE_EMAIL.md | filing-ready | — | notice |
 | JOURNALIST | JOURNALIST_PACKET_SEP22.md | filing-ready | — | media |
+| NONAPPEAR | NOTICE_NONAPPEARANCE_SUPPLEMENTAL_SEP25.md | filing-ready | PPO-* | file Sep 25 — warns court of expected no-shows, cites Banks bench warrant history, attaches OIG + Ring + ROD evidence |

@@ -10,11 +10,11 @@
 
 | Court | Case No. | Caption | Judge | Kevin's Role |
 |-------|----------|---------|-------|-------------|
-| Ingham 30th Circuit | 26-0000004432-PP | Mitchell v. Shayla Smith | Koenig | Witness + Expert |
-| Ingham 30th Circuit | 26-0000004433-PH | Mitchell v. Marquita Smith | Koenig | Witness + Expert |
-| Ingham 30th Circuit | 26-0000004434-PH | Mitchell v. Simone Smith | Koenig | Witness + Expert |
-| Ingham 30th Circuit | 26-0000004435-PH | Mitchell v. Brian Banks | Koenig | Witness + Expert |
-| Ingham 30th Circuit | 26-0000004436-PH | Mitchell v. Leon Smith | Koenig | Witness + Expert |
+| Ingham 30th Circuit | 26-000000432-PP | Mitchell v. Shayla Smith | Koenig | Witness + Expert |
+| Ingham 30th Circuit | 26-000000433-PH | Mitchell v. Marquita Smith | Koenig | Witness + Expert |
+| Ingham 30th Circuit | 26-000000434-PH | Mitchell v. Simone Smith | Koenig | Witness + Expert |
+| Ingham 30th Circuit | 26-000000435-PH | Mitchell v. Brian Banks | Koenig | Witness + Expert |
+| Ingham 30th Circuit | 26-000000436-PH | Mitchell v. Leon Smith | Koenig | Witness + Expert |
 | Wayne 3rd Circuit | 26-108221-DC | Mitchell v. Smith (custody) | Triplett | Witness + Expert |
 
 **RELATED CASES (Kevin as Plaintiff):**
