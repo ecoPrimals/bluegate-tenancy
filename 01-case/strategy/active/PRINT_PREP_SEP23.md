@@ -1,199 +1,202 @@
-# PRINT PREP + EMAIL ASSEMBLY — Filing Tomorrow (Wed Sep 23)
+# PRINT PREP + EMAIL ASSEMBLY — Filing Wed Sep 23
 ## Kevin signs everything. DaSean appears at hearing Sep 29.
 
 ---
 
-## PART 1: INGHAM CLERK — PRINT & FILE TOMORROW
+## APPROACH
 
-### WHO SIGNS WHAT
-
-Every document below is signed by **Kevin Mok only.** Rationale:
-- Civil motions → Kevin is plaintiff (pro se)
-- Service affidavits → Kevin performed the service attempts
-- Certificate of mailing → Kevin mailed the documents
-- Cross-reference notices → Kevin files as plaintiff + authorized rep
-- Declaration → Kevin's own sworn statement
-- Nonappearance notice → Kevin files as plaintiff + authorized rep
-
-**DaSean's signature is NOT needed for any filing.** He already signed the PPO petitions.
-DaSean appears in person at the Sep 29 hearing.
+1. **Print ONE copy of each document** — this is Kevin's original (signed in blue ink)
+2. **Scan the signed original** → PDF → keep digital archive
+3. **File photocopies at the clerk** — Michigan does NOT require originals. Copies are fine.
+4. **Mail copies to parties** — separate from courthouse filing
+5. **Reduce duplication** — one exhibit packet at courthouse, everything else by cross-reference
 
 ---
 
-### DOCUMENT CHECKLIST — PRINT TONIGHT
+## PART 1: WHAT TO PRINT (originals — you keep these)
 
-#### BATCH 1: Civil Case Motions (filed in YOUR cases — Stokes)
+### BATCH 1: Motions (Kevin's civil cases — Stokes)
 
-| # | Document | File In | Copies | Sign? | Pages (est.) |
-|---|----------|---------|--------|-------|--------------|
-| 1 | **Motion for Alt Service (Banks)** — `MOTION_ALT_SERVICE_BANKS_SEP21.md` | 2026-4349-CZ | 3 (original + judge + file) | ✍️ Kevin | ~8 |
-| 2 | **Motion for Alt Service (Smiths)** — `MOTION_ALTERNATIVE_SERVICE_SEP17.md` | 2026-4301-CZ | 3 | ✍️ Kevin | ~10 |
+| Doc | File | Print | Sign |
+|-----|------|-------|------|
+| Motion Alt Service (Banks) | `MOTION_ALT_SERVICE_BANKS_SEP21.md` | 1 original | ✍️ blue ink |
+| Motion Alt Service (Smiths) | `MOTION_ALTERNATIVE_SERVICE_SEP17.md` | 1 original | ✍️ blue ink |
 
-#### BATCH 2: Master Exhibit Packet (filed in 4349 — referenced everywhere)
+### BATCH 2: Master Exhibit Packet (filed in 4349-CZ, referenced everywhere)
 
-| # | Exhibit | Description | Source |
-|---|---------|-------------|--------|
-| A | USPS tracking screenshot | Certified mail returned "No Authorized Recipient" | USPS website print |
-| B | Email sent screenshot | info@macdowellprep.com — no bounce | Email sent folder |
-| C | Fax confirmations (×2) | MacDowell + PCA fax transmittal reports | Fax machine/app |
-| D | Cease and Desist letter (Sep 10) | Original C&D sent to Banks | Your copy |
-| E | LinkedIn DM screenshot | Message to Banks' LinkedIn | Screenshot |
-| F | Process server invoices | $1,000+ spent on service attempts | Invoice copies |
-| G | USPS OIG complaints (×3) | #174517, #202990, #208322 — Leon mail intercept | OIG confirmation emails |
-| H | State Bar "zero results" | Banks not licensed — screenshot | State Bar website |
-| I | GPW Police Report | #26-0909-0176 — Banks' retaliatory filing | Police report copy |
-| J | RICO referral cover + agency receipts | Sep 21 delivery to 7 agencies | Your copies |
-| K | DPSCD OIG complaint confirmation | Sep 22 complaint | Email confirmation |
-| L | Banks CBC/DC social media | Sep 15-21 — proves he was traveling | Screenshots |
-| M | Leon Smith text | "see you in court" — actual notice | Phone screenshot |
-| N | DaSean's PPO service docs | PPO service documentation across all 5 | Your copies |
+| Ex. | Description | Source | Print |
+|-----|-------------|--------|-------|
+| A | USPS tracking — certified returned "No Authorized Recipient" | USPS website | 1 printout |
+| B | Email to info@macdowellprep.com — no bounce | Email sent folder | 1 screenshot |
+| C | Fax confirmations (×2) — MacDowell + PCA | Fax app | 1 each |
+| D | Cease and Desist letter (Sep 10) | Your copy | 1 |
+| E | LinkedIn DM screenshot | Screenshot | 1 |
+| F | Process server invoices ($1,000+) | Invoice copies | 1 |
+| G | USPS OIG complaints (×3) — #174517, #202990, #208322 | OIG confirmation emails | 1 each |
+| H | State Bar "zero results" | State Bar website | 1 screenshot |
+| I | GPW Police Report #26-0909-0176 | Police report | 1 |
+| J | RICO referral cover + agency receipts (Sep 21) | Your copies | 1 |
+| K | DPSCD OIG complaint confirmation (Sep 22) | Email | 1 |
+| L | Banks CBC/DC social media (Sep 15-21) | Screenshots | 1 |
+| M | Leon Smith text — "see you in court" | Phone screenshot | 1 |
+| N | DaSean's PPO service docs | Your copies | 1 |
 
-**Print:** 3 complete sets (bound, tabbed A-N). One files in 4349-CZ, one for the judge, one for your records.
+**Tab dividers A-N on ONE bound set. This is your original exhibit packet.**
 
-**Tab dividers:** Use sticky tabs labeled A through N.
+### BATCH 3: PPO Service Proof (Koenig)
 
-#### BATCH 3: PPO Service Proof (filed in each PPO case — Koenig)
+| Doc | File | Print | Sign |
+|-----|------|-------|------|
+| Service Affidavit (Banks PPO) | `SERVICE_AFFIDAVIT_BANKS_PPO_SEP25.md` | 1 original | ✍️ blue ink + penalty of perjury |
+| Service Affidavit (Smith PPOs) | `SERVICE_AFFIDAVIT_SMITH_PPOS_SEP25.md` | 1 original | ✍️ blue ink + penalty of perjury |
+| Certificate of Mailing | `CERTIFICATE_OF_MAILING_PPO_SEP25.md` | 1 original | ✍️ blue ink |
 
-| # | Document | File In | Copies | Sign? |
-|---|----------|---------|--------|-------|
-| 3 | **Service Affidavit — Banks PPO** — `SERVICE_AFFIDAVIT_BANKS_PPO_SEP25.md` | 26-0000004435-PH | 3 | ✍️ Kevin (sworn) |
-| 4 | **Service Affidavit — Smith PPOs** — `SERVICE_AFFIDAVIT_SMITH_PPOS_SEP25.md` | 26-0000004432-PP, -4433, -4434, -4436 | 3 per case (or 3 total if clerk accepts one for all 4) | ✍️ Kevin (sworn) |
-| 5 | **Certificate of Mailing** — `CERTIFICATE_OF_MAILING_PPO_SEP25.md` | Each PPO case | 1 per case (5 total) | ✍️ Kevin |
+### BATCH 4: Cross-Filing Docs (all 7 cases)
 
-#### BATCH 4: Cross-Filing Documents (filed in ALL 7 cases)
-
-| # | Document | File In | Copies | Sign? |
-|---|----------|---------|--------|-------|
-| 6 | **Cross-Reference Notice** — `CROSS_REFERENCE_NOTICE_SEP25.md` | All 7 cases (2× civil + 5× PPO) | 7 copies (1 per case file) | ✍️ Kevin |
-| 7 | **Declaration of Kevin Mok** — `DECLARATION_KEVIN_MOK_WITNESS_EXPERT_SEP25.md` | Primary: 4349-CZ. Copies to PPO cases. | 3 + 5 copies for PPO | ✍️ Kevin (sworn) |
-| 8 | **Notice of Non-Appearance** — `NOTICE_NONAPPEARANCE_SUPPLEMENTAL_SEP25.md` | Each PPO case | 5 copies (1 per PPO) + 1 for 4349-CZ | ✍️ Kevin |
+| Doc | File | Print | Sign |
+|-----|------|-------|------|
+| Cross-Reference Notice | `CROSS_REFERENCE_NOTICE_SEP25.md` | 1 original | ✍️ blue ink |
+| Declaration of Kevin Mok | `DECLARATION_KEVIN_MOK_WITNESS_EXPERT_SEP25.md` | 1 original | ✍️ penalty of perjury (already in doc) |
+| Non-Appearance Notice | `NOTICE_NONAPPEARANCE_SUPPLEMENTAL_SEP25.md` | 1 original | ✍️ blue ink |
 
 ---
 
-### TOTAL PRINT COUNT
+## PART 2: SIGN → SCAN → COPY
 
-| Document | Pages (est.) | Copies | Total Pages |
-|----------|-------------|--------|-------------|
-| Alt Service Motion (Banks) | 8 | 3 | 24 |
-| Alt Service Motion (Smiths) | 10 | 3 | 30 |
-| Master Exhibit Packet | 40-50 | 3 sets (bound) | 120-150 |
-| Service Affidavit (Banks PPO) | 6 | 3 | 18 |
-| Service Affidavit (Smith PPOs) | 6 | 3 | 18 |
-| Certificate of Mailing | 4 | 5 | 20 |
-| Cross-Reference Notice | 4 | 7 | 28 |
-| Declaration of Kevin Mok | 8 | 8 | 64 |
-| Non-Appearance Notice | 6 | 6 | 36 |
-| **TOTAL** | | | **~360-400 pages** |
-
-**Bring extra:** 10 blank copies of each motion in case clerk asks for more per case file.
-
----
-
-### CLERK SCRIPT (at the window)
-
-> "Good morning. I'm filing motions in two civil cases and service proof in five related PPO cases, all before the same court. Here's my plan:
->
-> 1. **Two civil motions** — one in 2026-4349-CZ, one in 2026-4301-CZ — each with their own proposed order for alternative service.
-> 2. **One master exhibit packet** — filed in 4349-CZ — containing all the service evidence for both civil cases and five PPO cases.
-> 3. **Cross-reference notices** for each of the other six cases, incorporating the master exhibits by reference.
-> 4. **Service affidavits** for five PPO cases set for hearing September 29 before Judge Koenig.
-> 5. **A declaration** and a **notice of expected non-appearance** for the PPO hearing.
->
-> Can I file the exhibit packet in one case and cross-reference it, or do you need separate copies in each case file?"
-
-If the clerk insists on separate exhibit copies, you have extra sets. Most will accommodate MCR 2.107(G) cross-reference.
-
----
-
-### SIGNATURE CHECKLIST (sign BEFORE going to clerk)
-
-- [ ] Motion Alt Service Banks — signature line + date
-- [ ] Motion Alt Service Smiths — signature line + date
-- [ ] Service Affidavit Banks PPO — **notarized OR sworn before clerk** (ask if clerk can swear you in)
-- [ ] Service Affidavit Smith PPOs — **notarized OR sworn before clerk**
+### Step 1: Sign all originals (blue ink)
+- [ ] Motion Alt Service (Banks) — signature + date
+- [ ] Motion Alt Service (Smiths) — signature + date
+- [ ] Service Affidavit (Banks PPO) — penalty of perjury + signature + date
+- [ ] Service Affidavit (Smith PPOs) — penalty of perjury + signature + date
 - [ ] Certificate of Mailing — signature + date
-- [ ] Cross-Reference Notice (×7) — signature + date
-- [ ] Declaration of Kevin Mok — **notarized OR sworn before clerk** (or use "under penalty of perjury" language per MCR 2.114(A))
+- [ ] Cross-Reference Notice — signature + date
+- [ ] Declaration — signature + date (already has perjury clause)
 - [ ] Non-Appearance Notice — signature + date
 
-**NOTE:** Michigan allows signing "under penalty of perjury" (MCR 2.114) instead of notarization for most filings. Check if the affidavits already include this language — if they do, notary is optional but adds weight.
+### Step 2: Scan everything to PDF
+- Scan each signed document → save as PDF
+- Scan the exhibit packet (A-N) → save as one PDF
+- These are your permanent digital records
+
+### Step 3: Make courthouse copies
+**Photocopy the signed originals.** The courthouse gets copies. You keep the signed originals.
 
 ---
 
-## PART 2: EMAIL ASSEMBLY — Send Thursday Sep 24
+## PART 3: COURTHOUSE COPIES (what goes to the clerk)
+
+### Minimum copies for the clerk:
+
+| Document | Copies for Clerk | Filed In | Notes |
+|----------|-----------------|----------|-------|
+| Motion Alt Service (Banks) | **1 copy** | 2026-4349-CZ | Clerk files in case jacket |
+| Motion Alt Service (Smiths) | **1 copy** | 2026-4301-CZ | Clerk files in case jacket |
+| Master Exhibit Packet (A-N) | **1 copy** (bound, tabbed) | 2026-4349-CZ | Primary — everything else cross-references this |
+| Service Affidavit (Banks PPO) | **1 copy** | 26-0000004435-PH | |
+| Service Affidavit (Smith PPOs) | **1 copy** | 26-0000004432-PP (covers all 4 Smith PPOs) | Ask clerk if one copy covers all 4 or if they need 4 |
+| Certificate of Mailing | **1 copy** | 26-0000004435-PH (covers all 5 PPOs) | Multi-case cert — ask clerk |
+| Cross-Reference Notice | **1 copy per case** = **6 copies** | 2026-4301-CZ + 5 PPOs (4349 already has the exhibits) | Same document, one in each case jacket |
+| Declaration | **1 copy** | 2026-4349-CZ (primary) | Cross-referenced into PPOs |
+| Non-Appearance Notice | **1 copy** | 26-0000004435-PH (primary PPO) | Cross-referenced into other 4 PPOs |
+
+**Total courthouse copies: ~14 copies of documents + 1 exhibit packet**
+
+If clerk insists on separate copies in each PPO jacket for affidavits:
+- Service Affidavit (Smith): up to 4 extra copies
+- Certificate of Mailing: up to 4 extra copies
+- Non-Appearance: up to 4 extra copies
+
+**Bring a few extra blank copies just in case** — maybe 5 extra of the Cross-Ref Notice and 3 extra of each affidavit.
+
+---
+
+## PART 4: MAILING COPIES TO PARTIES (separate from courthouse)
+
+After filing, mail copies to each respondent so you can prove notice:
+
+| Respondent | Address | What to Mail | Method |
+|-----------|---------|-------------|--------|
+| **Brian Banks** | 1968 Severn Rd, GPW 48236 | Copy of: alt service motion + cross-ref + non-appearance notice | First class mail |
+| **Brian Banks** (workplace) | 10101 E. Canfield, Detroit 48214 | Same packet | First class mail |
+| **Brian Banks** (workplace 2) | 4201 W. Outer Dr, Detroit 48221 | Same packet | First class mail |
+| **Shayla Smith** | 17370 Dresden St, Detroit 48205 | Copy of: alt service motion (Smiths) + cross-ref + non-appearance | First class mail |
+| **Leon Smith** | 17370 Dresden St, Detroit 48205 | Same | First class mail (+ save receipt) |
+| **Marquita Smith** | 42096 Merrimac Cir, Clinton Twp 48038 | Same | First class mail |
+| **Simone Smith** | 21734 Normandy Ave, Eastpointe 48021 | Same | First class mail |
+
+**Also email/fax Banks** the motion (multi-channel per alt service request):
+- Email: info@macdowellprep.com
+- Fax: MacDowell + PCA numbers
+
+**Print count for mailing:** ~7 mailing packets × ~15 pages each = ~105 pages
+
+---
+
+## PART 5: TOTAL PRINT ESTIMATE
+
+| Category | Pages |
+|----------|-------|
+| Signed originals (you keep) | ~80 pages + exhibit packet (~40-50) |
+| Courthouse copies | ~50 pages + 1 exhibit packet copy (~40-50) |
+| Mailing copies to parties | ~105 pages |
+| Buffer/extras | ~30 pages |
+| **TOTAL** | **~350 pages** (vs 400 before — saved ~50) |
+
+The real savings: you're not printing 3 exhibit packets (saved ~100 pages). One for court, one is your original.
+
+---
+
+## PART 6: TIMELINE
+
+| When | Action |
+|------|--------|
+| **Tue evening** | Print originals. Sign in blue ink. Assemble exhibit packet (A-N, tabbed). |
+| **Tue evening** | Scan all signed docs → PDF archive. |
+| **Tue evening** | Photocopy: courthouse set + mailing sets. |
+| **Wed morning** | **FILE @ Ingham clerk.** Courthouse copies only. Keep originals in car/bag. |
+| **Wed afternoon** | Mail copies to all parties (7 envelopes). Save USPS receipts. |
+| **Wed evening** | Email/fax Banks the motion (multi-channel). Screenshot confirmations. |
+| **Thu Sep 24** | Send election notification emails (8 targets). |
+| **Tue Sep 29** | 🔴 **PPO HEARING** — Koenig, 1:30 PM. DaSean in person. Kevin as auth rep. Bring: originals, extra copies, USB w/ Ring footage. |
+
+---
+
+## PART 7: EMAIL ASSEMBLY — Thu Sep 24
 
 ### Election Notification Packets (8 emails)
 
 Source: `ELECTION_NOTIFICATION_PACKETS_SEP24.md`
 
-| # | Recipient | Email/Method | Subject Line |
-|---|-----------|-------------|-------------|
-| 1 | **Shakira Lynn Hawkins** | Campaign contact (research needed — try Facebook, BallotReady, or FOIA campaign filing for contact) | "Information regarding incumbent Judge Cylenthia LaToye Miller — documented conflicts" |
-| 2 | **Detroit Bar Assn JCEC** | tcooley@detroitlawyer.org | "Supplemental information for JCEC evaluation — 3rd Circuit incumbents Miller + Sabree" |
-| 3 | **Wolverine Bar Assn** | president@wolverinebar.org + info@wolverinebar.org | "3rd Circuit incumbents on Nov 3 ballot — judicial integrity matter" |
-| 4 | **LWV Michigan** | Contact form at lwvmi.org | "Information for Vote411 judicial profiles — 3rd Circuit Court Nov 3, 2026" |
-| 5 | **Bridge Detroit** | Contact form at bridgedetroit.com | "Supplemental info for 2026 Wayne County judicial voter guide" |
-| 6 | **WDET 101.9** | Contact form at wdet.org | "Information for 2026 judicial candidate coverage — 3rd Circuit Court" |
-| 7 | **DPSCD Board** | Individual emails via DPSCD website | "Purpose Charter Academy authorization — board awareness notice" |
-| 8 | **Rep. McKinney** | Official .gov contact form | "Campaign finance matter — Banks Strategy LLC and September 18 DC event" |
+| # | To | Method | Subject |
+|---|-----|--------|---------|
+| 1 | Shakira Lynn Hawkins | Campaign contact / social media | "Info re: incumbent Judge Miller — documented conflicts" |
+| 2 | Detroit Bar Assn JCEC | tcooley@detroitlawyer.org | "Supplemental info — 3rd Circuit incumbents Miller + Sabree" |
+| 3 | Wolverine Bar Assn | president@wolverinebar.org + info@ | "3rd Circuit incumbents — judicial integrity matter" |
+| 4 | LWV Michigan | lwvmi.org contact form | "Info for Vote411 — 3rd Circuit Nov 3, 2026" |
+| 5 | Bridge Detroit | bridgedetroit.com contact | "Supplemental for 2026 judicial voter guide" |
+| 6 | WDET | wdet.org contact | "Info for 2026 judicial coverage" |
+| 7 | DPSCD Board | Individual emails | "PCA authorization — board awareness notice" |
+| 8 | Rep. McKinney | .gov contact form | "Campaign finance — Banks Strategy LLC" |
 
-### BCC on ALL outgoing:
+**BCC on ALL:**
 ```
 mokkevin@msu.edu
 mlelrick@freepress.com
 hello@clutchjustice.com
 ```
 
-### HOLD — Send AFTER hearing (not this week):
-- Credibility notices (MSU Law, Walden, Morse, Pahara, NCC)
-- These go LAST — after filings are in the court file and the hearing has happened
+### HOLD (after Sep 29 hearing):
+Credibility notices → MSU Law, Walden, Morse, Pahara, NCC — LAST ROUND
 
 ---
 
-## PART 3: TIMELINE — THIS WEEK
+## WHAT TO BRING TO HEARING (Sep 29)
 
-| When | Action | Type |
-|------|--------|------|
-| **Tue Sep 22 (today)** | Print all documents. Assemble exhibit packets. Tab dividers A-N. Sign everything. | PREP |
-| **Wed Sep 23** | **FILE @ Ingham clerk.** Batches 1-4 above. | ⚡ COURT |
-| **Thu Sep 24** | Send election notification emails (8 targets). | EMAIL |
-| **Fri Sep 25** | Buffer day — anything clerk kicked back, get DaSean sig if needed for anything. | BUFFER |
-| **Sat Sep 26** | Mail demand letters (Smiths 4301, Banks 4349) + Notice and Demand to all parties. | MAIL (tactical) |
-| **Sun Sep 27–28** | Post Notice and Demand online. | POST (tactical) |
-| **Tue Sep 29 @ 1:30 PM** | 🔴 **PPO HEARING — Koenig — All 5 PPOs.** DaSean in person. Kevin as auth rep + witness + expert. | ⚡ COURT |
-| **After hearing** | Send credibility notices (LAST ROUND). Assess outcomes. Plan defaults. | EMAIL |
-| **Wed Sep 30** | DaSean response to Shayla emergency motion (Wayne). | COURT |
-
----
-
-## EXHIBIT ASSEMBLY GUIDE (tonight)
-
-### Materials needed:
-- [ ] Printer + paper (360-400 pages)
-- [ ] 3-ring binder OR binding clips for exhibit packets
-- [ ] Sticky tab dividers (A through N, ×3 sets)
-- [ ] Manila folders or file folders (7 — one per case)
-- [ ] Blue pen (for signatures — never sign court docs in black if possible, blue proves original)
-- [ ] Stapler + extra staples
-- [ ] USB drive with Ring camera footage (bring to hearing Sep 29)
-
-### Assembly order:
-1. Print all motions and documents first
-2. Print exhibit pages (screenshots, tracking, etc.)
-3. Assemble 3 exhibit packets: tab A through N, check each page
-4. Put each case's filings in its own labeled folder
-5. Sign everything with blue ink
-6. Stack in filing order: Batch 1 → 2 → 3 → 4
-
-### Folder labels:
-```
-FOLDER 1: 2026-4349-CZ (Mok v. Banks) — Alt Service Motion + Exhibits + Declaration + Cross-Ref + Non-Appear
-FOLDER 2: 2026-4301-CZ (Mok v. Smith) — Alt Service Motion + Cross-Ref
-FOLDER 3: 26-0000004435-PH (Mitchell v. Banks) — Service Affidavit + Cert Mail + Cross-Ref + Non-Appear
-FOLDER 4: 26-0000004432-PP (Mitchell v. S. Smith) — Service Affidavit + Cert Mail + Cross-Ref + Non-Appear
-FOLDER 5: 26-0000004433-PH (Mitchell v. M. Smith) — Cross-Ref + Non-Appear
-FOLDER 6: 26-0000004434-PH (Mitchell v. S.R. Smith) — Cross-Ref + Non-Appear
-FOLDER 7: 26-0000004436-PH (Mitchell v. L. Smith) — Cross-Ref + Non-Appear
-```
-
-Note: Folders 5-7 share the Smith PPO service affidavit from Folder 4 (or clerk accepts one affidavit for all 4 Smith PPOs).
+- [ ] Your signed originals (in binder)
+- [ ] 3 extra copies of everything (in case judge/clerk asks)
+- [ ] USB drive with Ring camera footage
+- [ ] Phone with Leon's "see you in court" text visible
+- [ ] USPS tracking printout
+- [ ] Fax confirmations
+- [ ] Notebook + blue pen
+- [ ] DaSean (in person)
