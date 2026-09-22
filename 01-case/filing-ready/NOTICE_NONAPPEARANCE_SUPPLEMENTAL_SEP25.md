@@ -31,7 +31,7 @@ Kevin Mok, appearing as witness and authorized representative for Petitioner DaS
 
 1. Respondent Brian Banks has a **documented pattern of evading legal process and court proceedings spanning two decades:**
 
-   a. **Eaton County bench warrant (2005–2007):** After his September 2004 arrest for Forgery and Uttering & Publishing, Banks failed to appear. A bench warrant was issued in 2005. He remained a fugitive for approximately two years before finally pleading guilty in 2007. (Source: ICHAT, SID 2029469K)
+   a. **Eaton County bench warrant (2005–2007):** After his September 6, 2004 arrest by Eaton County Sheriff (OCA #000003-17526) for Forgery (MCL 750.248), Uttering and Publishing (MCL 750.249), and Check/No Account (MCL 750.131A1), Banks **failed to appear** in the 56th Circuit Court. A **bench warrant was issued on June 1, 2005** (Case #04-020423-FH). Banks remained a **fugitive for over two years** before finally appearing and pleading guilty on **September 20, 2007**. This is documented on page 4 of his ICHAT record (SID 2029469K, pulled September 20, 2026 — see Exhibit Supp-J): entry reads **"DISP: BENCH WARNT ISSUED"** dated 06/01/2005.
 
    b. **Cotton v. Banks (COA 319001, May 2013):** When his legislative aide sued for sexual harassment, Banks reportedly "claimed suspended license/bench warrant" in connection with prior proceedings — invoking his own fugitive status as a shield. The case settled for $97,573 (including $85,622 in taxpayer funds to Dickinson Wright). (Source: Detroit News, Michigan Court of Appeals)
 
