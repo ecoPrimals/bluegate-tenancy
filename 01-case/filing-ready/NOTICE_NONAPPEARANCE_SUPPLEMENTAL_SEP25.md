@@ -12,11 +12,11 @@
 
 | Case No. | Caption | Respondent | Hearing |
 |----------|---------|------------|---------|
-| 26-000000432-PP | Mitchell v. Shayla Smith | Shayla N. Smith | Sep 29, 1:30 PM |
-| 26-000000433-PH | Mitchell v. Marquita Smith | Marquita R. Smith | Sep 29, 1:30 PM |
-| 26-000000434-PH | Mitchell v. Simone Smith | Simone R. Smith | Sep 29, 1:30 PM |
-| 26-000000435-PH | Mitchell v. Brian Banks | Brian R. Banks | Sep 29, 1:30 PM |
-| 26-000000436-PH | Mitchell v. Leon Smith | Leon A. Smith | Sep 29, 1:30 PM |
+| 26-0000004432-PP | Mitchell v. Shayla Smith | Shayla N. Smith | Sep 29, 1:30 PM |
+| 26-0000004433-PH | Mitchell v. Marquita Smith | Marquita R. Smith | Sep 29, 1:30 PM |
+| 26-0000004434-PH | Mitchell v. Simone Smith | Simone R. Smith | Sep 29, 1:30 PM |
+| 26-0000004435-PH | Mitchell v. Brian Banks | Brian R. Banks | Sep 29, 1:30 PM |
+| 26-0000004436-PH | Mitchell v. Leon Smith | Leon A. Smith | Sep 29, 1:30 PM |
 
 ---
 
@@ -153,7 +153,7 @@ Date: September 25, 2026
 
 ## FILING INSTRUCTIONS
 
-File one copy of this Notice in **each of the 5 PPO cases** (26-000000432-PP through 26-000000436-PH).
+File one copy of this Notice in **each of the 5 PPO cases** (26-0000004432-PP through 26-0000004436-PH).
 
 The supplemental exhibits are physical — bring originals or certified copies to the hearing. The Court should have access to:
 - USB drive with Ring camera footage (Supp-D)
