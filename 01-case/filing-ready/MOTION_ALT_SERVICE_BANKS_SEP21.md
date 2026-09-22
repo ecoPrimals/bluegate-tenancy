@@ -1,6 +1,6 @@
 # MOTION FOR ALTERNATIVE SERVICE ON RESPONDENT BRIAN RODERICK BANKS
 # AND AFFIDAVIT OF DILIGENT SERVICE ATTEMPTS
-## Ingham County Cases: 26-4349-CZ and 26-4435-PH
+## Ingham County Cases: 2026-4349-CZ and 26-4435-PH
 
 ---
 
@@ -13,7 +13,7 @@
 
 | Case No. | Caption | Judge | Type |
 |----------|---------|-------|------|
-| 26-000004349-CZ | Mok v. Banks et al. | Hon. Stokes | UPL/fraud/civil conspiracy |
+| 2026-4349-CZ | Mok v. Banks et al. | Hon. Stokes | UPL/fraud/civil conspiracy |
 | 26-000000-4435-PH | Mitchell v. Banks | Hon. Koenig | Personal Protection Order |
 
 ### RESPONDENT:
@@ -100,7 +100,7 @@ For Personal Protection Orders, MCR 3.705(A)(2) provides that service may be mad
 
 12B. During the week of September 15-21, 2026, while certified mail was being returned "No Authorized Recipient Available" at Respondent's Grosse Pointe Woods residence, Respondent was photographed attending Congressional Black Caucus events in Washington, D.C. His social media accounts documented his presence in the nation's capital distributing food to political elites. Respondent was thus physically absent from the jurisdiction — and affirmatively choosing social engagement over responding to legal process.
 
-12C. The evasion pattern extends to other parties in related proceedings. Certified mail to co-defendants in Case No. 26-4301-DM was intercepted by co-defendant Leon Smith, a United States Postal Service employee, who admitted actual notice via text message ("see you in court") but has filed no answer. USPS OIG complaints regarding mail interference are pending under Case Nos. #174517, #202990, and #208322. The parallel evasion by multiple defendants across multiple cases suggests coordination rather than coincidence.
+12C. The evasion pattern extends to other parties in related proceedings. Certified mail to co-defendants in Case No. 2026-4301-CZ was intercepted by co-defendant Leon Smith, a United States Postal Service employee, who admitted actual notice via text message ("see you in court") but has filed no answer. USPS OIG complaints regarding mail interference are pending under Case Nos. #174517, #202990, and #208322. The parallel evasion by multiple defendants across multiple cases suggests coordination rather than coincidence.
 
 13. Respondent Banks filed a police report (Grosse Pointe Woods DPS #26-0909-0176) on or about September 9, 2026, naming Plaintiff — who was **not present at the location described** — apparently in retaliation for legitimate complaints.
 
@@ -202,7 +202,7 @@ Date: September __, 2026
 **ORDER AUTHORIZING ALTERNATIVE SERVICE ON BRIAN RODERICK BANKS**
 **AND DEEMING PRIOR SERVICE EFFECTIVE**
 
-Case Nos.: 26-000004349-CZ; 26-000000-4435-PH
+Case Nos.: 2026-4349-CZ; 26-000000-4435-PH
 
 The Court, having considered Plaintiff/Petitioner's Motion for Alternative Service, the attached exhibits documenting seven (7) independent channels of service attempted on September 18, 2026, and being otherwise fully informed:
 

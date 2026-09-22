@@ -1,5 +1,5 @@
 # DEMAND LETTER — SMITH DEFENDANTS
-# Ingham County Case No. 26-000004301-DM
+# Ingham County Case No. 2026-4301-CZ
 # NOT LEGAL ADVICE — Draft for attorney review
 
 ---
@@ -22,7 +22,7 @@ also 17370 Dresden St, Detroit, MI 48205 (family address)
 
 ---
 
-**RE:** Demand for Settlement — Case No. 26-000004301-DM
+**RE:** Demand for Settlement — Case No. 2026-4301-CZ
 **and all related proceedings**
 
 ---
@@ -58,8 +58,8 @@ case arises from the same conspiracy and the same actors.
 
 | Case | Court | Caption | Defendants | Status |
 |------|-------|---------|------------|--------|
-| **26-000004301-DM** | Ingham 30th Cir. (Stokes) | **Mok v. Smith et al.** | Leon, Marquita, Shayla, Simone | **NO ANSWER — DEFAULT IMMINENT** |
-| **26-000004349-CZ** | Ingham 30th Cir. (Stokes) | **Mok v. Banks** | Brian Banks | **NO ANSWER — DEFAULT IMMINENT** |
+| **2026-4301-CZ** | Ingham 30th Cir. (Stokes) | **Mok v. Smith et al.** | Leon, Marquita, Shayla, Simone | **NO ANSWER — DEFAULT IMMINENT** |
+| **2026-4349-CZ** | Ingham 30th Cir. (Stokes) | **Mok v. Banks** | Brian Banks | **NO ANSWER — DEFAULT IMMINENT** |
 | 26-108221-DC | Wayne Cir. (Triplett) | Mitchell v. Smith | DaSean v. Shayla (custody) | Active — hearing Oct 9 |
 | PPO ×6 | Ingham (Koenig) | Mitchell v. Smiths + Banks | All | **Hearing Sep 29, 1:30 PM** |
 

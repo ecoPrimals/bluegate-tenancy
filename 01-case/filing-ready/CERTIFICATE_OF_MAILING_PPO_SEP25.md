@@ -120,4 +120,4 @@ File the following with this Certificate:
 | D | Email sent-folder screenshot (info@macdowellprep.com) |
 | E | LinkedIn DM screenshot (Banks) |
 | F | Text message screenshots: Mok ↔ Leon Smith (Sep 16-17) — "see you in court" |
-| G | Cross-Reference Notice to Cases 26-4349-CZ and 26-4301-DM |
+| G | Cross-Reference Notice to Cases 2026-4349-CZ and 2026-4301-CZ |

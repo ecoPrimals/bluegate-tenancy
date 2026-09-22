@@ -1,5 +1,5 @@
 # MOTION FOR DEFAULT AND DEFAULT JUDGMENT
-# Ingham County Case No. 26-000004301-DM — MOK v. SMITH et al.
+# Ingham County Case No. 2026-4301-CZ — MOK v. SMITH et al.
 # Judge: Hon. Stokes
 # NOT LEGAL ADVICE — Draft for attorney review
 
@@ -9,7 +9,7 @@
 ## IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM
 
 KEVIN MOK, Plaintiff,
-Case No. 26-000004301-DM (Hon. Stokes)
+Case No. 2026-4301-CZ (Hon. Stokes)
 v.
 LEON A. SMITH, MARQUITA L. SMITH,
 SHAYLA R. SMITH, and SIMONE R. SMITH, Defendants.
@@ -34,7 +34,7 @@ Defendants pursuant to MCR 2.603. In support:
    Case 26-108221-DC (Mitchell v. Smith). Plaintiff investigated
    the children's enrollment at Purpose Charter Academy, operated by
    convicted felon Brian Banks — defendant in the related Case
-   26-000004349-CZ (Mok v. Banks).
+   2026-4349-CZ (Mok v. Banks).
 
 3. Service accomplished:
    - Leon Smith: [date] at [address] via [method]

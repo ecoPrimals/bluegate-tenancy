@@ -1,5 +1,5 @@
 # MOTION FOR DEFAULT AND DEFAULT JUDGMENT
-# Ingham County Case No. 26-000004349-CZ — MOK v. BANKS
+# Ingham County Case No. 2026-4349-CZ — MOK v. BANKS
 # Judge: Hon. Stokes
 # NOT LEGAL ADVICE — Draft for attorney review
 
@@ -9,7 +9,7 @@
 ## IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM
 
 KEVIN MOK, Plaintiff,
-Case No. 26-000004349-CZ (Hon. Stokes)
+Case No. 2026-4349-CZ (Hon. Stokes)
 v.
 BRIAN RODERICK BANKS a/k/a "Brian Banks, J.D., Ph.D.", Defendant.
 

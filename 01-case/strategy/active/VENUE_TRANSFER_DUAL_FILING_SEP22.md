@@ -145,7 +145,7 @@ Custody lands in Ingham Family Division
     │
     ▼
 RESULT: All cases in one county
-    Stokes: Kevin's civil (4349-CZ, 4301-DM)
+    Stokes: Kevin's civil (2026-4349-CZ, 2026-4301-CZ)
     Koenig: DaSean's PPOs + custody
     One exhibit packet serves both tracks
 ```

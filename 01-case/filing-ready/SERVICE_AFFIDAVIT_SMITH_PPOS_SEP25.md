@@ -31,8 +31,8 @@ I, Kevin Mok, being duly sworn, depose and state as follows:
 1. I appear in a **dual capacity** before this Court:
 
    **a. As Plaintiff** in my own civil cases against these same Respondents:
-   - Case No. 26-000004301-DM, *Mok v. Smith et al.* (Hon. Stokes) — mail fraud, forgery, abuse of process, civil conspiracy, damages
-   - Case No. 26-000004349-CZ, *Mok v. Banks et al.* (Hon. Stokes) — UPL, fraud (Banks directed the Smiths' conduct)
+   - Case No. 2026-4301-CZ, *Mok v. Smith et al.* (Hon. Stokes) — mail fraud, forgery, abuse of process, civil conspiracy, damages
+   - Case No. 2026-4349-CZ, *Mok v. Banks et al.* (Hon. Stokes) — UPL, fraud (Banks directed the Smiths' conduct)
 
    Respondents retaliated against me for assisting DaSean: Leon intercepted and forged my certified mail, Shayla filed a retaliatory PPO against me in Wayne County and reported me on Facebook, and all four Respondents have refused to answer my civil complaints.
 
@@ -132,8 +132,8 @@ I, Kevin Mok, being duly sworn, depose and state as follows:
 ### 6. CROSS-REFERENCE TO RELATED PROCEEDINGS
 
 22. The full exhibit packet documenting all service attempts, evasion evidence, mail fraud, forged green cards, and the coordinated pattern of obstruction is filed in:
-   - **Case No. 26-000004301-DM**, *Mok v. Smith et al.* (Hon. Stokes)
-   - **Case No. 26-000004349-CZ**, *Mok v. Banks et al.* (Hon. Stokes)
+   - **Case No. 2026-4301-CZ**, *Mok v. Smith et al.* (Hon. Stokes)
+   - **Case No. 2026-4349-CZ**, *Mok v. Banks et al.* (Hon. Stokes)
 
 23. Those exhibit packets are incorporated herein by reference pursuant to MCR 2.107(G), as the respondents, addresses, and service documentation are common across all cases.
 
@@ -151,7 +151,7 @@ I, Kevin Mok, being duly sworn, depose and state as follows:
 
    d. **Apply family unit service** — service on any one adult Respondent at any known address constitutes effective notice to all Respondents, as they share the same stated address, act in concert, and have collectively participated in obstructing service;
 
-   e. Note that the full evidentiary record is available in Cases No. 26-4301-DM and 26-4349-CZ (both Hon. Stokes), filed concurrently;
+   e. Note that the full evidentiary record is available in Cases No. 2026-4301-CZ and 2026-4349-CZ (both Hon. Stokes), filed concurrently;
 
    f. Consider Leon Smith's text message — **"Will see you in court"** — as a direct admission of actual notice by a party to the litigation. A defendant who says "see you in court" cannot later claim he was not served;
 
@@ -189,7 +189,7 @@ My commission expires: ________________
 | 6 | Macomb County ROD: Normandy Ave mortgage (Simone) — Doc# 202300053348 | Simone (address fraud) |
 | 7 | Macomb County ROD: N River Rd QCD (Shayla) — Doc# 2025000048921 | Shayla (address fraud) |
 | 8 | Wayne County ROD: Dresden St QCD + mortgage — Doc# 2025200597, 2025201292 | Leon, Marquita (handwriting comparison) |
-| 9 | Cross-Reference Notice to Cases 26-4301-DM and 26-4349-CZ | All (master packet) |
+| 9 | Cross-Reference Notice to Cases 2026-4301-CZ and 2026-4349-CZ | All (master packet) |
 
 ---
 

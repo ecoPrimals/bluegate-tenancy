@@ -10,19 +10,19 @@
 
 | Court | Case No. | Caption | Judge | Kevin's Role |
 |-------|----------|---------|-------|-------------|
-| Ingham 30th Circuit | 26-000000-4432-PP | Mitchell v. Shayla Smith | Koenig | Witness + Expert |
-| Ingham 30th Circuit | 26-000000-4433-PH | Mitchell v. Marquita Smith | Koenig | Witness + Expert |
-| Ingham 30th Circuit | 26-000000-4434-PH | Mitchell v. Simone Smith | Koenig | Witness + Expert |
-| Ingham 30th Circuit | 26-000000-4435-PH | Mitchell v. Brian Banks | Koenig | Witness + Expert |
-| Ingham 30th Circuit | 26-000000-4436-PH | Mitchell v. Leon Smith | Koenig | Witness + Expert |
+| Ingham 30th Circuit | 26-0000004432-PP | Mitchell v. Shayla Smith | Koenig | Witness + Expert |
+| Ingham 30th Circuit | 26-0000004433-PH | Mitchell v. Marquita Smith | Koenig | Witness + Expert |
+| Ingham 30th Circuit | 26-0000004434-PH | Mitchell v. Simone Smith | Koenig | Witness + Expert |
+| Ingham 30th Circuit | 26-0000004435-PH | Mitchell v. Brian Banks | Koenig | Witness + Expert |
+| Ingham 30th Circuit | 26-0000004436-PH | Mitchell v. Leon Smith | Koenig | Witness + Expert |
 | Wayne 3rd Circuit | 26-108221-DC | Mitchell v. Smith (custody) | Triplett | Witness + Expert |
 
 **RELATED CASES (Kevin as Plaintiff):**
 
 | Court | Case No. | Caption | Judge |
 |-------|----------|---------|-------|
-| Ingham 30th Circuit | 26-000004349-CZ | Mok v. Banks et al. | Stokes |
-| Ingham 30th Circuit | 26-000004301-DM | Mok v. Smith et al. | Stokes |
+| Ingham 30th Circuit | 2026-4349-CZ | Mok v. Banks et al. | Stokes |
+| Ingham 30th Circuit | 2026-4301-CZ | Mok v. Smith et al. | Stokes |
 
 ---
 
@@ -214,7 +214,7 @@ Kevin Mok
 | 8 | Michigan State Bar search — "Brian Banks" — zero results |
 | 9 | MDOC OTIS printout — Joseph Holland Jr., #443789 |
 | 10 | Network topology diagram — Banks hub-and-spoke structure |
-| 11 | Cross-Reference Notice to Ingham Cases 26-4349-CZ and 26-4301-DM |
+| 11 | Cross-Reference Notice to Ingham Cases 2026-4349-CZ and 2026-4301-CZ |
 
 ---
 

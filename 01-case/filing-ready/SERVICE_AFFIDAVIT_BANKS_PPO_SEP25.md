@@ -28,8 +28,8 @@ I, Kevin Mok, being duly sworn, depose and state as follows:
 1. I appear in a **dual capacity** before this Court:
 
    **a. As Plaintiff** in my own civil cases against Respondent Banks:
-   - Case No. 26-000004349-CZ, *Mok v. Banks et al.* (Hon. Stokes) — UPL, fraud, civil conspiracy
-   - Case No. 26-000004301-DM, *Mok v. Smith et al.* (Hon. Stokes) — damages, conspiracy
+   - Case No. 2026-4349-CZ, *Mok v. Banks et al.* (Hon. Stokes) — UPL, fraud, civil conspiracy
+   - Case No. 2026-4301-CZ, *Mok v. Smith et al.* (Hon. Stokes) — damages, conspiracy
    
    Respondent Banks denied me access to Purpose Charter Academy, claimed to be "an attorney" (he is not — State Bar: zero results), and filed a retaliatory police report (GPW DPS #26-0909-0176). These are my direct claims.
 
@@ -110,7 +110,7 @@ I, Kevin Mok, being duly sworn, depose and state as follows:
 ### 7. CROSS-REFERENCE TO RELATED PROCEEDINGS
 
 15. The full exhibit packet documenting all service attempts, evasion evidence, and Respondent's pattern of avoidance is filed in:
-   - **Case No. 26-000004349-CZ**, *Mok v. Banks et al.* (Hon. Stokes)
+   - **Case No. 2026-4349-CZ**, *Mok v. Banks et al.* (Hon. Stokes)
 
 16. That exhibit packet (Exhibits A through N) is incorporated herein by reference pursuant to MCR 2.107(G), as the respondent, addresses, evasion evidence, and service documentation are common across both cases.
 
@@ -126,7 +126,7 @@ I, Kevin Mok, being duly sworn, depose and state as follows:
 
    c. **Authorize multi-channel alternative service going forward** — all future service on Respondent Banks in this case may be accomplished by any combination of first-class mail, email, and fax to any known address, **deemed effective on the date of sending, not the date of receipt.** Respondent has demonstrated he will not accept certified mail, will not identify counsel, and will not acknowledge any communication. Requiring proof of receipt rewards the evasion this Court should remedy;
 
-   d. Note that the full evidentiary record supporting service is available in Case No. 26-4349-CZ (Mok v. Banks — Hon. Stokes), filed concurrently, and that a parallel Motion for Alternative Service with identical relief is pending in that case;
+   d. Note that the full evidentiary record supporting service is available in Case No. 2026-4349-CZ (Mok v. Banks — Hon. Stokes), filed concurrently, and that a parallel Motion for Alternative Service with identical relief is pending in that case;
 
    e. Note that Respondent Banks is also the subject of a related custody proceeding in Wayne County (26-108221-DC, Mitchell v. Smith, Hon. Triplett), where he exercised unauthorized practice of law on behalf of Respondent Shayla Smith. A Motion to Change Venue to Ingham County is pending in that case. This Court's familiarity with Respondent Banks' pattern of evasion and the overlapping parties supports consolidation of all related matters in Ingham County.
 
@@ -156,7 +156,7 @@ My commission expires: ________________
 |-----|-------------|
 | 1 | Service confirmation package: USPS tracking #9589071052703836640973 printout; FaxZero transmission confirmations (x2); email sent-folder screenshot; LinkedIn DM screenshot |
 | 2 | Cease and Desist letter (September 10, 2026) — demand for counsel identification |
-| 3 | Cross-Reference Notice to Case No. 26-4349-CZ (master exhibit packet) |
+| 3 | Cross-Reference Notice to Case No. 2026-4349-CZ (master exhibit packet) |
 
 ---
 

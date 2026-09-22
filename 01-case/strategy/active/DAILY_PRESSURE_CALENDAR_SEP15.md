@@ -30,8 +30,8 @@ Why Ingham is better terrain:
 ## THE ARSENAL
 
 ### Kevin's Cases (Ingham County — THE ENGINE):
-- **Mok v. Smith, 26-4301-CZ** — 4 defendants (Shayla, Leon, Marquita, Simone)
-- **Mok v. Banks, 26-4349-CZ** — Banks + Holland + Purpose Foundation
+- **Mok v. Smith, 2026-4301-CZ** — 4 defendants (Shayla, Leon, Marquita, Simone)
+- **Mok v. Banks, 2026-4349-CZ** — Banks + Holland + Purpose Foundation
 - **PPO 4432** (Shayla), **4433** (Marquita), **4434** (Simone), **4436** (Leon)
 
 ### DaSean's Case (Wayne County — CLEAN):

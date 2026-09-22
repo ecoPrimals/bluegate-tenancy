@@ -1,5 +1,5 @@
 # DEMAND LETTER — BRIAN BANKS
-# Ingham County Case No. 26-000004349-CZ
+# Ingham County Case No. 2026-4349-CZ
 # NOT LEGAL ADVICE — Draft for attorney review
 
 ---
@@ -20,7 +20,7 @@ MacDowell Preparatory Academy, 18551 Ryan Rd, Detroit, MI 48234
 
 ---
 
-**RE:** Demand for Settlement — Case No. 26-000004349-CZ
+**RE:** Demand for Settlement — Case No. 2026-4349-CZ
 **and all related proceedings**
 
 ---
@@ -53,8 +53,8 @@ machine are the same.
 
 | Case | Court | Caption | Status |
 |------|-------|---------|--------|
-| **26-000004349-CZ** | Ingham 30th Cir. (Stokes) | **Mok v. Banks** | **YOUR CASE — NO ANSWER — DEFAULT IMMINENT** |
-| **26-000004301-DM** | Ingham 30th Cir. (Stokes) | **Mok v. Smith et al.** | No answer — default imminent |
+| **2026-4349-CZ** | Ingham 30th Cir. (Stokes) | **Mok v. Banks** | **YOUR CASE — NO ANSWER — DEFAULT IMMINENT** |
+| **2026-4301-CZ** | Ingham 30th Cir. (Stokes) | **Mok v. Smith et al.** | No answer — default imminent |
 | 26-108221-DC | Wayne Cir. (Triplett) | Mitchell v. Smith (custody) | Active — Oct 9 hearing |
 | PPO ×6 | Ingham (Koenig) | Mitchell v. Smiths + Banks | **Hearing Sep 29, 1:30 PM** |
 

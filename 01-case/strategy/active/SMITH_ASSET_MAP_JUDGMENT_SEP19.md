@@ -185,7 +185,7 @@ Dear Mr. Sandweiss:
 
 I write to bring to your attention information relevant to your
 client's pending Chapter 13 case. I am a plaintiff in Ingham County
-Case No. 26-000004301-DM (Mok v. Smith et al.), in which your
+Case No. 2026-4301-CZ (Mok v. Smith et al.), in which your
 client is a defendant.
 
 During the course of my litigation, I have discovered that your
@@ -232,7 +232,7 @@ RE: In re Simone Renee Smith, Case No. 26-49404-lsg
 
 Dear Mr. Moran:
 
-I am a plaintiff in Ingham County Case No. 26-000004301-DM (Mok v.
+I am a plaintiff in Ingham County Case No. 2026-4301-CZ (Mok v.
 Smith et al.), in which your client Simone Renee Smith is a named
 defendant.
 

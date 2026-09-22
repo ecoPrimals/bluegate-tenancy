@@ -45,7 +45,7 @@ The timing of this petition, placed alongside Petitioner's actions and Responden
 | June 17, 2026 | Petitioner files for sole custody of minor children in Wayne County (Case 26-108221-DC), removing the father DaSean Mitchell — Respondent's brother — from their lives |
 | June 24, 2025 | Petitioner's parents Leon and Marquita Smith execute a quit claim deed and $68,000 mortgage on 17370 Dresden St, Detroit (Wayne ROD Doc# 2025200597, 2025201292) — Petitioner is employed at the lending institution (Lake Trust CU, NMLS# 2649162) |
 | July 3, 2026 | Marquita Smith files Chapter 13 bankruptcy concealing the Dresden property and Lake Trust mortgage (26-47542-mlo) |
-| Aug 2026 | Respondent files civil complaint in Ingham County: Mok v. Leon Smith, Marquita Smith, Shayla Smith, and Simone Smith, Case No. 26-000004301-DM |
+| Aug 2026 | Respondent files civil complaint in Ingham County: Mok v. Leon Smith, Marquita Smith, Shayla Smith, and Simone Smith, Case No. 2026-4301-CZ |
 | Aug 18, 2026 | Respondent sends six (6) certified restricted delivery letters to Petitioner and her family at 17370 Dresden St — proper legal notice of the civil action |
 | Aug 21, 2026 | Four (4) letters are intercepted at the Harper Woods Post Office — Petitioner's father Leon Smith's station. Return receipts (PS Form 3811) are forged, all signed "S Smith" |
 | Aug 24, 2026 | Simone Smith (Petitioner's sister) files Chapter 7 bankruptcy (26-49404-lsg) |
@@ -114,7 +114,7 @@ Rather than blocking Respondent:
 
 ### A. Active Civil Litigation Requires Notice
 
-Respondent is the plaintiff in Ingham County Case No. 26-000004301-DM (Mok v. Leon Smith, Marquita Smith, Shayla Smith, and Simone Smith). Petitioner is a named defendant.
+Respondent is the plaintiff in Ingham County Case No. 2026-4301-CZ (Mok v. Leon Smith, Marquita Smith, Shayla Smith, and Simone Smith). Petitioner is a named defendant.
 
 Respondent has a legal obligation to provide notice to Petitioner regarding the pending civil action. This obligation exists regardless of Petitioner's preference not to receive it.
 
@@ -234,7 +234,7 @@ Petitioner's case rests entirely on Respondent's tone — not on any false state
 | Statement | Source |
 |-----------|--------|
 | "Your father has stolen and intercepted mail" | USPS OIG Complaints #174517, #178446; forged PS Form 3811 return receipts |
-| "You are in active litigation" | Ingham County Case 26-000004301-DM (filed, docketed, uncontested) |
+| "You are in active litigation" | Ingham County Case 2026-4301-CZ (filed, docketed, uncontested) |
 | Leon's mail interception and forgery | OIG Supplement with handwriting analysis, Sep 17 2026 |
 | Leon assaulted DaSean | Ring doorbell camera footage, DPD report |
 | Marquita's bankruptcy fraud | Wayne ROD Doc# 2025200597, 2025201292 vs. Schedule A/B declaring $0 real estate |
@@ -306,7 +306,7 @@ Respondent respectfully requests that this Court:
 
 3. **FIND** that Petitioner's conduct — filing a retaliatory PPO, reporting Respondent on Facebook to sever his communications, and evading lawful service of process — constitutes abuse of process and is itself the type of harassment the PPO statute was designed to prevent;
 
-4. **NOTE** that Respondent is a plaintiff in Ingham County Case No. 26-000004301-DM against Petitioner and her family, and that Respondent's communications were lawful notice related to that litigation;
+4. **NOTE** that Respondent is a plaintiff in Ingham County Case No. 2026-4301-CZ against Petitioner and her family, and that Respondent's communications were lawful notice related to that litigation;
 
 5. **NOTE** that Petitioner's father is under active USPS Office of Inspector General investigation for mail interception, forgery, and assault, and that this PPO appears designed to obstruct Respondent's ability to document and report ongoing criminal conduct;
 

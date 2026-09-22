@@ -19,7 +19,7 @@ This Notice is to be filed in the following six (6) cases. Adapt the caption for
 
 | Filing # | Case No. | Caption | Judge | What Gets Filed |
 |----------|----------|---------|-------|----------------|
-| 1 | 26-000004301-DM | Mok v. Smith et al. | Stokes | This Cross-Reference + Alt Service Motion (Smiths) |
+| 1 | 2026-4301-CZ | Mok v. Smith et al. | Stokes | This Cross-Reference + Alt Service Motion (Smiths) |
 | 2 | 26-000000-4435-PH | Mitchell v. Banks | Koenig | This Cross-Reference + Service Affidavit (Banks) |
 | 3 | 26-000000-4432-PP | Mitchell v. S. Smith | Koenig | This Cross-Reference + Service Affidavit (Smiths) |
 | 4 | 26-000000-4433-PH | Mitchell v. M. Smith | Koenig | This Cross-Reference + Service Affidavit (Smiths) |
@@ -40,8 +40,8 @@ Plaintiff/Petitioner Kevin Mok, appearing pro se and on behalf of Petitioner DaS
 
 | Case No. | Caption | Judge | Contains |
 |----------|---------|-------|----------|
-| **26-000004349-CZ** | *Mok v. Banks et al.* | Hon. Stokes | **Master Exhibit Packet (Exhibits A-N)**: USPS tracking, fax confirmations, email confirmations, LinkedIn DM, Cease and Desist, process server invoices, USPS OIG complaints, State Bar search, GPW police report, RICO referral receipts, DPSCD OIG complaint, Banks CBC social media, Leon Smith text, DaSean PPO service docs |
-| **26-000004301-DM** | *Mok v. Smith et al.* | Hon. Stokes | **Smith-Specific Exhibits (A-I)**: USPS interception records, forged green cards, signature comparison, text exchange ("see you in court"), Macomb County ROD records (3 properties), Wayne County ROD records (Dresden QCD + mortgage), process server invoices, OIG complaints |
+| **2026-4349-CZ** | *Mok v. Banks et al.* | Hon. Stokes | **Master Exhibit Packet (Exhibits A-N)**: USPS tracking, fax confirmations, email confirmations, LinkedIn DM, Cease and Desist, process server invoices, USPS OIG complaints, State Bar search, GPW police report, RICO referral receipts, DPSCD OIG complaint, Banks CBC social media, Leon Smith text, DaSean PPO service docs |
+| **2026-4301-CZ** | *Mok v. Smith et al.* | Hon. Stokes | **Smith-Specific Exhibits (A-I)**: USPS interception records, forged green cards, signature comparison, text exchange ("see you in court"), Macomb County ROD records (3 properties), Wayne County ROD records (Dresden QCD + mortgage), process server invoices, OIG complaints |
 
 ### WHAT IS INCORPORATED BY REFERENCE:
 
@@ -69,8 +69,8 @@ For the Court's reference, the following cases are related and involve overlappi
 
 | Case No. | Caption | Judge | Type | Hearing/Deadline |
 |----------|---------|-------|------|-----------------|
-| 26-4349-CZ | Mok v. Banks | Stokes | Civil — UPL/Fraud | Default deadline: Oct 6 |
-| 26-4301-DM | Mok v. Smith et al. | Stokes | Civil — Damages | Default deadline: Oct 7 |
+| 2026-4349-CZ | Mok v. Banks | Stokes | Civil — UPL/Fraud | Default deadline: Oct 6 |
+| 2026-4301-CZ | Mok v. Smith et al. | Stokes | Civil — Damages | Default deadline: Oct 7 |
 | 26-4435-PH | Mitchell v. Banks | Koenig | PPO | **Sep 29, 1:30 PM** |
 | 26-4432-PP | Mitchell v. S. Smith | Koenig | PPO — Domestic | **Sep 29, 1:30 PM** |
 | 26-4433-PH | Mitchell v. M. Smith | Koenig | PPO — Stalking | **Sep 29, 1:30 PM** |
@@ -83,7 +83,7 @@ Respectfully submitted,
 
 _________________________________
 Kevin Mok, Pro Se
-Plaintiff (26-4349-CZ, 26-4301-DM)
+Plaintiff (2026-4349-CZ, 2026-4301-CZ)
 On behalf of Petitioner DaSean Mitchell (PPO cases)
 4422 Southgate Ave
 Lansing, MI 48910
@@ -98,9 +98,9 @@ Date: September 25, 2026
 
 **At the clerk's office, file as follows:**
 
-1. Hand the clerk the **master exhibit packet** (bound, tabbed) for filing in **26-4349-CZ**
-2. Hand the clerk the **Smith-specific exhibit packet** for filing in **26-4301-DM**
-3. For each of the **6 remaining cases** (4301-DM + 5 PPOs), file one copy of this Cross-Reference Notice
+1. Hand the clerk the **master exhibit packet** (bound, tabbed) for filing in **2026-4349-CZ**
+2. Hand the clerk the **Smith-specific exhibit packet** for filing in **2026-4301-CZ**
+3. For each of the **6 remaining cases** (2026-4301-CZ + 5 PPOs), file one copy of this Cross-Reference Notice
 
 **Script for the clerk:**
 

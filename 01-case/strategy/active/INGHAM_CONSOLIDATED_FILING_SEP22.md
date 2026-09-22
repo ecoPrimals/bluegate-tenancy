@@ -9,8 +9,8 @@
 ## KEVIN'S CIVIL CASES (Motion filed here — evidence lives here)
 | Case No. | Caption | Judge | Type | Status |
 |----------|---------|-------|------|--------|
-| **26-4349-CZ** | Mok v. Banks et al. | Stokes | UPL/fraud/civil conspiracy | No answer filed. Alt service motion drafted. |
-| **26-4301-DM** | Mok v. Smith et al. | Stokes | Damages | No answer filed. Alt service motion drafted. |
+| **2026-4349-CZ** | Mok v. Banks et al. | Stokes | UPL/fraud/civil conspiracy | No answer filed. Alt service motion drafted. |
+| **2026-4301-CZ** | Mok v. Smith et al. | Stokes | Damages | No answer filed. Alt service motion drafted. |
 
 ## DaSEAN'S PPOs — Hearing Sep 29, 1:30 PM (Koenig)
 | Case No. | Caption | Type | Hearing | Status |
@@ -34,7 +34,7 @@
 You have 7 active cases (+ 1 held) involving overlapping respondents and overlapping evasion evidence. Filing the same exhibits separately in each case means 7× the paper, 7× the clerk time, and no judicial recognition of the PATTERN.
 
 ## Solution:
-**File ONE master motion with ONE exhibit packet in the civil cases (4349-CZ + 4301-DM), then REFERENCE it in the PPO filings.**
+**File ONE master motion with ONE exhibit packet in the civil cases (2026-4349-CZ + 2026-4301-CZ), then REFERENCE it in the PPO filings.**
 
 Michigan courts allow cross-referencing between cases in the same court. MCR 2.107(G) allows incorporating by reference. The key is:
 
@@ -48,8 +48,8 @@ Michigan courts allow cross-referencing between cases in the same court. MCR 2.1
 
 ## STEP 1: File Master Motion + Exhibits in Civil Cases
 
-**File in:** 26-4349-CZ (Mok v. Banks) — PRIMARY
-**Cross-file in:** 26-4301-DM (Mok v. Smiths) — SECONDARY (reference Banks evasion as pattern)
+**File in:** 2026-4349-CZ (Mok v. Banks) — PRIMARY
+**Cross-file in:** 2026-4301-CZ (Mok v. Smiths) — SECONDARY (reference Banks evasion as pattern)
 
 ### The Motion (already drafted + updated):
 `MOTION_ALT_SERVICE_BANKS_SEP21.md` — now includes ¶¶ 12A-12C (RICO filing, D.C. travel, coordinated evasion)
@@ -70,7 +70,7 @@ Michigan courts allow cross-referencing between cases in the same court. MCR 2.1
 | **J** | **RICO referral cover letter + agency receipts (Sep 21)** | **NEW — proves Banks notified via 9 agencies** |
 | **K** | **DPSCD OIG complaint confirmation (Sep 22)** | **NEW — proves ongoing pattern** |
 | **L** | **Banks' CBC D.C. social media posts (Sep 15-21)** | **NEW — proves he was traveling, not unreachable** |
-| **M** | **Leon Smith text: "see you in court"** | **Smiths actual notice (4301-DM + PPOs)** |
+| **M** | **Leon Smith text: "see you in court"** | **Smiths actual notice (2026-4301-CZ + PPOs)** |
 | **N** | **DaSean's PPO service documentation (all 5 PPOs)** | **Cross-reference for PPO hearing** |
 
 ### What the Court Gets:
@@ -93,9 +93,9 @@ One comprehensive packet showing:
 
 I, Kevin Mok, being duly sworn, state:
 
-1. On September 18, 2026, I attempted service of the PPO Hearing Notice on Respondent Brian Banks via seven (7) independent channels as documented in the Motion for Alternative Service filed in Case No. 26-4349-CZ.
+1. On September 18, 2026, I attempted service of the PPO Hearing Notice on Respondent Brian Banks via seven (7) independent channels as documented in the Motion for Alternative Service filed in Case No. 2026-4349-CZ.
 
-2. The full exhibit packet documenting all service attempts, evasion evidence, and Respondent's pattern of avoidance is filed in Case No. 26-4349-CZ and incorporated herein by reference.
+2. The full exhibit packet documenting all service attempts, evasion evidence, and Respondent's pattern of avoidance is filed in Case No. 2026-4349-CZ and incorporated herein by reference.
 
 3. Despite service via certified mail, first-class mail (2 locations), fax (2 numbers), email, and LinkedIn message, Respondent Banks has made no contact, filed no response, and identified no counsel.
 
@@ -116,7 +116,7 @@ Same format, but with:
 - Smith-specific service documentation
 - Leon's "see you in court" text as Exhibit M (from master packet)
 - USPS OIG complaints as Exhibit G (from master packet)
-- Cross-reference to master packet in 26-4301-DM (Mok v. Smiths civil)
+- Cross-reference to master packet in 2026-4301-CZ (Mok v. Smiths civil)
 
 ---
 
@@ -127,10 +127,10 @@ Same format, but with:
 Bring:
 | Item | Copies | Filed In |
 |------|--------|----------|
-| Motion for Alt Service (Banks) + Proposed Order | 3 copies | 26-4349-CZ |
-| Motion for Alt Service (Smiths) + Proposed Order | 3 copies | 26-4301-DM |
-| **Master Exhibit Packet (Exhibits A-N)** | **3 copies (bound, tabbed)** | **26-4349-CZ (primary)** |
-| Cross-Reference Notice | 1 per case | 26-4301-DM, all 5 PPOs |
+| Motion for Alt Service (Banks) + Proposed Order | 3 copies | 2026-4349-CZ |
+| Motion for Alt Service (Smiths) + Proposed Order | 3 copies | 2026-4301-CZ |
+| **Master Exhibit Packet (Exhibits A-N)** | **3 copies (bound, tabbed)** | **2026-4349-CZ (primary)** |
+| Cross-Reference Notice | 1 per case | 2026-4301-CZ, all 5 PPOs |
 | Affidavit of Service — Banks PPO | 3 copies | 26-4435-PH |
 | Affidavit of Service — Smith PPOs (×4) | 3 copies each | 26-4432, -4433, -4434, -4436 |
 | Certificate of Mailing (PPO notices) | 1 per PPO | Each PPO case |
@@ -170,16 +170,16 @@ Most clerks will accommodate this if you explain it clearly. If they insist on s
 
 | Date | Action | Cases |
 |------|--------|-------|
-| **Thu Sep 25** | File master motion + exhibits (Banks) | 26-4349-CZ |
-| **Thu Sep 25** | File master motion + exhibits (Smiths) | 26-4301-DM |
+| **Thu Sep 25** | File master motion + exhibits (Banks) | 2026-4349-CZ |
+| **Thu Sep 25** | File master motion + exhibits (Smiths) | 2026-4301-CZ |
 | **Thu Sep 25** | File PPO service affidavits (×5) w/ cross-reference | All 5 PPOs |
 | **Thu Sep 25** | Drop off certificate of mailing for PPOs | All 5 PPOs |
 | **Mon Sep 29** | PPO HEARING — 1:30 PM, Koenig | All 5 PPOs |
 | **Mon Sep 29** | If Banks no-shows: PPO entered, motion argued | 26-4435-PH |
 | **Mon Sep 29** | If Smiths no-show: PPOs entered | 4432-4436 |
-| **Tue Sep 30** | 21 days from deemed service → answer deadline passed | 4349-CZ |
-| **Mon Oct 6** | Request Clerk's Entry of Default — Banks | 4349-CZ |
-| **Tue Oct 7** | Request Clerk's Entry of Default — Smiths | 4301-DM |
+| **Tue Sep 30** | 21 days from deemed service → answer deadline passed | 2026-4349-CZ |
+| **Mon Oct 6** | Request Clerk's Entry of Default — Banks | 2026-4349-CZ |
+| **Tue Oct 7** | Request Clerk's Entry of Default — Smiths | 2026-4301-CZ |
 | **~Oct 10** | Mail Banks for Oct 20 PPO (using alt service order) | Kevin's PPO |
 | **Mon Oct 20** | KEVIN'S PPO HEARING — Banks faces Round 2 | Kevin's PPO |
 
@@ -193,8 +193,8 @@ Use this in each PPO filing:
 >
 > The evidence supporting service and demonstrating Respondent's pattern of evasion is set forth in detail in the Motion for Alternative Service and accompanying Exhibit Packet filed in the following related cases in this Court:
 >
-> - Case No. 26-000004349-CZ, *Mok v. Banks et al.* (Judge Stokes)
-> - Case No. 26-000004301-DM, *Mok v. Smith et al.* (Judge Stokes)
+> - Case No. 2026-4349-CZ, *Mok v. Banks et al.* (Judge Stokes)
+> - Case No. 2026-4301-CZ, *Mok v. Smith et al.* (Judge Stokes)
 >
 > Petitioner incorporates by reference all exhibits filed therein, including documentation of seven (7) independent channels of service attempted on Respondent Brian Banks on September 18, 2026, and four (4) channels of service attempted on Respondents Smith.
 >

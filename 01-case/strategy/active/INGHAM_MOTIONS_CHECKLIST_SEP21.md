@@ -8,7 +8,7 @@
 
 ### 1. ✅ DRAFTED: Motion for Alternative Service on Banks (NEW)
 **File:** `MOTION_ALT_SERVICE_BANKS_SEP21.md`
-**Cases:** 26-4349-CZ + 26-4435-PH
+**Cases:** 2026-4349-CZ + 26-4435-PH
 **What it does:** 
 - Deems Sep 18 seven-channel service effective
 - Authorizes future service by mail/email/fax
@@ -31,7 +31,7 @@
 
 ### 2. ✅ EXISTING: Motion for Alternative Service on Smiths
 **File:** `MOTION_ALTERNATIVE_SERVICE_SEP17.md`
-**Cases:** 26-4301-DM + all PPOs
+**Cases:** 2026-4301-CZ + all PPOs
 **Status:** Drafted Sep 17. Needs filing.
 **File by:** Thu Sep 25
 
@@ -66,7 +66,7 @@
 
 ## FILE AFTER SEP 29 HEARING (if defaults not answered)
 
-### 5. 📝 NEEDS DRAFTING: Motion for Default Judgment — Banks (26-4349-CZ)
+### 5. 📝 NEEDS DRAFTING: Motion for Default Judgment — Banks (2026-4349-CZ)
 **Deadline:** Oct 6 (21 days from last service attempt, or per MCR 2.603)
 **Prerequisite:** Alternative service order entered, service deemed effective
 **What it does:** Requests entry of default for failure to answer/appear
@@ -79,7 +79,7 @@
 
 ---
 
-### 6. 📝 NEEDS DRAFTING: Motion for Default Judgment — Smiths (26-4301-DM)
+### 6. 📝 NEEDS DRAFTING: Motion for Default Judgment — Smiths (2026-4301-CZ)
 **Deadline:** Oct 7
 **Prerequisite:** Alternative service order entered
 **Key facts:**
@@ -109,8 +109,8 @@
 | **Mon Sep 29** | Service Affidavits (Banks + Smiths) | All PPOs | Koenig |
 | **Mon Sep 29** | **PPO HEARING 1:30 PM** — Koenig, Ingham | All PPOs | Koenig |
 | **Tue Sep 30** | DaSean's Response to Shayla Emergency Motion | Wayne | Wayne judge |
-| **Mon Oct 6** | Request for Entry of Default — Banks (4349) | 4349-CZ | Stokes |
-| **Tue Oct 7** | Request for Entry of Default — Smiths (4301) | 4301-DM | Stokes |
+| **Mon Oct 6** | Request for Entry of Default — Banks (4349) | 2026-4349-CZ | Stokes |
+| **Tue Oct 7** | Request for Entry of Default — Smiths (4301) | 2026-4301-CZ | Stokes |
 | **Thu Oct 9** | CMC + Motion Hearing — Wayne, Noon | Wayne | Wayne judge |
 
 ---
