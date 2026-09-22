@@ -52,9 +52,9 @@ Organized by temporal epoch for the intelligence accumulation narrative.
 
 | id | date | description | triggered_by | evidence |
 |----|------|-------------|--------------|----------|
-| EVT-PCA-BLOCK | 2026-08-29 | Kevin goes to PCA ALONE on DaSean's behalf (DaSean at work). Banks denies Kevin access, claims to be "a lawyer." | — | Kevin witness testimony |
-| EVT-PCA-DASEAN | 2026-09-xx | DaSean goes to PCA separately to see his children. Banks contacts DaSean repeatedly about Kevin's case — NOT about the children. | EVT-PCA-BLOCK | DaSean testimony |
-| EVT-POLICE-REPORT | 2026-09-09 | Banks files retaliatory police report (GPW DPS #26-0909-0176) falsely claiming DaSean brought Kevin as "escort" — co-opting DaSean's separate visit. Kevin was NOT present at location described. | EVT-PCA-DASEAN | GPW police report |
+| EVT-PCA-BLOCK | 2026-08-29 | Kevin goes to PCA ALONE on DaSean's behalf (DaSean at work). Banks denies Kevin access, claims to be "a lawyer." First interaction. | — | Kevin witness testimony |
+| EVT-PCA-DASEAN | 2026-09-xx | DaSean goes to PCA separately WITH POLICE ESCORT HE REQUESTED to see his children. Banks speaks to officers privately. Police escort DaSean OFF property — no notice about his kids. Banks then contacts DaSean repeatedly about KEVIN'S CASE, not the children. | EVT-PCA-BLOCK | DaSean testimony, police records |
+| EVT-POLICE-REPORT | 2026-09-09 | Banks files retaliatory report (GPW DPS #26-0909-0176) naming KEVIN for stalking/harassment (likely re: Kevin's public LinkedIn). Kevin was NOT present during DaSean's escorted visit. Banks used DaSean's lawful police escort to manufacture complaint against Kevin. | EVT-PCA-DASEAN | GPW police report |
 | EVT-CUSTODY-FILE | 2026-06-01 | Shayla files for custody in Wayne County | — | Court filing |
 | EVT-CIV-FILE | 2026-08-01 | Kevin files civil complaints in Ingham | EVT-PCA-BLOCK | Court filings |
 | EVT-PPO-FILE | 2026-08-15 | DaSean files PPOs in Ingham against Banks + Smiths | EVT-PCA-BLOCK | Court filings |

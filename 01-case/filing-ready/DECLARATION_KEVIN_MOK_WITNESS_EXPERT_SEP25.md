@@ -87,7 +87,11 @@ I, Kevin Mok, declare under penalty of perjury pursuant to 28 U.S.C. § 1746 and
 
 5. On or about August 29, 2026, I went **alone** to Purpose Charter Academy, 10101 E. Canfield St, Detroit, MI 48214, on DaSean's behalf. DaSean had to work and could not go himself. I went to validate enrollment and obtain contact information for his daughters.
 
-6. Brian Banks personally denied me access. He stated that he was "a lawyer" and that I could not speak with anyone at the school. This was my first interaction with Banks. DaSean subsequently went to PCA separately to see his children. Banks then contacted DaSean repeatedly — not about DaSean's children, but about **my case against Banks**. Banks later filed a police report falsely claiming DaSean had brought me to the school as his "escort" — co-opting DaSean's separate visit to retaliate against me.
+6. Brian Banks personally denied me access. He stated that he was "a lawyer" and that I could not speak with anyone at the school. This was my first interaction with Banks.
+
+7. DaSean subsequently went to PCA separately to see his children. He **called the police and requested a police escort** to ensure safe access. Banks spoke to the responding officers privately. The police then **escorted DaSean off the property without providing any notice regarding his children.** Banks contacted DaSean repeatedly after this — not about DaSean's children, but about **my case against Banks.**
+
+8. Banks filed a police report (GPW DPS #26-0909-0176) on September 9, 2026, naming **me** — despite my not being present at PCA when DaSean visited with his police escort. The report likely claims stalking and harassment, referencing my public LinkedIn activity related to Banks' credentials. This was purely retaliatory: Banks used DaSean's police-escorted visit to manufacture a complaint against me.
 
 7. Banks is not a lawyer. He has never been admitted to the Michigan State Bar or any state bar. The Michigan State Bar Attorney Directory returns **zero results** for "Brian Banks." He was denied admission on character and fitness grounds — consistent with his nine criminal convictions across five courts.
 
@@ -113,7 +117,7 @@ I, Kevin Mok, declare under penalty of perjury pursuant to 28 U.S.C. § 1746 and
 
 ### D. Banks' Retaliatory Police Report
 
-16. On September 9, 2026, Banks filed a police report with Grosse Pointe Woods DPS (#26-0909-0176) naming me. The report falsely claims DaSean brought me to PCA as his "escort." In fact, I went to PCA alone on August 29 while DaSean was at work. DaSean went separately on his own. Banks co-opted DaSean's visit to fabricate a narrative that I was present — I was not at the location described on the date described. This report was retaliatory, filed after I began investigating Banks' credentials and filing my civil case.
+16. The police report (GPW DPS #26-0909-0176, Sep 9, 2026) is detailed in ¶¶ 7-8 above. Banks spoke privately to officers during DaSean's police-escorted visit, then filed a report naming me for alleged stalking/harassment — referencing my public LinkedIn activity. I was not present at PCA during DaSean's visit. This was retaliatory: Banks used DaSean's lawful request for a police escort to manufacture a complaint against the person investigating his credentials.
 
 ### E. Banks' Pattern of Evasion
 
