@@ -19,7 +19,7 @@ __________________________________________________/
 
 ## AFFIDAVIT OF SERVICE AND NOTICE OF DILIGENT ATTEMPTS
 
-I, Kevin Mok, being duly sworn, depose and state as follows:
+I, Kevin Mok, declare under penalty of perjury pursuant to MCR 2.114(C) and 28 U.S.C. § 1746, and state as follows:
 
 ---
 
@@ -140,6 +140,17 @@ Kevin Mok
 Lansing, MI 48910
 (586) 453-7233
 mokkevin@msu.edu
+
+I declare under penalty of perjury under the laws of the State of Michigan and the United States of America that the foregoing is true and correct. MCR 2.114(C).
+
+Executed on September ___, 2026, in Ingham County, Michigan.
+
+_________________________________
+Kevin Mok
+
+---
+
+**ALTERNATIVE: If notary available (adds weight but NOT required under MCR 2.114):**
 
 Sworn to and subscribed before me this _____ day of September, 2026.
 
