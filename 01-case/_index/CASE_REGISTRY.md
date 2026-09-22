@@ -1,0 +1,103 @@
+# CASE REGISTRY — Relational Index
+
+All case numbers, parties, judges, and key dates in one place.
+Documents reference cases by `case_id` — never duplicate this data.
+
+---
+
+## CASES
+
+| case_id | court | case_no | caption | judge | type | status |
+|---------|-------|---------|---------|-------|------|--------|
+| CIV-BANKS | Ingham 30th Circuit | 2026-4349-CZ | Mok v. Banks et al. | Stokes | Civil — UPL/Fraud | No answer. Default deadline Oct 6. |
+| CIV-SMITHS | Ingham 30th Circuit | 2026-4301-CZ | Mok v. Smith et al. | Stokes | Civil — Damages | No answer. Default deadline Oct 7. |
+| PPO-SHAYLA | Ingham 30th Circuit | 26-0000004432-PP | Mitchell v. Shayla Smith | Koenig | PPO — Domestic | STRONGEST. Reasonable cause found. Hearing Sep 29. |
+| PPO-MARQUITA | Ingham 30th Circuit | 26-0000004433-PH | Mitchell v. Marquita Smith | Koenig | PPO — Stalking | Hearing Sep 29. |
+| PPO-SIMONE | Ingham 30th Circuit | 26-0000004434-PH | Mitchell v. Simone Smith | Koenig | PPO — Stalking | Hearing Sep 29. |
+| PPO-BANKS | Ingham 30th Circuit | 26-0000004435-PH | Mitchell v. Brian Banks | Koenig | PPO — Stalking | 7-channel service attempted Sep 18. Hearing Sep 29. |
+| PPO-LEON | Ingham 30th Circuit | 26-0000004436-PH | Mitchell v. Leon Smith | Koenig | PPO — Stalking | Leon text: "see you in court." Hearing Sep 29. |
+| PPO-KEVIN | Ingham 30th Circuit | 26-0000004437-PH | Mok v. Banks | Koenig | PPO — Stalking | Kevin's PPO. Hearing Oct 20. |
+| CUSTODY | Wayne 3rd Circuit | 26-108221-DC | Smith v. Mitchell | Triplett | Custody/Domestic | CMC Oct 9. Venue transfer pending. |
+| PPO-WAYNE | Wayne 3rd Circuit | (pending) | Smith v. Mok | (pending) | PPO — Retaliatory | Shayla's retaliatory PPO against Kevin. Response due Sep 25. |
+
+---
+
+## PARTIES
+
+| party_id | name | role | cases |
+|----------|------|------|-------|
+| KEVIN | Kevin Mok | Plaintiff (CIV); Witness+Expert (PPO, CUSTODY) | CIV-BANKS, CIV-SMITHS, PPO-* (witness), CUSTODY (witness), PPO-KEVIN (petitioner), PPO-WAYNE (respondent) |
+| DASEAN | DaSean Mitchell | Petitioner (PPO); Defendant/Counter-plaintiff (CUSTODY) | PPO-SHAYLA, PPO-MARQUITA, PPO-SIMONE, PPO-BANKS, PPO-LEON, CUSTODY |
+| BANKS | Brian Banks | Defendant (CIV-BANKS); Respondent (PPO-BANKS, PPO-KEVIN) | CIV-BANKS, PPO-BANKS, PPO-KEVIN |
+| SHAYLA | Shayla Smith | Defendant (CIV-SMITHS); Respondent (PPO-SHAYLA); Plaintiff (CUSTODY, PPO-WAYNE) | CIV-SMITHS, PPO-SHAYLA, CUSTODY, PPO-WAYNE |
+| LEON | Leon Smith | Defendant (CIV-SMITHS); Respondent (PPO-LEON) | CIV-SMITHS, PPO-LEON |
+| MARQUITA | Marquita Smith | Defendant (CIV-SMITHS); Respondent (PPO-MARQUITA) | CIV-SMITHS, PPO-MARQUITA |
+| SIMONE | Simone Smith | Defendant (CIV-SMITHS); Respondent (PPO-SIMONE) | CIV-SMITHS, PPO-SIMONE |
+| HOLLAND | Joseph Holland Jr. | Defendant (CIV-BANKS) | CIV-BANKS |
+
+---
+
+## JUDGES
+
+| judge_id | name | court | assigned_cases |
+|----------|------|-------|----------------|
+| STOKES | Hon. Stokes | Ingham 30th Circuit | CIV-BANKS, CIV-SMITHS |
+| KOENIG | Hon. Koenig | Ingham 30th Circuit | PPO-SHAYLA, PPO-MARQUITA, PPO-SIMONE, PPO-BANKS, PPO-LEON, PPO-KEVIN |
+| TRIPLETT | Hon. Triplett | Wayne 3rd Circuit | CUSTODY |
+
+---
+
+## TIMELINE
+
+| date | event | cases | docs |
+|------|-------|-------|------|
+| Sep 25 (Thu) | FILE: Alt service motions + service affidavits + cross-refs | CIV-BANKS, CIV-SMITHS, PPO-* | MOTION_ALT_SERVICE_BANKS_SEP21, MOTION_ALTERNATIVE_SERVICE_SEP17, SERVICE_AFFIDAVIT_*_SEP25, CROSS_REFERENCE_NOTICE_SEP25 |
+| Sep 25 (Thu) | FILE: Kevin's Wayne PPO response | PPO-WAYNE | PPO_RESPONSE_SHAYLA_V_MOK_SEP19 |
+| Sep 26 (Fri) | MAIL: Notice and Demand letters | CIV-BANKS, CIV-SMITHS | NOTICE_AND_DEMAND_ALL_PARTIES_SEP22 |
+| Sep 29 (Mon) | HEARING: All 5 PPOs — Koenig, 1:30 PM | PPO-* | DECLARATION_KEVIN_MOK_WITNESS_EXPERT_SEP25 |
+| Sep 30 (Tue) | DUE: DaSean response to Shayla emergency motion | CUSTODY | (pending) |
+| Oct 6 (Mon) | REQUEST: Clerk Entry of Default — Banks | CIV-BANKS | DEFAULT_JUDGMENT_MOTION_4349_BANKS |
+| Oct 7 (Tue) | REQUEST: Clerk Entry of Default — Smiths | CIV-SMITHS | DEFAULT_JUDGMENT_MOTION_4301_SMITHS |
+| Oct 9 (Thu) | HEARING: Wayne CMC, Noon | CUSTODY | MOTION_CHANGE_VENUE_WAYNE_TO_INGHAM |
+| Oct 10 | MAIL: Banks Oct 20 PPO via alt service order | PPO-KEVIN | (pending) |
+| Oct 20 (Mon) | HEARING: Kevin PPO v. Banks — Round 2 | PPO-KEVIN | (pending) |
+
+---
+
+## DOCUMENT REGISTRY
+
+Active documents only. Fossilized docs are in `fossilRecord/` with their epoch READMEs.
+
+| doc_id | filename | location | cases | status |
+|--------|----------|----------|-------|--------|
+| ALT-SVC-BANKS | MOTION_ALT_SERVICE_BANKS_SEP21.md | filing-ready | CIV-BANKS | file Sep 25 |
+| ALT-SVC-SMITHS | MOTION_ALTERNATIVE_SERVICE_SEP17.md | filing-ready | CIV-SMITHS | file Sep 25 |
+| SVC-AFF-BANKS | SERVICE_AFFIDAVIT_BANKS_PPO_SEP25.md | filing-ready | PPO-BANKS | file Sep 25 |
+| SVC-AFF-SMITHS | SERVICE_AFFIDAVIT_SMITH_PPOS_SEP25.md | filing-ready | PPO-SHAYLA, PPO-MARQUITA, PPO-SIMONE, PPO-LEON | file Sep 25 |
+| XREF-NOTICE | CROSS_REFERENCE_NOTICE_SEP25.md | filing-ready | ALL | file Sep 25 |
+| CERT-MAIL | CERTIFICATE_OF_MAILING_PPO_SEP25.md | filing-ready | PPO-* | file Sep 25 |
+| DECL-KEVIN | DECLARATION_KEVIN_MOK_WITNESS_EXPERT_SEP25.md | filing-ready | PPO-*, CUSTODY | file Sep 25 / bring Sep 29 |
+| PPO-RESP | PPO_RESPONSE_SHAYLA_V_MOK_SEP19.md | filing-ready | PPO-WAYNE | file Sep 25 |
+| DEFAULT-BANKS | DEFAULT_JUDGMENT_MOTION_4349_BANKS.md | filing-ready | CIV-BANKS | file Oct 6 |
+| DEFAULT-SMITHS | DEFAULT_JUDGMENT_MOTION_4301_SMITHS.md | filing-ready | CIV-SMITHS | file Oct 7 |
+| VENUE-XFER | MOTION_CHANGE_VENUE_WAYNE_TO_INGHAM.md | filing-ready | CUSTODY | file before Oct 9 |
+| CONSOLIDATE | MOTION_CONSOLIDATION_INGHAM.md | filing-ready | CIV-BANKS, CIV-SMITHS | file after Sep 29 |
+| DEMAND-BANKS | DEMAND_LETTER_BANKS_SEP19.md | filing-ready | CIV-BANKS | mail Sep 26 |
+| DEMAND-SMITHS | DEMAND_LETTER_SMITHS_SEP19.md | filing-ready | CIV-SMITHS | mail Sep 26 |
+| NOTICE-ALL | NOTICE_AND_DEMAND_ALL_PARTIES_SEP22.md | filing-ready | CIV-BANKS, CIV-SMITHS | mail Sep 26 / post Sep 27-28 |
+| OIG-SUPP | OIG_SUPPLEMENT_FORGERY_SEP17.md | filing-ready | — | agency supplement |
+| FED-PACKET | FEDERAL_PACKET_SEP22_MONOLITH.md | filing-ready | — | federal referral |
+| FED-MASTER | FEDERAL_MASTER_PACKET_SEP18.md | filing-ready | — | federal referral |
+| PPO-BLAST | BANKS_PPO_SERVICE_BLAST_SEP18.md | filing-ready | PPO-BANKS | reference (completed) |
+| AGC-RICO | AGC_RICO_SUPPLEMENT_SEP21.md | filing-ready | — | agency supplement |
+| JTC-RICO | JTC_RICO_SUPPLEMENT_SEP21.md | filing-ready | — | agency supplement |
+| FOIA-BATCH | FOIA_BATCH1_SEP21.md | filing-ready | — | foia batch |
+| FOIA-EMAIL | FOIA_EMAILS_SEP21.md | filing-ready | — | foia emails |
+| CRED-NOTICE | CREDIBILITY_NOTICES_SEP21.md | filing-ready | — | credibility challenges |
+| PRESS-RELEASE | PRESS_RELEASE_1_SEP21.md | filing-ready | — | media |
+| PRESS-PITCH | PRESS_PITCH_INVESTIGATIVE_SEP21.md | filing-ready | — | media |
+| PRESS-KIT | PRESS_KIT_NEWMEDIA_SEP21.md | filing-ready | — | media |
+| PRESS-HEAD | PRESS_HEADSUP_SEP20.md | filing-ready | — | media |
+| COVER-EMAIL | COVER_EMAIL_8AGENCY.md | filing-ready | — | agency cover |
+| BK-ATTY | BK_ATTORNEY_NOTICE_EMAIL.md | filing-ready | — | notice |
+| JOURNALIST | JOURNALIST_PACKET_SEP22.md | filing-ready | — | media |
