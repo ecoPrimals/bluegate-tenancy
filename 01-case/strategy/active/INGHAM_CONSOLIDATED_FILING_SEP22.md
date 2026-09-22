@@ -16,10 +16,10 @@
 | Case No. | Caption | Type | Hearing | Status |
 |----------|---------|------|---------|--------|
 | **26-4435-PH** | Mitchell v. Banks | PPO | **Sep 29, 1:30 PM** | 7-channel service attempted Sep 18. No response. |
-| **26-4432-PH** | Mitchell v. L. Smith | PPO | **Sep 29, 1:30 PM** | Service attempted. Leon text: "see you in court" |
-| **26-4433-PH** | Mitchell v. S. Smith | PPO | **Sep 29, 1:30 PM** | Service attempted. |
-| **26-4434-PH** | Mitchell v. [Smith] | PPO | **Sep 29, 1:30 PM** | Service attempted. |
-| **26-4436-PH** | Mitchell v. [Smith] | PPO | **Sep 29, 1:30 PM** | Service attempted. |
+| **26-4432-PP** | Mitchell v. Shayla Smith | PPO — Domestic | **Sep 29, 1:30 PM** | STRONGEST — Koenig found reasonable cause. Shayla filed retaliatory PPO in Wayne. |
+| **26-4433-PH** | Mitchell v. Marquita Smith | PPO — Stalking | **Sep 29, 1:30 PM** | Service attempted. |
+| **26-4434-PH** | Mitchell v. Simone Smith | PPO — Stalking | **Sep 29, 1:30 PM** | Service attempted. |
+| **26-4436-PH** | Mitchell v. Leon Smith | PPO — Stalking | **Sep 29, 1:30 PM** | Leon text: "see you in court." Assaulted DaSean Sep 2. |
 
 ## KEVIN'S PPO — HELD (Oct 20)
 | Case No. | Caption | Type | Hearing | Status |
