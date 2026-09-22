@@ -16,7 +16,7 @@ I, Kevin Mok, hereby certify that on **September 18, 2026**, I caused a true and
 ---
 
 ### RESPONDENT: BRIAN RODERICK BANKS
-**Case No. 26-000000-4435-PH** (Mitchell v. Banks)
+**Case No. 26-00000044435-PH** (Mitchell v. Banks)
 
 | Method | Address / Channel | Date | Confirmation |
 |--------|------------------|------|-------------|
@@ -33,7 +33,7 @@ I, Kevin Mok, hereby certify that on **September 18, 2026**, I caused a true and
 ---
 
 ### RESPONDENT: SHAYLA N. SMITH
-**Case No. 26-000000-4432-PP** (Mitchell v. S. Smith — Domestic)
+**Case No. 26-00000044432-PP** (Mitchell v. S. Smith — Domestic)
 
 | Method | Address / Channel | Date | Confirmation |
 |--------|------------------|------|-------------|
@@ -45,7 +45,7 @@ I, Kevin Mok, hereby certify that on **September 18, 2026**, I caused a true and
 ---
 
 ### RESPONDENT: MARQUITA L. SMITH
-**Case No. 26-000000-4433-PH** (Mitchell v. M. Smith — Stalking)
+**Case No. 26-00000044433-PH** (Mitchell v. M. Smith — Stalking)
 
 | Method | Address / Channel | Date | Confirmation |
 |--------|------------------|------|-------------|
@@ -58,7 +58,7 @@ I, Kevin Mok, hereby certify that on **September 18, 2026**, I caused a true and
 ---
 
 ### RESPONDENT: SIMONE R. SMITH
-**Case No. 26-000000-4434-PH** (Mitchell v. S.R. Smith — Stalking)
+**Case No. 26-00000044434-PH** (Mitchell v. S.R. Smith — Stalking)
 
 | Method | Address / Channel | Date | Confirmation |
 |--------|------------------|------|-------------|
@@ -71,7 +71,7 @@ I, Kevin Mok, hereby certify that on **September 18, 2026**, I caused a true and
 ---
 
 ### RESPONDENT: LEON A. SMITH
-**Case No. 26-000000-4436-PH** (Mitchell v. L. Smith — Stalking)
+**Case No. 26-00000044436-PH** (Mitchell v. L. Smith — Stalking)
 
 | Method | Address / Channel | Date | Confirmation |
 |--------|------------------|------|-------------|

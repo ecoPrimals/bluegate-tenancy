@@ -68,6 +68,20 @@ Organized by temporal epoch for the intelligence accumulation narrative.
 | EVT-FORGERY-DISCOVER | 2026-09-06 | Kevin discovers forged green cards on service receipts | EVT-MAIL-INTERCEPT | Signature comparison exhibit |
 | EVT-PPO-RETALIATION | 2026-09-15 | Shayla files retaliatory PPO against Kevin in Wayne | EVT-PPO-FILE | Wayne court filing |
 | EVT-KOENIG-REASONABLE | 2026-08-20 | Koenig finds reasonable cause on Shayla domestic PPO (26-4432-PP) | EVT-PPO-FILE | Court order |
+| EVT-FILE-SEP25 | 2026-09-25 | Consolidated filing: alt service motions, service affidavits, cross-refs, Kevin declaration, Wayne PPO response | EVT-BANKS-7CH | Filing receipts |
+| EVT-HEARING-PPO | 2026-09-29 | PPO hearing — all 5 Ingham PPOs before Koenig, 1:30 PM | EVT-PPO-FILE | Court schedule |
+| EVT-DEFAULT-BANKS | 2026-10-06 | Request clerk entry of default — Banks (2026-4349-CZ) | EVT-SERVICE-CIV | MCR 2.603 |
+| EVT-DEFAULT-SMITHS | 2026-10-07 | Request clerk entry of default — Smiths (2026-4301-CZ) | EVT-SERVICE-CIV | MCR 2.603 |
+| EVT-WAYNE-CMC | 2026-10-09 | Wayne CMC hearing, Noon — venue transfer motion | EVT-CUSTODY-FILE | Court schedule |
+| EVT-HEARING-KEVIN-PPO | 2026-10-20 | Kevin PPO v. Banks — Round 2 hearing | EVT-BANKS-7CH | Court schedule |
+
+## JUDGES
+
+| id | name | court | assigned_cases | first_known | source |
+|----|------|-------|----------------|-------------|--------|
+| STOKES | Hon. Stokes | Ingham 30th Circuit | CIV-BANKS, CIV-SMITHS | 2026-08-01 | Court assignment |
+| KOENIG | Hon. Koenig | Ingham 30th Circuit | PPO-SHAYLA, PPO-MARQUITA, PPO-SIMONE, PPO-BANKS, PPO-LEON, PPO-KEVIN | 2026-08-15 | Court assignment |
+| TRIPLETT | Hon. Triplett | Wayne 3rd Circuit | CUSTODY | 2026-06-01 | Court assignment |
 
 ## KNOWLEDGE ACCUMULATION — BANKS
 
@@ -98,7 +112,7 @@ BANKS --[controls]--> PCA
 BANKS --[controls]--> PURPOSE_FOUND
 BANKS --[controls]--> PURPOSE_GROUP
 BANKS --[controls]--> BANKS_STRATEGY
-BANKS --[employed: finance]--> HOLLAND  (direction: HOLLAND employed by BANKS/PCA)
+HOLLAND --[employed_by: finance]--> PCA  (direction: HOLLAND employed_by BANKS/PCA)
 
 # Smiths → Cases
 SHAYLA --[party_to: defendant]--> CIV-SMITHS
@@ -131,7 +145,7 @@ CIV-BANKS --[related_to]--> PPO-BANKS      # Same respondent
 CIV-SMITHS --[related_to]--> PPO-SHAYLA    # Same respondent
 CIV-SMITHS --[related_to]--> PPO-LEON      # Same respondent
 PPO-* --[related_to]--> CUSTODY            # Same children, same family
-CUSTODY --[venue_transfer]--> CIV-BANKS    # Constitutional argument
+CUSTODY --[related_to: venue_transfer]--> CIV-BANKS    # Constitutional argument
 
 # Banks → People (network)
 BANKS --[connected_to: associate]--> PERKINS_TODD
@@ -140,13 +154,13 @@ BANKS --[connected_to: political]--> MORELAND
 BANKS --[connected_to: employer]--> HOLLAND
 
 # Event chain
-EVT-PCA-BLOCK --[triggered]--> EVT-POLICE-REPORT
-EVT-PCA-BLOCK --[triggered]--> EVT-CIV-FILE
-EVT-PCA-BLOCK --[triggered]--> EVT-PPO-FILE
-EVT-SERVICE-CIV --[triggered]--> EVT-MAIL-INTERCEPT
-EVT-MAIL-INTERCEPT --[triggered]--> EVT-LEON-TEXT
-EVT-ASSAULT --[triggered]--> EVT-CHILD-REMOVAL
-EVT-CHILD-REMOVAL --[triggered]--> EVT-EMERGENCY-SHAYLA
-EVT-ASSAULT --[triggered]--> EVT-EMERGENCY-DASEAN
-EVT-PPO-FILE --[triggered]--> EVT-PPO-RETALIATION
+EVT-PCA-BLOCK --[triggered_by]--> EVT-POLICE-REPORT
+EVT-PCA-BLOCK --[triggered_by]--> EVT-CIV-FILE
+EVT-PCA-BLOCK --[triggered_by]--> EVT-PPO-FILE
+EVT-SERVICE-CIV --[triggered_by]--> EVT-MAIL-INTERCEPT
+EVT-MAIL-INTERCEPT --[triggered_by]--> EVT-LEON-TEXT
+EVT-ASSAULT --[triggered_by]--> EVT-CHILD-REMOVAL
+EVT-CHILD-REMOVAL --[triggered_by]--> EVT-EMERGENCY-SHAYLA
+EVT-ASSAULT --[triggered_by]--> EVT-EMERGENCY-DASEAN
+EVT-PPO-FILE --[triggered_by]--> EVT-PPO-RETALIATION
 ```

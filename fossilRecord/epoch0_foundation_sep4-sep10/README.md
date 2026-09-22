@@ -47,3 +47,16 @@ These established the legal foundation but have been superseded by targeted, cas
 | VENUE_STANDING_COMPARISON_BRIEF.md | brief | superseded | VENUE_TRANSFER_DUAL_FILING_SEP22.md |
 | 26_GO_PACKET.md | checklist | completed | one-time use |
 | ABC_SERVICE_ORDER_BANKS.md | service | completed | alt service motion filed |
+| BAR_COMPLAINT_CHAIN_SEP9.md | strategy | superseded | INGHAM_MOTIONS_CHECKLIST_SEP21.md |
+| CUSTODY_EVOLUTION_SEP7.md | strategy | superseded | VENUE_TRANSFER_DUAL_FILING_SEP22.md |
+| EDUCATION_LONG_CON_STRATEGY_SEP9.md | strategy | superseded | WARGAME_ALL_PARTIES_SEP21.md |
+| MACOMB_THREE_FRONT_WAR_SEP9.md | strategy | superseded | consolidated Ingham focus |
+| MASTER_BAR_REFERRAL_LIST_SEP9.md | tracker | superseded | INGHAM_MOTIONS_CHECKLIST_SEP21.md |
+| NETWORK_ATTACK_ORDER_SEP8.md | strategy | superseded | WARGAME_ALL_PARTIES_SEP21.md |
+| NETWORK_PRESSURE_PROFILES_SEP9.md | strategy | superseded | GRAPH_DATA.md network |
+| OCTOBER_EXTRACTION_PLAN.md | strategy | superseded | DAILY_PRESSURE_CALENDAR_SEP15.md |
+| PCA_INCIDENT_RESPONSE_PLAN_SEP9.md | strategy | completed | incident documented |
+| REFEREE_DOCTRINE_SEP9.md | strategy | superseded | LEGAL_AVENUE_MATRIX.md |
+| RISK_ANALYSIS_KEVIN_SEP9.md | strategy | superseded | WARGAME_ALL_PARTIES_SEP21.md |
+| UPSTREAM_REPORTING_MATRIX.md | strategy | superseded | INGHAM_CONSOLIDATED_FILING_SEP22.md |
+| WARGAME_WEEK_SEP9_SEP16.md | strategy | completed | week completed |

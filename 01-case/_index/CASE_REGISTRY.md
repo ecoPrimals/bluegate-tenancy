@@ -3,6 +3,17 @@
 All case numbers, parties, judges, and key dates in one place.
 Documents reference cases by `case_id` — never duplicate this data.
 
+## CASE NUMBER FORMATS
+
+| Type | Canonical Format | Example | Notes |
+|------|-----------------|---------|-------|
+| Civil (Ingham) | `2026-XXXX-CZ` | `2026-4349-CZ` | Full year, no leading zeros |
+| PPO (Ingham) | `26-0000004XXX-PP/PH` | `26-0000004432-PP` | 2-digit year + 10-digit serial. NO hyphen after zeros. |
+| Custody (Wayne) | `26-XXXXXX-DC` | `26-108221-DC` | |
+| Shorthand (informal) | `Case 4349` / `26-4435-PH` | — | OK in internal docs, NOT in filings |
+
+**Legacy formats (do NOT use):** `26-000004349-CZ`, `4301-DM`, `26-000000-4432-PP`
+
 ---
 
 ## CASES
@@ -51,16 +62,16 @@ Documents reference cases by `case_id` — never duplicate this data.
 
 | date | event | cases | docs |
 |------|-------|-------|------|
-| Sep 25 (Thu) | FILE: Alt service motions + service affidavits + cross-refs | CIV-BANKS, CIV-SMITHS, PPO-* | MOTION_ALT_SERVICE_BANKS_SEP21, MOTION_ALTERNATIVE_SERVICE_SEP17, SERVICE_AFFIDAVIT_*_SEP25, CROSS_REFERENCE_NOTICE_SEP25 |
-| Sep 25 (Thu) | FILE: Kevin's Wayne PPO response | PPO-WAYNE | PPO_RESPONSE_SHAYLA_V_MOK_SEP19 |
-| Sep 26 (Fri) | MAIL: Notice and Demand letters | CIV-BANKS, CIV-SMITHS | NOTICE_AND_DEMAND_ALL_PARTIES_SEP22 |
-| Sep 29 (Mon) | HEARING: All 5 PPOs — Koenig, 1:30 PM | PPO-* | DECLARATION_KEVIN_MOK_WITNESS_EXPERT_SEP25 |
-| Sep 30 (Tue) | DUE: DaSean response to Shayla emergency motion | CUSTODY | (pending) |
-| Oct 6 (Mon) | REQUEST: Clerk Entry of Default — Banks | CIV-BANKS | DEFAULT_JUDGMENT_MOTION_4349_BANKS |
-| Oct 7 (Tue) | REQUEST: Clerk Entry of Default — Smiths | CIV-SMITHS | DEFAULT_JUDGMENT_MOTION_4301_SMITHS |
-| Oct 9 (Thu) | HEARING: Wayne CMC, Noon | CUSTODY | MOTION_CHANGE_VENUE_WAYNE_TO_INGHAM |
-| Oct 10 | MAIL: Banks Oct 20 PPO via alt service order | PPO-KEVIN | (pending) |
-| Oct 20 (Mon) | HEARING: Kevin PPO v. Banks — Round 2 | PPO-KEVIN | (pending) |
+| Sep 25 (Fri) | FILE: Alt service motions + service affidavits + cross-refs | CIV-BANKS, CIV-SMITHS, PPO-* | MOTION_ALT_SERVICE_BANKS_SEP21, MOTION_ALTERNATIVE_SERVICE_SEP17, SERVICE_AFFIDAVIT_*_SEP25, CROSS_REFERENCE_NOTICE_SEP25 |
+| Sep 25 (Fri) | FILE: Kevin's Wayne PPO response | PPO-WAYNE | PPO_RESPONSE_SHAYLA_V_MOK_SEP19 |
+| Sep 26–28 | MAIL + POST: Notice and Demand letters | CIV-BANKS, CIV-SMITHS | NOTICE_AND_DEMAND_ALL_PARTIES_SEP22 |
+| Sep 29 (Tue) | HEARING: All 5 PPOs — Koenig, 1:30 PM | PPO-* | DECLARATION_KEVIN_MOK_WITNESS_EXPERT_SEP25 |
+| Sep 30 (Wed) | DUE: DaSean response to Shayla emergency motion | CUSTODY | (pending) |
+| Oct 6 (Tue) | REQUEST: Clerk Entry of Default — Banks | CIV-BANKS | DEFAULT_JUDGMENT_MOTION_4349_BANKS |
+| Oct 7 (Wed) | REQUEST: Clerk Entry of Default — Smiths | CIV-SMITHS | DEFAULT_JUDGMENT_MOTION_4301_SMITHS |
+| Oct 9 (Fri) | HEARING: Wayne CMC, Noon | CUSTODY | MOTION_CHANGE_VENUE_WAYNE_TO_INGHAM |
+| ~Oct 10 | MAIL: Banks Oct 20 PPO via alt service order | PPO-KEVIN | (pending) |
+| Oct 20 (Tue) | HEARING: Kevin PPO v. Banks — Round 2 | PPO-KEVIN | (pending) |
 
 ---
 

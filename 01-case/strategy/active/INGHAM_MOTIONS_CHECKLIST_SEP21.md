@@ -25,7 +25,7 @@
 - [ ] State Bar zero results screenshot
 - [ ] OIG complaint confirmations
 
-**File by:** Thu Sep 25 (gives court 2 business days before hearing)
+**File by:** Fri Sep 25 (gives court 2 business days before hearing)
 
 ---
 
@@ -33,7 +33,7 @@
 **File:** `MOTION_ALTERNATIVE_SERVICE_SEP17.md`
 **Cases:** 2026-4301-CZ + all PPOs
 **Status:** Drafted Sep 17. Needs filing.
-**File by:** Thu Sep 25
+**File by:** Fri Sep 25
 
 ---
 
@@ -53,14 +53,14 @@
 - No counsel identified despite 41 days since written demand
 - Process server retained ($1,000+)
 
-**File by:** Mon Sep 29 at hearing (or pre-file Thu Sep 25)
+**File by:** Tue Sep 29 at hearing (or pre-file Fri Sep 25)
 
 ---
 
 ### 4. 📝 NEEDS DRAFTING: Service Affidavit — Smith PPOs (4432-4436)
 **What it is:** Sworn declaration documenting service attempts on all 4 Smiths
 **Purpose:** Required for PPO hearing Sep 29
-**File by:** Mon Sep 29 at hearing
+**File by:** Tue Sep 29 at hearing
 
 ---
 
@@ -103,15 +103,15 @@
 
 | Date | Filing | Case(s) | Judge |
 |------|--------|---------|-------|
-| **Thu Sep 25** | Motion for Alt Service (Banks) + Exhibits | 4349, 4435-PH | Stokes/Koenig |
-| **Thu Sep 25** | Motion for Alt Service (Smiths) + Exhibits | 4301, 4432-4436 | Stokes/Koenig |
-| **Thu Sep 25** | Kevin's Response to Shayla's Wayne PPO | Wayne 26-108221-DC | Wayne judge |
-| **Mon Sep 29** | Service Affidavits (Banks + Smiths) | All PPOs | Koenig |
-| **Mon Sep 29** | **PPO HEARING 1:30 PM** — Koenig, Ingham | All PPOs | Koenig |
+| **Fri Sep 25** | Motion for Alt Service (Banks) + Exhibits | 4349, 4435-PH | Stokes/Koenig |
+| **Fri Sep 25** | Motion for Alt Service (Smiths) + Exhibits | 4301, 4432-4436 | Stokes/Koenig |
+| **Fri Sep 25** | Kevin's Response to Shayla's Wayne PPO | Wayne 26-108221-DC | Wayne judge |
+| **Tue Sep 29** | Service Affidavits (Banks + Smiths) | All PPOs | Koenig |
+| **Tue Sep 29** | **PPO HEARING 1:30 PM** — Koenig, Ingham | All PPOs | Koenig |
 | **Tue Sep 30** | DaSean's Response to Shayla Emergency Motion | Wayne | Wayne judge |
-| **Mon Oct 6** | Request for Entry of Default — Banks (4349) | 2026-4349-CZ | Stokes |
-| **Tue Oct 7** | Request for Entry of Default — Smiths (4301) | 2026-4301-CZ | Stokes |
-| **Thu Oct 9** | CMC + Motion Hearing — Wayne, Noon | Wayne | Wayne judge |
+| **Tue Oct 6** | Request for Entry of Default — Banks (4349) | 2026-4349-CZ | Stokes |
+| **Wed Oct 7** | Request for Entry of Default — Smiths (4301) | 2026-4301-CZ | Stokes |
+| **Fri Oct 9** | CMC + Motion Hearing — Wayne, Noon | Wayne | Wayne judge |
 
 ---
 

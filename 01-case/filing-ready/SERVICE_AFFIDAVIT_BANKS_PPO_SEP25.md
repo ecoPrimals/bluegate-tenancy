@@ -1,5 +1,5 @@
 # AFFIDAVIT OF SERVICE AND DILIGENT ATTEMPTS
-# Case No. 26-000000-4435-PH — Mitchell v. Banks
+# Case No. 26-00000044435-PH — Mitchell v. Banks
 # 30th Judicial Circuit (Ingham County)
 # Hearing: September 29, 2026, 1:30 PM — Hon. Carol N. Koenig
 
@@ -11,7 +11,7 @@
 DASEAN MITCHELL,
 Petitioner,
 
-v.                                                    Case No. 26-000000-4435-PH
+v.                                                    Case No. 26-00000044435-PH
 
 BRIAN RODERICK BANKS,
 Respondent.

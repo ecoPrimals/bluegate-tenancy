@@ -92,8 +92,13 @@ Shayla's Aug 14 response package (7 PDFs, 48 exhibit page extractions).
 - **`active/`** — 53 files ⭐: Battle plans, wargames, attack orders, filing matrices, damages analysis, checkpoint documents, network pressure profiles, excoriation strategy, website briefing, citizen declaration toolkit, legal avenue matrix
 - **`archive/`** — 11 files: Superseded strategy documents
 
-#### `01-case/_ARCHIVE/` — Historical phases
-- `fossilRecord/` — 5 phases of the case, from custody scramble through deep dive
+#### `fossilRecord/` — Archived documents (top-level)
+- `epoch0_foundation_sep4-sep10/` — 52 docs: original complaints, RICO drafts, templates
+- `epoch1_agency_blitz_sep10-sep16/` — 58 docs: agency filings, FOIAs, bar complaints
+- `epoch2_service_battle_sep17-sep21/` — 14 docs: trip plans, briefings, pre-consolidation strategy
+- Each epoch has a `README.md` listing every fossil with supersession notes
+
+#### `01-case/_ARCHIVE/` — Legacy (pre-fossilRecord)
 - `_ARCHIVE_SEPT1/` — Submitted Aug 31 filings, print-ready packets, staging guides
 
 #### `01-case/_scripts/` — 6 files
