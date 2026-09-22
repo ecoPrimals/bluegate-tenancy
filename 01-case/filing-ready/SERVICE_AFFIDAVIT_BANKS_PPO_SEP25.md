@@ -33,7 +33,7 @@ I, Kevin Mok, being duly sworn, depose and state as follows:
    
    Respondent Banks denied me access to Purpose Charter Academy, claimed to be "an attorney" (he is not — State Bar: zero results), and filed a retaliatory police report (GPW DPS #26-0909-0176). These are my direct claims.
 
-   **b. As witness and authorized representative** for Petitioner DaSean Mitchell in this PPO case. DaSean is my brother and the custodial father of Sahana (age 9) and Allanna (age 7). I met Respondent Banks at PCA when I accompanied DaSean to validate enrollment and contact information. Banks blocked me, told me he was "a lawyer," and subsequently filed a police report naming me.
+   **b. As witness and authorized representative** for Petitioner DaSean Mitchell in this PPO case. DaSean is my best friend and fellow veteran — we served together in the United States Army. He is the custodial father of Sahana (age 9) and Allanna (age 7). I am not acting as DaSean's attorney; I am his authorized representative for filing purposes and his fact and expert witness. DaSean will appear in person at the hearing. I met Respondent Banks at PCA when I accompanied DaSean to validate enrollment and contact information. Banks blocked me, told me he was "a lawyer," and subsequently filed a police report naming me.
 
 2. The evidence of Respondent Banks' evasion of service is **identical** across my civil cases and DaSean's PPO. The same respondent, at the same addresses, evading the same way. This Affidavit covers my firsthand knowledge of service attempts made by me across all proceedings.
 

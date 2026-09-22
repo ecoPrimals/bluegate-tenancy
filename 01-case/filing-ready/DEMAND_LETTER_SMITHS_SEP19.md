@@ -92,7 +92,7 @@ case arises from the same conspiracy and the same actors.
 
 ## B. WHAT YOU DID TO ME — SOURCED
 
-My brother DaSean Mitchell is the father of Sahana (9) and Allanna (7).
+DaSean Mitchell — my best friend and fellow veteran — is the father of Sahana (9) and Allanna (7).
 Shayla is DaSean's ex. I have been assisting DaSean in investigating
 his children's enrollment at Purpose Charter Academy and the people
 running it. Your response was to retaliate against me personally.

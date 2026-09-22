@@ -28,7 +28,7 @@ Defendant Brian Roderick Banks pursuant to MCR 2.603. In support:
    Unauthorized Practice of Law, fraud, and related tortious conduct
    directed at Plaintiff.
 
-2. Plaintiff is the brother of DaSean Mitchell. DaSean is father of
+2. Plaintiff is the best friend and fellow veteran of DaSean Mitchell. DaSean is father of
    Sahana (9) and Allanna (7), currently enrolled at Purpose Charter
    Academy (PCA), 10101 E. Canfield St, Detroit — operated by
    Defendant. DaSean is in a custody dispute with Shayla Smith in

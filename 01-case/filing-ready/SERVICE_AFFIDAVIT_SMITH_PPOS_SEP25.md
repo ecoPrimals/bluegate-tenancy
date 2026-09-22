@@ -36,7 +36,7 @@ I, Kevin Mok, being duly sworn, depose and state as follows:
 
    Respondents retaliated against me for assisting DaSean: Leon intercepted and forged my certified mail, Shayla filed a retaliatory PPO against me in Wayne County and reported me on Facebook, and all four Respondents have refused to answer my civil complaints.
 
-   **b. As witness and authorized representative** for Petitioner DaSean Mitchell in these PPO cases. DaSean is my brother and the custodial father of Sahana (age 9) and Allanna (age 7). Leon assaulted DaSean on September 2, 2026 (Ring camera). Shayla removed the children without consent. The family unit has coordinated to obstruct DaSean's parental rights and evade legal process.
+   **b. As witness and authorized representative** for Petitioner DaSean Mitchell in these PPO cases. DaSean is my best friend and fellow veteran — we served together in the United States Army. He is the custodial father of Sahana (age 9) and Allanna (age 7). I am not acting as DaSean's attorney; I am his authorized representative for filing purposes and his fact and expert witness. DaSean will appear in person at the hearing. Leon assaulted DaSean on September 2, 2026 (Ring camera). Shayla removed the children without consent. The family unit has coordinated to obstruct DaSean's parental rights and evade legal process.
 
 2. The evidence of Respondents' evasion is **identical** across my civil cases and DaSean's PPOs — same respondents, same address, same mail fraud, same forged green cards. This Affidavit covers my firsthand knowledge of all service attempts.
 

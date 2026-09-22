@@ -84,7 +84,7 @@ machine are the same.
 
 ## B. WHAT YOU DID TO ME — SOURCED
 
-My brother DaSean Mitchell is the father of Sahana (9) and Allanna (7),
+DaSean Mitchell — my best friend and fellow veteran — is the father of Sahana (9) and Allanna (7),
 currently enrolled at your school. I was assisting DaSean in investigating
 PCA and its administration.
 

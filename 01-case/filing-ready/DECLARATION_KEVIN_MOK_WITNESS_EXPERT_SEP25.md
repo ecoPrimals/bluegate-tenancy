@@ -34,9 +34,11 @@ I, Kevin Mok, declare under penalty of perjury pursuant to 28 U.S.C. § 1746 and
 
 ## PART I: QUALIFICATIONS — WHO I AM
 
-### A. I Am DaSean Mitchell's Brother
+### A. My Relationship to DaSean Mitchell
 
-1. DaSean Mitchell is my brother. He is the custodial father of Sahana Mitchell (age 9) and Allanna Mitchell (age 7). I reside at 4422 Southgate Ave, Lansing, MI 48910, in Ingham County. DaSean resides at 641 Samantha Ave, Lansing, MI 48910, also in Ingham County.
+1. DaSean Mitchell is my best friend and fellow veteran. We served together in the United States Army. I refer to him as my brother — not by blood, but by bond forged in service. He is the custodial father of Sahana Mitchell (age 9) and Allanna Mitchell (age 7). I reside at 4422 Southgate Ave, Lansing, MI 48910, in Ingham County. DaSean resides at 641 Samantha Ave, Lansing, MI 48910, also in Ingham County.
+
+   I am **not** acting as DaSean's attorney. I am his authorized representative for filing purposes, his fact witness, and his expert witness. DaSean will appear in person at hearings when his work schedule and the Lansing-Detroit commute (necessitated by Respondent Shayla Smith's removal of his children to Detroit) permit.
 
 ### B. I Am a Fact Witness
 

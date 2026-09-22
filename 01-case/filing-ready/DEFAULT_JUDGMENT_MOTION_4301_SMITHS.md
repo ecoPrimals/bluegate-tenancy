@@ -29,8 +29,8 @@ Defendants pursuant to MCR 2.603. In support:
    coordinated retaliation against Plaintiff for assisting DaSean
    Mitchell in custody and child welfare investigation.
 
-2. DaSean Mitchell is Plaintiff's brother (military). DaSean is
-   father of Sahana (9) and Allanna (7), at issue in Wayne County
+2. DaSean Mitchell is Plaintiff's best friend and fellow veteran (U.S. Army).
+   DaSean is father of Sahana (9) and Allanna (7), at issue in Wayne County
    Case 26-108221-DC (Mitchell v. Smith). Plaintiff investigated
    the children's enrollment at Purpose Charter Academy, operated by
    convicted felon Brian Banks — defendant in the related Case

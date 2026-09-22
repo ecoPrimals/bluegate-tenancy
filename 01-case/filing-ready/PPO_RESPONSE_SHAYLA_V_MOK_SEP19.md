@@ -42,7 +42,7 @@ The timing of this petition, placed alongside Petitioner's actions and Responden
 
 | Date | Event |
 |------|-------|
-| June 17, 2026 | Petitioner files for sole custody of minor children in Wayne County (Case 26-108221-DC), removing the father DaSean Mitchell — Respondent's brother — from their lives |
+| June 17, 2026 | Petitioner files for sole custody of minor children in Wayne County (Case 26-108221-DC), removing the father DaSean Mitchell — Respondent's best friend and fellow veteran — from their lives |
 | June 24, 2025 | Petitioner's parents Leon and Marquita Smith execute a quit claim deed and $68,000 mortgage on 17370 Dresden St, Detroit (Wayne ROD Doc# 2025200597, 2025201292) — Petitioner is employed at the lending institution (Lake Trust CU, NMLS# 2649162) |
 | July 3, 2026 | Marquita Smith files Chapter 13 bankruptcy concealing the Dresden property and Lake Trust mortgage (26-47542-mlo) |
 | Aug 2026 | Respondent files civil complaint in Ingham County: Mok v. Leon Smith, Marquita Smith, Shayla Smith, and Simone Smith, Case No. 2026-4301-CZ |
@@ -55,7 +55,7 @@ The timing of this petition, placed alongside Petitioner's actions and Responden
 
 | Date | Event |
 |------|-------|
-| Sep 2, 2026 | Leon Smith physically assaults DaSean Mitchell at 3409 Cornerstone Blvd, Detroit — captured on Ring doorbell camera. DaSean is Respondent's brother and the father of Petitioner's children. (DPD Report pending) |
+| Sep 2, 2026 | Leon Smith physically assaults DaSean Mitchell at 3409 Cornerstone Blvd, Detroit — captured on Ring doorbell camera. DaSean is Respondent's best friend, fellow veteran, and the father of Petitioner's children. (DPD Report pending) |
 | Sep 9, 2026 | Second retaliatory incident at Purpose Charter Academy (DPD Report #26-0909-0176) |
 | Sep 17, 2026 | Respondent files USPS OIG Supplement with handwriting analysis identifying Leon Smith as the forger |
 
@@ -148,13 +148,13 @@ At no point did Respondent threaten physical harm, property damage, or any unlaw
 
 Petitioner's filing omits the most relevant event in this dispute:
 
-**On September 2, 2026, Petitioner's father Leon Anthony Smith physically assaulted DaSean Mitchell** — Respondent's brother and the father of Petitioner's children — at 3409 Cornerstone Blvd, Detroit, MI.
+**On September 2, 2026, Petitioner's father Leon Anthony Smith physically assaulted DaSean Mitchell** — Respondent's best friend, fellow veteran, and the father of Petitioner's children — at 3409 Cornerstone Blvd, Detroit, MI.
 
 This assault was captured on Ring doorbell camera. A Detroit Police Department report has been filed (DPD #26-0909-0176 references the Sep 9 incident; the Sep 2 assault report is also on file).
 
-The assault occurred **twelve days** after Respondent filed the USPS OIG complaint against Leon Smith, and **eleven days** after Leon intercepted Respondent's certified mail. This sequence establishes a retaliatory pattern — not by Respondent against Petitioner, but by Petitioner's family against Respondent and his brother.
+The assault occurred **twelve days** after Respondent filed the USPS OIG complaint against Leon Smith, and **eleven days** after Leon intercepted Respondent's certified mail. This sequence establishes a retaliatory pattern — not by Respondent against Petitioner, but by Petitioner's family against Respondent and DaSean Mitchell.
 
-Respondent submits that his communications, made in the wake of a physical assault on his brother and the interception and forgery of his legal mail, were not only lawful but proportionally restrained.
+Respondent submits that his communications, made in the wake of a physical assault on DaSean Mitchell — his best friend and fellow veteran — and the interception and forgery of his legal mail, were not only lawful but proportionally restrained.
 
 ---
 
@@ -213,7 +213,7 @@ The following is what Respondent endured before any message Petitioner now compl
 | Aug 2026 | Respondent's certified legal mail (6 letters) intercepted by Petitioner's father at his USPS station |
 | Aug 2026 | Return receipts forged — "S Smith" signatures fabricated on PS Form 3811 |
 | Aug 25, 2026 | Leon Smith texts Respondent: "Good luck" — acknowledging the interception without denying it |
-| Sep 2, 2026 | Leon Smith physically assaults DaSean Mitchell — Respondent's brother, a veteran — on camera |
+| Sep 2, 2026 | Leon Smith physically assaults DaSean Mitchell — Respondent's best friend and fellow veteran — on camera |
 | Sep 9, 2026 | Second incident at Purpose Charter Academy involving Respondent's nieces (DPD #26-0909-0176) |
 | [Date] | Petitioner reports Respondent on Facebook for "bullying" — Respondent's Messenger access revoked, cutting him off from friends and family |
 | [Date] | Petitioner files this PPO — without ever asking Respondent to stop contacting her |
@@ -221,7 +221,7 @@ The following is what Respondent endured before any message Petitioner now compl
 
 ### B. Respondent's Communications Were a Restrained Response to Extraordinary Provocation
 
-Respondent's brother was physically assaulted. His legal mail was stolen and forged. His social media was weaponized against him. His ability to communicate with friends and family was severed. Over a thousand dollars was wasted on service attempts that were deliberately frustrated. And the people responsible for all of this filed a PPO claiming THEY are the victims.
+DaSean Mitchell — Respondent's best friend and fellow veteran — was physically assaulted. His legal mail was stolen and forged. His social media was weaponized against him. His ability to communicate with friends and family was severed. Over a thousand dollars was wasted on service attempts that were deliberately frustrated. And the people responsible for all of this filed a PPO claiming THEY are the victims.
 
 Respondent did not retaliate physically. He did not damage property. He did not threaten harm. He sent text messages about pending legal matters to named defendants in his own civil lawsuit.
 
@@ -245,12 +245,12 @@ Petitioner's case rests entirely on Respondent's tone — not on any false state
 
 Truth is an absolute defense. Respondent did not fabricate allegations, spread rumors, or make false claims. He cited case numbers, document numbers, and federal complaint numbers. Petitioner's discomfort with these facts does not transform them into threats.
 
-If Respondent's tone was blunt, the content was accurate. The law does not require a plaintiff to be polite when informing defendants of pending litigation — particularly defendants whose family has assaulted his brother, forged his mail, and evaded his process servers for three months.
+If Respondent's tone was blunt, the content was accurate. The law does not require a plaintiff to be polite when informing defendants of pending litigation — particularly defendants whose family has assaulted his best friend, forged his mail, and evaded his process servers for three months.
 
 ### D. The Standard Cannot Be That Victims Must Be Silent
 
 Petitioner's position, reduced to its essence, is that Respondent should have quietly accepted:
-- His brother being assaulted
+- DaSean Mitchell being assaulted
 - His legal mail being stolen and forged by a federal employee
 - His civil lawsuit being evaded
 - His social media being weaponized against him
@@ -259,7 +259,7 @@ Petitioner's position, reduced to its essence, is that Respondent should have qu
 
 And said nothing.
 
-That is not the standard. A plaintiff in active litigation has the right to communicate with defendants about that litigation. A citizen who witnesses federal crimes has the right to report them. A brother whose family member was assaulted has the right to be angry about it.
+That is not the standard. A plaintiff in active litigation has the right to communicate with defendants about that litigation. A citizen who witnesses federal crimes has the right to report them. A veteran whose best friend was assaulted has the right to be angry about it.
 
 Respondent's messages were not threats. They were the sound of someone fighting back — through the legal system — after months of being attacked through every other channel.
 
@@ -342,7 +342,7 @@ Kevin Mok
 1. She blocked DaSean — the father of her children — with one tap. She never blocked me.
 2. She never asked me to stop. She told me not to discuss custody. That's a topic, not a blanket demand.
 3. Her first response to me — ever — was September 19, 2026. After her family's bankruptcy attorneys were notified. The word was "Despicable." That's not fear.
-4. I've spent over a thousand dollars trying to serve her family legally. Her father intercepted my mail and forged the return receipts. Then he assaulted my brother. And I'M the one with a PPO against me?
+4. I've spent over a thousand dollars trying to serve her family legally. Her father intercepted my mail and forged the return receipts. Then he assaulted my best friend — a fellow veteran. And I'M the one with a PPO against me?
 5. She used a PPO and a Facebook report instead of a block button. Because blocking me would have solved her problem — and her problem isn't my messages. Her problem is my lawsuit.
 
 ### If judge asks "why not just stop contacting her?":
