@@ -1,7 +1,7 @@
 # Bluegate-Tenancy — Master Repository Index
-## Last Updated: Sep 20, 2026
+## Last Updated: Sep 21, 2026 (8:30 PM)
 
-**Total: ~3,193 files, 1.63 GB**
+**Total: 3,698 files, 1.95 GB**
 
 This is the **inner membrane** — the full working archive. Contains ALL evidence, strategy, filings, and analysis for both the Smith/custody case and the Banks/RICO enterprise case.
 
@@ -36,16 +36,22 @@ Core evidence: filed court documents (PDFs), Ring camera photos, tracking screen
 #### `01-case/evidence-analysis/` — 10 files
 Analysis of existing evidence: cross-examination prep, exhibit strategy, PII catalog, Shayla response analysis, signature comparison.
 
-#### `01-case/filing-ready/` — 172 files ⭐ PRIMARY WORKING DIR
+#### `01-case/filing-ready/` — 338 files ⭐ PRIMARY WORKING DIR
 All current legal documents, organized by type:
 - **Numbered filings** (01–29): Answer, counterclaim, motions, interrogatories, subpoenas, complaints
 - **Regulatory complaints** (36A–36F): UPL, JTC, MDE, AG, DPSCD
 - **Named filings**: AGC complaints, bar complaints, cease & desist, FOIA requests, demand letters, default judgments
-- **Federal packet**: `FEDERAL_MASTER_PACKET_SEP18.md` (159KB — the master document)
+- **Federal packet**: `FEDERAL_MASTER_PACKET_SEP18.md` (203KB) + `FEDERAL_PACKET_SEP22_MONOLITH.md` (v3, 2,610 lines)
+- **Packet modules**: `packet/` subdir — 23 files, modular federal packet (00_HEADER through 18_AGENCY_RECOMMENDATIONS + INDEX + COVER_9LINE)
 - **PPO materials**: Response to Shayla's PPO, Banks PPO service blast
 - **RICO draft**: Civil RICO complaint, exhibit index, service plan
 - **Journalist packets**: Briefing for media contacts
 - **BK attorney emails**: Bankruptcy attorney notification
+- **FOIA**: `FOIA_BATCH1_SEP21.md` (6 agencies) + `FOIA_EMAILS_SEP21.md` (copy-paste) + individual FOIAs
+- **Press**: `PRESS_RELEASE_1_SEP21.md`, `PRESS_KIT_NEWMEDIA_SEP21.md`, `PRESS_PITCH_INVESTIGATIVE_SEP21.md`
+- **Credibility notices**: `CREDIBILITY_NOTICES_SEP21.md` (MSU Law, Walden, Morse, Pahara, NCC)
+- **JTC/AGC supplements**: `JTC_RICO_SUPPLEMENT_SEP21.md`, `AGC_RICO_SUPPLEMENT_SEP21.md`
+- **Demand letters**: `DEMAND_LETTER_BANKS_SEP19.md`, `DEMAND_LETTER_SMITHS_SEP19.md`
 - **Subpoenas** (sub-dir): 20 targeted subpoenas + fill guides
 - **Exhibits** (sub-dir): Evidence packets for each case
 - **Scans/receipts/served**: Physical document scans
@@ -66,7 +72,7 @@ Journalist emails (Elrick, Rita), ABC service email, CBCF contacts, Cowley drops
 Actor profiles: criminal exposure, Crowder, judges, Sabree family, Smith family.
 
 #### `01-case/research/` — Core intelligence by subject area
-- **`banks/`** — 76 files ⭐ Heaviest research dir
+- **`banks/`** — 112 files ⭐ Heaviest research dir
   - OSINT briefs, sweeps, scrape results (4 batches: Sep 16, 17, 19, 20)
   - Network profiles (27 actor profiles in sub-dir)
   - Book evidence mining, money trail, credential analysis
@@ -83,7 +89,7 @@ Actor profiles: criminal exposure, Crowder, judges, Sabree family, Smith family.
 Shayla's Aug 14 response package (7 PDFs, 48 exhibit page extractions).
 
 #### `01-case/strategy/` — Operational planning
-- **`active/`** — 51 files ⭐: Battle plans, wargames, attack orders, filing matrices, damages analysis, checkpoint documents, network pressure profiles, excoriation strategy, website briefing
+- **`active/`** — 53 files ⭐: Battle plans, wargames, attack orders, filing matrices, damages analysis, checkpoint documents, network pressure profiles, excoriation strategy, website briefing, citizen declaration toolkit, legal avenue matrix
 - **`archive/`** — 11 files: Superseded strategy documents
 
 #### `01-case/_ARCHIVE/` — Historical phases
@@ -95,7 +101,7 @@ PDF build scripts: master packet, journalist packet, OIG supplement, Ring exhibi
 
 ---
 
-### `02-evidence/` — 2,069 files, 1.46 GB ⭐ HEAVIEST SECTION
+### `02-evidence/` — 2,504 files, 1.84 GB ⭐ HEAVIEST SECTION
 Raw evidence storage.
 
 #### `02-evidence/banks-book/` — 74 files
@@ -188,7 +194,7 @@ Evidence processing scripts: exhibit PDF builder, screenshot inventory tools.
 ### `records/` — 3 files, 4MB
 Court record PDFs.
 
-### `tools/` — 151 files, 23MB
+### `tools/` — 146 files, 9MB (after stale staging cleanup)
 Utility scripts and tools.
 
 ---
@@ -197,7 +203,8 @@ Utility scripts and tools.
 
 | Purpose | File | Size |
 |---------|------|------|
-| **Federal packet** | `01-case/filing-ready/FEDERAL_MASTER_PACKET_SEP18.md` | 160KB |
+| **Federal packet (original)** | `01-case/filing-ready/FEDERAL_MASTER_PACKET_SEP18.md` | 203KB |
+| **Federal packet (monolith v3)** | `01-case/filing-ready/FEDERAL_PACKET_SEP22_MONOLITH.md` | 2,610 lines |
 | **Banks criminal record** | `02-evidence/screenshots/brianBanksICHAT.pdf` | 673KB |
 | **Banks book transcript** | `02-evidence/banks-book/BANKS_BOOK_TRANSCRIPT.md` | 306KB |
 | **BMF book transcript** | `02-evidence/bmf-book/BMF_BOOK_TRANSCRIPT.md` | 374KB |
@@ -209,6 +216,11 @@ Utility scripts and tools.
 | **PPO response** | `01-case/filing-ready/PPO_RESPONSE_SHAYLA_V_MOK_SEP19.md` | 26KB |
 | **Damages analysis** | `01-case/strategy/active/DAMAGES_ANALYSIS_SEP19.md` | 17KB |
 | **Excoriation strategy** | `01-case/strategy/active/POST_PACKET_EXCORIATION_STRATEGY.md` | 41KB |
+| **Press pitch (investigative)** | `01-case/filing-ready/PRESS_PITCH_INVESTIGATIVE_SEP21.md` | — |
+| **FOIA batch (6 agencies)** | `01-case/filing-ready/FOIA_BATCH1_SEP21.md` | — |
+| **Credibility notices** | `01-case/filing-ready/CREDIBILITY_NOTICES_SEP21.md` | — |
+| **JTC RICO supplement** | `01-case/filing-ready/JTC_RICO_SUPPLEMENT_SEP21.md` | — |
+| **AGC RICO supplement** | `01-case/filing-ready/AGC_RICO_SUPPLEMENT_SEP21.md` | — |
 
 ## Deduplication Log (Sep 20, 2026)
 
@@ -223,4 +235,19 @@ Utility scripts and tools.
 | OSINT briefs | `_ARCHIVE/` (4 locations) | `research/banks/` | 4 | ~0.1MB |
 | PCA orientation | `pca-orientation/` | `filing-ready/exhibits/PACKET_E` (as O1/O2) | 2 | ~2MB |
 | PCA gala dupe | `screenshots-web/` | Same dir (PCA_black_tie kept) | 1 | ~0.1MB |
-| **Total** | | | **80** | **~65MB** |
+| **Sep 20 Total** | | | **80** | **~65MB** |
+
+### Sep 21, 2026 — Evening Sweep
+
+| Removed | From | Canonical Location | Reason |
+|---------|------|-------------------|--------|
+| DAMAGES_EXHIBIT_GITHUB_DATA.md | `01-case/evidence/` | `02-evidence/kevin-financial/` | Exact dupe (8914 bytes) |
+| PROCESS_SERVER_INSTRUCTIONS.md | `02-evidence/banks-service/` | `02-evidence/court-filings/banks/` | Exact dupe (2621 bytes) |
+| RING_VIDEO_ANALYSIS.md | `02-evidence/dpd-counter-report/` | `02-evidence/ring-sep2-assault/` | Exact dupe (27656 bytes) |
+| 26-47542_MARQUITA_3RD_BK_ANALYSIS.md | `tools/osint/results/pacer/marquita/` | `tools/osint/results/pacer/` root | Stale copy (13856 vs 14287) |
+| 4 stale PDFs | `tools/_forgejo_staging/evidence/` + `filings/` | `publicRecord-detroit/` | publicRecord-detroit is canonical |
+| PRESS_EMAILS_SEP21.md | Desktop root | Desktop\PRESS_DEPLOY\EMAILS_COPYPASTE.md | Updated version in PRESS_DEPLOY |
+| BANKS_PPO_EMAIL_READY.txt | Desktop root | `01-case/filing-ready/` + `02-evidence/banks-comms/` | Exact dupe x2 |
+| BANKS_PPO_FAX_COVERTEXT.txt | Desktop root | `01-case/filing-ready/` + `02-evidence/banks-comms/` | Exact dupe x2 |
+
+**Intentionally kept (archive versions):** 36A/36B/36C/36F in SUBMITTED_AUG31 and _ARCHIVE (historical record of what was filed). INDEX.md and README.md files are unique per directory (not duplicates).
