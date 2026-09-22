@@ -20,8 +20,8 @@ Documents reference cases by `case_id` — never duplicate this data.
 
 | case_id | court | case_no | caption | judge | type | status |
 |---------|-------|---------|---------|-------|------|--------|
-| CIV-BANKS | Ingham 30th Circuit | 2026-4349-CZ | Mok v. Banks et al. | Stokes | Civil — UPL/Fraud | No answer. Default deadline Oct 6. |
-| CIV-SMITHS | Ingham 30th Circuit | 2026-4301-CZ | Mok v. Smith et al. | Stokes | Civil — Damages | No answer. Default deadline Oct 7. |
+| CIV-BANKS | Ingham 30th Circuit | 2026-4349-CZ | Mok v. Banks et al. | Stokes | Civil — UPL/Fraud | Defendants: Banks, Holland, Tracye Ellis (amended). No answer. Default deadline Oct 6. Long-term — Kevin not settling. |
+| CIV-SMITHS | Ingham 30th Circuit | 2026-4301-CZ | Mok v. Smith et al. | Stokes | Civil — Damages | Defendants: 4 Smiths + Banks (amended in). No answer. Default deadline Oct 7. Resolves when custody resolves. |
 | PPO-SHAYLA | Ingham 30th Circuit | 26-0000004432-PP | Mitchell v. Shayla Smith | Koenig | PPO — Domestic | STRONGEST. Reasonable cause found. Hearing Sep 29. |
 | PPO-MARQUITA | Ingham 30th Circuit | 26-0000004433-PH | Mitchell v. Marquita Smith | Koenig | PPO — Stalking | Hearing Sep 29. |
 | PPO-SIMONE | Ingham 30th Circuit | 26-0000004434-PH | Mitchell v. Simone Smith | Koenig | PPO — Stalking | Hearing Sep 29. |
@@ -29,7 +29,7 @@ Documents reference cases by `case_id` — never duplicate this data.
 | PPO-LEON | Ingham 30th Circuit | 26-0000004436-PH | Mitchell v. Leon Smith | Koenig | PPO — Stalking | Leon text: "see you in court." Hearing Sep 29. |
 | PPO-KEVIN | Ingham 30th Circuit | 26-0000004437-PH | Mok v. Banks | Koenig | PPO — Stalking | Kevin's PPO. Hearing Oct 20. |
 | CUSTODY | Wayne 3rd Circuit | 26-108221-DC | Smith v. Mitchell | Triplett | Custody/Domestic | CMC Oct 9. Venue transfer pending. |
-| PPO-WAYNE | Wayne 3rd Circuit | (pending) | Smith v. Mok | (pending) | PPO — Retaliatory | Shayla's retaliatory PPO against Kevin. Response due Sep 25. |
+| PPO-WAYNE | Wayne 3rd Circuit | (pending) | Smith v. Mok | (pending) | PPO — Retaliatory | Shayla's retaliatory PPO against Kevin. Filed but NOT SERVED — Kevin notified of filing only. No deadline until served. Assume Shayla holding service vindictively. Kevin can appear whenever. |
 
 ---
 
@@ -39,12 +39,13 @@ Documents reference cases by `case_id` — never duplicate this data.
 |----------|------|------|-------|
 | KEVIN | Kevin Mok | Plaintiff (CIV); Witness+Expert (PPO, CUSTODY); Petitioner (PPO-KEVIN); Respondent (PPO-WAYNE) | CIV-BANKS, CIV-SMITHS, PPO-* (witness+expert+auth rep), CUSTODY (witness+expert), PPO-KEVIN (petitioner), PPO-WAYNE (respondent) |
 | DASEAN | DaSean Mitchell | Petitioner (PPO); Defendant/Counter-plaintiff (CUSTODY) | PPO-SHAYLA, PPO-MARQUITA, PPO-SIMONE, PPO-BANKS, PPO-LEON, CUSTODY |
-| BANKS | Brian Banks | Defendant (CIV-BANKS); Respondent (PPO-BANKS, PPO-KEVIN) | CIV-BANKS, PPO-BANKS, PPO-KEVIN |
+| BANKS | Brian Banks | Defendant (CIV-BANKS, CIV-SMITHS — amended in); Respondent (PPO-BANKS, PPO-KEVIN) | CIV-BANKS, CIV-SMITHS, PPO-BANKS, PPO-KEVIN |
 | SHAYLA | Shayla Smith | Defendant (CIV-SMITHS); Respondent (PPO-SHAYLA); Plaintiff (CUSTODY, PPO-WAYNE) | CIV-SMITHS, PPO-SHAYLA, CUSTODY, PPO-WAYNE |
 | LEON | Leon Smith | Defendant (CIV-SMITHS); Respondent (PPO-LEON) | CIV-SMITHS, PPO-LEON |
 | MARQUITA | Marquita Smith | Defendant (CIV-SMITHS); Respondent (PPO-MARQUITA) | CIV-SMITHS, PPO-MARQUITA |
 | SIMONE | Simone Smith | Defendant (CIV-SMITHS); Respondent (PPO-SIMONE) | CIV-SMITHS, PPO-SIMONE |
 | HOLLAND | Joseph Holland Jr. | Defendant (CIV-BANKS) | CIV-BANKS |
+| ELLIS | Tracye Ellis | Defendant (CIV-BANKS — amended in) | CIV-BANKS |
 
 ## KEVIN-DASEAN RELATIONSHIP
 
@@ -105,16 +106,19 @@ Documents reference cases by `case_id` — never duplicate this data.
 
 | date | event | cases | docs |
 |------|-------|-------|------|
-| Sep 25 (Fri) | FILE: Alt service motions + service affidavits + cross-refs | CIV-BANKS, CIV-SMITHS, PPO-* | MOTION_ALT_SERVICE_BANKS_SEP21, MOTION_ALTERNATIVE_SERVICE_SEP17, SERVICE_AFFIDAVIT_*_SEP25, CROSS_REFERENCE_NOTICE_SEP25 |
-| Sep 25 (Fri) | FILE: Kevin's Wayne PPO response | PPO-WAYNE | PPO_RESPONSE_SHAYLA_V_MOK_SEP19 |
-| Sep 26–28 | MAIL + POST: Notice and Demand letters | CIV-BANKS, CIV-SMITHS | NOTICE_AND_DEMAND_ALL_PARTIES_SEP22 |
-| Sep 29 (Tue) | HEARING: All 5 PPOs — Koenig, 1:30 PM | PPO-* | DECLARATION_KEVIN_MOK_WITNESS_EXPERT_SEP25 |
+| Sep 24 (Thu) | SEND: Election notification packets (8 targets) | — | ELECTION_NOTIFICATION_PACKETS_SEP24 |
+| Sep 25 (Fri) | FILE @ Ingham: Alt service motions + service affidavits + cross-refs + declaration + nonappearance | CIV-BANKS, CIV-SMITHS, PPO-* | ALT-SVC-BANKS, ALT-SVC-SMITHS, SVC-AFF-BANKS, SVC-AFF-SMITHS, XREF-NOTICE, CERT-MAIL, DECL-KEVIN, NONAPPEAR |
+| Sep 26 (Sat) | MAIL: Demand letters to Smiths (4301) + Banks (4349) | CIV-BANKS, CIV-SMITHS | DEMAND_LETTER_SMITHS_SEP19, DEMAND_LETTER_BANKS_SEP19 |
+| Sep 26–28 | MAIL + POST: Notice and Demand to all parties | CIV-BANKS, CIV-SMITHS | NOTICE_AND_DEMAND_ALL_PARTIES_SEP22 |
+| Sep 29 (Tue) | HEARING: All 5 PPOs — Koenig, 1:30 PM | PPO-* | DECL-KEVIN, NONAPPEAR |
 | Sep 30 (Wed) | DUE: DaSean response to Shayla emergency motion | CUSTODY | (pending) |
+| After hearing | SEND: Credibility notices (MSU Law, Walden, Morse, Pahara, NCC) — LAST ROUND | — | CREDIBILITY_NOTICES_SEP21 |
 | Oct 6 (Tue) | REQUEST: Clerk Entry of Default — Banks | CIV-BANKS | DEFAULT_JUDGMENT_MOTION_4349_BANKS |
 | Oct 7 (Wed) | REQUEST: Clerk Entry of Default — Smiths | CIV-SMITHS | DEFAULT_JUDGMENT_MOTION_4301_SMITHS |
 | Oct 9 (Fri) | HEARING: Wayne CMC, Noon | CUSTODY | MOTION_CHANGE_VENUE_WAYNE_TO_INGHAM |
 | ~Oct 10 | MAIL: Banks Oct 20 PPO via alt service order | PPO-KEVIN | (pending) |
 | Oct 20 (Tue) | HEARING: Kevin PPO v. Banks — Round 2 | PPO-KEVIN | (pending) |
+| WATCH | Wayne PPO (Shayla v. Kevin) — filed but NOT SERVED. No deadline until served. | PPO-WAYNE | PPO_RESPONSE_SHAYLA_V_MOK_SEP19 (ready when needed) |
 
 ---
 

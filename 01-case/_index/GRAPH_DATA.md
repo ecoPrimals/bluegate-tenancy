@@ -20,6 +20,7 @@ Organized by temporal epoch for the intelligence accumulation narrative.
 | PERKINS_TODD | Todd Perkins | Enabler | 2026-08-15 | PACER/public records | Banks associate. Sports agent. Failed mayoral candidate. Municipal attorney. |
 | HUTCHINGS | Devin Hutchings | Enabler | 2026-08-20 | OSINT | Banks associate. CBC board. Former state rep. |
 | MORELAND | Lamar Moreland | Enabler | 2026-09-01 | AGC complaint | Commissioner. Protective of Banks network. |
+| ELLIS | Tracye Ellis | Defendant | 2026-09 | Amended complaint | Amended into CIV-BANKS (2026-4349-CZ). |
 
 ## ENTITIES
 
@@ -36,8 +37,8 @@ Organized by temporal epoch for the intelligence accumulation narrative.
 
 | id | case_no | court | caption | judge | filed | type |
 |----|---------|-------|---------|-------|-------|------|
-| CIV-BANKS | 2026-4349-CZ | Ingham 30th | Mok v. Banks et al. | Stokes | ~Aug 2026 | Civil |
-| CIV-SMITHS | 2026-4301-CZ | Ingham 30th | Mok v. Smith et al. | Stokes | ~Aug 2026 | Civil |
+| CIV-BANKS | 2026-4349-CZ | Ingham 30th | Mok v. Banks et al. | Stokes | ~Aug 2026 | Civil — Defendants: Banks + Holland + Tracye Ellis (amended). Long-term. |
+| CIV-SMITHS | 2026-4301-CZ | Ingham 30th | Mok v. Smith et al. | Stokes | ~Aug 2026 | Civil — Defendants: 4 Smiths + Banks (amended in). Resolves w/ custody. |
 | PPO-SHAYLA | 26-0000004432-PP | Ingham 30th | Mitchell v. Shayla | Koenig | ~Aug 2026 | PPO-Domestic |
 | PPO-MARQUITA | 26-0000004433-PH | Ingham 30th | Mitchell v. Marquita | Koenig | ~Aug 2026 | PPO-Stalking |
 | PPO-SIMONE | 26-0000004434-PH | Ingham 30th | Mitchell v. Simone | Koenig | ~Aug 2026 | PPO-Stalking |
@@ -104,15 +105,18 @@ What we knew about Banks, and when:
 ## EDGES (relationships)
 
 ```
-# Banks → Cases
-BANKS --[party_to: defendant]--> CIV-BANKS
+# Banks → Cases (Banks is defendant in BOTH civil cases)
+BANKS --[party_to: defendant]--> CIV-BANKS       # Original filing
+BANKS --[party_to: defendant]--> CIV-SMITHS      # AMENDED IN — Banks is in both civil cases
 BANKS --[party_to: respondent]--> PPO-BANKS
 BANKS --[party_to: respondent]--> PPO-KEVIN
 BANKS --[controls]--> PCA
 BANKS --[controls]--> PURPOSE_FOUND
 BANKS --[controls]--> PURPOSE_GROUP
 BANKS --[controls]--> BANKS_STRATEGY
-HOLLAND --[employed_by: finance]--> PCA  (direction: HOLLAND employed_by BANKS/PCA)
+HOLLAND --[party_to: defendant]--> CIV-BANKS     # Amended in
+HOLLAND --[employed_by: finance]--> PCA           # HOLLAND employed_by BANKS/PCA
+ELLIS --[party_to: defendant]--> CIV-BANKS       # Tracye Ellis — amended in
 
 # Smiths → Cases
 SHAYLA --[party_to: defendant]--> CIV-SMITHS
