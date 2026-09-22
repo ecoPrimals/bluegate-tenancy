@@ -30,7 +30,7 @@ NOW COMES Plaintiff/Petitioner, appearing pro se, and respectfully moves this Co
 
 1. **Authorizing alternative service** on Respondent Brian Roderick Banks by any combination of: first-class mail, email, fax, text message, and/or posting at known addresses;
 
-2. **Deeming service already accomplished** on Respondent Banks effective as of September 18, 2026, the date on which service was attempted via seven (7) independent channels; and
+2. **Deeming service already accomplished** on Respondent Banks effective as of September 18, 2026, the date on which service was attempted via six (6) independent channels; and
 
 3. **Authorizing future service** on Respondent Banks by first-class mail or email to any known address, deemed effective on the date of sending.
 
@@ -62,9 +62,9 @@ For Personal Protection Orders, MCR 3.705(A)(2) provides that service may be mad
 
 4. Respondent's refusal to identify counsel while claiming legal credentials creates an impossible service paradox: if he is represented, he will not say by whom; if he is not represented, his public "J.D." claim is itself a violation under MCL 600.916.
 
-### B. Seven-Channel Service Attempted September 18, 2026
+### B. Multi-Channel Service Attempted September 18, 2026
 
-5. On September 18, 2026, Plaintiff/Petitioner attempted service of the PPO Hearing Notice (Case No. 26-4435-PH) on Respondent Banks through **seven (7) independent channels simultaneously**:
+5. On September 18, 2026, Plaintiff/Petitioner attempted service of the PPO Hearing Notice (Case No. 26-4435-PH) on Respondent Banks through **six (6) independent channels simultaneously**:
 
 | # | Channel | Address/Method | Result |
 |---|---------|---------------|--------|
@@ -74,9 +74,8 @@ For Personal Protection Orders, MCR 3.705(A)(2) provides that service may be mad
 | 4 | **Fax — MacDowell** | 313-494-8142 | Transmitted. |
 | 5 | **Fax — PCA** | 313-767-3108 | Transmitted. |
 | 6 | **Email** | info@macdowellprep.com (CC: tramsey@macdowellprep.com) | Sent with PDF attachment. No bounce. |
-| 7 | **LinkedIn Direct Message** | linkedin.com/in/brian-banks-j-d-ph-d-1a1357335 | Sent with hearing details. |
 
-6. **Despite service via seven (7) independent channels spanning mail, fax, email, and social media, Respondent Banks has made no contact, filed no response, and identified no counsel in any Ingham County proceeding.**
+6. **Despite service via six (6) independent channels spanning mail, fax, and email, Respondent Banks has made no contact, filed no response, and identified no counsel in any Ingham County proceeding.**
 
 ### C. Prior Personal Service Attempted and Failed
 
@@ -127,7 +126,7 @@ For Personal Protection Orders, MCR 3.705(A)(2) provides that service may be mad
 
 ### A. Deem September 18, 2026 Service Effective (PPO — 26-4435-PH)
 
-Petitioner respectfully requests that the Court find that service of the PPO Hearing Notice on Respondent Banks was **effectively accomplished on September 18, 2026** via seven (7) independent channels, and that the hearing may proceed as scheduled on **September 29, 2026 at 1:30 PM**.
+Petitioner respectfully requests that the Court find that service of the PPO Hearing Notice on Respondent Banks was **effectively accomplished on September 18, 2026** via six (6) independent channels, and that the hearing may proceed as scheduled on **September 29, 2026 at 1:30 PM**.
 
 ### B. Authorize Alternative Service Going Forward (All Cases)
 
@@ -156,7 +155,7 @@ All service accomplished by the alternative methods described above shall be **d
 
 ## IV. CONCLUSION
 
-Plaintiff has attempted service on Respondent Banks via **seven (7) independent channels** spanning certified mail, first-class mail, fax, email, and social media. Certified mail was returned unclaimed. The respondent has never identified counsel despite claiming a law degree. He has not responded to written demands. He has filed a retaliatory police report. He has not appeared in any Ingham County proceeding.
+Plaintiff has attempted service on Respondent Banks via **six (6) independent channels** spanning certified mail, first-class mail, fax, and email. Certified mail was returned unclaimed. The respondent has never identified counsel despite claiming a law degree. He has not responded to written demands. He has filed a retaliatory police report. He has not appeared in any Ingham County proceeding.
 
 MCR 2.105(J) exists precisely for respondents who use evasion as a litigation strategy. The methods requested here are not only "reasonably calculated to give the defendant actual notice" — they have already given actual notice, which the Respondent has chosen to ignore.
 
@@ -186,7 +185,7 @@ Date: September __, 2026
 | B | PPO service email to info@macdowellprep.com (Sep 18, 2026) — no bounce | Sent folder screenshot |
 | C | Fax transmission confirmations — MacDowell and PCA (Sep 18, 2026) | FaxZero confirmations |
 | D | Cease and Desist letter (Sep 10, 2026) — demanding counsel identification | Plaintiff's records |
-| E | LinkedIn DM screenshot (Sep 18, 2026) | LinkedIn screenshot |
+| E | Banks LinkedIn profile — "Brian Banks, J.D., Ph.D." credential fraud evidence (24 screenshots) | `02-evidence/banks-linkedin/` |
 | F | Process server invoices ($1,000+) | ABC Legal / Plaintiff's records |
 | G | USPS OIG Complaint #174517, #202990, #208322 — confirmations | OIG correspondence |
 | H | State Bar of Michigan search — "Brian Banks" — zero results | zeekbeek.com/SBM screenshot |
@@ -204,7 +203,7 @@ Date: September __, 2026
 
 Case Nos.: 2026-4349-CZ; 26-0000004435-PH
 
-The Court, having considered Plaintiff/Petitioner's Motion for Alternative Service, the attached exhibits documenting seven (7) independent channels of service attempted on September 18, 2026, and being otherwise fully informed:
+The Court, having considered Plaintiff/Petitioner's Motion for Alternative Service, the attached exhibits documenting six (6) independent channels of service attempted on September 18, 2026, and being otherwise fully informed:
 
 **IT IS HEREBY ORDERED:**
 

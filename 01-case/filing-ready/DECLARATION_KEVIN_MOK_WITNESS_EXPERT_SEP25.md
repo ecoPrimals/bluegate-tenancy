@@ -121,9 +121,9 @@ I, Kevin Mok, declare under penalty of perjury pursuant to 28 U.S.C. § 1746 and
 
 ### E. Banks' Pattern of Evasion
 
-17. On September 10, 2026, I sent a detailed Cease and Desist letter to Banks demanding he identify legal counsel. As of September 25, 2026 — forty-five days later — he has never responded.
+17. On September 10, 2026, I sent a detailed Cease and Desist letter to Banks demanding he identify legal counsel. As of the date of this declaration — over two weeks later — he has never responded.
 
-18. On September 18, 2026, I attempted service on Banks via seven independent channels: certified restricted delivery mail, first-class mail (two locations), fax (two numbers), email, and LinkedIn direct message. He has responded to none.
+18. On September 18, 2026, I attempted service on Banks via six independent channels: certified restricted delivery mail, first-class mail (two locations), fax (two numbers), and email. He has responded to none.
 
 19. On September 21, 2026, I delivered a 243-page federal RICO referral naming Banks to nine federal and state law enforcement agencies. Despite notification through multiple agencies, Banks has made no contact.
 
@@ -197,7 +197,7 @@ Lansing, MI 48910
 (586) 453-7233
 mokkevin@msu.edu
 
-Dated: September 25, 2026
+Dated: September ___, 2026
 
 I declare under penalty of perjury under the laws of the State of Michigan and the United States of America that the foregoing is true and correct.
 

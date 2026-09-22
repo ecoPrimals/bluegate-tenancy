@@ -41,7 +41,7 @@ I, Kevin Mok, declare under penalty of perjury pursuant to MCR 2.114(C) and 28 U
 
 ### 2. SEVEN-CHANNEL SERVICE — SEPTEMBER 18, 2026
 
-2. On September 18, 2026, I attempted service of the PPO Hearing Notice (Form CC 381) on Respondent Brian Roderick Banks through **seven (7) independent channels simultaneously**:
+2. On September 18, 2026, I attempted service of the PPO Hearing Notice (Form CC 381) on Respondent Brian Roderick Banks through **six (6) independent channels simultaneously**:
 
 | # | Channel | Address / Method | Result |
 |---|---------|-----------------|--------|
@@ -51,11 +51,10 @@ I, Kevin Mok, declare under penalty of perjury pursuant to MCR 2.114(C) and 28 U
 | 4 | **Fax — MacDowell** | 313-494-8142 | Transmitted Sep 18. FaxZero confirmation received. |
 | 5 | **Fax — Purpose Charter Academy** | 313-767-3108 | Transmitted Sep 18. FaxZero confirmation received. |
 | 6 | **Email** | info@macdowellprep.com (CC: tramsey@macdowellprep.com) | Sent Sep 18 with PDF attachment of hearing notice. No bounce-back received. |
-| 7 | **LinkedIn Direct Message** | linkedin.com/in/brian-banks-j-d-ph-d-1a1357335 | Sent Sep 18 with hearing date, time, location, and case number. |
 
 3. Each communication included the case number (26-4435-PH), hearing date (September 29, 2026), time (1:30 PM), location (313 W. Kalamazoo St., Lansing, MI 48933, Courtroom #4), judge (Hon. Carol N. Koenig), and a demand that Respondent identify legal counsel if represented.
 
-4. Copies of all confirmations (USPS tracking printout, FaxZero transmission confirmations, sent-folder email screenshot, LinkedIn DM screenshot) are attached as **Exhibit 1** to this Affidavit.
+4. Copies of all confirmations (USPS tracking printout, FaxZero transmission confirmations, sent-folder email screenshot) are attached as **Exhibit 1** to this Affidavit.
 
 ---
 
@@ -79,7 +78,7 @@ I, Kevin Mok, declare under penalty of perjury pursuant to MCR 2.114(C) and 28 U
 
 ### 5. RESPONDENT'S PATTERN OF EVASION
 
-9. Despite service via seven (7) independent channels, Respondent Banks has:
+9. Despite service via six (6) independent channels, Respondent Banks has:
    - Filed **no response** in any Ingham County proceeding
    - Identified **no legal counsel** despite claiming to hold a Juris Doctor degree
    - Made **no contact** with Petitioner, Petitioner's family, or this Court
@@ -120,7 +119,7 @@ I, Kevin Mok, declare under penalty of perjury pursuant to MCR 2.114(C) and 28 U
 
 17. I respectfully request that the Court:
 
-   a. Find that service of the PPO Hearing Notice on Respondent Banks was **effectively accomplished on September 18, 2026** via seven (7) independent channels;
+   a. Find that service of the PPO Hearing Notice on Respondent Banks was **effectively accomplished on September 18, 2026** via six (6) independent channels;
 
    b. **Proceed with the hearing as scheduled on September 29, 2026 at 1:30 PM** — Respondent has had eleven (11) days of notice across seven channels. His refusal to acknowledge service should not delay proceedings that protect minor children;
 
@@ -165,11 +164,11 @@ My commission expires: ________________
 
 | Ex. | Description |
 |-----|-------------|
-| 1 | Service confirmation package: USPS tracking #9589071052703836640973 printout; FaxZero transmission confirmations (x2); email sent-folder screenshot; LinkedIn DM screenshot |
+| 1 | Service confirmation package: USPS tracking #9589071052703836640973 printout; FaxZero transmission confirmations (x2); email sent-folder screenshot |
 | 2 | Cease and Desist letter (September 10, 2026) — demand for counsel identification |
 | 3 | Cross-Reference Notice to Case No. 2026-4349-CZ (master exhibit packet) |
 
 ---
 
-*Filed: September 25, 2026*
+*Filed: September ___, 2026*
 *PPO Hearing: September 29, 2026, 1:30 PM*

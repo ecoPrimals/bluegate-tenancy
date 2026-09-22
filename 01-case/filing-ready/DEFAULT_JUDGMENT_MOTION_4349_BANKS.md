@@ -38,7 +38,7 @@ Defendant Brian Roderick Banks pursuant to MCR 2.603. In support:
    - [date] via [method] at [address]
    - Supplemental service blast Sep 18, 2026: certified mail (1968
      Severn Rd, GPW; 21456 Newcastle Rd, Harper Woods); first-class
-     mail (PCA, MacDowell); fax ×2; email; LinkedIn DM.
+     mail (PCA, MacDowell); fax ×2; email.
 
 4. 21 days elapsed. No answer, motion, or responsive pleading.
    No counsel has appeared.

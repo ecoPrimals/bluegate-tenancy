@@ -1,7 +1,7 @@
 # NOTICE OF ANTICIPATED NON-APPEARANCE OF RESPONDENTS
 # AND SUPPLEMENTAL EVIDENCE IN SUPPORT OF PPO PETITIONS
 # Filed in All 5 PPO Cases — 30th Judicial Circuit (Ingham County)
-# September 25, 2026
+# September ___, 2026
 
 ---
 
@@ -37,7 +37,7 @@ Kevin Mok, appearing as witness and authorized representative for Petitioner DaS
 
    c. **Seven evictions (2012–2017):** During his legislative career, Banks was evicted seven times with $47,809.84 in civil judgments — a pattern of non-payment and non-compliance with court obligations. (Source: Washington Examiner, court records)
 
-   d. **Current proceedings:** Despite service via **seven (7) independent channels** on September 18, 2026, and a Cease and Desist letter demanding identification of counsel on September 10, 2026, Respondent Banks has:
+   d. **Current proceedings:** Despite service via **six (6) independent channels** on September 18, 2026, and a Cease and Desist letter demanding identification of counsel on September 10, 2026, Respondent Banks has:
       - Filed no response in any Ingham County proceeding
       - Identified no legal counsel (despite claiming a J.D. he does not hold)
       - Made no contact with Petitioner, Plaintiff, or this Court
@@ -129,7 +129,7 @@ Lansing, MI 48910
 (586) 453-7233
 mokkevin@msu.edu
 
-Date: September 25, 2026
+Date: September ___, 2026
 
 ---
 

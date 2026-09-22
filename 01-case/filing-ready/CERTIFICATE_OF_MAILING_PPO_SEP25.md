@@ -1,6 +1,6 @@
 # CERTIFICATE OF MAILING — PPO HEARING NOTICES
 # All 5 PPO Cases — 30th Judicial Circuit (Ingham County)
-# September 25, 2026
+# September ___, 2026
 
 ---
 
@@ -26,7 +26,6 @@ I, Kevin Mok, hereby certify that on **September 18, 2026**, I caused a true and
 | Fax | 313-494-8142 (MacDowell) | Sep 18, 2026 | FaxZero confirmation |
 | Fax | 313-767-3108 (PCA) | Sep 18, 2026 | FaxZero confirmation |
 | Email | info@macdowellprep.com (CC: tramsey@macdowellprep.com) | Sep 18, 2026 | No bounce-back |
-| LinkedIn DM | linkedin.com/in/brian-banks-j-d-ph-d-1a1357335 | Sep 18, 2026 | Sent — screenshot saved |
 
 **Response from Respondent Banks:** NONE.
 
@@ -104,7 +103,7 @@ Lansing, MI 48910
 (586) 453-7233
 mokkevin@msu.edu
 
-Date: September 25, 2026
+Date: September ___, 2026
 
 ---
 
@@ -118,6 +117,6 @@ File the following with this Certificate:
 | B | USPS Tracking #9589071052703836640973 printout (Banks) |
 | C | FaxZero transmission confirmations (x2 — MacDowell, PCA) |
 | D | Email sent-folder screenshot (info@macdowellprep.com) |
-| E | LinkedIn DM screenshot (Banks) |
+| E | Banks LinkedIn profile — credential fraud evidence (24 screenshots) |
 | F | Text message screenshots: Mok ↔ Leon Smith (Sep 16-17) — "see you in court" |
 | G | Cross-Reference Notice to Cases 2026-4349-CZ and 2026-4301-CZ |

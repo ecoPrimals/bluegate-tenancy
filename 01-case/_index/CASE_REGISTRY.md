@@ -106,18 +106,21 @@ Documents reference cases by `case_id` — never duplicate this data.
 
 | date | event | cases | docs |
 |------|-------|-------|------|
+| **Sep 23 (Wed)** | **FILE @ Ingham: Alt service motions + service affidavits + cross-refs + declaration + nonappearance** | CIV-BANKS, CIV-SMITHS, PPO-* | ALT-SVC-BANKS, ALT-SVC-SMITHS, SVC-AFF-BANKS, SVC-AFF-SMITHS, XREF-NOTICE, CERT-MAIL, DECL-KEVIN, NONAPPEAR |
+| Sep 23 (Wed) | MAIL copies to parties (Banks ×3, Smiths ×4) + email/fax Banks | CIV-BANKS, CIV-SMITHS, PPO-* | — |
 | Sep 24 (Thu) | SEND: Election notification packets (8 targets) | — | ELECTION_NOTIFICATION_PACKETS_SEP24 |
-| Sep 25 (Fri) | FILE @ Ingham: Alt service motions + service affidavits + cross-refs + declaration + nonappearance | CIV-BANKS, CIV-SMITHS, PPO-* | ALT-SVC-BANKS, ALT-SVC-SMITHS, SVC-AFF-BANKS, SVC-AFF-SMITHS, XREF-NOTICE, CERT-MAIL, DECL-KEVIN, NONAPPEAR |
 | Sep 26 (Sat) | MAIL: Demand letters to Smiths (4301) + Banks (4349) | CIV-BANKS, CIV-SMITHS | DEMAND_LETTER_SMITHS_SEP19, DEMAND_LETTER_BANKS_SEP19 |
 | Sep 26–28 | MAIL + POST: Notice and Demand to all parties | CIV-BANKS, CIV-SMITHS | NOTICE_AND_DEMAND_ALL_PARTIES_SEP22 |
-| Sep 29 (Tue) | HEARING: All 5 PPOs — Koenig, 1:30 PM | PPO-* | DECL-KEVIN, NONAPPEAR |
-| Sep 30 (Wed) | DUE: DaSean response to Shayla emergency motion | CUSTODY | (pending) |
+| **Sep 29 (Mon)** | **HEARING: All 5 PPOs — Koenig, 1:30 PM** | PPO-* | DECL-KEVIN, NONAPPEAR |
+| Sep 30 (Tue) | DUE: DaSean response to Shayla emergency motion | CUSTODY | (pending — may be moot after Sep 15 denial) |
 | After hearing | SEND: Credibility notices (MSU Law, Walden, Morse, Pahara, NCC) — LAST ROUND | — | CREDIBILITY_NOTICES_SEP21 |
-| Oct 6 (Tue) | REQUEST: Clerk Entry of Default — Banks | CIV-BANKS | DEFAULT_JUDGMENT_MOTION_4349_BANKS |
-| Oct 7 (Wed) | REQUEST: Clerk Entry of Default — Smiths | CIV-SMITHS | DEFAULT_JUDGMENT_MOTION_4301_SMITHS |
-| Oct 9 (Fri) | HEARING: Wayne CMC, Noon | CUSTODY | MOTION_CHANGE_VENUE_WAYNE_TO_INGHAM |
+| Oct 6 (Mon) | REQUEST: Clerk Entry of Default — Banks | CIV-BANKS | DEFAULT_JUDGMENT_MOTION_4349_BANKS |
+| **Oct 7 (Tue) 11:15 AM** | **FOC HEARING — Referee Biggar, Wayne** — Pre-Judgment Custody ×2 (both parties). DaSean brings Ring tape + PPO results + PCA evidence. Biggar sees full file incl. GAL motion. | CUSTODY | DASEAN_FOC_PREP (draft) |
+| Oct 7 (Tue) | REQUEST: Clerk Entry of Default — Smiths | CIV-SMITHS | DEFAULT_JUDGMENT_MOTION_4301_SMITHS |
+| **Oct 9 (Thu) 12:00 PM Zoom** | **CMC + MOTION HEARING — Triplett, Wayne** — Triplett has Biggar's recommendation. Rules on standing motions: GAL, venue transfer, custody. | CUSTODY | VENUE-XFER, GAL follow-up |
 | ~Oct 10 | MAIL: Banks Oct 20 PPO via alt service order | PPO-KEVIN | (pending) |
 | Oct 20 (Tue) | HEARING: Kevin PPO v. Banks — Round 2 | PPO-KEVIN | (pending) |
+| Nov 3 (Tue) | ELECTION DAY — Miller + Aliyah Sabree on ballot | — | ELECTION_NOTIFICATION_PACKETS_SEP24 |
 | WATCH | Wayne PPO (Shayla v. Kevin) — filed but NOT SERVED. No deadline until served. | PPO-WAYNE | PPO_RESPONSE_SHAYLA_V_MOK_SEP19 (ready when needed) |
 
 ---
@@ -128,14 +131,14 @@ Active documents only. Fossilized docs are in `fossilRecord/` with their epoch R
 
 | doc_id | filename | location | cases | status |
 |--------|----------|----------|-------|--------|
-| ALT-SVC-BANKS | MOTION_ALT_SERVICE_BANKS_SEP21.md | filing-ready | CIV-BANKS | file Sep 25 |
-| ALT-SVC-SMITHS | MOTION_ALTERNATIVE_SERVICE_SEP17.md | filing-ready | CIV-SMITHS | file Sep 25 |
-| SVC-AFF-BANKS | SERVICE_AFFIDAVIT_BANKS_PPO_SEP25.md | filing-ready | PPO-BANKS | file Sep 25 |
-| SVC-AFF-SMITHS | SERVICE_AFFIDAVIT_SMITH_PPOS_SEP25.md | filing-ready | PPO-SHAYLA, PPO-MARQUITA, PPO-SIMONE, PPO-LEON | file Sep 25 |
-| XREF-NOTICE | CROSS_REFERENCE_NOTICE_SEP25.md | filing-ready | ALL | file Sep 25 |
-| CERT-MAIL | CERTIFICATE_OF_MAILING_PPO_SEP25.md | filing-ready | PPO-* | file Sep 25 |
-| DECL-KEVIN | DECLARATION_KEVIN_MOK_WITNESS_EXPERT_SEP25.md | filing-ready | PPO-*, CUSTODY | file Sep 25 / bring Sep 29 |
-| PPO-RESP | PPO_RESPONSE_SHAYLA_V_MOK_SEP19.md | filing-ready | PPO-WAYNE | file Sep 25 |
+| ALT-SVC-BANKS | MOTION_ALT_SERVICE_BANKS_SEP21.md | filing-ready | CIV-BANKS | file Sep 23 |
+| ALT-SVC-SMITHS | MOTION_ALTERNATIVE_SERVICE_SEP17.md | filing-ready | CIV-SMITHS | file Sep 23 |
+| SVC-AFF-BANKS | SERVICE_AFFIDAVIT_BANKS_PPO_SEP25.md | filing-ready | PPO-BANKS | file Sep 23 |
+| SVC-AFF-SMITHS | SERVICE_AFFIDAVIT_SMITH_PPOS_SEP25.md | filing-ready | PPO-SHAYLA, PPO-MARQUITA, PPO-SIMONE, PPO-LEON | file Sep 23 |
+| XREF-NOTICE | CROSS_REFERENCE_NOTICE_SEP25.md | filing-ready | ALL | file Sep 23 |
+| CERT-MAIL | CERTIFICATE_OF_MAILING_PPO_SEP25.md | filing-ready | PPO-* | file Sep 23 |
+| DECL-KEVIN | DECLARATION_KEVIN_MOK_WITNESS_EXPERT_SEP25.md | filing-ready | PPO-*, CUSTODY | file Sep 23 / bring Sep 29 |
+| PPO-RESP | PPO_RESPONSE_SHAYLA_V_MOK_SEP19.md | filing-ready | PPO-WAYNE | file when served |
 | DEFAULT-BANKS | DEFAULT_JUDGMENT_MOTION_4349_BANKS.md | filing-ready | CIV-BANKS | file Oct 6 |
 | DEFAULT-SMITHS | DEFAULT_JUDGMENT_MOTION_4301_SMITHS.md | filing-ready | CIV-SMITHS | file Oct 7 |
 | VENUE-XFER | MOTION_CHANGE_VENUE_WAYNE_TO_INGHAM.md | filing-ready | CUSTODY | file before Oct 9 |
@@ -159,4 +162,4 @@ Active documents only. Fossilized docs are in `fossilRecord/` with their epoch R
 | COVER-EMAIL | COVER_EMAIL_8AGENCY.md | filing-ready | — | agency cover |
 | BK-ATTY | BK_ATTORNEY_NOTICE_EMAIL.md | filing-ready | — | notice |
 | JOURNALIST | JOURNALIST_PACKET_SEP22.md | filing-ready | — | media |
-| NONAPPEAR | NOTICE_NONAPPEARANCE_SUPPLEMENTAL_SEP25.md | filing-ready | PPO-* | file Sep 25 — warns court of expected no-shows, cites Banks bench warrant history, attaches OIG + Ring + ROD evidence |
+| NONAPPEAR | NOTICE_NONAPPEARANCE_SUPPLEMENTAL_SEP25.md | filing-ready | PPO-* | file Sep 23 — warns court of expected no-shows, cites Banks bench warrant history, attaches OIG + Ring + ROD evidence |

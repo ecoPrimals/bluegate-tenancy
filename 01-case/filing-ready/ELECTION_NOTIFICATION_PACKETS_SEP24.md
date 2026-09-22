@@ -272,8 +272,8 @@ Kevin Mok
 | 4 | **LWV Michigan (Vote411)** | Web contact form + state email | **HIGH** — voter guide publisher | Thu Sep 24 |
 | 5 | **Bridge Detroit** | Web contact + editorial@ | MEDIUM — already publishing voter guide | Thu Sep 24 |
 | 6 | **WDET 101.9 FM** | Web contact | MEDIUM — published 2024 judicial guide | Thu Sep 24 |
-| 7 | **DPSCD Board** | Individual emails | MEDIUM — charter authorization accountability | Fri Sep 25 |
-| 8 | **Rep. McKinney** | Official .gov contact form | MEDIUM — campaign finance awareness | Fri Sep 25 |
+| 7 | **DPSCD Board** | Individual emails | MEDIUM — charter authorization accountability | Thu Sep 24 |
+| 8 | **Rep. McKinney** | Official .gov contact form | MEDIUM — campaign finance awareness | Thu Sep 24 |
 
 ---
 

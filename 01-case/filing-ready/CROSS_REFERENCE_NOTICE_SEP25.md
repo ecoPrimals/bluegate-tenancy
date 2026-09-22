@@ -1,6 +1,6 @@
 # NOTICE OF CROSS-REFERENCE TO RELATED PROCEEDINGS
 # Filed in Multiple Cases — 30th Judicial Circuit (Ingham County)
-# September 25, 2026
+# September ___, 2026
 
 ---
 
@@ -40,14 +40,14 @@ Plaintiff/Petitioner Kevin Mok, appearing pro se and on behalf of Petitioner DaS
 
 | Case No. | Caption | Judge | Contains |
 |----------|---------|-------|----------|
-| **2026-4349-CZ** | *Mok v. Banks et al.* | Hon. Stokes | **Master Exhibit Packet (Exhibits A-N)**: USPS tracking, fax confirmations, email confirmations, LinkedIn DM, Cease and Desist, process server invoices, USPS OIG complaints, State Bar search, GPW police report, RICO referral receipts, DPSCD OIG complaint, Banks CBC social media, Leon Smith text, DaSean PPO service docs |
+| **2026-4349-CZ** | *Mok v. Banks et al.* | Hon. Stokes | **Master Exhibit Packet (Exhibits A-N)**: USPS tracking, fax confirmations, email confirmations, Banks LinkedIn profile (credential fraud), Cease and Desist, process server invoices, USPS OIG complaints, State Bar search, DPD counter-report + assault evidence, RICO referral receipts, DPSCD OIG complaint, Banks CBC social media, Leon Smith texts, DaSean PPO service docs |
 | **2026-4301-CZ** | *Mok v. Smith et al.* | Hon. Stokes | **Smith-Specific Exhibits (A-I)**: USPS interception records, forged green cards, signature comparison, text exchange ("see you in court"), Macomb County ROD records (3 properties), Wayne County ROD records (Dresden QCD + mortgage), process server invoices, OIG complaints |
 
 ### WHAT IS INCORPORATED BY REFERENCE:
 
 Plaintiff/Petitioner incorporates by reference **all exhibits** filed in the above-captioned cases, including but not limited to:
 
-1. **Documentation of seven (7) independent channels of service** attempted on Respondent Brian Roderick Banks on September 18, 2026 — certified restricted delivery mail, first class mail (x2 locations), fax (x2 numbers), email, and LinkedIn direct message;
+1. **Documentation of six (6) independent channels of service** attempted on Respondent Brian Roderick Banks on September 18, 2026 — certified restricted delivery mail, first class mail (x2 locations), fax (x2 numbers), and email;
 
 2. **Documentation of service attempts on Respondents Smith** — certified restricted delivery mail (intercepted and forged August 21, 2026), first class mail, text message (admitted actual notice), and professional process server;
 
@@ -90,7 +90,7 @@ Lansing, MI 48910
 (586) 453-7233
 mokkevin@msu.edu
 
-Date: September 25, 2026
+Date: September ___, 2026
 
 ---
 
