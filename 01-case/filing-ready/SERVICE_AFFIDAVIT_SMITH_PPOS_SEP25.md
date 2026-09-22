@@ -26,9 +26,19 @@ I, Kevin Mok, being duly sworn, depose and state as follows:
 
 ---
 
-### 1. RELATIONSHIP TO PETITIONER
+### 1. STANDING AND ROLE
 
-1. I am the brother of Petitioner DaSean Mitchell. DaSean is the custodial father of Sahana (age 9) and Allanna (age 7). I am assisting DaSean in this and related proceedings. I am also the Plaintiff in related civil proceedings against Respondents in this Court: Case No. 26-000004301-DM (Mok v. Smith et al.).
+1. I appear in a **dual capacity** before this Court:
+
+   **a. As Plaintiff** in my own civil cases against these same Respondents:
+   - Case No. 26-000004301-DM, *Mok v. Smith et al.* (Hon. Stokes) — mail fraud, forgery, abuse of process, civil conspiracy, damages
+   - Case No. 26-000004349-CZ, *Mok v. Banks et al.* (Hon. Stokes) — UPL, fraud (Banks directed the Smiths' conduct)
+
+   Respondents retaliated against me for assisting DaSean: Leon intercepted and forged my certified mail, Shayla filed a retaliatory PPO against me in Wayne County and reported me on Facebook, and all four Respondents have refused to answer my civil complaints.
+
+   **b. As witness and authorized representative** for Petitioner DaSean Mitchell in these PPO cases. DaSean is my brother and the custodial father of Sahana (age 9) and Allanna (age 7). Leon assaulted DaSean on September 2, 2026 (Ring camera). Shayla removed the children without consent. The family unit has coordinated to obstruct DaSean's parental rights and evade legal process.
+
+2. The evidence of Respondents' evasion is **identical** across my civil cases and DaSean's PPOs — same respondents, same address, same mail fraud, same forged green cards. This Affidavit covers my firsthand knowledge of all service attempts.
 
 ---
 
@@ -132,10 +142,20 @@ I, Kevin Mok, being duly sworn, depose and state as follows:
 ### 7. REQUEST
 
 24. I respectfully request that the Court:
-   a. Find that all Respondents have **actual notice** of the September 29, 2026 hearing based on the totality of the evidence — certified mail (intercepted and forged), first class mail, text message admission, retaliatory filings, and professional process server attempts;
-   b. Proceed with all four hearings as scheduled on **September 29, 2026 at 1:30 PM**;
-   c. Note that the full evidentiary record is available in Cases No. 26-4301-DM and 26-4349-CZ, filed concurrently; and
-   d. Consider Leon Smith's text message — **"Will see you in court"** — as a direct admission of actual notice by a party to the litigation.
+
+   a. Find that all Respondents have **actual notice** of the September 29, 2026 hearing based on the totality of the evidence — certified mail (intercepted and forged by Leon Smith, a USPS employee), first class mail, text message admission, retaliatory filings in other courts, and professional process server attempts;
+
+   b. **Proceed with all four hearings as scheduled on September 29, 2026 at 1:30 PM** — Leon's text ("Will see you in court") is a direct admission of actual notice. Shayla's retaliatory filings in Wayne County prove she knows about these proceedings. The children's safety should not be held hostage to a family that forges postal documents;
+
+   c. **Authorize multi-channel alternative service going forward** — all future service on all four Respondents may be accomplished by any combination of first-class mail, text message, and email to any known address or number, **deemed effective on the date of sending, not the date of receipt.** Where a USPS employee intercepts and forges certified mail receipts, requiring proof of receipt is not just impractical — it makes a federal employee's criminal obstruction the standard for service. The interception itself is the proof of receipt;
+
+   d. **Apply family unit service** — service on any one adult Respondent at any known address constitutes effective notice to all Respondents, as they share the same stated address, act in concert, and have collectively participated in obstructing service;
+
+   e. Note that the full evidentiary record is available in Cases No. 26-4301-DM and 26-4349-CZ (both Hon. Stokes), filed concurrently;
+
+   f. Consider Leon Smith's text message — **"Will see you in court"** — as a direct admission of actual notice by a party to the litigation. A defendant who says "see you in court" cannot later claim he was not served;
+
+   g. Note that these Respondents are also parties in a related custody proceeding in Wayne County (26-108221-DC, Mitchell v. Smith, Hon. Triplett). A Motion to Change Venue to Ingham County is pending. This Court's existing jurisdiction over related civil and PPO matters — with the same parties, same evidence, and same evasion pattern — supports consolidation in Ingham.
 
 ---
 

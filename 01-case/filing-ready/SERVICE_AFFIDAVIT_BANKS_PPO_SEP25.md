@@ -23,9 +23,19 @@ I, Kevin Mok, being duly sworn, depose and state as follows:
 
 ---
 
-### 1. RELATIONSHIP TO PETITIONER
+### 1. STANDING AND ROLE
 
-1. I am the brother of Petitioner DaSean Mitchell. I am assisting DaSean, who is the custodial father of Sahana (age 9) and Allanna (age 7), in this and related proceedings. I am also the Plaintiff in related civil proceedings against Respondent Banks in this Court: Case No. 26-000004349-CZ (Mok v. Banks et al.).
+1. I appear in a **dual capacity** before this Court:
+
+   **a. As Plaintiff** in my own civil cases against Respondent Banks:
+   - Case No. 26-000004349-CZ, *Mok v. Banks et al.* (Hon. Stokes) — UPL, fraud, civil conspiracy
+   - Case No. 26-000004301-DM, *Mok v. Smith et al.* (Hon. Stokes) — damages, conspiracy
+   
+   Respondent Banks denied me access to Purpose Charter Academy, claimed to be "an attorney" (he is not — State Bar: zero results), and filed a retaliatory police report (GPW DPS #26-0909-0176). These are my direct claims.
+
+   **b. As witness and authorized representative** for Petitioner DaSean Mitchell in this PPO case. DaSean is my brother and the custodial father of Sahana (age 9) and Allanna (age 7). I met Respondent Banks at PCA when I accompanied DaSean to validate enrollment and contact information. Banks blocked me, told me he was "a lawyer," and subsequently filed a police report naming me.
+
+2. The evidence of Respondent Banks' evasion of service is **identical** across my civil cases and DaSean's PPO. The same respondent, at the same addresses, evading the same way. This Affidavit covers my firsthand knowledge of service attempts made by me across all proceedings.
 
 ---
 
@@ -109,9 +119,16 @@ I, Kevin Mok, being duly sworn, depose and state as follows:
 ### 8. REQUEST
 
 17. I respectfully request that the Court:
+
    a. Find that service of the PPO Hearing Notice on Respondent Banks was **effectively accomplished on September 18, 2026** via seven (7) independent channels;
-   b. Proceed with the hearing as scheduled on **September 29, 2026 at 1:30 PM**; and
-   c. Note that the full evidentiary record supporting service is available in Case No. 26-4349-CZ, filed concurrently.
+
+   b. **Proceed with the hearing as scheduled on September 29, 2026 at 1:30 PM** — Respondent has had eleven (11) days of notice across seven channels. His refusal to acknowledge service should not delay proceedings that protect minor children;
+
+   c. **Authorize multi-channel alternative service going forward** — all future service on Respondent Banks in this case may be accomplished by any combination of first-class mail, email, and fax to any known address, **deemed effective on the date of sending, not the date of receipt.** Respondent has demonstrated he will not accept certified mail, will not identify counsel, and will not acknowledge any communication. Requiring proof of receipt rewards the evasion this Court should remedy;
+
+   d. Note that the full evidentiary record supporting service is available in Case No. 26-4349-CZ (Mok v. Banks — Hon. Stokes), filed concurrently, and that a parallel Motion for Alternative Service with identical relief is pending in that case;
+
+   e. Note that Respondent Banks is also the subject of a related custody proceeding in Wayne County (26-108221-DC, Mitchell v. Smith, Hon. Triplett), where he exercised unauthorized practice of law on behalf of Respondent Shayla Smith. A Motion to Change Venue to Ingham County is pending in that case. This Court's familiarity with Respondent Banks' pattern of evasion and the overlapping parties supports consolidation of all related matters in Ingham County.
 
 ---
 
