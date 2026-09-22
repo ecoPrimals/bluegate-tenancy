@@ -102,7 +102,7 @@ For Personal Protection Orders, MCR 3.705(A)(2) provides that service may be mad
 
 12C. The evasion pattern extends to other parties in related proceedings. Certified mail to co-defendants in Case No. 2026-4301-CZ was intercepted by co-defendant Leon Smith, a United States Postal Service employee, who admitted actual notice via text message ("see you in court") but has filed no answer. USPS OIG complaints regarding mail interference are pending under Case Nos. #174517, #202990, and #208322. The parallel evasion by multiple defendants across multiple cases suggests coordination rather than coincidence.
 
-13. Respondent Banks filed a police report (Grosse Pointe Woods DPS #26-0909-0176) on or about September 9, 2026, naming Plaintiff — who was **not present at the location described** — apparently in retaliation for legitimate complaints.
+13. Respondent Banks filed a police report (Grosse Pointe Woods DPS #26-0909-0176) on or about September 9, 2026, falsely naming Plaintiff. Plaintiff went to PCA alone on August 29 on behalf of DaSean Mitchell (who had to work). Banks denied Plaintiff access, claiming to be "a lawyer." Mitchell later went to PCA separately to see his children. Banks then contacted Mitchell repeatedly — not about the children, but about Plaintiff's case — and filed the police report claiming Mitchell had brought Plaintiff as his "escort." **Plaintiff was not at the location described on the date described.** This was a retaliatory co-opting of Mitchell's separate visit.
 
 14. USPS Office of Inspector General complaints related to mail fraud by parties associated with Respondent Banks' network are pending under Case Nos. **#174517**, **#202990**, and **#208322**.
 

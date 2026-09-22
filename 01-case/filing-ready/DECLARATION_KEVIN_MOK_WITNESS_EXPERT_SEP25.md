@@ -43,7 +43,7 @@ I, Kevin Mok, declare under penalty of perjury pursuant to 28 U.S.C. § 1746 and
 ### B. I Am a Fact Witness
 
 2. I have **personal, firsthand knowledge** of the following events relevant to these proceedings:
-   - I was present at Purpose Charter Academy on or about August 29, 2026, when Brian Banks denied me access and told me he was "a lawyer." I went to PCA to validate enrollment and contact information on DaSean's behalf, as DaSean is the custodial father.
+   - I was present at Purpose Charter Academy on or about August 29, 2026, when Brian Banks denied me access and told me he was "a lawyer." I went to PCA **alone, on DaSean's behalf**, because DaSean had to work and could not go himself. DaSean is the custodial father. I went to validate enrollment and obtain contact information for his daughters.
    - I received the retaliatory police report Banks filed against me (GPW DPS #26-0909-0176, Sep 9, 2026). I was not at the location described.
    - I mailed six certified restricted delivery letters to the Smith family on August 18, 2026. Four were intercepted and their return receipts forged.
    - I received and documented Leon Smith's text messages, including "see you in court" (September 17, 2026).
@@ -85,9 +85,9 @@ I, Kevin Mok, declare under penalty of perjury pursuant to 28 U.S.C. § 1746 and
 
 ### A. The PCA Encounter — August 29, 2026
 
-5. On or about August 29, 2026, I accompanied DaSean to Purpose Charter Academy, 10101 E. Canfield St, Detroit, MI 48214, to validate enrollment and obtain contact information for his daughters.
+5. On or about August 29, 2026, I went **alone** to Purpose Charter Academy, 10101 E. Canfield St, Detroit, MI 48214, on DaSean's behalf. DaSean had to work and could not go himself. I went to validate enrollment and obtain contact information for his daughters.
 
-6. Brian Banks personally denied me access. He stated that he was "a lawyer" and that I could not speak with anyone at the school. This was my first interaction with Banks.
+6. Brian Banks personally denied me access. He stated that he was "a lawyer" and that I could not speak with anyone at the school. This was my first interaction with Banks. DaSean subsequently went to PCA separately to see his children. Banks then contacted DaSean repeatedly — not about DaSean's children, but about **my case against Banks**. Banks later filed a police report falsely claiming DaSean had brought me to the school as his "escort" — co-opting DaSean's separate visit to retaliate against me.
 
 7. Banks is not a lawyer. He has never been admitted to the Michigan State Bar or any state bar. The Michigan State Bar Attorney Directory returns **zero results** for "Brian Banks." He was denied admission on character and fitness grounds — consistent with his nine criminal convictions across five courts.
 
@@ -113,7 +113,7 @@ I, Kevin Mok, declare under penalty of perjury pursuant to 28 U.S.C. § 1746 and
 
 ### D. Banks' Retaliatory Police Report
 
-16. On September 9, 2026, Banks filed a police report with Grosse Pointe Woods DPS (#26-0909-0176) naming me. I was not at the location described. This report was retaliatory — filed in response to my legitimate investigation of a school where my nieces are enrolled.
+16. On September 9, 2026, Banks filed a police report with Grosse Pointe Woods DPS (#26-0909-0176) naming me. The report falsely claims DaSean brought me to PCA as his "escort." In fact, I went to PCA alone on August 29 while DaSean was at work. DaSean went separately on his own. Banks co-opted DaSean's visit to fabricate a narrative that I was present — I was not at the location described on the date described. This report was retaliatory, filed after I began investigating Banks' credentials and filing my civil case.
 
 ### E. Banks' Pattern of Evasion
 
