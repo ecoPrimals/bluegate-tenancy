@@ -24,7 +24,7 @@ carries a `first_known` timestamp — what we knew and when we knew it.
 | type | from → to | temporal | description |
 |------|-----------|----------|-------------|
 | `filed_in` | motion → case | filed_date | Motion filed in case |
-| `party_to` | person → case | start_date | Person is a party (role in edge data) |
+| `party_to` | person → case | start_date | Person is a party. Edge data: role (plaintiff, defendant, petitioner, respondent, witness, expert, auth_rep), pro_se (bool), appears_in_person (bool) |
 | `employed_by` | person → entity | start_date, end_date | Employment relationship |
 | `controls` | person → entity | start_date | Ownership or control |
 | `related_to` | case → case | discovered_date | Cases share parties or facts |
@@ -37,7 +37,9 @@ carries a `first_known` timestamp — what we knew and when we knew it.
 | `owns` | person → property | deed_date | Property ownership |
 | `resides_at` | person → property | start_date | Residence |
 | `convicted_of` | person → event | date, case_no | Criminal conviction |
-| `connected_to` | person → person | discovered_date, type | Relationship (family, business, criminal) |
+| `connected_to` | person → person | discovered_date, type | Relationship (family, business, criminal, veteran_brotherhood) |
+| `authorized_rep_for` | person → person | start_date, scope | Non-attorney authorized representative. Edge data: scope (filing, witness, expert), cases[], NOT_ATTORNEY=true |
+| `assigned_to` | judge → case | assignment_date | Judge assigned to case |
 
 ## TEMPORAL LAYER
 

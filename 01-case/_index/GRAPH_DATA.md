@@ -126,18 +126,29 @@ MARQUITA --[party_to: respondent]--> PPO-MARQUITA
 SIMONE --[party_to: defendant]--> CIV-SMITHS
 SIMONE --[party_to: respondent]--> PPO-SIMONE
 
-# Kevin/DaSean → Cases
-KEVIN --[party_to: plaintiff]--> CIV-BANKS
-KEVIN --[party_to: plaintiff]--> CIV-SMITHS
-KEVIN --[party_to: witness+expert]--> PPO-* (all)
-KEVIN --[party_to: petitioner]--> PPO-KEVIN
-KEVIN --[party_to: respondent]--> PPO-WAYNE
-DASEAN --[party_to: petitioner]--> PPO-SHAYLA
+# Kevin ↔ DaSean (relationship)
+KEVIN --[connected_to: veteran_brotherhood]--> DASEAN  # Best friends, fellow Army veterans. NOT biological brothers.
+KEVIN --[authorized_rep_for]--> DASEAN                 # Kevin files PPO paperwork on DaSean's behalf. NOT attorney.
+
+# Kevin → Cases (typed roles)
+KEVIN --[party_to: plaintiff, pro_se]--> CIV-BANKS         # Kevin's own case. Files and appears.
+KEVIN --[party_to: plaintiff, pro_se]--> CIV-SMITHS        # Kevin's own case. Files and appears.
+KEVIN --[party_to: auth_rep+witness+expert]--> PPO-SHAYLA   # Files for DaSean; testifies as fact+expert witness.
+KEVIN --[party_to: auth_rep+witness+expert]--> PPO-MARQUITA
+KEVIN --[party_to: auth_rep+witness+expert]--> PPO-SIMONE
+KEVIN --[party_to: auth_rep+witness+expert]--> PPO-BANKS
+KEVIN --[party_to: auth_rep+witness+expert]--> PPO-LEON
+KEVIN --[party_to: petitioner, pro_se]--> PPO-KEVIN         # Kevin's own PPO against Banks.
+KEVIN --[party_to: respondent, pro_se]--> PPO-WAYNE         # Defending Shayla's retaliatory PPO.
+KEVIN --[party_to: witness+expert]--> CUSTODY               # Non-party witness in Wayne.
+
+# DaSean → Cases (typed roles)
+DASEAN --[party_to: petitioner]--> PPO-SHAYLA       # DaSean's PPOs. Appears in person; Kevin handles filings.
 DASEAN --[party_to: petitioner]--> PPO-MARQUITA
 DASEAN --[party_to: petitioner]--> PPO-SIMONE
 DASEAN --[party_to: petitioner]--> PPO-BANKS
 DASEAN --[party_to: petitioner]--> PPO-LEON
-DASEAN --[party_to: counter-plaintiff]--> CUSTODY
+DASEAN --[party_to: counter-plaintiff]--> CUSTODY   # Wayne. Constraint: works; commutes Lansing↔Detroit.
 
 # Cross-case relationships
 CIV-BANKS --[related_to]--> CIV-SMITHS     # Same network, same judge

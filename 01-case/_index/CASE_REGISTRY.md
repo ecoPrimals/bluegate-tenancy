@@ -37,7 +37,7 @@ Documents reference cases by `case_id` — never duplicate this data.
 
 | party_id | name | role | cases |
 |----------|------|------|-------|
-| KEVIN | Kevin Mok | Plaintiff (CIV); Witness+Expert (PPO, CUSTODY) | CIV-BANKS, CIV-SMITHS, PPO-* (witness), CUSTODY (witness), PPO-KEVIN (petitioner), PPO-WAYNE (respondent) |
+| KEVIN | Kevin Mok | Plaintiff (CIV); Witness+Expert (PPO, CUSTODY); Petitioner (PPO-KEVIN); Respondent (PPO-WAYNE) | CIV-BANKS, CIV-SMITHS, PPO-* (witness+expert+auth rep), CUSTODY (witness+expert), PPO-KEVIN (petitioner), PPO-WAYNE (respondent) |
 | DASEAN | DaSean Mitchell | Petitioner (PPO); Defendant/Counter-plaintiff (CUSTODY) | PPO-SHAYLA, PPO-MARQUITA, PPO-SIMONE, PPO-BANKS, PPO-LEON, CUSTODY |
 | BANKS | Brian Banks | Defendant (CIV-BANKS); Respondent (PPO-BANKS, PPO-KEVIN) | CIV-BANKS, PPO-BANKS, PPO-KEVIN |
 | SHAYLA | Shayla Smith | Defendant (CIV-SMITHS); Respondent (PPO-SHAYLA); Plaintiff (CUSTODY, PPO-WAYNE) | CIV-SMITHS, PPO-SHAYLA, CUSTODY, PPO-WAYNE |
@@ -45,6 +45,49 @@ Documents reference cases by `case_id` — never duplicate this data.
 | MARQUITA | Marquita Smith | Defendant (CIV-SMITHS); Respondent (PPO-MARQUITA) | CIV-SMITHS, PPO-MARQUITA |
 | SIMONE | Simone Smith | Defendant (CIV-SMITHS); Respondent (PPO-SIMONE) | CIV-SMITHS, PPO-SIMONE |
 | HOLLAND | Joseph Holland Jr. | Defendant (CIV-BANKS) | CIV-BANKS |
+
+## KEVIN-DASEAN RELATIONSHIP
+
+> **Not biological brothers.** Best friends and fellow U.S. Army veterans who served together.
+> Kevin refers to DaSean as "brother" — bond forged in service, not blood.
+
+### Kevin's Roles Per Case
+
+| case_id | court | kevin_role | role_type | appears | files_on_behalf |
+|---------|-------|------------|-----------|---------|-----------------|
+| CIV-BANKS | Ingham (Stokes) | **Plaintiff** | party — pro se | in person | self |
+| CIV-SMITHS | Ingham (Stokes) | **Plaintiff** | party — pro se | in person | self |
+| PPO-SHAYLA | Ingham (Koenig) | Authorized rep + fact witness + expert witness | non-party representative | in person | DaSean (petitioner appears in person) |
+| PPO-MARQUITA | Ingham (Koenig) | Authorized rep + fact witness + expert witness | non-party representative | in person | DaSean |
+| PPO-SIMONE | Ingham (Koenig) | Authorized rep + fact witness + expert witness | non-party representative | in person | DaSean |
+| PPO-BANKS | Ingham (Koenig) | Authorized rep + fact witness + expert witness | non-party representative | in person | DaSean |
+| PPO-LEON | Ingham (Koenig) | Authorized rep + fact witness + expert witness | non-party representative | in person | DaSean |
+| PPO-KEVIN | Ingham (Koenig) | **Petitioner** | party — pro se | in person | self |
+| CUSTODY | Wayne (Triplett) | Fact witness + expert witness | non-party witness | in person | DaSean (defendant/counter-plaintiff) |
+| PPO-WAYNE | Wayne (pending) | **Respondent** | party — pro se | in person | self (defending) |
+
+### DaSean's Roles Per Case
+
+| case_id | court | dasean_role | appears | constraint |
+|---------|-------|-------------|---------|------------|
+| PPO-SHAYLA thru PPO-LEON | Ingham (Koenig) | **Petitioner** | in person (Sep 29) | Works; commutes Lansing↔Detroit. Kevin handles filings as authorized rep. |
+| CUSTODY | Wayne (Triplett) | **Defendant / Counter-plaintiff** | in person (Oct 9) | Shayla has kids; DaSean's mom in Detroit. Venue transfer pending. |
+
+### Kevin's Expert Qualifications (MRE 702 / FRE 702)
+
+| Domain | Credential | Application |
+|--------|-----------|-------------|
+| Military intelligence | U.S. Army 11B, 25th Infantry Division. COIST analyst — OSINT, network modeling, link analysis, threat assessment | Hub-and-spoke network identification; Banks enterprise structure |
+| Data science | M.S. Data Science, Michigan State University — 4.0 GPA. Graph theory, NLP, machine learning | Entity resolution, financial pattern analysis, graph centrality |
+| Scientific methods | B.S. Microbiology (Bioethics minor), MSU. 5 years BSL2 contract lab | Chain-of-evidence methodology, contamination tracing |
+| National security research | 2024 Sandia National Laboratories Graduate Fellow (1 of 11 nationally) | Independent research capacity, peer-reviewed |
+| Technical systems | Founder, ecoPrimals — 3.6M lines Rust, 175+ papers, 93,700+ tests, 7-node compute mesh | Infrastructure for the network analysis presented in filings |
+
+### What Kevin Is NOT
+
+- **Not an attorney.** Explicitly stated in every sworn filing.
+- **Not DaSean's biological brother.** Relationship is veteran friendship — defined upfront in Declaration.
+- **Not DaSean's legal representative in the attorney sense.** Authorized representative for filing purposes only. DaSean makes his own decisions and appears in person.
 
 ---
 
