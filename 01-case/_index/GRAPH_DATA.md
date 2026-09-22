@@ -1,0 +1,152 @@
+# Graph Data — Banks/Smiths Network
+
+Concrete instantiation of GRAPH_SCHEMA.md for the current cases.
+Organized by temporal epoch for the intelligence accumulation narrative.
+
+---
+
+## PERSONS
+
+| id | name | role | first_known | source | key_facts |
+|----|------|------|-------------|--------|-----------|
+| BANKS | Brian Banks | Defendant, school operator | 2026-07-15 | DaSean encounter at PCA | 9 felony convictions (LEIN/OTIS). No law license. BMF blood lineage. FBI wiretap associate. |
+| SHAYLA | Shayla Smith | Defendant, mother | 2026-06-01 | Custody filing | Enrolled children at PCA without consent. Filed retaliatory PPO in Wayne. |
+| LEON | Leon Smith | Defendant, USPS employee | 2026-08-01 | Service attempts | Intercepted certified mail. Assaulted DaSean Sep 2. Text: "see you in court." |
+| MARQUITA | Marquita Smith | Defendant | 2026-08-01 | Service attempts | Named in lease at 17370 Dresden. Coordinated evasion. |
+| SIMONE | Simone Smith | Defendant | 2026-08-01 | Service attempts | Named at Dresden address. Coordinated evasion. |
+| HOLLAND | Joseph Holland Jr. | Defendant, PCA finance | 2026-08-20 | OTIS/LEIN | MDOC #443789. Drug trafficking. "Discharged WITHOUT IMPROVEMENT." Handles PCA finances. |
+| DASEAN | DaSean Mitchell | Petitioner, father | 2026-06-01 | Brother | Kevin's brother. Father of Sahana + Allanna. Filed PPOs and custody counter-claim. |
+| KEVIN | Kevin Mok | Plaintiff, witness, expert | always | Self | Military intelligence, data science, scientific background. Dual role across all cases. |
+| PERKINS_TODD | Todd Perkins | Enabler | 2026-08-15 | PACER/public records | Banks associate. Sports agent. Failed mayoral candidate. Municipal attorney. |
+| HUTCHINGS | Devin Hutchings | Enabler | 2026-08-20 | OSINT | Banks associate. CBC board. Former state rep. |
+| MORELAND | Lamar Moreland | Enabler | 2026-09-01 | AGC complaint | Commissioner. Protective of Banks network. |
+
+## ENTITIES
+
+| id | name | type | controlled_by | first_known | source |
+|----|------|------|---------------|-------------|--------|
+| PCA | Purpose Charter Academy | School | BANKS | 2026-07-15 | DaSean encounter |
+| PURPOSE_FOUND | Purpose Foundation | 501(c)(3) | BANKS | 2026-08-01 | SOS records |
+| PURPOSE_GROUP | Purpose Group LLC | LLC | BANKS | 2026-08-15 | SOS records |
+| BANKS_STRATEGY | Banks Strategy LLC | LLC | BANKS | 2026-09-01 | SOS/OSINT |
+| MACDOWELL | MacDowell Preparatory | School (defunct) | BANKS | 2026-09-10 | MDE records |
+| CBC | Congressional Black Caucus Foundation | Nonprofit | — | 2026-08-20 | Public records |
+
+## CASES (from CASE_REGISTRY.md)
+
+| id | case_no | court | caption | judge | filed | type |
+|----|---------|-------|---------|-------|-------|------|
+| CIV-BANKS | 2026-4349-CZ | Ingham 30th | Mok v. Banks et al. | Stokes | ~Aug 2026 | Civil |
+| CIV-SMITHS | 2026-4301-CZ | Ingham 30th | Mok v. Smith et al. | Stokes | ~Aug 2026 | Civil |
+| PPO-SHAYLA | 26-0000004432-PP | Ingham 30th | Mitchell v. Shayla | Koenig | ~Aug 2026 | PPO-Domestic |
+| PPO-MARQUITA | 26-0000004433-PH | Ingham 30th | Mitchell v. Marquita | Koenig | ~Aug 2026 | PPO-Stalking |
+| PPO-SIMONE | 26-0000004434-PH | Ingham 30th | Mitchell v. Simone | Koenig | ~Aug 2026 | PPO-Stalking |
+| PPO-BANKS | 26-0000004435-PH | Ingham 30th | Mitchell v. Banks | Koenig | ~Aug 2026 | PPO-Stalking |
+| PPO-LEON | 26-0000004436-PH | Ingham 30th | Mitchell v. Leon | Koenig | ~Aug 2026 | PPO-Stalking |
+| PPO-KEVIN | 26-0000004437-PH | Ingham 30th | Mok v. Banks | Koenig | ~Sep 2026 | PPO-Stalking |
+| CUSTODY | 26-108221-DC | Wayne 3rd | Smith v. Mitchell | Triplett | Jun 2026 | Custody |
+| PPO-WAYNE | (pending) | Wayne 3rd | Smith v. Mok | (pending) | Sep 2026 | PPO-Retaliatory |
+
+## EVENTS (temporal chain)
+
+| id | date | description | triggered_by | evidence |
+|----|------|-------------|--------------|----------|
+| EVT-PCA-BLOCK | 2026-07-15 | Banks blocks DaSean from PCA, denies daughter is present, intercepts police escort | — | Witness testimony |
+| EVT-POLICE-REPORT | 2026-07-15 | Banks files retaliatory police report (GPW DPS #26-0909-0176) against Kevin — who was not present | EVT-PCA-BLOCK | GPW police report |
+| EVT-CUSTODY-FILE | 2026-06-01 | Shayla files for custody in Wayne County | — | Court filing |
+| EVT-CIV-FILE | 2026-08-01 | Kevin files civil complaints in Ingham | EVT-PCA-BLOCK | Court filings |
+| EVT-PPO-FILE | 2026-08-15 | DaSean files PPOs in Ingham against Banks + Smiths | EVT-PCA-BLOCK | Court filings |
+| EVT-SERVICE-CIV | 2026-08-20 | Certified mail service attempted on all defendants | EVT-CIV-FILE | USPS tracking |
+| EVT-MAIL-INTERCEPT | 2026-08-25 | Leon intercepts certified mail at Dresden address (USPS employee) | EVT-SERVICE-CIV | USPS OIG complaints #174517, #202990, #208322 |
+| EVT-LEON-TEXT | 2026-08-28 | Leon texts "see you in court" — admits actual notice but files no answer | EVT-MAIL-INTERCEPT | Text screenshot |
+| EVT-ASSAULT | 2026-09-02 | Leon assaults DaSean at Dresden address | — | Ring camera footage, police report |
+| EVT-CHILD-REMOVAL | 2026-09-02 | Shayla enters, removes both children after Leon's assault | EVT-ASSAULT | Ring camera footage |
+| EVT-EMERGENCY-SHAYLA | 2026-09-03 | Shayla files emergency motion in Wayne | EVT-ASSAULT | Court filing |
+| EVT-EMERGENCY-DASEAN | 2026-09-03 | DaSean files emergency response in Wayne with Ring evidence | EVT-ASSAULT | Court filing + Ring footage |
+| EVT-AGENCY-BLITZ | 2026-09-08 | Kevin files with 8+ agencies (JTC, AGC, Bar, FBI, OIG, FOIA) | EVT-MAIL-INTERCEPT | Filing receipts |
+| EVT-BANKS-7CH | 2026-09-18 | 7-channel service blast on Banks (email, fax, LinkedIn, text, mail, etc.) | EVT-SERVICE-CIV | Service affidavit |
+| EVT-FORGERY-DISCOVER | 2026-09-06 | Kevin discovers forged green cards on service receipts | EVT-MAIL-INTERCEPT | Signature comparison exhibit |
+| EVT-PPO-RETALIATION | 2026-09-15 | Shayla files retaliatory PPO against Kevin in Wayne | EVT-PPO-FILE | Wayne court filing |
+| EVT-KOENIG-REASONABLE | 2026-08-20 | Koenig finds reasonable cause on Shayla domestic PPO (26-4432-PP) | EVT-PPO-FILE | Court order |
+
+## KNOWLEDGE ACCUMULATION — BANKS
+
+What we knew about Banks, and when:
+
+| epoch | date_range | new_knowledge | source | confidence |
+|-------|-----------|---------------|--------|------------|
+| 0 | Pre Jul 2026 | Banks runs PCA, claims to be a lawyer | DaSean | medium |
+| 1 | Jul 15 | Banks blocks DaSean, intercepts police, files false report | Witness, GPW PD | high |
+| 2 | Aug 1-15 | Banks has NO law license (State Bar search) | State Bar | high |
+| 3 | Aug 15-20 | Banks has 9 felony convictions (LEIN/OTIS) | Public records | high |
+| 4 | Aug 20-Sep 1 | Banks controls Purpose Foundation, Purpose Group, Banks Strategy LLC | SOS filings | high |
+| 5 | Sep 1-8 | Holland (MDOC #443789, drug trafficking) handles PCA finances | OTIS, public records | high |
+| 6 | Sep 8-15 | Banks connected to CBC Foundation events, Perkins, Hutchings network | OSINT, Eventbrite, CBC | high |
+| 7 | Sep 15-18 | Banks evades all 7 service channels — coordinated, not accidental | Service affidavit | high |
+| 8 | Sep 18-20 | PACER reveals Bryant v. Miller — Banks previously sued for similar conduct | PACER | high |
+| 9 | Sep 20-22 | BMF blood lineage confirmed (Meech Flenory family connection) | BMF book transcript, public records | medium-high |
+| 10 | Sep 22 | Constitutional deprivation argument — Wayne delay = ongoing rights violation | Legal analysis | high |
+
+## EDGES (relationships)
+
+```
+# Banks → Cases
+BANKS --[party_to: defendant]--> CIV-BANKS
+BANKS --[party_to: respondent]--> PPO-BANKS
+BANKS --[party_to: respondent]--> PPO-KEVIN
+BANKS --[controls]--> PCA
+BANKS --[controls]--> PURPOSE_FOUND
+BANKS --[controls]--> PURPOSE_GROUP
+BANKS --[controls]--> BANKS_STRATEGY
+BANKS --[employed: finance]--> HOLLAND  (direction: HOLLAND employed by BANKS/PCA)
+
+# Smiths → Cases
+SHAYLA --[party_to: defendant]--> CIV-SMITHS
+SHAYLA --[party_to: respondent]--> PPO-SHAYLA
+SHAYLA --[party_to: plaintiff]--> CUSTODY
+SHAYLA --[party_to: petitioner]--> PPO-WAYNE
+LEON --[party_to: defendant]--> CIV-SMITHS
+LEON --[party_to: respondent]--> PPO-LEON
+MARQUITA --[party_to: defendant]--> CIV-SMITHS
+MARQUITA --[party_to: respondent]--> PPO-MARQUITA
+SIMONE --[party_to: defendant]--> CIV-SMITHS
+SIMONE --[party_to: respondent]--> PPO-SIMONE
+
+# Kevin/DaSean → Cases
+KEVIN --[party_to: plaintiff]--> CIV-BANKS
+KEVIN --[party_to: plaintiff]--> CIV-SMITHS
+KEVIN --[party_to: witness+expert]--> PPO-* (all)
+KEVIN --[party_to: petitioner]--> PPO-KEVIN
+KEVIN --[party_to: respondent]--> PPO-WAYNE
+DASEAN --[party_to: petitioner]--> PPO-SHAYLA
+DASEAN --[party_to: petitioner]--> PPO-MARQUITA
+DASEAN --[party_to: petitioner]--> PPO-SIMONE
+DASEAN --[party_to: petitioner]--> PPO-BANKS
+DASEAN --[party_to: petitioner]--> PPO-LEON
+DASEAN --[party_to: counter-plaintiff]--> CUSTODY
+
+# Cross-case relationships
+CIV-BANKS --[related_to]--> CIV-SMITHS     # Same network, same judge
+CIV-BANKS --[related_to]--> PPO-BANKS      # Same respondent
+CIV-SMITHS --[related_to]--> PPO-SHAYLA    # Same respondent
+CIV-SMITHS --[related_to]--> PPO-LEON      # Same respondent
+PPO-* --[related_to]--> CUSTODY            # Same children, same family
+CUSTODY --[venue_transfer]--> CIV-BANKS    # Constitutional argument
+
+# Banks → People (network)
+BANKS --[connected_to: associate]--> PERKINS_TODD
+BANKS --[connected_to: associate]--> HUTCHINGS
+BANKS --[connected_to: political]--> MORELAND
+BANKS --[connected_to: employer]--> HOLLAND
+
+# Event chain
+EVT-PCA-BLOCK --[triggered]--> EVT-POLICE-REPORT
+EVT-PCA-BLOCK --[triggered]--> EVT-CIV-FILE
+EVT-PCA-BLOCK --[triggered]--> EVT-PPO-FILE
+EVT-SERVICE-CIV --[triggered]--> EVT-MAIL-INTERCEPT
+EVT-MAIL-INTERCEPT --[triggered]--> EVT-LEON-TEXT
+EVT-ASSAULT --[triggered]--> EVT-CHILD-REMOVAL
+EVT-CHILD-REMOVAL --[triggered]--> EVT-EMERGENCY-SHAYLA
+EVT-ASSAULT --[triggered]--> EVT-EMERGENCY-DASEAN
+EVT-PPO-FILE --[triggered]--> EVT-PPO-RETALIATION
+```
