@@ -24,24 +24,30 @@
 
 ### BATCH 2: Master Exhibit Packet (filed in 4349-CZ, referenced everywhere)
 
-| Ex. | Description | Source | Print |
-|-----|-------------|--------|-------|
-| A | USPS tracking — certified returned "No Authorized Recipient" | USPS website | 1 printout |
-| B | Email to info@macdowellprep.com — no bounce | Email sent folder | 1 screenshot |
-| C | Fax confirmations (×2) — MacDowell + PCA | Fax app | 1 each |
-| D | Cease and Desist letter (Sep 10) | Your copy | 1 |
-| E | LinkedIn DM screenshot | Screenshot | 1 |
-| F | Process server invoices ($1,000+) | Invoice copies | 1 |
-| G | USPS OIG complaints (×3) — #174517, #202990, #208322 | OIG confirmation emails | 1 each |
-| H | State Bar "zero results" | State Bar website | 1 screenshot |
-| I | GPW Police Report #26-0909-0176 | Police report | 1 |
-| J | RICO referral cover + agency receipts (Sep 21) | Your copies | 1 |
-| K | DPSCD OIG complaint confirmation (Sep 22) | Email | 1 |
-| L | Banks CBC/DC social media (Sep 15-21) | Screenshots | 1 |
-| M | Leon Smith text — "see you in court" | Phone screenshot | 1 |
-| N | DaSean's PPO service docs | Your copies | 1 |
+**CURATED: 55 files, 50 MB. Every exhibit ties to a specific motion paragraph.**
+Full details in `Desktop/INGHAM_FILING_SEP23/2_EXHIBIT_PACKET/EXHIBIT_ASSEMBLY_GUIDE.md`
 
-**Tab dividers A-N on ONE bound set. This is your original exhibit packet.**
+| Tab | Files | What It Proves |
+|-----|-------|---------------|
+| A | 6 | USPS tracking (returned/forged) + cert mailing PDF |
+| B | 2 | Email service proof |
+| C | 2 | Fax confirmations |
+| D | 1 | C&D letter — no response for 12+ days |
+| E | 4 | LinkedIn "J.D., Ph.D." + book cover + Banks response |
+| F | 4 | Process server invoices + proof of mailing |
+| G | 2 | OIG complaint confirmations (mail theft + forgery) |
+| H | 1 | State Bar zero results |
+| I | 7 | DPD counter-report + 4 key Ring frames + transcript |
+| J | 4 | RICO referral + fax/mail receipts to agencies |
+| K | 3 | DPSCD OIG complaint confirmation |
+| L | 5 | Banks in DC during service evasion + Miller-PCA board proof |
+| M | 5 | Leon texts (threats + "see you in court") |
+| N | 5 | PPO service documentation |
+| Supp-A | 2 | OIG supplement forgery/assault |
+| Supp-J | 2 | Banks + Holland ICHAT criminal history |
+
+**Tab dividers A-N + Supp-A + Supp-J on ONE bound set. This is your original exhibit packet.**
+OSINT archive (170 files) preserved at `_OSINT_ARCHIVE/` for future use.
 
 ### BATCH 3: PPO Service Proof (Koenig)
 
@@ -136,8 +142,8 @@ After filing, mail copies to each respondent so you can prove notice:
 
 | Category | Pages |
 |----------|-------|
-| Signed originals (you keep) | ~80 pages + exhibit packet (~40-50) |
-| Courthouse copies | ~50 pages + 1 exhibit packet copy (~40-50) |
+| Signed originals (you keep) | ~80 pages + exhibit packet (~55 items) |
+| Courthouse copies | ~50 pages + 1 exhibit packet copy (~55 items) |
 | Mailing copies to parties | ~105 pages |
 | Buffer/extras | ~30 pages |
 | **TOTAL** | **~350 pages** (vs 400 before — saved ~50) |

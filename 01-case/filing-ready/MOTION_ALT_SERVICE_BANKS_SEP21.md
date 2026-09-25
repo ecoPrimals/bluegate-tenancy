@@ -1,26 +1,19 @@
-# MOTION FOR ALTERNATIVE SERVICE ON RESPONDENT BRIAN RODERICK BANKS
-# AND AFFIDAVIT OF DILIGENT SERVICE ATTEMPTS
-## Ingham County Cases: 2026-4349-CZ and 26-4435-PH
+STATE OF MICHIGAN
+IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM
 
----
 
-**STATE OF MICHIGAN**
-**IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM**
+KEVIN MOK,
+    Plaintiff/Petitioner,              Case No.: _____________________
 
----
+v.                                     Hon. __________________________
 
-### APPLICABLE CASES:
+BRIAN RODERICK BANKS,
+    Defendant/Respondent.
+________________________________________/
 
-| Case No. | Caption | Judge | Type |
-|----------|---------|-------|------|
-| 2026-4349-CZ | Mok v. Banks et al. | Hon. Stokes | UPL/fraud/civil conspiracy |
-| 26-0000004435-PH | Mitchell v. Banks | Hon. Koenig | Personal Protection Order |
 
-### RESPONDENT:
-
-| Name | Stated Address | Known Addresses | Problem |
-|------|---------------|----------------|---------|
-| **Brian Roderick Banks** | 1968 Severn Rd, Grosse Pointe Woods MI 48236 (residence) | 10101 E. Canfield St, Detroit 48214 (PCA); 4201 W. Outer Drive, Detroit 48221 (MacDowell) | Refuses to identify counsel; certified mail returned "No Authorized Recipient"; evades personal contact |
+MOTION FOR ALTERNATIVE SERVICE ON RESPONDENT BRIAN RODERICK BANKS
+AND AFFIDAVIT OF DILIGENT SERVICE ATTEMPTS
 
 ---
 
@@ -30,7 +23,7 @@ NOW COMES Plaintiff/Petitioner, appearing pro se, and respectfully moves this Co
 
 1. **Authorizing alternative service** on Respondent Brian Roderick Banks by any combination of: first-class mail, email, fax, text message, and/or posting at known addresses;
 
-2. **Deeming service already accomplished** on Respondent Banks effective as of September 18, 2026, the date on which service was attempted via six (6) independent channels; and
+2. **Deeming service already accomplished** on Respondent Banks effective as of September 18, 2026, the date on which service was attempted via multiple independent channels; and
 
 3. **Authorizing future service** on Respondent Banks by first-class mail or email to any known address, deemed effective on the date of sending.
 
@@ -64,18 +57,17 @@ For Personal Protection Orders, MCR 3.705(A)(2) provides that service may be mad
 
 ### B. Multi-Channel Service Attempted September 18, 2026
 
-5. On September 18, 2026, Plaintiff/Petitioner attempted service of the PPO Hearing Notice (Case No. 26-4435-PH) on Respondent Banks through **six (6) independent channels simultaneously**:
+5. On September 18, 2026, Plaintiff/Petitioner attempted service of the PPO Hearing Notice (Case No. 26-4435-PH) on Respondent Banks through **multiple independent channels simultaneously**:
 
 | # | Channel | Address/Method | Result |
 |---|---------|---------------|--------|
 | 1 | **Certified Restricted Delivery Mail** | 1968 Severn Rd, Grosse Pointe Woods MI 48236 (home) | **RETURNED — "No Authorized Recipient Available"** (USPS Tracking #9589071052703836640973, attempted delivery Sep 18, 4:52 PM). Notice left. Unclaimed. Will return to sender Oct 3, 2026. |
 | 2 | **First Class Mail — MacDowell Preparatory Academy** | 4201 W. Outer Drive, Detroit MI 48221 (workplace) | Mailed. No return. |
 | 3 | **First Class Mail — Purpose Charter Academy** | 10101 E. Canfield St, Detroit MI 48214 (workplace) | Mailed. No return. |
-| 4 | **Fax — MacDowell** | 313-494-8142 | Transmitted. |
-| 5 | **Fax — PCA** | 313-767-3108 | Transmitted. |
-| 6 | **Email** | info@macdowellprep.com (CC: tramsey@macdowellprep.com) | Sent with PDF attachment. No bounce. |
+| 4 | **Fax — PCA** | 313-767-3108 | Transmitted — confirmation attached (Exhibit C). |
+| 5 | **Email** | info@macdowellprep.com (CC: tramsey@macdowellprep.com) | Sent with PDF attachment. No bounce. |
 
-6. **Despite service via six (6) independent channels spanning mail, fax, and email, Respondent Banks has made no contact, filed no response, and identified no counsel in any Ingham County proceeding.**
+6. **Despite service via multiple independent channels spanning mail, fax, and email, Respondent Banks has made no contact, filed no response, and identified no counsel in any Ingham County proceeding.**
 
 ### C. Prior Personal Service Attempted and Failed
 
@@ -126,7 +118,7 @@ For Personal Protection Orders, MCR 3.705(A)(2) provides that service may be mad
 
 ### A. Deem September 18, 2026 Service Effective (PPO — 26-4435-PH)
 
-Petitioner respectfully requests that the Court find that service of the PPO Hearing Notice on Respondent Banks was **effectively accomplished on September 18, 2026** via six (6) independent channels, and that the hearing may proceed as scheduled on **September 29, 2026 at 1:30 PM**.
+Petitioner respectfully requests that the Court find that service of the PPO Hearing Notice on Respondent Banks was **effectively accomplished on September 18, 2026** via multiple independent channels, and that the hearing may proceed as scheduled on **September 29, 2026 at 1:30 PM**.
 
 ### B. Authorize Alternative Service Going Forward (All Cases)
 
@@ -155,7 +147,7 @@ All service accomplished by the alternative methods described above shall be **d
 
 ## IV. CONCLUSION
 
-Plaintiff has attempted service on Respondent Banks via **six (6) independent channels** spanning certified mail, first-class mail, fax, and email. Certified mail was returned unclaimed. The respondent has never identified counsel despite claiming a law degree. He has not responded to written demands. He has filed a retaliatory police report. He has not appeared in any Ingham County proceeding.
+Plaintiff has attempted service on Respondent Banks via **multiple independent channels** spanning certified mail, first-class mail, fax, and email. Certified mail was returned unclaimed. The respondent has never identified counsel despite claiming a law degree. He has not responded to written demands. He has filed a retaliatory police report. He has not appeared in any Ingham County proceeding.
 
 MCR 2.105(J) exists precisely for respondents who use evasion as a litigation strategy. The methods requested here are not only "reasonably calculated to give the defendant actual notice" — they have already given actual notice, which the Respondent has chosen to ignore.
 
@@ -179,17 +171,18 @@ Date: September __, 2026
 
 ## EXHIBITS
 
-| Ex. | Description | Source |
-|-----|-------------|-------|
-| A | USPS Tracking #9589071052703836640973 — "No Authorized Recipient Available" Sep 18, 2026 | USPS.com screenshot |
-| B | PPO service email to info@macdowellprep.com (Sep 18, 2026) — no bounce | Sent folder screenshot |
-| C | Fax transmission confirmations — MacDowell and PCA (Sep 18, 2026) | FaxZero confirmations |
-| D | Cease and Desist letter (Sep 10, 2026) — demanding counsel identification | Plaintiff's records |
-| E | Banks LinkedIn profile — "Brian Banks, J.D., Ph.D." credential fraud evidence (24 screenshots) | `02-evidence/banks-linkedin/` |
-| F | Process server invoices ($1,000+) | ABC Legal / Plaintiff's records |
-| G | USPS OIG Complaint #174517, #202990, #208322 — confirmations | OIG correspondence |
-| H | State Bar of Michigan search — "Brian Banks" — zero results | zeekbeek.com/SBM screenshot |
-| I | Grosse Pointe Woods DPS Report #26-0909-0176 — retaliatory filing by Banks | DPD records |
+See **Master Exhibit Packet** filed concurrently in Case No. 2026-4349-CZ and cross-referenced pursuant to MCR 2.107(G). Key exhibits supporting this motion:
+
+| Motion ¶ | Exhibit | Description |
+|----------|---------|-------------|
+| ¶5 | Ex. 1 | Multi-channel service attempts (Sep 18) — USPS tracking, email, fax, cert mailing |
+| ¶7 | Ex. 2 | Cease & Desist letter (Sep 10) + Banks' response |
+| ¶8 | Ex. 2, 9 | Banks' credential fraud + ICHAT (9 convictions) |
+| ¶10 | Ex. 4 | Process server invoice — PCA attempts |
+| ¶11 | Ex. 8 | Banks in DC during service evasion period |
+| ¶12 | Ex. 3 | Forged USPS return receipts |
+| ¶13 | Ex. 6 | Assault overview — Ring doorbell (full video in PPO file) |
+| Prior filings | Cross-ref | LinkedIn profile, State Bar zero results → 4349-CZ complaint (Aug 31) |
 
 ---
 
@@ -203,7 +196,7 @@ Date: September __, 2026
 
 Case Nos.: 2026-4349-CZ; 26-0000004435-PH
 
-The Court, having considered Plaintiff/Petitioner's Motion for Alternative Service, the attached exhibits documenting six (6) independent channels of service attempted on September 18, 2026, and being otherwise fully informed:
+The Court, having considered Plaintiff/Petitioner's Motion for Alternative Service, the attached exhibits documenting multiple independent channels of service attempted on September 18, 2026, and being otherwise fully informed:
 
 **IT IS HEREBY ORDERED:**
 

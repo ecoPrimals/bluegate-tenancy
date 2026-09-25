@@ -1,22 +1,15 @@
-# AFFIDAVIT OF SERVICE AND DILIGENT ATTEMPTS
-# Smith PPO Cases — 30th Judicial Circuit (Ingham County)
-# Hearing: September 29, 2026, 1:30 PM — Hon. Carol N. Koenig
+STATE OF MICHIGAN
+IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM
 
----
 
-**STATE OF MICHIGAN**
-**IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM**
+DASEAN MITCHELL,
+    Petitioner,                        Case No.: _____________________
 
----
+v.                                     Hon. __________________________
 
-### APPLICABLE CASES:
-
-| Case No. | Caption | Type |
-|----------|---------|------|
-| 26-0000004432-PP | Mitchell v. S. Smith | PPO — Domestic |
-| 26-0000004433-PH | Mitchell v. M. Smith | PPO — Stalking |
-| 26-0000004434-PH | Mitchell v. S.R. Smith | PPO — Stalking |
-| 26-0000004436-PH | Mitchell v. L. Smith | PPO — Stalking |
+________________________________________,
+    Respondent(s).
+________________________________________/
 
 ---
 
@@ -36,7 +29,7 @@ I, Kevin Mok, declare under penalty of perjury pursuant to MCR 2.114(C) and 28 U
 
    Respondents retaliated against me for assisting DaSean: Leon intercepted and forged my certified mail, Shayla filed a retaliatory PPO against me in Wayne County and reported me on Facebook, and all four Respondents have refused to answer my civil complaints.
 
-   **b. As witness and authorized representative** for Petitioner DaSean Mitchell in these PPO cases. DaSean is my best friend and fellow veteran — we served together in the United States Army. He is the custodial father of Sahana (age 9) and Allanna (age 7). I am not acting as DaSean's attorney; I am his authorized representative for filing purposes and his fact and expert witness. DaSean will appear in person at the hearing. Leon assaulted DaSean on September 2, 2026 (Ring camera). Shayla removed the children without consent. The family unit has coordinated to obstruct DaSean's parental rights and evade legal process.
+   **b. As fact and expert witness, and designated non-attorney filing representative** for Petitioner DaSean Mitchell in these PPO cases, pursuant to the court's non-attorney representative authorization form. DaSean is my best friend and fellow veteran — we served together in the United States Army. He is the custodial father of Sahana (age 9) and Allanna (age 7). I am **not** acting as DaSean's attorney. My role is limited to preparing, organizing, and filing documents on his behalf. Every document bearing DaSean's signature was read by him, reviewed and refined together, and signed by him with full informed consent. DaSean will appear in person at the hearing. Leon assaulted DaSean on September 2, 2026 (Ring camera). Shayla removed the children without consent. The family unit has coordinated to obstruct DaSean's parental rights and evade legal process.
 
 2. The evidence of Respondents' evasion is **identical** across my civil cases and DaSean's PPOs — same respondents, same address, same mail fraud, same forged green cards. This Affidavit covers my firsthand knowledge of all service attempts.
 
@@ -174,17 +167,6 @@ Executed on September ___, 2026, in Ingham County, Michigan.
 
 _________________________________
 Kevin Mok
-
----
-
-**ALTERNATIVE: If notary available (adds weight but NOT required under MCR 2.114):**
-
-Sworn to and subscribed before me this _____ day of September, 2026.
-
-_________________________________
-Notary Public, State of Michigan
-County of ________________
-My commission expires: ________________
 
 ---
 

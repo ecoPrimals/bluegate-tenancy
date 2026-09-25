@@ -1,4 +1,4 @@
-# DEMAND LETTER — SMITH DEFENDANTS
+# DEMAND LETTER — SMITH DEFENDANTS (Updated Sep 26, 2026)
 # Ingham County Case No. 2026-4301-CZ
 # NOT LEGAL ADVICE — Draft for attorney review
 
@@ -8,7 +8,7 @@
 **AND VIA FIRST CLASS MAIL**
 **AND VIA TEXT MESSAGE TO (313) 412-4703**
 
-**Date:** September __, 2026
+**Date:** September 26, 2026
 
 ---
 
@@ -182,16 +182,36 @@ running it. Your response was to retaliate against me personally.
 
 ---
 
-## C. THE MATH — YOUR EXPOSURE
+## C. THE MATH — YOUR EXPOSURE (UPDATED SEPTEMBER 26, 2026)
+
+Since the original demand, I have completed a full economic damages
+analysis. The work I perform spans 7 professional disciplines, each
+valued at the market rate for the professional who would normally do
+that work. My blended rate is **$278/hour** (weighted), not $200.
+The full methodology is documented in the attached Running Invoice.
+
+### Running Invoice — Economic Damages (Exhibit: RUNNING_INVOICE_SEP24)
+
+| Category | Amount |
+|----------|--------|
+| Work value (1,252 hours × $278/hr blended rate) | $347,700 |
+| Opportunity cost (ecoPrimals halted, hardware, thesis, employment) | $268,356 |
+| Hard costs (process server, mail, filing fees, travel) | $3,475 |
+| **Economic Damages Subtotal** | **$619,531** |
+| **With RICO treble (18 U.S.C. § 1964(c))** | **$1,858,593** |
+
+You are jointly and severally liable for these economic damages under
+civil conspiracy (MCL 600.2910). The conspiracy connects all conduct.
+You cannot escape liability by arguing "we only did the custody part."
 
 ### Direct Liability (Case 4301)
 
 | Category | Amount |
 |----------|--------|
-| Economic (lost income, legal costs, investigation) | $160,000 |
+| Economic (Running Invoice, joint & several) | $619,531 |
 | Non-economic (IIED, reputational, isolation, pattern) | $250,000 |
-| Punitive | $380,000 |
-| **Case 4301 Direct Total** | **$790,000** |
+| Punitive (Leon: federal abuse + forgery; Marquita: asset concealment; Shayla: abuse of process; Simone: BK fraud) | $380,000 |
+| **Case 4301 Direct Total** | **$1,249,531** |
 
 ### Civil Conspiracy Overlay (Case 4349 — Mok v. Banks)
 
@@ -202,23 +222,27 @@ enrollment. Under Michigan civil conspiracy doctrine, each conspirator
 is liable for all acts in furtherance. *Advocacy Org. v Auto Club*,
 257 Mich App 365 (2003).
 
-| Your conspiracy exposure from Case 4349 | up to $1,025,000 |
+| Your conspiracy exposure from Case 4349 | up to $1,420,000 |
 |----------------------------------------|-------------------|
 
-### The Clock — $200/hour, Compounding
-
-My rate is $200/hour. Every hour I spend on this litigation adds to
-your liability. It runs against all of you, jointly and severally.
-It does not stop when you ignore it.
+### Combined Exposure
 
 | Scenario | Case 4301 | + Conspiracy (4349) | Total |
 |----------|-----------|-------------------|-------|
-| **Default (Oct 2026)** | **$790,000** | $1,025,000 | **$1,815,000** |
-| **Contested 12 months** | $1,360,000 | $1,595,000 | **$2,955,000** |
-| **Contested to trial** | $1,930,000 | $2,165,000 | **$4,095,000** |
+| **Default (Oct 2026)** | **$1,250,000** | $1,420,000 | **$2,670,000** |
+| **Contested 12 months** | $2,390,000 | $2,560,000 | **$4,950,000** |
+| **RICO treble on all** | **$7,170,000** | $7,680,000 | **$14,850,000** |
 
-Every month: +$95,000. Every new case filed against a network member
+### The Clock — $115,000/month, Compounding
+
+Every month: +$115,000 ($95K work value + $20K opportunity cost).
+It runs against all of you, jointly and severally. It does not stop
+when you ignore it. Every new case filed against a network member
 increases your exposure via conspiracy. The docket in Section A grows.
+
+The full Running Invoice is attached. Read it. The methodology is
+documented. The rates are sourced. The hours are logged. This is not
+an estimate. It is an invoice.
 
 ---
 
@@ -256,18 +280,111 @@ full weight of all prior proceedings — your defaults, your exposure,
 your pattern. And you face theirs. Civil conspiracy is cumulative.
 The machine moves forward.
 
+### A note on distribution
+
+Section A of this letter — the full network map — is identical in
+the demand letter Brian Banks received. Every defendant, every
+agency, and every journalist on this case has the same information
+about every party. Each agency referral cross-references the others.
+
+Banks' current exposure in Case 4349 is $1,420,000. The federal
+referral names 8 agencies. Five JTC complaints have been filed
+against the judges on his school boards. His charter school
+operation faces revocation proceedings upon default.
+
+This letter and the attached Running Invoice are also being filed
+with the court as exhibits to the default judgment motion.
+
 ---
 
-## E. DEMAND
+## E. WHAT THIS IS ABOUT — THE CHILDREN
+
+This is not just about money. Sahana (9) and Allanna (7) — DaSean's
+daughters, your family — are enrolled at a school run by a man with
+9 felony convictions and a drug trafficker handling finances. The school
+reports **3% math proficiency**. Purpose Group LLC extracts **72.67%**
+of school revenue. There is a **$348,489/year** gap that no one can
+account for.
+
+You enrolled them there. You retaliated against anyone who questioned
+it. You forged mail to obstruct the investigation. You filed retaliatory
+PPOs. You assaulted the father. And the children are still there.
+
+### What happens after default judgment:
+
+1. **Judgment liens and garnishment** — all identified assets (Dresden,
+   Merrimac Cir, Normandy Ave, bank accounts) are subject to lien and
+   garnishment upon entry of judgment.
+
+2. **Banks' schools transition** — Brian Banks will be removed from
+   PCA and MacDowell. The charter will be transferred to qualified
+   management. An educational trust is being established to receive
+   judgment proceeds and fund the transition. The schools continue.
+   The students stay. The convicted felons leave.
+
+3. **DaSean's children get a real school** — run by people with real
+   degrees, clean backgrounds, and actual educational plans. Not a
+   revenue extraction scheme operated by a felon who tells police he's
+   a lawyer.
+
+### What you helped protect
+
+The national average charter school management fee is 10-12%.
+Brian Banks takes **72.67%** — 6-7× the national average.
+
+In just 4 years (~2022-2026), that excess extraction totals an
+estimated **$12.95 million** — money the State of Michigan allocated
+for the education of at-risk Detroit children, including your
+family's children, that flowed through Purpose Group LLC to Banks.
+
+MacDowell's math proficiency: **3%**. Michigan statewide: **42.7%**.
+That is what your children's school produces while Banks lives in
+Grosse Pointe Woods.
+
+When you forged my mail, when you filed retaliatory PPOs, when you
+assaulted DaSean, when you enrolled the girls at PCA without his
+consent — you were protecting this extraction scheme. Whether you
+knew it or not, you were working for free for a man who takes $2.9
+million per year from children's education funding and gives them
+3% math proficiency in return.
+
+Under Banks, MacDowell's math proficiency DROPPED from ~5.9%
+(pre-Banks average) to 3%. He took a failing school and made it
+worse while extracting $2.74 million per year.
+
+The attached Running Invoice, Section X, documents the full
+counterfactual: what $12.95 million could have funded had it been
+applied to actual education instead of routed to Banks in GPW.
+
+You can be part of the solution. Cooperate with DaSean on custody.
+Support the children's transition. Stop retaliating. Or you can
+default, and the consequences described above follow automatically.
+
+### What you should understand about your own assets:
+
+Leon — 17370 Dresden St is subject to judgment lien.
+Marquita — 42096 Merrimac Cir ($203,500) is subject to lis pendens.
+  The pre-bankruptcy QCD transfer (6 days before BK) is a voidable
+  transaction under MCL 566.34. The U.S. Trustee has been notified.
+Shayla — 32332 N River Rd, Harrison Township is identified.
+Simone — 21734 Normandy Ave ($106,215) is subject to lis pendens.
+  Your active Chapter 7 bankruptcy does not discharge judgment debts
+  arising from willful and malicious injury (11 U.S.C. § 523(a)(6)).
+
+---
+
+## F. DEMAND
 
 Within **fourteen (14) days** of receipt:
 
 ### Financial
-- Payment of **$500,000** in settlement of Case 4301 claims.
-  This is below assessed default damages. The discount expires upon
-  entry of default judgment and is not available in future demands.
+- Payment of **$790,000** in settlement of Case 4301 claims. This
+  reflects the current damages assessment. This is below RICO treble
+  exposure and below the combined conspiracy total. The discount
+  expires at default judgment and is not available in future demands.
+- Running Invoice provided as exhibit. Damages compound at $115K/month.
 
-### Conduct
+### Conduct — Immediate
 1. Leon ceases all mail interception and contact with me.
 2. Shayla dismisses the retaliatory Wayne PPO against me with prejudice.
 3. Shayla reverses the Facebook report and unblocks my Messenger.
@@ -275,11 +392,28 @@ Within **fourteen (14) days** of receipt:
 5. No contact with Brian Banks regarding this litigation.
 6. Full cooperation with USPS OIG investigation.
 7. No destruction of evidence.
-8. Shayla cooperates with DaSean on reasonable custody terms and
-   immediate unenrollment of the children from PCA.
+
+### Conduct — Regarding the Children
+8. Shayla cooperates with DaSean on reasonable custody terms.
+9. Shayla cooperates in unenrolling the children from PCA and
+   enrolling them in a school not operated by convicted felons.
+10. All Smiths cease obstruction of DaSean's parental access.
+
+### Regarding Assets — No Transfers
+11. No transfer, encumbrance, or concealment of any property by any
+    Smith. This includes but is not limited to: Dresden St, Merrimac
+    Cir, Normandy Ave, N River Rd, bank accounts, and vehicles. Any
+    such transfer will be treated as fraudulent conveyance under MCL
+    566.34 and referred for prosecution under 18 U.S.C. § 152.
+    The pattern of pre-filing transfers has already been documented
+    and reported to the U.S. Trustee.
 
 ### If No Response in 14 Days
-The machine proceeds to T+22. See Section D.
+The machine proceeds to default. See Section D. Upon default:
+judgment liens on all identified properties, lis pendens on Merrimac
+Cir and Normandy Ave, writs of garnishment on bank accounts, and
+11 U.S.C. § 523(a)(6) non-dischargeability proceedings against
+Simone's active Chapter 7.
 
 ---
 

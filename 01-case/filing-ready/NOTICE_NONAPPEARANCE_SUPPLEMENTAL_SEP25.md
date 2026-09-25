@@ -1,29 +1,26 @@
-# NOTICE OF ANTICIPATED NON-APPEARANCE OF RESPONDENTS
-# AND SUPPLEMENTAL EVIDENCE IN SUPPORT OF PPO PETITIONS
-# Filed in All 5 PPO Cases — 30th Judicial Circuit (Ingham County)
-# September ___, 2026
+STATE OF MICHIGAN
+IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM
 
----
 
-**STATE OF MICHIGAN**
-**IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM**
+DASEAN MITCHELL,
+    Petitioner,                        Case No.: _____________________
 
-**APPLICABLE PPO CASES:**
+v.                                     Hon. __________________________
 
-| Case No. | Caption | Respondent | Hearing |
-|----------|---------|------------|---------|
-| 26-0000004432-PP | Mitchell v. Shayla Smith | Shayla N. Smith | Sep 29, 1:30 PM |
-| 26-0000004433-PH | Mitchell v. Marquita Smith | Marquita R. Smith | Sep 29, 1:30 PM |
-| 26-0000004434-PH | Mitchell v. Simone Smith | Simone R. Smith | Sep 29, 1:30 PM |
-| 26-0000004435-PH | Mitchell v. Brian Banks | Brian R. Banks | Sep 29, 1:30 PM |
-| 26-0000004436-PH | Mitchell v. Leon Smith | Leon A. Smith | Sep 29, 1:30 PM |
+________________________________________,
+    Respondent.
+________________________________________/
+
+
+NOTICE OF ANTICIPATED NON-APPEARANCE OF RESPONDENTS
+AND SUPPLEMENTAL EVIDENCE IN SUPPORT OF PPO PETITIONS
 
 ---
 
 ## NOTICE OF ANTICIPATED NON-APPEARANCE AND
 ## REQUEST FOR HEARING TO PROCEED IN ABSENTIA
 
-Kevin Mok, appearing as witness and authorized representative for Petitioner DaSean Mitchell, and as Plaintiff in related civil cases 2026-4349-CZ and 2026-4301-CZ, respectfully provides this Notice and requests that the Court proceed with the September 29, 2026 PPO hearing regardless of whether Respondents appear.
+Kevin Mok, appearing as fact and expert witness for Petitioner DaSean Mitchell and as his designated non-attorney representative for filing purposes (pursuant to the court's authorization form), and as Plaintiff in related civil cases 2026-4349-CZ and 2026-4301-CZ, respectfully provides this Notice and requests that the Court proceed with the September 29, 2026 PPO hearing regardless of whether Respondents appear.
 
 ---
 
@@ -37,7 +34,7 @@ Kevin Mok, appearing as witness and authorized representative for Petitioner DaS
 
    c. **Seven evictions (2012–2017):** During his legislative career, Banks was evicted seven times with $47,809.84 in civil judgments — a pattern of non-payment and non-compliance with court obligations. (Source: Washington Examiner, court records)
 
-   d. **Current proceedings:** Despite service via **six (6) independent channels** on September 18, 2026, and a Cease and Desist letter demanding identification of counsel on September 10, 2026, Respondent Banks has:
+   d. **Current proceedings:** Despite service via **multiple independent channels** on September 18, 2026, and a Cease and Desist letter demanding identification of counsel on September 10, 2026, Respondent Banks has:
       - Filed no response in any Ingham County proceeding
       - Identified no legal counsel (despite claiming a J.D. he does not hold)
       - Made no contact with Petitioner, Plaintiff, or this Court
@@ -123,7 +120,7 @@ Respectfully submitted,
 _________________________________
 Kevin Mok, Pro Se
 Plaintiff (2026-4349-CZ, 2026-4301-CZ)
-Witness and Representative for Petitioner DaSean Mitchell
+Fact/Expert Witness and Non-Attorney Filing Representative for Petitioner DaSean Mitchell
 4422 Southgate Ave
 Lansing, MI 48910
 (586) 453-7233

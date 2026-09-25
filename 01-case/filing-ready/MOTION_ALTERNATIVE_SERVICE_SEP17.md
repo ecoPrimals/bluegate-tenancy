@@ -1,24 +1,20 @@
-# MOTION FOR ALTERNATIVE SERVICE AND
-# ORDER DEEMING SERVICE EFFECTIVE ON MAILING DATE
-## Filed in ALL Ingham County Cases
+STATE OF MICHIGAN
+IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM
 
----
 
-**STATE OF MICHIGAN**
-**IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM**
+KEVIN MOK,
+    Plaintiff/Petitioner,              Case No.: _____________________
 
----
+v.                                     Hon. __________________________
 
-### APPLICABLE CASES:
+SHAYLA SMITH, LEON SMITH,
+MARQUITA SMITH, SIMONE SMITH,
+    Defendants/Respondents.
+________________________________________/
 
-| Case No. | Caption | Judge | Type |
-|----------|---------|-------|------|
-| 2026-4301-CZ | Mok v. Smith et al. | Hon. Stokes | Civil conspiracy |
-| 2026-4349-CZ | Mok v. Banks et al. | Hon. Stokes | UPL/fraud |
-| 26-0000004432-PP | Mitchell v. S. Smith | Hon. Koenig | PPO |
-| 26-0000004433-PH | Mitchell v. M. Smith | Hon. Koenig | PPO |
-| 26-0000004434-PH | Mitchell v. S.R. Smith | Hon. Koenig | PPO |
-| 26-0000004436-PH | Mitchell v. L. Smith | Hon. Koenig | PPO |
+
+MOTION FOR ALTERNATIVE SERVICE AND
+ORDER DEEMING SERVICE EFFECTIVE ON MAILING DATE
 
 ---
 

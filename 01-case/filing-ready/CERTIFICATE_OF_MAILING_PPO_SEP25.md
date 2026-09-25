@@ -1,13 +1,18 @@
-# CERTIFICATE OF MAILING — PPO HEARING NOTICES
-# All 5 PPO Cases — 30th Judicial Circuit (Ingham County)
-# September ___, 2026
+STATE OF MICHIGAN
+IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM
 
----
 
-**STATE OF MICHIGAN**
-**IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM**
+DASEAN MITCHELL,
+    Petitioner,                        Case No.: _____________________
 
----
+v.                                     Hon. __________________________
+
+________________________________________,
+    Respondent(s).
+________________________________________/
+
+
+CERTIFICATE OF MAILING — PPO HEARING NOTICES
 
 ## CERTIFICATE OF MAILING
 
@@ -115,8 +120,8 @@ File the following with this Certificate:
 |-----------|-------------|
 | A | USPS certified mail receipts (Aug 18 + Sep 18 mailings) |
 | B | USPS Tracking #9589071052703836640973 printout (Banks) |
-| C | FaxZero transmission confirmations (x2 — MacDowell, PCA) |
+| C | FaxZero transmission confirmation (PCA) |
 | D | Email sent-folder screenshot (info@macdowellprep.com) |
-| E | Banks LinkedIn profile — credential fraud evidence (24 screenshots) |
+| E | Banks LinkedIn profile — credential fraud evidence |
 | F | Text message screenshots: Mok ↔ Leon Smith (Sep 16-17) — "see you in court" |
 | G | Cross-Reference Notice to Cases 2026-4349-CZ and 2026-4301-CZ |

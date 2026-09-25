@@ -1,17 +1,20 @@
-# NOTICE OF CROSS-REFERENCE TO RELATED PROCEEDINGS
-# Filed in Multiple Cases — 30th Judicial Circuit (Ingham County)
-# September ___, 2026
+STATE OF MICHIGAN
+IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM
 
----
 
-**STATE OF MICHIGAN**
-**IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM**
+________________________________________,
+    Plaintiff/Petitioner,              Case No.: _____________________
 
----
+v.                                     Hon. __________________________
 
-## TEMPLATE — FILE ONE COPY IN EACH CASE LISTED BELOW
+________________________________________,
+    Defendant/Respondent.
+________________________________________/
 
-This Notice is to be filed in the following six (6) cases. Adapt the caption for each filing; the body is identical.
+
+NOTICE OF CROSS-REFERENCE TO RELATED PROCEEDINGS
+
+Print 6 copies — fill in caption for each case below:
 
 ---
 
@@ -47,7 +50,7 @@ Plaintiff/Petitioner Kevin Mok, appearing pro se and on behalf of Petitioner DaS
 
 Plaintiff/Petitioner incorporates by reference **all exhibits** filed in the above-captioned cases, including but not limited to:
 
-1. **Documentation of six (6) independent channels of service** attempted on Respondent Brian Roderick Banks on September 18, 2026 — certified restricted delivery mail, first class mail (x2 locations), fax (x2 numbers), and email;
+1. **Documentation of multiple independent channels of service** attempted on Respondent Brian Roderick Banks on September 18, 2026 — certified restricted delivery mail, first class mail (×2 locations), fax, and email;
 
 2. **Documentation of service attempts on Respondents Smith** — certified restricted delivery mail (intercepted and forged August 21, 2026), first class mail, text message (admitted actual notice), and professional process server;
 

@@ -1,21 +1,15 @@
-# AFFIDAVIT OF SERVICE AND DILIGENT ATTEMPTS
-# Case No. 26-0000004435-PH — Mitchell v. Banks
-# 30th Judicial Circuit (Ingham County)
-# Hearing: September 29, 2026, 1:30 PM — Hon. Carol N. Koenig
+STATE OF MICHIGAN
+IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM
 
----
-
-**STATE OF MICHIGAN**
-**IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM**
 
 DASEAN MITCHELL,
-Petitioner,
+    Petitioner,                        Case No.: _____________________
 
-v.                                                    Case No. 26-0000004435-PH
+v.                                     Hon. __________________________
 
 BRIAN RODERICK BANKS,
-Respondent.
-__________________________________________________/
+    Respondent.
+________________________________________/
 
 ## AFFIDAVIT OF SERVICE AND NOTICE OF DILIGENT ATTEMPTS
 
@@ -39,18 +33,17 @@ I, Kevin Mok, declare under penalty of perjury pursuant to MCR 2.114(C) and 28 U
 
 ---
 
-### 2. SEVEN-CHANNEL SERVICE — SEPTEMBER 18, 2026
+### 2. MULTI-CHANNEL SERVICE — SEPTEMBER 18, 2026
 
-2. On September 18, 2026, I attempted service of the PPO Hearing Notice (Form CC 381) on Respondent Brian Roderick Banks through **six (6) independent channels simultaneously**:
+2. On September 18, 2026, I attempted service of the PPO Hearing Notice (Form CC 381) on Respondent Brian Roderick Banks through **multiple independent channels simultaneously**:
 
 | # | Channel | Address / Method | Result |
 |---|---------|-----------------|--------|
 | 1 | **Certified Restricted Delivery Mail** | 1968 Severn Rd, Grosse Pointe Woods, MI 48236 (home) | **RETURNED** — "No Authorized Recipient Available." USPS Tracking #9589071052703836640973. Attempted delivery Sep 18, 4:52 PM. Notice left. Unclaimed. Return to sender Oct 3, 2026. |
 | 2 | **First Class Mail — MacDowell Preparatory Academy** | 4201 W. Outer Drive, Detroit, MI 48221 (workplace) | Mailed Sep 18. No return to date. |
 | 3 | **First Class Mail — Purpose Charter Academy** | 10101 E. Canfield St, Detroit, MI 48214 (workplace) | Mailed Sep 18. No return to date. |
-| 4 | **Fax — MacDowell** | 313-494-8142 | Transmitted Sep 18. FaxZero confirmation received. |
-| 5 | **Fax — Purpose Charter Academy** | 313-767-3108 | Transmitted Sep 18. FaxZero confirmation received. |
-| 6 | **Email** | info@macdowellprep.com (CC: tramsey@macdowellprep.com) | Sent Sep 18 with PDF attachment of hearing notice. No bounce-back received. |
+| 4 | **Fax — Purpose Charter Academy** | 313-767-3108 | Transmitted Sep 18. FaxZero confirmation received (Exhibit C). |
+| 5 | **Email** | info@macdowellprep.com (CC: tramsey@macdowellprep.com) | Sent Sep 18 with PDF attachment of hearing notice. No bounce-back received. |
 
 3. Each communication included the case number (26-4435-PH), hearing date (September 29, 2026), time (1:30 PM), location (313 W. Kalamazoo St., Lansing, MI 48933, Courtroom #4), judge (Hon. Carol N. Koenig), and a demand that Respondent identify legal counsel if represented.
 
@@ -78,7 +71,7 @@ I, Kevin Mok, declare under penalty of perjury pursuant to MCR 2.114(C) and 28 U
 
 ### 5. RESPONDENT'S PATTERN OF EVASION
 
-9. Despite service via six (6) independent channels, Respondent Banks has:
+9. Despite service via multiple independent channels, Respondent Banks has:
    - Filed **no response** in any Ingham County proceeding
    - Identified **no legal counsel** despite claiming to hold a Juris Doctor degree
    - Made **no contact** with Petitioner, Petitioner's family, or this Court
@@ -119,9 +112,9 @@ I, Kevin Mok, declare under penalty of perjury pursuant to MCR 2.114(C) and 28 U
 
 17. I respectfully request that the Court:
 
-   a. Find that service of the PPO Hearing Notice on Respondent Banks was **effectively accomplished on September 18, 2026** via six (6) independent channels;
+   a. Find that service of the PPO Hearing Notice on Respondent Banks was **effectively accomplished on September 18, 2026** via multiple independent channels;
 
-   b. **Proceed with the hearing as scheduled on September 29, 2026 at 1:30 PM** — Respondent has had eleven (11) days of notice across seven channels. His refusal to acknowledge service should not delay proceedings that protect minor children;
+   b. **Proceed with the hearing as scheduled on September 29, 2026 at 1:30 PM** — Respondent has had eleven (11) days of notice across multiple channels. His refusal to acknowledge service should not delay proceedings that protect minor children;
 
    c. **Authorize multi-channel alternative service going forward** — all future service on Respondent Banks in this case may be accomplished by any combination of first-class mail, email, and fax to any known address, **deemed effective on the date of sending, not the date of receipt.** Respondent has demonstrated he will not accept certified mail, will not identify counsel, and will not acknowledge any communication. Requiring proof of receipt rewards the evasion this Court should remedy;
 
@@ -146,17 +139,6 @@ Executed on September ___, 2026, in Ingham County, Michigan.
 
 _________________________________
 Kevin Mok
-
----
-
-**ALTERNATIVE: If notary available (adds weight but NOT required under MCR 2.114):**
-
-Sworn to and subscribed before me this _____ day of September, 2026.
-
-_________________________________
-Notary Public, State of Michigan
-County of ________________
-My commission expires: ________________
 
 ---
 

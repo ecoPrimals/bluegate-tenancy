@@ -38,7 +38,7 @@ Harper Woods, Birmingham, Southfield, Dearborn.
 | Name | Kevin Mok |
 | Phone | (586) 453-7233 |
 | Email | mokkevin@msu.edu |
-| Public Record | git.primals.eco/publicRecord/detroit |
+| Public Record | detroit.primals.eco |
 | Status | Active litigant — § 1983 + Civil RICO filing Oct 15, 2026 (E.D. Mich.) |
 
 ## LINE 3 — VICTIMS BY PRECEDENCE
@@ -88,7 +88,7 @@ Harper Woods, Birmingham, Southfield, Dearborn.
 - Aliyah Sabree — Wayne 3rd Circuit special election (father = most-sued county official)
 
 **If either wins before exposure, they are protected for 6 more years.**
-⚠️ 43 days to election. Action before Nov 3 has different impact than action after.
+⚠️ 39 days to election. Action before Nov 3 has different impact than action after.
 
 ---
 
@@ -115,7 +115,7 @@ Harper Woods, Birmingham, Southfield, Dearborn.
 |------|-------|--------|-----------------|
 | **A** | Brian Roderick Banks | Active — runs 2 schools, $4.9M/yr | 9 convictions (6 felony), 3 BKs |
 | **A** | Joseph Holland Jr. | Active — PAC Treasurer, Foundation Sec/Treas | Drug trafficking, MDOC #443789, 5 BKs |
-| **B** | Cylenthia Miller | 36th District Court Judge | Gun at DTW (2024), law practice while judge |
+| **B** | Cylenthia Miller | Wayne 3rd Circuit Judge | Gun at DTW (2024), law practice while judge |
 | **B** | Aliyah Sabree | Wayne 3rd Circuit Judge | Father under FBI scrutiny (land deals) |
 | **B** | Adam Sabree | Wayne 3rd Circuit Judge | Ex-counsel for Metro Property Group (RICO case) |
 | **C** | Sherry Gay-Dagnogo | Detroit Ombudsman (10-yr term) | AG referral for campaign finance |
@@ -148,8 +148,9 @@ school financials, book transcripts, campaign finance records**
 
 ---
 
-**Kevin Mok — September 21, 2026**
+**Kevin Mok — September 25, 2026** (updated from Sep 21 original)
 **(586) 453-7233 | mokkevin@msu.edu**
+**Evidence library: detroit.primals.eco** (97 pages, live, indexed by Google)
 
 > *In a MEDEVAC, the 9-line gets a helicopter in the air before the medic*
 > *finishes bandaging. You don't wait for a full patient history to launch.*

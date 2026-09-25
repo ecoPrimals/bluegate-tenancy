@@ -1,32 +1,23 @@
-# DECLARATION OF KEVIN MOK
-# IN SUPPORT OF PETITIONER/DEFENDANT DaSEAN MITCHELL
-# Filed in Ingham County (PPO Cases) and Wayne County (Custody)
+STATE OF MICHIGAN
+IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM
 
----
 
-**STATE OF MICHIGAN**
+DASEAN MITCHELL,
+    Petitioner/Defendant,              Case No.: _____________________
 
-**APPLICABLE PROCEEDINGS:**
+v.                                     Hon. __________________________
 
-| Court | Case No. | Caption | Judge | Kevin's Role |
-|-------|----------|---------|-------|-------------|
-| Ingham 30th Circuit | 26-0000004432-PP | Mitchell v. Shayla Smith | Koenig | Witness + Expert |
-| Ingham 30th Circuit | 26-0000004433-PH | Mitchell v. Marquita Smith | Koenig | Witness + Expert |
-| Ingham 30th Circuit | 26-0000004434-PH | Mitchell v. Simone Smith | Koenig | Witness + Expert |
-| Ingham 30th Circuit | 26-0000004435-PH | Mitchell v. Brian Banks | Koenig | Witness + Expert |
-| Ingham 30th Circuit | 26-0000004436-PH | Mitchell v. Leon Smith | Koenig | Witness + Expert |
-| Wayne 3rd Circuit | 26-108221-DC | Mitchell v. Smith (custody) | Triplett | Witness + Expert |
+________________________________________,
+    Respondent/Plaintiff.
+________________________________________/
 
-**RELATED CASES (Kevin as Plaintiff):**
 
-| Court | Case No. | Caption | Judge |
-|-------|----------|---------|-------|
-| Ingham 30th Circuit | 2026-4349-CZ | Mok v. Banks et al. | Stokes |
-| Ingham 30th Circuit | 2026-4301-CZ | Mok v. Smith et al. | Stokes |
+DECLARATION OF KEVIN MOK
+Fact and Expert Witness, Non-Attorney Filing Representative
+In Support of Petitioner DaSean Mitchell
 
----
 
-## DECLARATION OF KEVIN MOK
+DECLARATION OF KEVIN MOK
 
 I, Kevin Mok, declare under penalty of perjury pursuant to 28 U.S.C. § 1746 and MCR 2.114(C) that the following is true and correct:
 
@@ -38,7 +29,7 @@ I, Kevin Mok, declare under penalty of perjury pursuant to 28 U.S.C. § 1746 and
 
 1. DaSean Mitchell is my best friend and fellow veteran. We served together in the United States Army. I refer to him as my brother — not by blood, but by bond forged in service. He is the custodial father of Sahana Mitchell (age 9) and Allanna Mitchell (age 7). I reside at 4422 Southgate Ave, Lansing, MI 48910, in Ingham County. DaSean resides at 641 Samantha Ave, Lansing, MI 48910, also in Ingham County.
 
-   I am **not** acting as DaSean's attorney. I am his authorized representative for filing purposes, his fact witness, and his expert witness. DaSean will appear in person at hearings when his work schedule and the Lansing-Detroit commute (necessitated by Respondent Shayla Smith's removal of his children to Detroit) permit.
+   I am **not** acting as DaSean's attorney. I am his designated representative for filing purposes only, pursuant to the court's non-attorney representative authorization form. My role is limited to preparing, organizing, and filing documents on DaSean's behalf. I am also his fact witness and expert witness. Every document bearing DaSean's signature was read by him, reviewed and refined together, and signed by him with full informed consent. DaSean will appear in person at hearings when his work schedule and the Lansing-Detroit commute (necessitated by Respondent Shayla Smith's removal of his children to Detroit) permit.
 
 ### B. I Am a Fact Witness
 
@@ -48,7 +39,7 @@ I, Kevin Mok, declare under penalty of perjury pursuant to 28 U.S.C. § 1746 and
    - I mailed six certified restricted delivery letters to the Smith family on August 18, 2026. Four were intercepted and their return receipts forged.
    - I received and documented Leon Smith's text messages, including "see you in court" (September 17, 2026).
    - I retained a professional process server at a cost exceeding $1,000.
-   - I personally executed seven-channel service on Brian Banks on September 18, 2026.
+   - I personally executed multi-channel service on Brian Banks on September 18, 2026.
    - I reviewed the Ring doorbell footage from September 2, 2026, showing Leon Smith assaulting DaSean Mitchell.
 
 ### C. I Am a Qualified Expert
@@ -123,7 +114,7 @@ I, Kevin Mok, declare under penalty of perjury pursuant to 28 U.S.C. § 1746 and
 
 17. On September 10, 2026, I sent a detailed Cease and Desist letter to Banks demanding he identify legal counsel. As of the date of this declaration — over two weeks later — he has never responded.
 
-18. On September 18, 2026, I attempted service on Banks via six independent channels: certified restricted delivery mail, first-class mail (two locations), fax (two numbers), and email. He has responded to none.
+18. On September 18, 2026, I attempted service on Banks via multiple independent channels: certified restricted delivery mail, first-class mail (two locations), fax, and email. He has responded to none.
 
 19. On September 21, 2026, I delivered a 243-page federal RICO referral naming Banks to nine federal and state law enforcement agencies. Despite notification through multiple agencies, Banks has made no contact.
 
