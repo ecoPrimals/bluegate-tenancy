@@ -3,7 +3,7 @@ IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM
 
 
 DASEAN MITCHELL,
-    Petitioner,                        Case No.: 26-4435-PH
+    Petitioner,                        Case No.: 26-0000004435-PH
 
 v.                                     Hon. Carol N. Koenig
 
@@ -45,7 +45,7 @@ regarding service attempts on Respondent Brian Roderick Banks:
 | 6 | Email | info@macdowellprep.com (CC: tramsey@macdowellprep.com) | Delivered — no bounce |
 | 7 | LinkedIn DM | linkedin.com/in/brian-banks-j-d-ph-d-1a1357335 | Message sent |
 
-Each communication included: this case number (26-4435-PH),
+Each communication included: this case number (26-0000004435-PH),
 hearing date (Sep 29, 2026), time (1:30 PM), location
 (313 W. Kalamazoo St., Lansing, Courtroom #4), and judge
 (Hon. Carol N. Koenig).
@@ -111,10 +111,10 @@ per MCR 2.107(G).
 |----------|---------|------|
 | 2026-4349-CZ | Mok v. Banks | Civil (master) |
 | 2026-4301-CZ | Mok v. Smith et al. | Civil |
-| 26-4432-PP | Mitchell v. S. Smith | PPO |
-| 26-4433-PH | Mitchell v. M. Smith | PPO |
-| 26-4434-PH | Mitchell v. S.R. Smith | PPO |
-| 26-4436-PH | Mitchell v. L. Smith | PPO |
+| 26-0000004432-PP | Mitchell v. S. Smith | PPO |
+| 26-0000004433-PH | Mitchell v. M. Smith | PPO |
+| 26-0000004434-PH | Mitchell v. S.R. Smith | PPO |
+| 26-0000004436-PH | Mitchell v. L. Smith | PPO |
 
 ---
 

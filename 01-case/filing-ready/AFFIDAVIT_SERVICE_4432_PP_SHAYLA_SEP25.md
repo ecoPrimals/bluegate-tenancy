@@ -3,7 +3,7 @@ IN THE 30TH CIRCUIT COURT FOR THE COUNTY OF INGHAM
 
 
 DASEAN MITCHELL,
-    Petitioner,                        Case No.: 26-4432-PP
+    Petitioner,                        Case No.: 26-0000004432-PP
 
 v.                                     Hon. Carol N. Koenig
 
