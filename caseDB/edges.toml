@@ -1,0 +1,297 @@
+# Edge data for detroit.primals.eco — auto-generated from caseDB
+# Generated: 2026-09-28T13:16:45.815038+00:00
+# Total edges: 40
+
+[[edge]]
+source = "banks-brian"
+target = "perkins-todd"
+type = "attorney"
+epistemic_status = "record"
+note = """Perkins represents Banks."""
+source_doc = "Court records"
+
+[[edge]]
+source = "banks-brian"
+target = "judge-miller"
+type = "board-member"
+epistemic_status = "record"
+note = """Miller is PCA Board Chair."""
+source_doc = "DPSCD/PCA records"
+
+[[edge]]
+source = "banks-brian"
+target = "judge-yancey"
+type = "board-member"
+epistemic_status = "record"
+note = """Yancey is MacDowell Board Chair."""
+source_doc = "DPSCD"
+
+[[edge]]
+source = "banks-brian"
+target = "purpose-foundation"
+type = "board-member"
+epistemic_status = "record"
+note = """President + Director."""
+source_doc = "LARA"
+
+[[edge]]
+source = "holland-joseph"
+target = "purpose-foundation"
+type = "board-member"
+epistemic_status = "record"
+note = """Secretary + Treasurer."""
+source_doc = "LARA"
+
+[[edge]]
+source = "judge-yancey"
+target = "banks-strategy"
+type = "campaign-payment"
+epistemic_status = "record"
+note = """$383.82 campaign payment to Banks Strategy."""
+source_doc = "TransparencyUSA"
+
+[[edge]]
+source = "banks-brian"
+target = "holland-joseph"
+type = "co-owner"
+epistemic_status = "record"
+note = """JTWRS, Newcastle Rd. QCD June 2007."""
+source_doc = "Wayne ROD"
+
+[[edge]]
+source = "banks-brian"
+target = "macdowell"
+type = "employer"
+epistemic_status = "record"
+note = """Superintendent since 2022."""
+source_doc = "MDE FOIA"
+
+[[edge]]
+source = "banks-brian"
+target = "pca"
+type = "employer"
+epistemic_status = "record"
+note = """Superintendent."""
+source_doc = "LARA/DPSCD"
+
+[[edge]]
+source = "banks-brian"
+target = "welch-tonesa"
+type = "family"
+epistemic_status = "record"
+note = """Half-nephew. OD Banks = both grandfathers."""
+source_doc = "Both autobiographies"
+
+[[edge]]
+source = "judge-sabree-aliyah"
+target = "sabree-eric"
+type = "family"
+epistemic_status = "record"
+note = """Father and daughter."""
+source_doc = "Public record"
+
+[[edge]]
+source = "mok-kevin"
+target = "mitchell-dasean"
+type = "family"
+epistemic_status = "record"
+note = """Best friends. Fellow veterans. NOT biological brothers."""
+
+[[edge]]
+source = "perkins-todd"
+target = "judge-perkins-sean"
+type = "family"
+epistemic_status = "record"
+note = """Brothers."""
+source_doc = "Public record"
+
+[[edge]]
+source = "smith-leon"
+target = "smith-marquita"
+type = "family"
+epistemic_status = "record"
+note = """Married."""
+
+[[edge]]
+source = "smith-leon"
+target = "smith-shayla"
+type = "family"
+epistemic_status = "record"
+note = """Father and daughter."""
+
+[[edge]]
+source = "smith-shayla"
+target = "mitchell-dasean"
+type = "family"
+epistemic_status = "record"
+note = """Ex-partner. Mother of Sahana and Allanna."""
+
+[[edge]]
+source = "smith-simone"
+target = "smith-shayla"
+type = "family"
+epistemic_status = "record"
+note = """Sisters (or sister-in-law)."""
+
+[[edge]]
+source = "banks-brian"
+target = "banks-strategy"
+type = "owner"
+epistemic_status = "record"
+note = """Sole member."""
+source_doc = "LARA"
+
+[[edge]]
+source = "banks-brian"
+target = "purpose-group"
+type = "owner"
+epistemic_status = "record"
+note = """Sole member."""
+source_doc = "LARA"
+
+[[edge]]
+source = "banks-brian"
+target = "2026-4349-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """defendant"""
+
+[[edge]]
+source = "banks-brian"
+target = "26-4435-PH"
+type = "party-to"
+epistemic_status = "record"
+note = """respondent"""
+
+[[edge]]
+source = "mitchell-dasean"
+target = "26-108221-DC"
+type = "party-to"
+epistemic_status = "record"
+note = """petitioner"""
+
+[[edge]]
+source = "mitchell-dasean"
+target = "26-4432-PP"
+type = "party-to"
+epistemic_status = "record"
+note = """petitioner"""
+
+[[edge]]
+source = "mitchell-dasean"
+target = "26-4433-PH"
+type = "party-to"
+epistemic_status = "record"
+note = """petitioner"""
+
+[[edge]]
+source = "mitchell-dasean"
+target = "26-4434-PH"
+type = "party-to"
+epistemic_status = "record"
+note = """petitioner"""
+
+[[edge]]
+source = "mitchell-dasean"
+target = "26-4435-PH"
+type = "party-to"
+epistemic_status = "record"
+note = """petitioner"""
+
+[[edge]]
+source = "mitchell-dasean"
+target = "26-4436-PH"
+type = "party-to"
+epistemic_status = "record"
+note = """petitioner"""
+
+[[edge]]
+source = "mok-kevin"
+target = "2026-4301-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """plaintiff"""
+
+[[edge]]
+source = "mok-kevin"
+target = "2026-4349-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """plaintiff"""
+
+[[edge]]
+source = "mok-kevin"
+target = "26-108221-DC"
+type = "party-to"
+epistemic_status = "record"
+note = """representative"""
+
+[[edge]]
+source = "mok-kevin"
+target = "26-4432-PP"
+type = "party-to"
+epistemic_status = "record"
+note = """expert"""
+
+[[edge]]
+source = "smith-leon"
+target = "2026-4301-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """defendant"""
+
+[[edge]]
+source = "smith-leon"
+target = "26-4436-PH"
+type = "party-to"
+epistemic_status = "record"
+note = """respondent"""
+
+[[edge]]
+source = "smith-marquita"
+target = "2026-4301-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """defendant"""
+
+[[edge]]
+source = "smith-marquita"
+target = "26-4433-PH"
+type = "party-to"
+epistemic_status = "record"
+note = """respondent"""
+
+[[edge]]
+source = "smith-shayla"
+target = "2026-4301-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """defendant"""
+
+[[edge]]
+source = "smith-shayla"
+target = "26-108221-DC"
+type = "party-to"
+epistemic_status = "record"
+note = """respondent"""
+
+[[edge]]
+source = "smith-shayla"
+target = "26-4432-PP"
+type = "party-to"
+epistemic_status = "record"
+note = """respondent"""
+
+[[edge]]
+source = "smith-simone"
+target = "2026-4301-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """defendant"""
+
+[[edge]]
+source = "smith-simone"
+target = "26-4434-PH"
+type = "party-to"
+epistemic_status = "record"
+note = """respondent"""

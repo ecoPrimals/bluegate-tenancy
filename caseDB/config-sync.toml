@@ -1,0 +1,207 @@
+# Actor/Entity sync from caseDB — paste into detroit site config.toml
+# Generated: 2026-09-28T13:16:45.815921+00:00
+# Total entities: 37
+
+[extra.entities.doe_oig]
+display = "DOE Office of Inspector General"
+type = "agency"
+notes = "Federal referral Sep 22."
+
+[extra.entities.dpscd]
+display = "Detroit Public Schools Community District"
+type = "agency"
+notes = "Charter authorizer for PCA."
+
+[extra.entities.fbi_detroit]
+display = "FBI Detroit Field Office"
+type = "agency"
+notes = "Federal referral Sep 22."
+
+[extra.entities.jtc]
+display = "Judicial Tenure Commission"
+type = "agency"
+notes = "5 complaints filed."
+
+[extra.entities.lara]
+display = "LARA"
+type = "agency"
+notes = "Michigan Dept of Licensing and Regulatory Affairs."
+
+[extra.entities.mi_ag]
+display = "Michigan Attorney General"
+type = "agency"
+notes = "Referral Sep 9."
+
+[extra.entities.mde]
+display = "Michigan Department of Education"
+type = "agency"
+notes = "FOIA responded Sep 25."
+
+[extra.entities.state_bar]
+display = "State Bar of Michigan"
+type = "agency"
+notes = "UPL complaint filed Aug 31."
+
+[extra.entities.usps_oig]
+display = "USPS Office of Inspector General"
+type = "agency"
+notes = "Cases #174517, #202990, #208322."
+
+[extra.entities.wayne_foc]
+display = "Wayne County FOC"
+type = "agency"
+notes = "Family court operations."
+
+[extra.entities.banks_strategy]
+display = "Banks Strategy & Consultants LLC"
+type = "entity"
+notes = "LARA 802070120. Receives campaign payments from judges."
+
+[extra.entities.purpose_foundation]
+display = "Purpose Foundation"
+type = "entity"
+notes = "LARA 803294855. Banks president, Holland sec/treas."
+
+[extra.entities.purpose_group]
+display = "The Purpose Group LLC"
+type = "entity"
+notes = "LARA 803295082. CMO. 72.67% management fee extraction."
+
+[extra.actors.banks_brian]
+display = "Brian Roderick Banks"
+aliases = ["Brian Banks, J.D., Ph.D."]
+type = "person"
+roles = "defendant,respondent"
+cases = "2026-4349-CZ,26-4435-PH"
+notes = "9 felony convictions. SID 2029469K. Claims J.D. — no bar record."
+
+[extra.actors.mitchell_dasean]
+display = "DaSean Mitchell"
+type = "person"
+roles = "petitioner"
+cases = "26-108221-DC,26-4432-PP,26-4433-PH,26-4434-PH,26-4435-PH,26-4436-PH"
+notes = "Army veteran. Father of Sahana (9) and Allanna (7). Kevin's best friend."
+
+[extra.actors.sabree_eric]
+display = "Eric Sabree"
+type = "person"
+notes = "Wayne County Treasurer."
+
+[extra.actors.judge_sabree_aliyah]
+display = "Hon. Aliyah Sabree"
+type = "person"
+notes = "36th District. Lincoln Hall. Nov 3 ballot. Eric Sabree's daughter."
+
+[extra.actors.judge_koenig]
+display = "Hon. Carol N. Koenig"
+type = "person"
+notes = "Ingham County. PPO cases."
+
+[extra.actors.judge_miller]
+display = "Hon. Cylenthia Miller"
+type = "person"
+notes = "3rd Circuit. PCA Board Chair. JTC complaint filed. Nov 3 ballot."
+
+[extra.actors.judge_ramsey]
+display = "Hon. Kelly Ramsey"
+type = "person"
+notes = "3rd Circuit. CJC."
+
+[extra.actors.judge_perkins_sean]
+display = "Hon. Sean Perkins"
+type = "person"
+notes = "36th District. Brother of Todd Perkins."
+
+[extra.actors.judge_stokes]
+display = "Hon. Stokes"
+type = "person"
+notes = "Ingham County 30th Circuit. Civil cases 4301 + 4349."
+
+[extra.actors.judge_yancey]
+display = "Hon. Tenisha Yancey"
+type = "person"
+notes = "36th District. MacDowell Board Chair. Campaign paid Banks Strategy $383.82."
+
+[extra.actors.judge_triplett]
+display = "Hon. Triplett"
+type = "person"
+notes = "Wayne County. Custody 26-108221-DC."
+
+[extra.actors.holland_joseph]
+display = "Joseph Holland Jr."
+aliases = ["Joseph Antione Williams"]
+type = "person"
+notes = "MDOC #443789. Discharged WITHOUT IMPROVEMENT May 2024. 5 bankruptcies."
+
+[extra.actors.schmiedeknecht_katie]
+display = "Katie Schmiedeknecht"
+type = "person"
+notes = "MDE Analyst, OEE. Gave Banks the loophole Feb 2022."
+
+[extra.actors.mok_kevin]
+display = "Kevin Mok"
+type = "person"
+roles = "plaintiff,representative,expert,witness"
+cases = "2026-4301-CZ,2026-4349-CZ,26-108221-DC,26-4432-PP"
+notes = "Navy veteran. Military intelligence. Pro se plaintiff + witness/expert."
+
+[extra.actors.moreland_lamar]
+display = "Lamar Moreland"
+aliases = ["AAG"]
+type = "person"
+notes = "Assistant Attorney General."
+
+[extra.actors.smith_leon]
+display = "Leon A. Smith"
+type = "person"
+roles = "defendant,respondent"
+cases = "2026-4301-CZ,26-4436-PH"
+notes = "USPS mail carrier, Harper Woods PO. Assaulted DaSean Sep 2."
+
+[extra.actors.smith_marquita]
+display = "Marquita R. Smith"
+type = "person"
+roles = "defendant,respondent"
+cases = "2026-4301-CZ,26-4433-PH"
+notes = "Leon's wife. BK 26-47542."
+
+[extra.actors.referee_biggar]
+display = "Referee Biggar"
+type = "person"
+notes = "Wayne County FOC."
+
+[extra.actors.smith_shayla]
+display = "Shayla R. Smith"
+type = "person"
+roles = "defendant,respondent"
+cases = "2026-4301-CZ,26-108221-DC,26-4432-PP"
+notes = "DaSean's ex. 9 years unilateral custody. No court order."
+
+[extra.actors.smith_simone]
+display = "Simone R. Smith"
+type = "person"
+roles = "defendant,respondent"
+cases = "2026-4301-CZ,26-4434-PH"
+notes = "Shayla's sister. BK 26-49404-lsg."
+
+[extra.actors.perkins_todd]
+display = "Todd Perkins"
+aliases = ["P55623"]
+type = "person"
+notes = "Banks' attorney. Brother of Judge Sean Perkins. 4 bankruptcies."
+
+[extra.actors.welch_tonesa]
+display = "Tonesa Welch"
+aliases = ["Black Mafia Queen"]
+type = "person"
+notes = "Banks' half-aunt. BMF defendant #22. USA v. Flenory (2:05-cr-80955)."
+
+[extra.entities.macdowell]
+display = "MacDowell Preparatory Academy"
+type = "school"
+notes = "Entity #82747. 3% math proficiency."
+
+[extra.entities.pca]
+display = "Purpose Charter Academy"
+type = "school"
+notes = "Authorized by DPSCD Jul 2025. 3-year contract."

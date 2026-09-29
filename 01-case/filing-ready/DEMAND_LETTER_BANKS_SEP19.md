@@ -1,14 +1,14 @@
-# DEMAND LETTER — BRIAN BANKS (Updated Sep 26, 2026)
-# Ingham County Case No. 2026-4349-CZ
-# NOT LEGAL ADVICE — Draft for attorney review
+
+Kevin Mok
+4422 Southgate Ave
+Lansing, MI 48910
+(586) 453-7233 | mokkevin@msu.edu
+
+                                        
 
 ---
 
-**VIA CERTIFIED MAIL, RETURN RECEIPT REQUESTED**
-**AND VIA EMAIL (previously established service)**
-**AND VIA FIRST CLASS MAIL TO ALL KNOWN ADDRESSES**
-
-**Date:** September 26, 2026
+**VIA FIRST CLASS MAIL (PS Form 3665 — Proof of Mailing on file)**
 
 ---
 
@@ -41,9 +41,9 @@ machine are the same.
 | **Joseph Holland** | MDOC #443789; convicted drug trafficker; discharged "WITHOUT IMPROVEMENT" May 2024; your co-owner (JTWRS, Newcastle Rd); Sec/Treasurer Purpose Foundation; school financial officer | Subject of federal packet; future defendant |
 | **Leon Smith** | USPS mail carrier; intercepted and forged certified mail; USPS OIG #174517, #202990, #208322 | Defendant — Case 4301; PPO filed; no answer |
 | **Shayla Smith** | DaSean's ex; enrolled children at PCA without consent; retaliatory PPO against Kevin; Facebook report | Defendant — Case 4301; no answer |
-| **Marquita Smith** | Leon's wife; 5 bankruptcies; knowledge of mail fraud | Defendant — Case 4301; no answer |
+| **Marquita Smith** | Leon's wife; BK 26-47542; knowledge of mail fraud | Defendant — Case 4301; no answer |
 | **Simone Smith** | Shayla's sister; active Ch.7 bankruptcy (26-49404-lsg; false address — filed Ch.13 first, got nothing, converted to Ch.7); holds Shayla's college debt | Defendant — Case 4301; no answer |
-| **Todd Perkins** (P55623) | Your attorney; brother of Judge Sean Perkins; defended Judge Miller; 3 bankruptcies | Bar complaint filed; potential defendant |
+| **Todd Perkins** (P55623) | Your attorney; brother of Judge Sean Perkins; defended Judge Miller; 4 bankruptcies | Bar complaint filed; potential defendant |
 | **Judge Cylenthia Miller** | 3rd Cir.; PCA Board Chair; DTW gun arrest; your "mentor" and "big sister" | JTC complaint filed; ON NOV 3 BALLOT |
 | **Judge Tenisha Yancey** | 36th Dist.; MacDowell Board Chair; campaign paid your LLC; sister runs PCA | JTC complaint filed |
 | **Judge Sean Perkins** | 36th Dist.; Perkins' brother | JTC complaint filed |
@@ -56,7 +56,7 @@ machine are the same.
 | **2026-4349-CZ** | Ingham 30th Cir. (Stokes) | **Mok v. Banks** | **YOUR CASE — NO ANSWER — DEFAULT IMMINENT** |
 | **2026-4301-CZ** | Ingham 30th Cir. (Stokes) | **Mok v. Smith et al.** | No answer — default imminent |
 | 26-108221-DC | Wayne Cir. (Triplett) | Mitchell v. Smith (custody) | Active — Oct 9 hearing |
-| PPO ×6 | Ingham (Koenig) | Mitchell v. Smiths + Banks | **Hearing Sep 29, 1:30 PM** |
+| PPO ×5 | Ingham (Koenig) | Mitchell v. Smiths + Banks | **Hearing Sep 30, 1:30 PM, Courtroom #4** |
 
 ### Federal/State Referrals — Active
 
@@ -79,6 +79,7 @@ machine are the same.
 - Public archive: git.primals.eco/publicRecord/detroit — SHA-256 timestamps
 
 **September 22: 45-page packet to all 8 agencies. You are the subject.**
+**September 28: Spoliation preservation notices served to 63 recipients.**
 
 ---
 
@@ -233,7 +234,7 @@ This litigation is not reactive. It executes on a calendar.
 
 **What it does NOT change:**
 - Federal packet deploys Sep 22.
-- PPO hearing Sep 29.
+- PPO hearing Sep 30.
 - New defendants added as subgraph breaks.
 - Public archive grows.
 - Clock runs.
@@ -389,19 +390,13 @@ proceedings, and educational trust transition as described in Section E.
 
 Without prejudice to any rights, remedies, or claims, all reserved.
 
+Encl: DAMAGES_SCHEDULE_ALL_DEFENDANTS (Combined Damages & Statutory Schedule)
+
+
+                                        
+
+_________________________________
 **Kevin Mok**
-(517) 420-8938 · kevin@kevmok.com
+(586) 453-7233 · mokkevin@msu.edu
 
----
 
-**CERTIFICATE OF SERVICE**
-
-Served ____________, 2026 by:
-
-☐ Certified mail: 1968 Severn Rd, Grosse Pointe Woods 48236
-☐ Certified mail: 21456 Newcastle Rd, Harper Woods 48225
-☐ First class: PCA, 10101 E. Canfield St, Detroit
-☐ First class: MacDowell, 18551 Ryan Rd, Detroit 48234
-☐ Email: [established service email]
-
-_______________________ Kevin Mok

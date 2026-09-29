@@ -1,0 +1,115 @@
+# Evidence Manifest — caseDB → sporeGate pipeline
+# Generated: 2026-09-28T13:16:45.814316+00:00
+# Source: northGate caseDB (bluegate-tenancy/caseDB/caseDB.sqlite)
+# Hash: BLAKE3
+
+[[evidence]]
+id = "state-bar-search"
+title = "State Bar of Michigan search — no record"
+type = "public-record"
+source = "State Bar of Michigan"
+blake3 = "868d89e4641fa4927869bb7492f4e5ddfaaff6edec50f94706723ebd0ff8a23e"
+authenticity = "State Bar website screenshot"
+cases = ["2026-4349-CZ", "26-4435-PH"]
+
+[[evidence]]
+id = "rod-dresden-qcd"
+title = "Wayne County ROD — Dresden St QCD"
+type = "public-record"
+date = "2025-06-24"
+source = "Wayne County Register of Deeds"
+blake3 = "60bf0af095251a1b1b14c55bdfa2fa9c2c045545e6590364029d4b38d5862a3a"
+authenticity = "Wayne County ROD certified"
+cases = ["2026-4301-CZ"]
+
+[[evidence]]
+id = "forged-green-cards"
+title = "Forged certified mail return receipts"
+type = "document"
+date = "2026-08-21"
+source = "USPS certified mail return receipts"
+blake3 = "00827225ae4c729063a6a1b595c91e3edce722e828058a75628974f4a7c54a62"
+authenticity = "Handwriting comparison vs Wayne ROD authenticated signatures"
+cases = ["2026-4301-CZ", "26-4436-PH"]
+
+[[evidence]]
+id = "ring-camera-sep2"
+title = "Ring camera video — Sep 2 assault"
+type = "video"
+date = "2026-09-02"
+source = "Ring camera at 3409 Cornerstone Blvd"
+blake3 = "74620e32ce31fe5e221d11669dc8429c5e2e1d34edb48c47cb2e136fa5e13983"
+authenticity = "Ring timestamp + geolocation"
+cases = ["26-4436-PH", "26-4432-PP", "2026-4301-CZ"]
+
+[[evidence]]
+id = "shayla-texts-deanna-sahana"
+title = "Shayla's texts to Deanna and Sahana coordinating Sep 2 pickup"
+type = "text-message"
+date = "2026-09-02"
+source = "Shayla's emergency custody filing exhibits (192 pages)"
+blake3 = "5381991fd94a6b5bdd9f107a3146fae3334bd2f40722d599307b3cb7a6a0074a"
+authenticity = "Party admission — Shayla filed these herself as exhibits"
+cases = ["26-4432-PP", "26-108221-DC"]
+
+[[evidence]]
+id = "shayla-192-page-filing"
+title = "Shayla's 192-page emergency custody exhibit packet"
+type = "document"
+date = "2026-09-05"
+source = "Wayne County court file — 26-108221-DC"
+blake3 = "7360726d8b6908acb6f3f1d2cf1fd916b4fc18147fbae128d7d2e4e270fa80dd"
+authenticity = "Court-filed document"
+cases = ["26-108221-DC"]
+
+[[evidence]]
+id = "dpd-report-sep9"
+title = "DPD Report #26-0909-0176"
+type = "public-record"
+date = "2026-09-09"
+source = "Detroit Police Department"
+blake3 = "1de5197f5e6cd6f9a7f78abfd405e83211d259aca72792ae3b1d3a7b7eed26d5"
+authenticity = "Police report"
+cases = ["2026-4349-CZ", "26-4435-PH"]
+
+[[evidence]]
+id = "leon-texts-sep17"
+title = "Text messages Leon ↔ Kevin (Sep 16-17)"
+type = "text-message"
+date = "2026-09-17"
+source = "iPhone screenshots"
+blake3 = "6bf762605f17243a2cae15a69afc299d00281c4207570a84fd55480c4d1d6eaf"
+authenticity = "iPhone screenshot with metadata"
+cases = ["26-4436-PH", "2026-4301-CZ"]
+
+[[evidence]]
+id = "ichat-banks"
+title = "ICHAT printout — Banks SID 2029469K"
+type = "public-record"
+date = "2026-09-20"
+source = "Michigan ICHAT"
+blake3 = "ed310286f9dfe0f5f987e3b72d322955d12c7fe87d001231ce98343d32010545"
+authenticity = "State criminal records system"
+cases = ["2026-4349-CZ", "26-4435-PH"]
+
+[[evidence]]
+id = "mde-foia-response"
+title = "MDE FOIA Response — 20 files"
+type = "document"
+date = "2026-09-25"
+source = "Michigan Department of Education"
+file_path = "bluegate-tenancy/02-evidence/mde-foia-sep25/"
+blake3 = "5c8e823b98df73992a633bebe2faea19848fc965e8ca4122afe9fb8aaab8cf52"
+authenticity = "Government FOIA response"
+cases = ["2026-4349-CZ"]
+
+[[evidence]]
+id = "ps3665-wave1"
+title = "PS Form 3665 — Wave 1 (19 pieces)"
+type = "document"
+date = "2026-09-28"
+source = "USPS post office"
+file_path = "PRINT_RUN_SEP28/PS3665_WAVE1_FILLED.pdf"
+blake3 = "597095b62dcf8b2ec62d078079863e8e76159688818e3f5a283797bbed85b5f6"
+authenticity = "USPS postmark"
+cases = ["2026-4301-CZ", "2026-4349-CZ"]
