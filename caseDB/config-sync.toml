@@ -1,11 +1,16 @@
 # Actor/Entity sync from caseDB — paste into detroit site config.toml
-# Generated: 2026-09-28T13:16:45.815921+00:00
-# Total entities: 37
+# Generated: 2026-09-30T11:10:08.955524+00:00
+# Total entities: 42
 
 [extra.entities.doe_oig]
 display = "DOE Office of Inspector General"
 type = "agency"
 notes = "Federal referral Sep 22."
+
+[extra.entities.dpd]
+display = "Detroit Police Department"
+type = "agency"
+notes = "DPD Report #26-0909-0176. Banks claimed to be attorney."
 
 [extra.entities.dpscd]
 display = "Detroit Public Schools Community District"
@@ -60,11 +65,15 @@ notes = "LARA 802070120. Receives campaign payments from judges."
 [extra.entities.purpose_foundation]
 display = "Purpose Foundation"
 type = "entity"
+roles = "defendant"
+cases = "2026-4349-CZ"
 notes = "LARA 803294855. Banks president, Holland sec/treas."
 
 [extra.entities.purpose_group]
 display = "The Purpose Group LLC"
 type = "entity"
+roles = "defendant"
+cases = "2026-4349-CZ"
 notes = "LARA 803295082. CMO. 72.67% management fee extraction."
 
 [extra.actors.banks_brian]
@@ -72,7 +81,7 @@ display = "Brian Roderick Banks"
 aliases = ["Brian Banks, J.D., Ph.D."]
 type = "person"
 roles = "defendant,respondent"
-cases = "2026-4349-CZ,26-4435-PH"
+cases = "2026-4349-CZ,26-4435-PH,26-ppo-mok-banks"
 notes = "9 felony convictions. SID 2029469K. Claims J.D. — no bar record."
 
 [extra.actors.mitchell_dasean]
@@ -80,7 +89,17 @@ display = "DaSean Mitchell"
 type = "person"
 roles = "petitioner"
 cases = "26-108221-DC,26-4432-PP,26-4433-PH,26-4434-PH,26-4435-PH,26-4436-PH"
-notes = "Army veteran. Father of Sahana (9) and Allanna (7). Kevin's best friend."
+notes = "Army veteran. Father of Sahana (9) and Allanna (7). Kevin's best friend. Was in a committed relationship with Shayla — 2 wedding ceremonies but NO legal marriage certificate. Shayla ended the relationship Feb 2026. Shayla has exercised de facto sole custody of both daughters for ~9 years with no court order, claiming benefits (SNAP/EBT/FIP/Medicaid) as if she had sole legal custody."
+
+[extra.actors.mitchell_deanna]
+display = "Deanna Mitchell"
+type = "person"
+notes = "DaSean's mother. Sahana and Allanna's paternal grandmother. The Sep 2 assault occurred at her house."
+
+[extra.actors.dr_charles_mok]
+display = "Dr. Charles D. Mok, D.O."
+type = "person"
+notes = "Kevin father. Board-certified surgeon 35+ years. Chicago College of Osteopathic Medicine 1989. MSU Assistant Clinical Professor. Banks defamed him Sep 29."
 
 [extra.actors.sabree_eric]
 display = "Eric Sabree"
@@ -107,6 +126,13 @@ display = "Hon. Kelly Ramsey"
 type = "person"
 notes = "3rd Circuit. CJC."
 
+[extra.actors.judge_tremblay]
+display = "Hon. Patricia A. Tremblay"
+type = "person"
+roles = "judge"
+cases = "26-ppo-mok-banks"
+notes = "Judge, 30th Circuit Ingham. Kevin PPO vs Banks."
+
 [extra.actors.judge_perkins_sean]
 display = "Hon. Sean Perkins"
 type = "person"
@@ -131,6 +157,8 @@ notes = "Wayne County. Custody 26-108221-DC."
 display = "Joseph Holland Jr."
 aliases = ["Joseph Antione Williams"]
 type = "person"
+roles = "defendant"
+cases = "2026-4349-CZ"
 notes = "MDOC #443789. Discharged WITHOUT IMPROVEMENT May 2024. 5 bankruptcies."
 
 [extra.actors.schmiedeknecht_katie]
@@ -141,8 +169,8 @@ notes = "MDE Analyst, OEE. Gave Banks the loophole Feb 2022."
 [extra.actors.mok_kevin]
 display = "Kevin Mok"
 type = "person"
-roles = "plaintiff,representative,expert,witness"
-cases = "2026-4301-CZ,2026-4349-CZ,26-108221-DC,26-4432-PP"
+roles = "plaintiff,representative,expert,witness,petitioner"
+cases = "2026-4301-CZ,2026-4349-CZ,26-108221-DC,26-4432-PP,26-ppo-mok-banks"
 notes = "Navy veteran. Military intelligence. Pro se plaintiff + witness/expert."
 
 [extra.actors.moreland_lamar]
@@ -156,14 +184,14 @@ display = "Leon A. Smith"
 type = "person"
 roles = "defendant,respondent"
 cases = "2026-4301-CZ,26-4436-PH"
-notes = "USPS mail carrier, Harper Woods PO. Assaulted DaSean Sep 2."
+notes = "USPS mail carrier, Harper Woods PO. Assaulted DaSean Sep 2. RFA: admitted items 1-4, objected to rest on relevance. Marquita admits Leon signed green cards for household. Phone: (313)412-4703. Email: oneomega1970@gmail.com."
 
 [extra.actors.smith_marquita]
 display = "Marquita R. Smith"
 type = "person"
 roles = "defendant,respondent"
 cases = "2026-4301-CZ,26-4433-PH"
-notes = "Leon's wife. BK 26-47542."
+notes = "Leon's wife. BK 26-47542 (disputes identity). ADMITS: present at PCA Aug 29, made police report #26-0829-0225, owns Dresden St property. ADMITS Leon signed green cards for household. Claims middle name Lashun not Renea. Phone: (313)957-1802. Email: oneomega1993@gmail.com."
 
 [extra.actors.referee_biggar]
 display = "Referee Biggar"
@@ -175,14 +203,14 @@ display = "Shayla R. Smith"
 type = "person"
 roles = "defendant,respondent"
 cases = "2026-4301-CZ,26-108221-DC,26-4432-PP"
-notes = "DaSean's ex. 9 years unilateral custody. No court order."
+notes = "DaSean's ex-partner. 2 wedding ceremonies, NO legal marriage certificate. Ended the relationship Feb 2026 — but groundwork laid Jun 2025 when parents (Leon + Marquita) remortgaged Dresden house. Has exercised de facto sole custody for ~9 years with NO court order. Controlled SNAP/EBT/FIP/Medicaid benefits as if she had sole legal custody. Potential IRS filing fraud (filing as head of household or claiming children without legal custody). Enrolled daughters at PCA (Banks' school) without DaSean's knowledge or consent."
 
 [extra.actors.smith_simone]
 display = "Simone R. Smith"
 type = "person"
 roles = "defendant,respondent"
 cases = "2026-4301-CZ,26-4434-PH"
-notes = "Shayla's sister. BK 26-49404-lsg."
+notes = "Shayla's sister (disputed — denies Marquita is her mother). BK 26-49404-lsg (disputes identity). Claims never owned real property (contradicts Normandy Ave records). NOW lists address as 17370 Dresden St, not Normandy Ave."
 
 [extra.actors.perkins_todd]
 display = "Todd Perkins"
@@ -196,6 +224,13 @@ aliases = ["Black Mafia Queen"]
 type = "person"
 notes = "Banks' half-aunt. BMF defendant #22. USA v. Flenory (2:05-cr-80955)."
 
+[extra.actors.ellis_tracey]
+display = "Tracey Ellis"
+type = "person"
+roles = "defendant"
+cases = "2026-4349-CZ"
+notes = "Purpose CFO. Named defendant in amended 4349."
+
 [extra.entities.macdowell]
 display = "MacDowell Preparatory Academy"
 type = "school"
@@ -204,4 +239,6 @@ notes = "Entity #82747. 3% math proficiency."
 [extra.entities.pca]
 display = "Purpose Charter Academy"
 type = "school"
+roles = "defendant"
+cases = "2026-4349-CZ"
 notes = "Authorized by DPSCD Jul 2025. 3-year contract."

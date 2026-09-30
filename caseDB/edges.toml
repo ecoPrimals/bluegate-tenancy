@@ -1,6 +1,6 @@
 # Edge data for detroit.primals.eco — auto-generated from caseDB
-# Generated: 2026-09-28T13:16:45.815038+00:00
-# Total edges: 40
+# Generated: 2026-09-30T11:10:08.954702+00:00
+# Total edges: 54
 
 [[edge]]
 source = "banks-brian"
@@ -60,6 +60,22 @@ source_doc = "Wayne ROD"
 
 [[edge]]
 source = "banks-brian"
+target = "dr-charles-mok"
+type = "defamation"
+epistemic_status = "record"
+note = """Banks called Dr. Mok a fraud in group email Sep 29 2026. Defamation per se of licensed professional."""
+source_doc = "Email chain Sep 29"
+
+[[edge]]
+source = "banks-brian"
+target = "holland-joseph"
+type = "domestic-partner"
+epistemic_status = "record"
+note = """Cohabitating domestic and economic unit since at least 2007. Shared addresses, joint property, trust successor, foundation officers."""
+source_doc = "Wayne ROD, LARA, PACER, MDOC"
+
+[[edge]]
+source = "banks-brian"
 target = "macdowell"
 type = "employer"
 epistemic_status = "record"
@@ -73,6 +89,14 @@ type = "employer"
 epistemic_status = "record"
 note = """Superintendent."""
 source_doc = "LARA/DPSCD"
+
+[[edge]]
+source = "ellis-tracey"
+target = "purpose-group"
+type = "employer"
+epistemic_status = "record"
+note = """Purpose CFO. Financial officer."""
+source_doc = "Corporate records"
 
 [[edge]]
 source = "banks-brian"
@@ -89,6 +113,20 @@ type = "family"
 epistemic_status = "record"
 note = """Father and daughter."""
 source_doc = "Public record"
+
+[[edge]]
+source = "mitchell-deanna"
+target = "mitchell-dasean"
+type = "family"
+epistemic_status = "record"
+note = """Mother and son."""
+
+[[edge]]
+source = "mitchell-deanna"
+target = "smith-shayla"
+type = "family"
+epistemic_status = "record"
+note = """Paternal grandmother of Sahana and Allanna. Deanna's house is where the Sep 2 assault occurred."""
 
 [[edge]]
 source = "mok-kevin"
@@ -124,7 +162,7 @@ source = "smith-shayla"
 target = "mitchell-dasean"
 type = "family"
 epistemic_status = "record"
-note = """Ex-partner. Mother of Sahana and Allanna."""
+note = """Ex-partner. 2 wedding ceremonies, NO legal marriage certificate. Mother of Sahana (9) and Allanna (7). Shayla ended relationship Feb 2026. Has exercised de facto sole custody ~9 years, no court order."""
 
 [[edge]]
 source = "smith-simone"
@@ -162,6 +200,34 @@ target = "26-4435-PH"
 type = "party-to"
 epistemic_status = "record"
 note = """respondent"""
+
+[[edge]]
+source = "banks-brian"
+target = "26-ppo-mok-banks"
+type = "party-to"
+epistemic_status = "record"
+note = """respondent"""
+
+[[edge]]
+source = "ellis-tracey"
+target = "2026-4349-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """defendant"""
+
+[[edge]]
+source = "holland-joseph"
+target = "2026-4349-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """defendant"""
+
+[[edge]]
+source = "judge-tremblay"
+target = "26-ppo-mok-banks"
+type = "party-to"
+epistemic_status = "record"
+note = """judge"""
 
 [[edge]]
 source = "mitchell-dasean"
@@ -234,6 +300,34 @@ epistemic_status = "record"
 note = """expert"""
 
 [[edge]]
+source = "mok-kevin"
+target = "26-ppo-mok-banks"
+type = "party-to"
+epistemic_status = "record"
+note = """petitioner"""
+
+[[edge]]
+source = "pca"
+target = "2026-4349-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """defendant"""
+
+[[edge]]
+source = "purpose-foundation"
+target = "2026-4349-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """defendant"""
+
+[[edge]]
+source = "purpose-group"
+target = "2026-4349-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """defendant"""
+
+[[edge]]
 source = "smith-leon"
 target = "2026-4301-CZ"
 type = "party-to"
@@ -295,3 +389,11 @@ target = "26-4434-PH"
 type = "party-to"
 epistemic_status = "record"
 note = """respondent"""
+
+[[edge]]
+source = "holland-joseph"
+target = "banks-brian"
+type = "trust-successor"
+epistemic_status = "record"
+note = """1st Successor Trustee of Brian Banks Living Trust. Controls 1968 Severn if Banks dies/incapacitated."""
+source_doc = "Wayne ROD Trust Certificate 2025307266"
