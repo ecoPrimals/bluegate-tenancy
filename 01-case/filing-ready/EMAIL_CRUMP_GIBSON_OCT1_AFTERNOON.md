@@ -73,12 +73,34 @@ rather request documents through your office and receive them
 in the normal course than force production through the court.
 
 As a professional courtesy, I am prepared to give your office
-reasonable time to review the case file and respond. I
-understand you entered this case yesterday. You have not had
-time to review the volume of filings, exhibits, and evidence
-that has accumulated over the past month. I am not going to
-bury your office in subpoenas before you've had a chance to
-read the complaint.
+time to review the case file. I understand you entered this
+case yesterday. You have not had time to review the volume
+of filings, exhibits, and evidence that has accumulated over
+the past month. I am not going to bury your office in
+subpoenas before you've had a chance to read the complaint.
+
+However, I need to be direct about the timeline. The Family
+Court and Case Management Conference hearings in the related
+custody matter are scheduled for next week — October 7 and
+October 9. I am a fact witness in those proceedings. The
+evidence I have gathered about your client's conduct is
+directly relevant to those hearings, and I need to know
+where things stand before then.
+
+I need a response from your office by end of day Friday,
+October 3. Not a full answer to every question — but an
+acknowledgment of receipt, an indication of whether your
+client will engage with discovery, and confirmation of your
+preferred communication channel going forward.
+
+I recognize this is an accelerated timeline for an attorney
+who entered the case yesterday. But your client was served
+over a month ago. He chose to spend that month evading
+service, filing false police reports, and claiming to be a
+lawyer — rather than engaging with the litigation. The
+compressed timeline your office now faces is the direct
+result of your client's choices, not mine. I am not
+responsible for the time he wasted.
 
 What I ask in return is good faith engagement. If I request
 a document, tell me whether your client will produce it or
