@@ -3,8 +3,10 @@
 
 **To:** jehan@gllegalgroup.com
 **CC:** admin@gllegalgroup.com
+**CC:** smith.shayla2013@yahoo.com
+**CC:** oneomega1970@gmail.com
 **Subject:** Case Nos. 2026-4301-CZ & 2026-4349-CZ — Discovery
-Framework & Professional Courtesy
+Framework, Public Record & Professional Courtesy
 
 ---
 
@@ -198,7 +200,61 @@ unrepresented in 4301. They have filed 500 pages and
 produced nothing. They thought this was something they could
 parry. It is not.
 
-**VIII. The Retainer Question**
+**VIII. Public Record & Press**
+
+I want to give your office advance notice of several things
+so that you are not surprised.
+
+I maintain a public investigation site at detroit.primals.eco.
+Your office has already been informed of this. The site
+includes an Open Letters section where correspondence related
+to this case is published following a strict transparency
+protocol: every letter is sent privately first, the recipient
+is given 72 hours to respond, and then the letter is
+published with the response status noted.
+
+I have withheld publication of my correspondence to date as
+a courtesy. I am now informing you that I will begin
+publishing documents publicly — including my cease and desist
+notices, my JTC complaints, my FOIA correspondence, and my
+federal referral packets. I intend to do this in a
+coordinated manner so that your office has every document
+BEFORE it goes public, rather than being surprised by it.
+Banks threw you into a bonfire. The least I can do is tell
+you where the flames are before they're visible to everyone.
+
+On September 25, 2026, I submitted a 243-page RICO referral
+packet to nine federal and state agencies. That document is
+being published to the public record site. It contains a
+comprehensive summary of the enterprise structure, the
+financial flows, the criminal histories, the entity
+relationships, and the pattern of conduct I have documented.
+Every agency that received it has acknowledged receipt.
+
+I also want you to know that journalists are already
+following this story. Investigative reporters have published
+articles directly relevant to your client and MacDowell
+Preparatory Academy. I have been in communication with
+members of the press. I am not issuing a press release and
+this email is not one — but I am informing you as a
+professional courtesy that press interest exists, and your
+client should have told you about the published articles
+concerning him and his schools. If he did not, that is
+another item for the list of things he has withheld from
+you.
+
+I raise all of this because the fight outside the courtroom
+is mine to wage — through public records, through FOIA,
+through agency referrals, through the press, and through
+the public evidence site. Succeeding inside the courtroom is
+the fundamental application of the same data science
+methodology I use in my research. Now that I have procedural
+targets to evolve toward, the quality and precision of my
+filings will increase — and the timeline between them will
+compress. The trajectory your office has seen over the past
+month is about to accelerate.
+
+**IX. The Retainer Question**
 
 One final matter. I have asked in my discovery requests for
 the source of your firm's retainer. If Purpose Group LLC or
@@ -209,7 +265,7 @@ a further violation of TCR 22-12's conditions regarding
 expenditure approval. I raise this not to complicate your
 representation but because you deserve to know.
 
-**IX. Open Book**
+**X. Open Book**
 
 I have sent you more evidence in 24 hours than most
 plaintiffs produce in a year of discovery. That was not an
@@ -219,6 +275,16 @@ I am an open book. Ask me anything about my case and I will
 answer it. Cite the rule and I will comply with it. I would
 rather spend my time on substance than on procedural
 disputes.
+
+After this case concludes, I have several academic papers
+in development regarding the application of law in the
+modern age of computation — including the methodology I have
+used here. The constrained evolution thesis behind my
+research platform (sporeprint.primals.eco) applies directly
+to how evidence-based litigation should function. I mention
+this only because it may help your office understand that
+the approach you are seeing is not improvised. It is
+systematic, and it improves with every iteration.
 
 Respectfully,
 
