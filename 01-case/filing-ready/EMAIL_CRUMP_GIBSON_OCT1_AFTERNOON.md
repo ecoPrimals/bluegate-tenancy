@@ -87,7 +87,7 @@ evidence I have gathered about your client's conduct is
 directly relevant to those hearings, and I need to know
 where things stand before then.
 
-I need a response from your office by end of day Friday,
+I need a response from your office by end of day Saturday,
 October 3. Not a full answer to every question — but an
 acknowledgment of receipt, an indication of whether your
 client will engage with discovery, and confirmation of your
@@ -273,7 +273,9 @@ the fundamental application of the same data science
 methodology I use in my research. Now that I have procedural
 targets to evolve toward, the quality and precision of my
 filings will increase — and the timeline between them will
-compress. The trajectory your office has seen over the past
+compress. 
+
+The trajectory your office has seen over the past
 month is about to accelerate.
 
 **IX. The Retainer Question**
