@@ -212,6 +212,7 @@ mokkevin@msu.edu
 
 **Attachments:**
 - parentageConfessions03.pdf
+- September 2 assault/abduction video
 - [Exhibit: Shayla-Deanna-Sahana coordination messages — to
   be attached when filed]
 
