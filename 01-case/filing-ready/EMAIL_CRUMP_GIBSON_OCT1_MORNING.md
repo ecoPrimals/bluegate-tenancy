@@ -27,16 +27,35 @@ client has told you.
 
 I went to Purpose Charter Academy on August 29 at the
 direction of DaSean Mitchell, who is the legal father of
-Sahana and Allanna Mitchell — established by Affidavit of
-Parentage signed at each child's birth. DaSean gave me a
-written authorization letter to act as his representative for
-school matters. The AOP has never been revoked by any court.
+Sahana and Allanna Mitchell. DaSean was present at the
+hospital for both births. Both girls carry his last name.
+DaSean gave me a written authorization letter to act as his
+representative for school matters.
+
+I will be transparent: neither DaSean nor I understood at the
+time that in Michigan, a birth certificate alone does not
+establish paternity for an unmarried father — the Affidavit
+of Parentage is the controlling document. We learned this
+during this process. But the factual reality of DaSean's
+fatherhood was never in dispute on any side. Shayla Smith
+acknowledges in her own filings that the AOP exists and
+claims it was filed. She has never disputed that DaSean is
+the father. No party has.
+
+What Shayla Smith has NOT done — despite filing over 500
+pages of exhibits and responsive papers in these cases — is
+produce a single document to us. Not the AOP. Not enrollment
+records. Not a single page. The document flow in this case
+has been entirely one-directional: I have served and filed
+everything openly. The other side has produced nothing.
 
 At the school, Mr. Banks personally denied me access. He told
 me, in front of two members of his staff, "I'm a lawyer." He
-used this claimed legal authority to justify the denial. I
-left. That is the full extent of my interaction with Mr. Banks
-in person. I have not seen him since.
+used this claimed legal authority to justify the denial — a
+denial of access to a man whose fatherhood no one disputes,
+by a man whose legal credentials are fabricated. I left. That
+is the full extent of my interaction with Mr. Banks in person.
+I have not seen him since.
 
 Your client now claims to possess "video and affidavits"
 concerning me. He stated this at the September 29 PPO hearing.
@@ -151,7 +170,9 @@ of these events that omits significant facts. Specifically:
    himself as "a lawyer" in DPD Report #26-0909-0176?
 
 3. Did your client inform you that DaSean Mitchell is the
-   legal father per an undisputed Affidavit of Parentage?
+   legal father per an undisputed Affidavit of Parentage —
+   one that Shayla Smith herself acknowledges in her filings
+   but has never produced despite 500+ pages of exhibits?
 
 4. Did your client inform you that he blocked a legal father
    with a police escort from accessing the school?
@@ -165,6 +186,15 @@ and the coordinated-communication exhibits to the record in
 both cases, the PPO appeals, and the PPO I hold against
 Mr. Banks. Your office will receive copies of everything as
 it is filed.
+
+I note for the record that I have now served over a thousand
+pages of filings, exhibits, disclosures, and correspondence
+in these cases. The opposing parties — including your client
+— have produced zero documents to me. Not a single page.
+Shayla Smith has filed 500+ pages with the court but has
+never served or produced anything directly to me. I raise
+this not as a complaint but as context: the transparency in
+this case flows in one direction.
 
 I have offered your office full access to my evidence
 repository. That offer remains open. Everything I have is
@@ -226,6 +256,26 @@ mokkevin@msu.edu
    They see the timeline laid out. They see their own
    "coordinated actions" described. They see that Kevin has
    video of the Sep 2 events and their own text messages.
+
+### The AOP transparency play
+
+Kevin admitting "we didn't know about the AOP requirement"
+is STRENGTH not weakness. It shows:
+- He's honest about what he didn't know
+- DaSean's fatherhood was never disputed on the facts
+- The girls have his name, he was at the births
+- Shayla acknowledges the AOP in her own filings
+- BUT: She never produced it. 500+ pages and not one
+  document flowed from her side to Kevin's side
+- The entire other side KNEW about Michigan paternity law
+  and exploited Kevin and DaSean's ignorance of it
+- Banks — who claims to be a lawyer — knew the AOP
+  distinction and used it as a weapon
+- Now Kevin knows. And he has the AOP. And it's undisputed.
+
+This admission makes Kevin credible. A liar would claim he
+always knew. A scientist says "I learned this during the
+process." Crump-Gibson will respect that more than bluster.
 
 ### The "process server" line
 
