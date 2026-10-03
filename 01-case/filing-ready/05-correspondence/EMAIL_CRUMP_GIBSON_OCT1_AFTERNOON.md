@@ -169,8 +169,8 @@ disciplinary actions of any kind.
 
 My father — Dr. Charles Mok, the man your client called a
 "fraud" in writing — is a board-certified surgeon who has
-spent his career saving lives. Your client has eight felony
-fraud convictions and has never been admitted to any bar.
+spent his career saving lives. Your client has eight felony convictions and has never
+been admitted to any bar.
 The insult of having to justify myself against this man is
 not lost on me.
 
@@ -245,8 +245,8 @@ BEFORE it goes public, rather than being surprised by it.
 Banks threw you into a bonfire. The least I can do is tell
 you where the flames are before they're visible to everyone.
 
-On September 25, 2026, I submitted a 243-page RICO referral
-packet to nine federal and state agencies. That document is
+On September 21-22, 2026, I submitted a 243-page federal
+referral packet to nine federal and state agencies. That document is
 being published to the public record site. It contains a
 comprehensive summary of the enterprise structure, the
 financial flows, the criminal histories, the entity

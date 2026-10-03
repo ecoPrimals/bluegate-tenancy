@@ -12,6 +12,11 @@ Usage:
     python query.py search <term>                  # Full-text search across all tables
     python query.py network <entity_id>            # Relationship map for an entity
     python query.py export <hearing_id>            # Export exhibit list as markdown
+    python query.py gaps                           # Find gaps and alignment issues
+    python query.py mine <entity_id>               # Deep mine — all data touching an entity
+    python query.py stats                          # Database statistics + coverage report
+    python query.py board <org_id>                 # Board composition and connections
+    python query.py chain <entity_a> <entity_b>    # Find connection chains between entities
 """
 import sqlite3
 import json
@@ -372,6 +377,338 @@ def cmd_network(conn, entity_id):
             print(f"    → {hop1_name} → {other_name:25} [{r['rel_type']}]")
 
 
+def cmd_gaps(conn):
+    """Find gaps: entities without relationships, evidence without cases, orphan references."""
+    print(f"\n{'='*60}")
+    print(f"GAP ANALYSIS — caseDB alignment check")
+    print(f"{'='*60}")
+
+    lonely = conn.execute("""
+        SELECT e.id, e.name, e.type FROM entities e
+        WHERE e.id NOT IN (SELECT entity_a FROM relationships)
+          AND e.id NOT IN (SELECT entity_b FROM relationships)
+          AND e.id NOT IN (SELECT entity_id FROM case_parties)
+    """).fetchall()
+    if lonely:
+        print(f"\n  --- ORPHAN ENTITIES ({len(lonely)}) — no relationships or case roles ---")
+        for e in lonely:
+            print(f"    {e['id']:35} {e['name']} [{e['type']}]")
+
+    ev_no_case = conn.execute("SELECT id, title FROM evidence WHERE case_ids IS NULL OR case_ids = '[]'").fetchall()
+    if ev_no_case:
+        print(f"\n  --- EVIDENCE NOT LINKED TO CASES ({len(ev_no_case)}) ---")
+        for e in ev_no_case:
+            print(f"    {e['id']:35} {e['title']}")
+
+    ev_no_entity = conn.execute("SELECT id, title FROM evidence WHERE entity_ids IS NULL OR entity_ids = '[]'").fetchall()
+    if ev_no_entity:
+        print(f"\n  --- EVIDENCE NOT LINKED TO ENTITIES ({len(ev_no_entity)}) ---")
+        for e in ev_no_entity:
+            print(f"    {e['id']:35} {e['title']}")
+
+    cases_no_party = conn.execute("""
+        SELECT c.id, c.caption FROM cases c
+        WHERE c.id NOT IN (SELECT DISTINCT case_id FROM case_parties)
+    """).fetchall()
+    if cases_no_party:
+        print(f"\n  --- CASES WITH NO PARTIES ({len(cases_no_party)}) ---")
+        for c in cases_no_party:
+            print(f"    {c['id']:20} {c['caption']}")
+
+    entities_no_notes = conn.execute("SELECT id, name FROM entities WHERE notes IS NULL OR notes = ''").fetchall()
+    if entities_no_notes:
+        print(f"\n  --- ENTITIES WITH NO NOTES ({len(entities_no_notes)}) ---")
+        for e in entities_no_notes:
+            print(f"    {e['id']:35} {e['name']}")
+
+    hearings_no_judge = conn.execute("SELECT id, date FROM hearings WHERE judge_id IS NULL").fetchall()
+    if hearings_no_judge:
+        print(f"\n  --- HEARINGS WITHOUT JUDGE ({len(hearings_no_judge)}) ---")
+        for h in hearings_no_judge:
+            print(f"    {h['id']:30} {h['date']}")
+
+    graph_orphans = conn.execute("""
+        SELECT id FROM graph_nodes
+        WHERE id NOT IN (SELECT source FROM graph_edges)
+          AND id NOT IN (SELECT target FROM graph_edges)
+    """).fetchall()
+    if graph_orphans:
+        print(f"\n  --- GRAPH NODES WITH NO EDGES ({len(graph_orphans)}) ---")
+        for g in graph_orphans:
+            print(f"    {g['id']}")
+
+    foia_no_due = conn.execute("SELECT id, agency_id FROM foia_requests WHERE due_date IS NULL").fetchall()
+    if foia_no_due:
+        print(f"\n  --- FOIA REQUESTS WITHOUT DUE DATE ({len(foia_no_due)}) ---")
+        for f in foia_no_due:
+            print(f"    {f['id']}")
+
+    ref_entities = set()
+    for table, col in [("relationships", "entity_a"), ("relationships", "entity_b"),
+                        ("case_parties", "entity_id"), ("hearings", "judge_id")]:
+        rows = conn.execute(f"SELECT DISTINCT {col} FROM {table} WHERE {col} IS NOT NULL").fetchall()
+        for r in rows:
+            ref_entities.add(r[0])
+    all_entities = set(r[0] for r in conn.execute("SELECT id FROM entities").fetchall())
+    dangling = ref_entities - all_entities
+    if dangling:
+        print(f"\n  --- DANGLING REFERENCES ({len(dangling)}) — referenced but not in entities ---")
+        for d in sorted(dangling):
+            print(f"    {d}")
+
+    if not any([lonely, ev_no_case, ev_no_entity, cases_no_party, entities_no_notes,
+                hearings_no_judge, graph_orphans, foia_no_due, dangling]):
+        print(f"\n  ✓ No alignment gaps found")
+
+    total_e = conn.execute("SELECT COUNT(*) FROM entities").fetchone()[0]
+    total_rel = conn.execute("SELECT COUNT(*) FROM relationships").fetchone()[0]
+    density = total_rel / max(total_e, 1)
+    print(f"\n  DENSITY: {total_rel} relationships / {total_e} entities = {density:.2f} edges/entity")
+    print(f"  TARGET: ≥1.0 edges/entity for full connectivity")
+
+
+def cmd_mine(conn, entity_id):
+    """Deep mine — everything touching an entity across all tables."""
+    e = conn.execute("SELECT * FROM entities WHERE id=?", (entity_id,)).fetchone()
+    if not e:
+        print(f"No entity found: {entity_id}")
+        return
+
+    print(f"\n{'='*60}")
+    print(f"DEEP MINE: {e['name']}  ({e['type']})")
+    print(f"{'='*60}")
+
+    if e['aliases']:
+        print(f"Aliases:   {', '.join(jp(e['aliases']))}")
+    if e['phone']:
+        print(f"Phone:     {e['phone']}")
+    if e['email']:
+        print(f"Email:     {e['email']}")
+    if e['notes']:
+        print(f"Notes:     {e['notes']}")
+
+    print(f"\n--- CASE ROLES ---")
+    cp = conn.execute("""SELECT cp.case_id, cp.role, c.caption, c.status
+        FROM case_parties cp JOIN cases c ON cp.case_id=c.id WHERE cp.entity_id=?""",
+        (entity_id,)).fetchall()
+    for p in cp:
+        print(f"  {p['case_id']:20} {p['role']:18} {p['caption']} [{p['status']}]")
+
+    print(f"\n--- RELATIONSHIPS ({entity_id} ↔ ...) ---")
+    rels = conn.execute("""SELECT r.*, ea.name as name_a, eb.name as name_b
+        FROM relationships r
+        JOIN entities ea ON r.entity_a=ea.id
+        JOIN entities eb ON r.entity_b=eb.id
+        WHERE r.entity_a=? OR r.entity_b=?""", (entity_id, entity_id)).fetchall()
+    for r in rels:
+        other = r['name_b'] if r['entity_a'] == entity_id else r['name_a']
+        amt = f"  ${r['amount']:,.2f}" if r['amount'] else ""
+        dates = ""
+        if r['start_date']:
+            dates = f"  ({r['start_date']}"
+            if r['end_date']:
+                dates += f" → {r['end_date']}"
+            dates += ")"
+        print(f"  ↔ {other:30} [{r['rel_type']:20}] {r['description'] or ''}{amt}{dates}")
+
+    print(f"\n--- EVIDENCE INVOLVING ---")
+    evs = conn.execute("SELECT * FROM evidence WHERE entity_ids LIKE ? ORDER BY date",
+                       (f"%{entity_id}%",)).fetchall()
+    for ev in evs:
+        print(f"  {ev['date'] or '????':10}  [{ev['ev_type']:15}] {ev['title']}")
+        if ev['authenticity']:
+            print(f"              Auth: {ev['authenticity']}")
+
+    print(f"\n--- TIMELINE EVENTS ---")
+    events = conn.execute("SELECT * FROM events WHERE entity_ids LIKE ? ORDER BY date",
+                         (f"%{entity_id}%",)).fetchall()
+    for ev in events:
+        print(f"  {ev['date']}  {ev['title']}")
+        if ev['significance']:
+            print(f"            WHY: {ev['significance']}")
+
+    print(f"\n--- SERVICE LOG ---")
+    svc = conn.execute("""SELECT sl.*, c.caption FROM service_log sl
+        LEFT JOIN cases c ON sl.case_id=c.id WHERE sl.entity_id=?""",
+        (entity_id,)).fetchall()
+    for s in svc:
+        print(f"  {s['date']}  {s['method']:15} {s['address'] or ''} → {s['result'] or 'pending'}")
+
+    print(f"\n--- AGENCY REFERRALS ---")
+    refs = conn.execute("SELECT * FROM agency_referrals WHERE agency_id=? OR subject LIKE ?",
+                       (entity_id, f"%{e['name']}%")).fetchall()
+    for ref in refs:
+        print(f"  {ref['date_sent']}  {ref['subject'][:80]}  [{ref['status']}]")
+
+    print(f"\n--- FOIA REQUESTS ---")
+    foias = conn.execute("SELECT * FROM foia_requests WHERE agency_id=? OR subject LIKE ?",
+                        (entity_id, f"%{e['name']}%")).fetchall()
+    for f in foias:
+        print(f"  {f['date_sent']}  {f['subject'][:80]}  [{f['status']}]")
+
+    print(f"\n--- GRAPH POSITION ---")
+    node = conn.execute("SELECT * FROM graph_nodes WHERE id=?", (entity_id,)).fetchone()
+    if node:
+        in_edges = conn.execute("SELECT COUNT(*) FROM graph_edges WHERE target=?", (entity_id,)).fetchone()[0]
+        out_edges = conn.execute("SELECT COUNT(*) FROM graph_edges WHERE source=?", (entity_id,)).fetchone()[0]
+        print(f"  Node type: {node['node_type']}  Tier: {node['tier'] or 'unset'}")
+        print(f"  Inbound edges: {in_edges}  Outbound edges: {out_edges}")
+    else:
+        print(f"  ⚠ NOT IN GRAPH — run: python braid.py graph")
+
+
+def cmd_stats(conn):
+    """Database statistics and coverage report."""
+    print(f"\n{'='*60}")
+    print(f"DATABASE STATISTICS")
+    print(f"{'='*60}")
+
+    tables = ["entities", "cases", "case_parties", "events", "evidence",
+              "exhibits", "documents", "relationships", "properties",
+              "service_log", "agency_referrals", "foia_requests", "hearings",
+              "provenance", "graph_nodes", "graph_edges"]
+    for t in tables:
+        count = conn.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0]
+        print(f"  {t:25} {count:>4} rows")
+
+    print(f"\n--- ENTITY TYPES ---")
+    types = conn.execute("SELECT type, COUNT(*) as cnt FROM entities GROUP BY type ORDER BY cnt DESC").fetchall()
+    for t in types:
+        print(f"  {t['type']:15} {t['cnt']:>4}")
+
+    print(f"\n--- RELATIONSHIP TYPES ---")
+    rtypes = conn.execute("SELECT rel_type, COUNT(*) as cnt FROM relationships GROUP BY rel_type ORDER BY cnt DESC").fetchall()
+    for r in rtypes:
+        print(f"  {r['rel_type']:20} {r['cnt']:>4}")
+
+    print(f"\n--- EVIDENCE TYPES ---")
+    etypes = conn.execute("SELECT ev_type, COUNT(*) as cnt FROM evidence GROUP BY ev_type ORDER BY cnt DESC").fetchall()
+    for e in etypes:
+        print(f"  {e['ev_type']:20} {e['cnt']:>4}")
+
+    print(f"\n--- CASE STATUS ---")
+    cstats = conn.execute("SELECT status, COUNT(*) as cnt FROM cases GROUP BY status ORDER BY cnt DESC").fetchall()
+    for c in cstats:
+        print(f"  {c['status']:20} {c['cnt']:>4}")
+
+    print(f"\n--- FOIA STATUS ---")
+    fstats = conn.execute("SELECT status, COUNT(*) as cnt FROM foia_requests GROUP BY status ORDER BY cnt DESC").fetchall()
+    for f in fstats:
+        print(f"  {f['status']:20} {f['cnt']:>4}")
+
+    print(f"\n--- REFERRAL STATUS ---")
+    rstats = conn.execute("SELECT status, COUNT(*) as cnt FROM agency_referrals GROUP BY status ORDER BY cnt DESC").fetchall()
+    for r in rstats:
+        print(f"  {r['status']:20} {r['cnt']:>4}")
+
+    ev_range = conn.execute("SELECT MIN(date), MAX(date) FROM events WHERE date IS NOT NULL").fetchone()
+    print(f"\n  Timeline span: {ev_range[0]} → {ev_range[1]}")
+    prov = conn.execute("SELECT MAX(braided_at) FROM provenance").fetchone()
+    print(f"  Last braided:  {prov[0] or 'never'}")
+
+
+def cmd_board(conn, org_id):
+    """Board composition and connection analysis for an organization."""
+    org = conn.execute("SELECT * FROM entities WHERE id=?", (org_id,)).fetchone()
+    if not org:
+        print(f"No entity found: {org_id}")
+        return
+
+    print(f"\n{'='*60}")
+    print(f"BOARD: {org['name']}")
+    print(f"{'='*60}")
+
+    members = conn.execute("""
+        SELECT r.entity_a, ea.name, r.description, r.source
+        FROM relationships r
+        JOIN entities ea ON r.entity_a = ea.id
+        WHERE r.entity_b = ? AND r.rel_type = 'board-member'
+        ORDER BY ea.name
+    """, (org_id,)).fetchall()
+
+    for m in members:
+        print(f"\n  {m['name']}")
+        print(f"    Role: {m['description'] or 'Board member'}")
+
+        other_rels = conn.execute("""
+            SELECT r.entity_b, eb.name, r.rel_type, r.description
+            FROM relationships r
+            JOIN entities eb ON r.entity_b = eb.id
+            WHERE r.entity_a = ? AND r.entity_b != ?
+        """, (m['entity_a'], org_id)).fetchall()
+        for or_ in other_rels:
+            print(f"    → {or_['name']:30} [{or_['rel_type']}] {or_['description'] or ''}")
+
+        back_rels = conn.execute("""
+            SELECT r.entity_a, ea.name, r.rel_type, r.description
+            FROM relationships r
+            JOIN entities ea ON r.entity_a = ea.id
+            WHERE r.entity_b = ? AND r.entity_a != ?
+        """, (m['entity_a'], org_id)).fetchall()
+        for br_ in back_rels:
+            print(f"    ← {br_['name']:30} [{br_['rel_type']}] {br_['description'] or ''}")
+
+
+def cmd_chain(conn, entity_a, entity_b):
+    """Find connection chains between two entities (BFS up to 4 hops)."""
+    ea = conn.execute("SELECT name FROM entities WHERE id=?", (entity_a,)).fetchone()
+    eb = conn.execute("SELECT name FROM entities WHERE id=?", (entity_b,)).fetchone()
+    if not ea or not eb:
+        print(f"Entity not found: {entity_a if not ea else entity_b}")
+        return
+
+    print(f"\n{'='*60}")
+    print(f"CHAIN: {ea['name']} → {eb['name']}")
+    print(f"{'='*60}")
+
+    def get_neighbors(eid):
+        neighbors = {}
+        rows = conn.execute("""
+            SELECT entity_a, entity_b, rel_type, description
+            FROM relationships WHERE entity_a=? OR entity_b=?""",
+            (eid, eid)).fetchall()
+        for r in rows:
+            other = r['entity_b'] if r['entity_a'] == eid else r['entity_a']
+            if other not in neighbors:
+                neighbors[other] = []
+            neighbors[other].append((r['rel_type'], r['description'] or ''))
+        return neighbors
+
+    from collections import deque
+    queue = deque([(entity_a, [entity_a])])
+    visited = {entity_a}
+    chains_found = []
+
+    while queue and len(chains_found) < 5:
+        current, path = queue.popleft()
+        if len(path) > 5:
+            continue
+
+        neighbors = get_neighbors(current)
+        for nid, rels in neighbors.items():
+            if nid == entity_b:
+                chains_found.append(path + [nid])
+            elif nid not in visited and len(path) < 5:
+                visited.add(nid)
+                queue.append((nid, path + [nid]))
+
+    if not chains_found:
+        print(f"\n  No connection found within 4 hops")
+        return
+
+    for i, chain in enumerate(chains_found):
+        print(f"\n  Chain {i+1} ({len(chain)-1} hops):")
+        for j in range(len(chain)-1):
+            a, b = chain[j], chain[j+1]
+            name_a = conn.execute("SELECT name FROM entities WHERE id=?", (a,)).fetchone()['name']
+            name_b = conn.execute("SELECT name FROM entities WHERE id=?", (b,)).fetchone()['name']
+            rels = conn.execute("""SELECT rel_type, description FROM relationships
+                WHERE (entity_a=? AND entity_b=?) OR (entity_a=? AND entity_b=?)""",
+                (a, b, b, a)).fetchall()
+            rel_str = ", ".join(f"[{r['rel_type']}]" for r in rels)
+            print(f"    {name_a} → {name_b}  {rel_str}")
+
+
 def cmd_export(conn, hearing_id):
     """Export hearing briefing as markdown."""
     h = conn.execute("SELECT * FROM hearings WHERE id=?", (hearing_id,)).fetchone()
@@ -447,6 +784,16 @@ def main():
         cmd_network(conn, sys.argv[2])
     elif cmd == "export" and len(sys.argv) >= 3:
         cmd_export(conn, sys.argv[2])
+    elif cmd == "gaps":
+        cmd_gaps(conn)
+    elif cmd == "mine" and len(sys.argv) >= 3:
+        cmd_mine(conn, sys.argv[2])
+    elif cmd == "stats":
+        cmd_stats(conn)
+    elif cmd == "board" and len(sys.argv) >= 3:
+        cmd_board(conn, sys.argv[2])
+    elif cmd == "chain" and len(sys.argv) >= 4:
+        cmd_chain(conn, sys.argv[2], sys.argv[3])
     else:
         print(__doc__)
 

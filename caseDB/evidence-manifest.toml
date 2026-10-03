@@ -1,5 +1,5 @@
 # Evidence Manifest — caseDB → sporeGate pipeline
-# Generated: 2026-09-30T11:10:08.953613+00:00
+# Generated: 2026-10-01T14:05:55.776978+00:00
 # Source: northGate caseDB (bluegate-tenancy/caseDB/caseDB.sqlite)
 # Hash: BLAKE3
 
@@ -230,12 +230,45 @@ authenticity = "PACER federal court record"
 cases = ["2026-4349-CZ"]
 
 [[evidence]]
+id = "holland-bk1-schedules"
+title = "Holland BK1 (09-46072) Schedules A-J ??? Newcastle $65K + Banks codebtor"
+type = "public-record"
+date = "2009-03-18"
+source = "PACER ED Mich Bankruptcy"
+file_path = "C:\Users\mokke\Documents\cases\evidence\pacer-indexed\holland-bankruptcies\09-46072_schedules_AJ.pdf"
+blake3 = "9d17050fc273900b090173577c71c42786abcc6f41b535d1bdc080c3f8919a00"
+authenticity = "PACER federal court record ??? sworn under penalty of perjury"
+cases = ["2026-4349-CZ"]
+
+[[evidence]]
 id = "holland-bk3-14-51632"
 title = "Holland BK3 — Case 14-51632 (Ch.7 Concealment)"
 type = "public-record"
 date = "2014-01-01"
 source = "PACER ED Mich Bankruptcy"
 blake3 = "4de6d916097e40fd0e961d629986b50aef807adc38120f8795ef0bbb391d74e2"
+authenticity = "PACER federal court record"
+cases = ["2026-4349-CZ"]
+
+[[evidence]]
+id = "holland-bk3-petition"
+title = "Holland BK3 (14-51632) Full Petition ??? Schedule A NONE, $110K discharged"
+type = "public-record"
+date = "2014-07-15"
+source = "PACER ED Mich Bankruptcy"
+file_path = "C:\Users\mokke\Documents\cases\evidence\pacer-indexed\holland-bankruptcies\14-51632_petition_full.pdf"
+blake3 = "5387f5fd6f6b1af5cc20c66ba1263d67a18afed33d3ad91ca9e8ce48d10e4abc"
+authenticity = "PACER federal court record ??? sworn under penalty of perjury"
+cases = ["2026-4349-CZ"]
+
+[[evidence]]
+id = "holland-bk3-amendments"
+title = "Holland BK3 (14-51632) Amendments to Schedules"
+type = "public-record"
+date = "2014-09-11"
+source = "PACER ED Mich Bankruptcy"
+file_path = "C:\Users\mokke\Documents\cases\evidence\pacer-indexed\holland-bankruptcies\14-51632_amendments.pdf"
+blake3 = "af94ab26af0b40450a9e64db9ee4b69eef962abce06f45a79e1075189cfb4e01"
 authenticity = "PACER federal court record"
 cases = ["2026-4349-CZ"]
 
@@ -358,6 +391,26 @@ source = "MDE FOIA Response"
 file_path = "C:\Users\mokke\Downloads\MDE_FOIA\Audits\Audits\82747 FS - 2023.pdf"
 blake3 = "ba7a4d73e08932557bac3b22e1d7db84e3c244a4b43ab5fcd8c6e4673b53947f"
 authenticity = "MDE FOIA — CPA audited financial statements"
+cases = ["2026-4349-CZ"]
+
+[[evidence]]
+id = "tcr-22-12-decision"
+title = "TCR 22-12 Final Decision and Order"
+type = "document"
+date = "2023-08-04"
+source = "MDE FOIA Supplement Sep 30"
+blake3 = "538e39b35821086b28ffab675204b31ca20bc183d50e90c3c3d36dd5cb8015e4"
+authenticity = "Government FOIA response"
+cases = ["2026-4349-CZ"]
+
+[[evidence]]
+id = "tcr-22-12-cover-letter"
+title = "TCR 22-12 Cover Letter"
+type = "document"
+date = "2023-08-04"
+source = "MDE FOIA Supplement Sep 30"
+blake3 = "0ce7660b379364e65c36fe673e88be1aec7ad528017c016380f593a71666fac3"
+authenticity = "Government FOIA response"
 cases = ["2026-4349-CZ"]
 
 [[evidence]]
@@ -500,6 +553,16 @@ authenticity = "Party admission — Shayla filed these herself as exhibits"
 cases = ["26-4432-PP", "26-108221-DC"]
 
 [[evidence]]
+id = "ring-video-sep2-compressed"
+title = "Ring camera video ??? Sep 2 assault (compressed for email)"
+type = "video"
+date = "2026-09-02"
+source = "Ring camera"
+blake3 = "da6c75fcd43aa27ff5f0b7d57b8aad4ea4ff00881452e412652861fe3038106a"
+authenticity = "Ring timestamp + geolocation"
+cases = ["2026-4301-CZ", "26-4436-PH"]
+
+[[evidence]]
 id = "shayla-192-page-filing"
 title = "Shayla's 192-page emergency custody exhibit packet"
 type = "document"
@@ -530,6 +593,16 @@ file_path = "C:\Users\mokke\Documents\cases\evidence\court-filings\custody-26-10
 blake3 = "28740dfac40b55af128489d1402cba115d36b51d8b0b5f51d43b7d41b5a1fd22"
 authenticity = "Court-filed document"
 cases = ["26-108221-DC"]
+
+[[evidence]]
+id = "parentage-confessions-03"
+title = "Parentage / AOP confessions ??? Exhibit 3"
+type = "document"
+date = "2026-09-05"
+source = "Shayla filing exhibits"
+blake3 = "22db3bc6870b3050c0c68d652d528675318cf3059fce47d714a98079d43e0e5e"
+authenticity = "Party admission ??? Shayla filed this herself"
+cases = ["26-108221-DC", "26-4432-PP"]
 
 [[evidence]]
 id = "dpd-report-sep9"
@@ -671,13 +744,23 @@ authenticity = "Government FOIA response"
 cases = ["2026-4349-CZ"]
 
 [[evidence]]
+id = "9line-federal-referral"
+title = "9-Line Federal Referral Packet"
+type = "document"
+date = "2026-09-25"
+source = "Kevin's federal submission Sep 22-25"
+blake3 = "3605de3101febc03f9d1843f5e05fe00ef6d06471f7618bc76363f6e1842afc6"
+authenticity = "Filed with 8 federal agencies"
+cases = ["2026-4349-CZ"]
+
+[[evidence]]
 id = "ps3665-wave1"
 title = "PS Form 3665 — Wave 1 (19 pieces)"
 type = "document"
 date = "2026-09-28"
 source = "USPS post office"
 file_path = "PRINT_RUN_SEP28/PS3665_WAVE1_FILLED.pdf"
-blake3 = "597095b62dcf8b2ec62d078079863e8e76159688818e3f5a283797bbed85b5f6"
+blake3 = "b491d0e77a23711498673760c3f8f76a8091d590a17b6c440b9c5ce15d2c7d61"
 authenticity = "USPS postmark"
 cases = ["2026-4301-CZ", "2026-4349-CZ"]
 
@@ -687,7 +770,7 @@ title = "Banks cease-and-desist email + Dr. Brian Banks"
 type = "email"
 date = "2026-09-29"
 source = "Email bbanks@macdowellprep.com"
-blake3 = "5f9839aeb94a0981fdfb8df66609a1a1be3e659a90b230dff7d103e8feaf4d69"
+blake3 = "21dec87513701d29ed65c787c31e19cf55879d0dfef339a29c129d4df9b3380f"
 cases = ["2026-4301-CZ", "2026-4349-CZ", "26-ppo-mok-banks"]
 
 [[evidence]]
@@ -696,7 +779,7 @@ title = "Banks Dr. Dr. Brian Banks - double doctor email"
 type = "email"
 date = "2026-09-29"
 source = "Email chain Sep 29"
-blake3 = "6053743eb6f344ab91679207a99a489b9360bf99ecfd667dd43ed64507f10039"
+blake3 = "768bbedfdbf8bcb21ebd4636d7fe3081253f8afe86b8532d550071c78b11a68d"
 cases = ["2026-4349-CZ", "26-ppo-mok-banks"]
 
 [[evidence]]
@@ -705,7 +788,7 @@ title = "Banks my having a law degree email"
 type = "email"
 date = "2026-09-29"
 source = "Email chain Sep 29"
-blake3 = "befbadacb7f909889d2288f8028956b6098c782fb7358512b1c97b6f2c881909"
+blake3 = "c4b12a1d91749289df938ea295a48b4b345c2543e650a48356e0a5d1691d4cc8"
 cases = ["2026-4349-CZ", "26-ppo-mok-banks"]
 
 [[evidence]]
@@ -714,7 +797,7 @@ title = "Banks defames Dr. Charles Mok as fraud"
 type = "email"
 date = "2026-09-29"
 source = "Email chain Sep 29"
-blake3 = "595c2e240c54a1b07b14e18a4073e58fba57d4cc17372166254571c8bbe732c9"
+blake3 = "90fd861e19e62802b9730ba2869ebff2ebc181f4e92132c7b5c2da53a214180a"
 cases = ["2026-4349-CZ", "26-ppo-mok-banks"]
 
 [[evidence]]
@@ -723,7 +806,7 @@ title = "Leon Smith threat: just like the last one"
 type = "email"
 date = "2026-09-29"
 source = "Email oneomega1970@gmail.com"
-blake3 = "be6de04cc672eab3584af5c01a4661eb4ba0361ed155ceacdc31d6dd2a551933"
+blake3 = "d7f5f7d3f600adb80dc5872c20fb516145c41b4a51d9a32c677acf6e9db7a8d5"
 cases = ["2026-4301-CZ", "26-4436-PH"]
 
 [[evidence]]
@@ -732,7 +815,7 @@ title = "Shayla claims email service is illegal"
 type = "email"
 date = "2026-09-29"
 source = "Email smith.shayla2013@yahoo.com"
-blake3 = "ed673ed5a44d0c9d5decd93c3d031efffb8635bec3247a56d17ca249940823cc"
+blake3 = "e5f5552b617118c7eca770f2dddd7e3e07b3fae5431656e50fa6bd8282a078be"
 cases = ["2026-4301-CZ", "26-4432-PP", "26-108221-DC"]
 
 [[evidence]]
@@ -741,5 +824,46 @@ title = "Affidavit of Parentage discovered in Shayla complaint"
 type = "document"
 date = "2026-09-29"
 source = "Wayne County 26-108221-DC Paragraph 6"
-blake3 = "8fdc70ce830fee64739f1497bfbc8be33f9422d8a8d4468b4bb505a640c7ded9"
+blake3 = "76fd3c93c652bb10e518e57ac9b772989a1b890a4487e71b05a5a4c9947c9bbf"
 cases = ["26-108221-DC", "26-4432-PP", "26-4435-PH", "26-4436-PH"]
+
+[[evidence]]
+id = "banks-email-chain-sep29"
+title = "Banks-Leon-Shayla email chain Sep 29"
+type = "email"
+date = "2026-09-29"
+source = "Email chain Sep 29 overnight"
+blake3 = "b8540783547359133b2da27132f52838917bc1dd56c4c71d347c49946f2d2ab3"
+authenticity = "Email thread with headers"
+cases = ["2026-4301-CZ", "2026-4349-CZ"]
+
+[[evidence]]
+id = "ichat-banks-pdf"
+title = "ICHAT PDF ??? Banks SID 2029469K (6 pages)"
+type = "public-record"
+date = "2026-09-30"
+source = "Michigan ICHAT"
+file_path = "C:\Users\mokke\Documents\cases\evidence\ICHAT\ICHAT_BRIAN_BANKS_SID_2029469K.pdf"
+blake3 = "653497a7efdee3f08996c2214718683b66835ce67a13bf75b429838b1fb6fed0"
+authenticity = "Michigan State Police ICHAT system ??? biometric-backed criminal history"
+cases = ["2026-4349-CZ", "26-ppo-mok-banks", "26-4435-PH"]
+
+[[evidence]]
+id = "crump-gibson-entry-email"
+title = "Crump-Gibson representation confirmation email"
+type = "email"
+date = "2026-09-30"
+source = "jehan@gllegalgroup.com"
+blake3 = "2b4f800bc5fa2d0d8bbbcb35b7fd93c0043fbbee86461a730c03fa2cd9358a13"
+authenticity = "Email with firm letterhead"
+cases = ["2026-4301-CZ", "2026-4349-CZ"]
+
+[[evidence]]
+id = "mde-complaint-ack-oct1"
+title = "MDE Professional Practice complaint acknowledgment"
+type = "email"
+date = "2026-10-01"
+source = "MDE-Professional-Practice@Michigan.gov"
+blake3 = "509d79f2b1824b18c719aaa3ea8bc1c78b972f566e282240eb153be228222b5c"
+authenticity = "Government email receipt"
+cases = ["2026-4349-CZ"]

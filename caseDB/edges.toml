@@ -1,6 +1,22 @@
 # Edge data for detroit.primals.eco — auto-generated from caseDB
-# Generated: 2026-09-30T11:10:08.954702+00:00
-# Total edges: 54
+# Generated: 2026-10-01T14:05:55.778905+00:00
+# Total edges: 107
+
+[[edge]]
+source = "moreland-lamar"
+target = "banks-brian"
+type = "adversary"
+epistemic_status = "record"
+note = """AG representative at TCR 22-12. Argued against reinstatement. Dept objected."""
+source_doc = "TCR 22-12 Final Decision"
+
+[[edge]]
+source = "wayne-foc"
+target = "mitchell-dasean"
+type = "agency"
+epistemic_status = "record"
+note = """FOC hearing Oct 7. Custody proceedings."""
+source_doc = "Court scheduling"
 
 [[edge]]
 source = "banks-brian"
@@ -9,6 +25,30 @@ type = "attorney"
 epistemic_status = "record"
 note = """Perkins represents Banks."""
 source_doc = "Court records"
+
+[[edge]]
+source = "crump-gibson-jehan"
+target = "banks-brian"
+type = "attorney"
+epistemic_status = "record"
+note = """Represents Banks in 4301-CZ"""
+source_doc = "Email Sep 30"
+
+[[edge]]
+source = "meihn-gregory"
+target = "banks-brian"
+type = "attorney"
+epistemic_status = "record"
+note = """Weekly compliance meetings. Testified at TCR 22-12."""
+source_doc = "TCR 22-12 Final Decision"
+
+[[edge]]
+source = "meihn-gregory"
+target = "macdowell"
+type = "attorney"
+epistemic_status = "record"
+note = """Board counsel. Weekly meetings with Banks."""
+source_doc = "TCR 22-12, MDE FOIA"
 
 [[edge]]
 source = "banks-brian"
@@ -35,12 +75,92 @@ note = """President + Director."""
 source_doc = "LARA"
 
 [[edge]]
+source = "coffee-winston"
+target = "macdowell"
+type = "board-member"
+epistemic_status = "record"
+note = """Board Director"""
+source_doc = "MacDowell website"
+
+[[edge]]
+source = "hall-verkeydia"
+target = "macdowell"
+type = "board-member"
+epistemic_status = "record"
+note = """Board Director"""
+source_doc = "MacDowell website"
+
+[[edge]]
 source = "holland-joseph"
 target = "purpose-foundation"
 type = "board-member"
 epistemic_status = "record"
 note = """Secretary + Treasurer."""
 source_doc = "LARA"
+
+[[edge]]
+source = "judge-ramsey"
+target = "banks-brian"
+type = "board-member"
+epistemic_status = "record"
+note = """CJC member. PCA board connection."""
+source_doc = "CJC records"
+
+[[edge]]
+source = "longstreet-kristine"
+target = "macdowell"
+type = "board-member"
+epistemic_status = "record"
+note = """Board Director"""
+source_doc = "MacDowell website"
+
+[[edge]]
+source = "mcgee-tynisha"
+target = "macdowell"
+type = "board-member"
+epistemic_status = "record"
+note = """Board Treasurer"""
+source_doc = "MacDowell website"
+
+[[edge]]
+source = "preuss-ric"
+target = "macdowell"
+type = "board-member"
+epistemic_status = "record"
+note = """Board Secretary"""
+source_doc = "MacDowell website"
+
+[[edge]]
+source = "reed-hendon-caryn"
+target = "macdowell"
+type = "board-member"
+epistemic_status = "record"
+note = """Board Vice Chair"""
+source_doc = "MacDowell website"
+
+[[edge]]
+source = "stallworth-west-misha"
+target = "dpscd"
+type = "board-member"
+epistemic_status = "record"
+note = """DPSCD Board member. Charter authorization pipeline."""
+source_doc = "DPSCD records"
+
+[[edge]]
+source = "washington-artesia"
+target = "macdowell"
+type = "board-member"
+epistemic_status = "record"
+note = """Board Treasurer"""
+source_doc = "MacDowell website"
+
+[[edge]]
+source = "wells-stallworth-nicole"
+target = "macdowell"
+type = "board-member"
+epistemic_status = "record"
+note = """Board Chair. Signs Condition #7 verifications."""
+source_doc = "MacDowell website"
 
 [[edge]]
 source = "judge-yancey"
@@ -91,12 +211,92 @@ note = """Superintendent."""
 source_doc = "LARA/DPSCD"
 
 [[edge]]
+source = "crump-gibson-jehan"
+target = "gllg"
+type = "employer"
+epistemic_status = "record"
+note = """Attorney at Great Lakes Legal Group PLLC"""
+source_doc = "GLLG website"
+
+[[edge]]
+source = "ellis-tracey"
+target = "childrens-center"
+type = "employer"
+epistemic_status = "record"
+note = """CFO at The Children's Center"""
+source_doc = "TCC team page"
+
+[[edge]]
 source = "ellis-tracey"
 target = "purpose-group"
 type = "employer"
 epistemic_status = "record"
 note = """Purpose CFO. Financial officer."""
 source_doc = "Corporate records"
+
+[[edge]]
+source = "head-david"
+target = "mde"
+type = "employer"
+epistemic_status = "record"
+note = """FOIA Coordinator. Exemplary service."""
+source_doc = "MDE FOIA response"
+
+[[edge]]
+source = "meihn-gregory"
+target = "foley-mansfield"
+type = "employer"
+epistemic_status = "record"
+note = """Partner"""
+source_doc = "Firm website"
+
+[[edge]]
+source = "moreland-lamar"
+target = "mi-ag"
+type = "employer"
+epistemic_status = "record"
+note = """Assistant Attorney General. Argued against Banks certificate reinstatement at TCR 22-12."""
+source_doc = "TCR 22-12 Final Decision"
+
+[[edge]]
+source = "schmiedeknecht-katie"
+target = "mde"
+type = "employer"
+epistemic_status = "record"
+note = """MDE OEE Analyst. Gave Banks the admin cert loophole Feb 2022."""
+source_doc = "MDE FOIA"
+
+[[edge]]
+source = "vitti-nicolai"
+target = "dpscd"
+type = "employer"
+epistemic_status = "record"
+note = """Superintendent"""
+source_doc = "DPSCD website"
+
+[[edge]]
+source = "wells-stallworth-nicole"
+target = "childrens-center"
+type = "employer"
+epistemic_status = "record"
+note = """Former CEO (~Jul 2023-2025)"""
+source_doc = "PR Newswire, LinkedIn"
+
+[[edge]]
+source = "schmiedeknecht-katie"
+target = "banks-brian"
+type = "enabler"
+epistemic_status = "record"
+note = """Told Banks he could get admin cert before TCR resolved. 2hr 24min cover-up."""
+source_doc = "MDE FOIA"
+
+[[edge]]
+source = "leno-michele"
+target = "banks-brian"
+type = "evaluator"
+epistemic_status = "record"
+note = """13 sessions over 2 months. Concluded Banks is person of integrity."""
+source_doc = "TCR 22-12 Final Decision"
 
 [[edge]]
 source = "banks-brian"
@@ -172,6 +372,78 @@ epistemic_status = "record"
 note = """Sisters (or sister-in-law)."""
 
 [[edge]]
+source = "stallworth-keith"
+target = "stallworth-alma"
+type = "family"
+epistemic_status = "record"
+note = """Son"""
+source_doc = "Public record"
+
+[[edge]]
+source = "stallworth-thomas-iii"
+target = "stallworth-alma"
+type = "family"
+epistemic_status = "record"
+note = """Son"""
+source_doc = "Public record"
+
+[[edge]]
+source = "stallworth-west-misha"
+target = "stallworth-thomas-iii"
+type = "family"
+epistemic_status = "record"
+note = """Father and daughter"""
+source_doc = "Public record"
+
+[[edge]]
+source = "wells-stallworth-nicole"
+target = "stallworth-thomas-iii"
+type = "family"
+epistemic_status = "record"
+note = """Married"""
+source_doc = "Public record"
+
+[[edge]]
+source = "judge-koenig"
+target = "mok-kevin"
+type = "judge-of"
+epistemic_status = "record"
+note = """Presides over PPO cluster (26-4432 through 26-4436) + Kevin PPO on Banks"""
+source_doc = "Court records"
+
+[[edge]]
+source = "judge-stokes"
+target = "mok-kevin"
+type = "judge-of"
+epistemic_status = "record"
+note = """Presides over civil cases 4301-CZ and 4349-CZ"""
+source_doc = "Court records"
+
+[[edge]]
+source = "judge-triplett"
+target = "mitchell-dasean"
+type = "judge-of"
+epistemic_status = "record"
+note = """Presides over custody 26-108221-DC"""
+source_doc = "Court records"
+
+[[edge]]
+source = "referee-biggar"
+target = "mitchell-dasean"
+type = "judge-of"
+epistemic_status = "record"
+note = """FOC referee, Oct 7 hearing"""
+source_doc = "Court records"
+
+[[edge]]
+source = "vitti-nicolai"
+target = "banks-brian"
+type = "mentor"
+epistemic_status = "record"
+note = """Regular mentorship meetings. Testified at TCR 22-12."""
+source_doc = "TCR 22-12 Final Decision"
+
+[[edge]]
 source = "banks-brian"
 target = "banks-strategy"
 type = "owner"
@@ -186,6 +458,13 @@ type = "owner"
 epistemic_status = "record"
 note = """Sole member."""
 source_doc = "LARA"
+
+[[edge]]
+source = "banks-brian"
+target = "2026-4301-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """defendant"""
 
 [[edge]]
 source = "banks-brian"
@@ -209,6 +488,20 @@ epistemic_status = "record"
 note = """respondent"""
 
 [[edge]]
+source = "crump-gibson-jehan"
+target = "2026-4301-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """attorney-defendant"""
+
+[[edge]]
+source = "crump-gibson-jehan"
+target = "2026-4349-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """attorney-defendant"""
+
+[[edge]]
 source = "ellis-tracey"
 target = "2026-4349-CZ"
 type = "party-to"
@@ -228,6 +521,13 @@ target = "26-ppo-mok-banks"
 type = "party-to"
 epistemic_status = "record"
 note = """judge"""
+
+[[edge]]
+source = "macdowell"
+target = "2026-4349-CZ"
+type = "party-to"
+epistemic_status = "record"
+note = """defendant"""
 
 [[edge]]
 source = "mitchell-dasean"
@@ -356,6 +656,13 @@ epistemic_status = "record"
 note = """respondent"""
 
 [[edge]]
+source = "smith-marquita"
+target = "26-47542"
+type = "party-to"
+epistemic_status = "record"
+note = """debtor"""
+
+[[edge]]
 source = "smith-shayla"
 target = "2026-4301-CZ"
 type = "party-to"
@@ -389,6 +696,117 @@ target = "26-4434-PH"
 type = "party-to"
 epistemic_status = "record"
 note = """respondent"""
+
+[[edge]]
+source = "smith-simone"
+target = "26-49404-lsg"
+type = "party-to"
+epistemic_status = "record"
+note = """debtor"""
+
+[[edge]]
+source = "mok-kevin"
+target = "doe-oig"
+type = "referral"
+epistemic_status = "record"
+note = """Federal education fraud, credential forgery referral."""
+source_doc = "Email"
+
+[[edge]]
+source = "mok-kevin"
+target = "dpd"
+type = "referral"
+epistemic_status = "record"
+note = """DPD FOIA for police reports. Banks told officers he was an attorney."""
+source_doc = "FOIA request"
+
+[[edge]]
+source = "mok-kevin"
+target = "fbi-detroit"
+type = "referral"
+epistemic_status = "record"
+note = """Federal master packet Sep 22. Banks network RICO + public corruption."""
+source_doc = "Email/fax receipts"
+
+[[edge]]
+source = "mok-kevin"
+target = "jtc"
+type = "referral"
+epistemic_status = "record"
+note = """6 judges traced. JTC confirmed investigation. Notice received."""
+source_doc = "JTC letter"
+
+[[edge]]
+source = "mok-kevin"
+target = "mde"
+type = "referral"
+epistemic_status = "record"
+note = """FOIA Sep 21 (responded Sep 25). Supplement Sep 30 (TCR 22-12). Formal complaint Oct 1."""
+source_doc = "Email chain"
+
+[[edge]]
+source = "mok-kevin"
+target = "mde-professional-practice"
+type = "referral"
+epistemic_status = "record"
+note = """Formal complaint Oct 1 re: TCR 22-12 violations. Acknowledged 9:25 AM."""
+source_doc = "Email"
+
+[[edge]]
+source = "mok-kevin"
+target = "mi-ag"
+type = "referral"
+epistemic_status = "record"
+note = """Referral Sep 9 to AG Moreland."""
+source_doc = "Email"
+
+[[edge]]
+source = "mok-kevin"
+target = "moahr"
+type = "referral"
+epistemic_status = "record"
+note = """FOIA Oct 1 for hearing transcript."""
+source_doc = "Email"
+
+[[edge]]
+source = "mok-kevin"
+target = "state-bar"
+type = "referral"
+epistemic_status = "record"
+note = """Banks UPL complaint filed Aug 31."""
+source_doc = "State Bar portal"
+
+[[edge]]
+source = "mok-kevin"
+target = "usps-oig"
+type = "referral"
+epistemic_status = "record"
+note = """Cases 174517, 202990, 208322. Leon Smith mail interception + forgery."""
+source_doc = "OIG portal"
+
+[[edge]]
+source = "lara"
+target = "banks-strategy"
+type = "registrar"
+epistemic_status = "record"
+note = """LARA 802070120. LLC registration."""
+source_doc = "LARA records"
+
+[[edge]]
+source = "lara"
+target = "purpose-group"
+type = "registrar"
+epistemic_status = "record"
+note = """LARA 803295082. LLC registration."""
+source_doc = "LARA records"
+
+[[edge]]
+source = "shulman-terrence"
+target = "banks-brian"
+type = "therapist"
+epistemic_status = "record"
+note = """6 sessions 2011, 12 sessions 2020-2021. State Bar referral."""
+source_doc = "TCR 22-12 Final Decision"
 
 [[edge]]
 source = "holland-joseph"
