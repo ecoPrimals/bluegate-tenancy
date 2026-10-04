@@ -31,6 +31,33 @@ This complaint alleges violations of MRPC 8.4(d) (Conduct Prejudicial to the Adm
 
 ---
 
+## NEW EVIDENCE — OCTOBER 4, 2026 UPDATE
+
+**LARA Confirmation:** Michigan LARA Entity ID 900072324 (Purpose Charter
+Academy, Domestic Nonprofit Corporation, filed 07/31/2025) lists Lamar
+Moreland as "Director" at 10101 E. Canfield, Detroit MI 48214. This is
+a state corporate filing, independently verifiable at
+mibusinessregistry.lara.state.mi.us.
+
+**Dual Conflict — Litigation Attorney:** Mr. Moreland is not only a board
+member. He has entered an appearance as Banks's litigation attorney in
+civil proceedings filed by the complainant. He simultaneously:
+(a) serves as an Assistant Attorney General for the State of Michigan,
+(b) sits as a Director of Banks's charter school (LARA-confirmed), AND
+(c) represents Banks as private counsel in civil litigation.
+
+This triple conflict escalates the MRPC 1.7 and 1.11 analysis below.
+
+**Full PCA Board (LARA-confirmed):**
+- Cylenthia Latoye Miller — President + Director
+- Latisha Johnson — Secretary (Detroit City Council Member, District 2)
+- Devin Hutchings — Treasurer
+- Major Clora — Director
+- Lamar Moreland — Director
+- Brian Banks — Registered Agent (controls entity without named officer role)
+
+---
+
 ## FACTUAL BASIS
 
 ### 1. The AG Opposed Banks's Certificate
@@ -78,8 +105,21 @@ A government lawyer should not participate in a matter in which the lawyer parti
 
 Mr. Moreland has access to AG investigative priorities, pending matters, and institutional decision-making. His simultaneous service on Banks's board creates a channel for confidential government information to reach the subject of potential investigation.
 
-### MRPC 1.7 — Conflict of Interest
-Mr. Moreland owes duties to two clients: (1) the State of Michigan as his employer, and (2) the Purpose Charter Academy board as a fiduciary. These duties are in direct conflict when the State's investigative and prosecutorial functions may be directed at the entity he serves.
+### MRPC 1.7 — Conflict of Interest (TRIPLE CONFLICT)
+Mr. Moreland owes duties to THREE principals:
+(1) the State of Michigan as his employer (AAG),
+(2) Purpose Charter Academy as a board fiduciary (Director), AND
+(3) Brian Banks as a litigation client (private counsel).
+
+These duties are irreconcilable. As an AAG, his duty is to the public interest.
+As a PCA Director, his fiduciary duty is to the school. As Banks's attorney,
+his duty is zealous advocacy for a nine-time convicted felon. When the State's
+investigative and prosecutorial functions may be directed at both Banks AND the
+school Mr. Moreland governs AND the client Mr. Moreland represents, the conflict
+is not theoretical — it is structural and ongoing.
+
+His board membership is now confirmed by Michigan LARA Entity filing 900072324
+(filed July 31, 2025). This is a state record, not merely a website claim.
 
 ---
 
@@ -91,6 +131,10 @@ Mr. Moreland owes duties to two clients: (1) the State of Michigan as his employ
 4. Banks ICHAT criminal record (SID 2029469K)
 5. MDE professional practice complaint (filed October 1, 2026)
 6. detroit.primals.eco evidence library index
+7. **NEW:** Michigan LARA Entity filing printout — Purpose Charter Academy
+   (Entity ID 900072324) showing Moreland as "Director" — state record
+8. **NEW:** detroit.primals.eco/analysis/corporate-network-lara/ — full
+   LARA corporate network analysis showing PCA board composition
 
 ---
 
