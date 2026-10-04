@@ -88,6 +88,14 @@ The false §5.2 representation enables the self-dealing that diverts public educ
 
 Ms. Hall's P-number was not returned in web search results. Her Lawyer Legion profile confirms active Michigan licensure since 2018. Her P-number can be confirmed by calling the State Bar at 800-968-1442 or searching the Classic Directory at michbar.org for "Verkeydia Hall."
 
+## RELATED FILINGS (all filed concurrently)
+
+- AGC Complaint — Gregory Meihn (P65372) — MRPC 3.3, 8.4(c), 1.13
+- AGC Supplement — Lamar Moreland (P55993) — MRPC 1.7, 1.11, 8.4(d)
+- AGC Complaint — Hon. Cylenthia LaToye Miller — MRPC 8.4(c), 8.4(d)
+- AGC Notification — Jehan Crump-Gibson — guidance-seeking (not discipline)
+- JTC Supplement — Hon. Cylenthia LaToye Miller — Canon 2, 4(C), 7
+
 ---
 
 DATE: _______________

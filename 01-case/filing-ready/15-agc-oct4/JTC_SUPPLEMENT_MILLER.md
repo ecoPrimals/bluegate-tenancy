@@ -7,6 +7,18 @@ confirmation letter received with 5-6 case numbers). This supplement
 addresses Judge Cylenthia LaToye Miller specifically, based on new
 evidence from Michigan LARA corporate filings obtained October 4, 2026.
 
+CONCURRENT FILING: An AGC complaint (AGC_COMPLAINT_MILLER.md) is
+being filed on the same conduct, addressing MRPC 8.4(c) and 8.4(d)
+violations. Judge Miller is a bar member (admitted 1996) and subject
+to the MRPC. The JTC and AGC complaints address the same facts through
+their respective frameworks (Judicial Canons vs. MRPC).
+
+RELATED FILINGS (all filed concurrently):
+- AGC Supplement — Lamar Moreland (P55993) — PCA Director + AAG + Banks attorney
+- AGC Complaint — Gregory Meihn (P65372) — MacDowell board counsel
+- AGC Complaint — Verkeydia Hall — filed PPO on Banks's behalf
+- AGC Notification — Jehan Crump-Gibson — guidance-seeking (not discipline)
+
 COMPLAINANT: Kevin Mok
 ADDRESS: [Kevin's address]
 PHONE: [Kevin's phone]

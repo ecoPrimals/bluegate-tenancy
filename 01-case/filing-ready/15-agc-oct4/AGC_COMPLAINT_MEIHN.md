@@ -104,6 +104,14 @@ Banks's self-dealing (72.67% revenue extraction through sole-member LLC), false 
 
 All evidence is published at https://detroit.primals.eco with a permanent git mirror at https://git.primals.eco/publicRecord/detroit. The AGC may independently verify every factual claim in this complaint using the sources documented there.
 
+## RELATED FILINGS (all filed concurrently)
+
+- AGC Complaint — Verkeydia Hall — MRPC 8.4(c), 8.4(d)
+- AGC Supplement — Lamar Moreland (P55993) — MRPC 1.7, 1.11, 8.4(d)
+- AGC Complaint — Hon. Cylenthia LaToye Miller — MRPC 8.4(c), 8.4(d)
+- AGC Notification — Jehan Crump-Gibson — guidance-seeking (not discipline)
+- JTC Supplement — Hon. Cylenthia LaToye Miller — Canon 2, 4(C), 7
+
 ---
 
 DATE: _______________
