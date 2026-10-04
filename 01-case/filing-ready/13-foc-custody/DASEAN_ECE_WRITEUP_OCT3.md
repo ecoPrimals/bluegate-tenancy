@@ -1,6 +1,6 @@
 # DaSean — What the Law Already Says About You
 # For the FOC Investigation / F.A.M.E. / Oct 7 Hearing
-# October 3, 2026
+# Updated October 4, 2026
 
 ---
 
@@ -132,7 +132,7 @@ and why each one is already on your side:
 | (i) | Reasonable preference of child | What the children want (if old enough) | Sahana is 9. She can tell the F.A.M.E. investigator who her father is, who took care of her, and who she wants to see. That's why we want this investigation. |
 | (j) | Willingness to facilitate relationship | Is each parent willing to support the child's relationship with the other parent? | You have NEVER blocked Shayla. She has blocked YOU — completely. Since September 2, zero access. You went from 50%+ to ZERO. |
 | (k) | Domestic violence | Any history of violence | Leon A. Smith assaulted you at Cornerstone on September 2. Ring camera recorded it. Shayla brought Leon to the pickup. Leon is Shayla's father. |
-| (l) | Any other relevant factor | Catch-all | The school Shayla enrolled the children in — without your knowledge — is run by a man with 9 criminal convictions including 6 felonies. You were not consulted. You would have objected. |
+| (l) | Any other relevant factor | Catch-all | The school Shayla enrolled the children in — without your knowledge — is run by Brian Banks, a man with 9 criminal convictions including 6 felonies who represents himself as a lawyer but was never bar-admitted. The school's board of directors includes his own litigation attorney (Lamar Moreland), a sitting 3rd Circuit judge (Cylenthia Miller), and a Detroit City Council member (Latisha Johnson) — confirmed by LARA corporate filings. The Attorney Grievance Commission, Judicial Tenure Commission, and multiple institutions have been notified. You were not consulted about this school. You would have objected. |
 
 **DaSean wins on at least 10 of 12 factors.** Not because of
 legal strategy — because of nine years of being the father
@@ -152,7 +152,7 @@ investigation under MCL 552.505(1)(g). Here's what happens:
 | **Parent interviews** | Investigator meets with each parent separately | DaSean tells his story. The investigator asks questions. DaSean answers honestly. |
 | **Home visits** | Investigator visits BOTH homes | They see 641 Samantha — bunk beds, furnished, friends in the neighborhood. They see Dresden — Leon's house, Leon who assaulted DaSean on camera. |
 | **Child interviews** | Investigator talks to the children | Sahana and Allanna tell the investigator who fed them, who helped with homework, who put them to bed, who they miss. |
-| **School assessment** | Investigator looks at the children's school environment | They see Purpose Charter Academy. They can ask about Brian Banks's qualifications. |
+| **School assessment** | Investigator looks at the children's school environment | They see Purpose Charter Academy — run by a nine-time convicted felon whose board includes his own attorney, a sitting judge, and a city council member. Seven AGC/JTC complaints have been filed. The site https://detroit.primals.eco documents everything. |
 | **Records review** | Investigator reviews relevant records | School records from Bradford (where DaSean was involved) vs. PCA (enrolled without his knowledge). |
 | **Report to court** | Written recommendation to the referee/judge | Professional findings based on investigation, not just one parent's claims. |
 
@@ -286,6 +286,8 @@ law already knows.**
 | Leon A. Smith — assaulted DaSean on camera Sep 2 | Factor (k): domestic violence |
 | Marquita L. Smith — was at PCA Aug 29, not Shayla | Shayla delegates to grandparents |
 | Children at PCA — Banks's school, 9 convictions, 6 felonies | Factor (l): any other relevant factor |
+| PCA board = Banks's attorney + sitting judge + council member (LARA-confirmed) | Factor (l): institutional capture of the school |
+| AGC, JTC, DPSCD, and multiple institutions notified about PCA | Factor (l): active investigations |
 | Children enrolled without DaSean's knowledge or consent | Factor (j): Shayla did NOT facilitate |
 | DaSean has zero access since Sep 2 | Factor (j): Shayla eliminated the relationship |
 | Leon intercepting/signing certified mail (USPS employee) | Factor (f): moral fitness of household members |
@@ -310,7 +312,8 @@ years."
 **"What changed?"**
 
 "Shayla filed for custody. Then she changed their school without
-telling me. She moved them to her parents' house. She cut off
+telling me — to a school run by a man with nine criminal
+convictions. She moved them to her parents' house. She cut off
 all my contact. I went from being with my daughters every day
 to not seeing them at all. No court ordered this. No one asked
 me. She just did it."
@@ -385,3 +388,15 @@ Let them come. You have nothing to hide. You never did.
 *FOC Hearing: Wednesday October 7, 2026, 11:15 AM*
 *Referee Biggar, Wayne County 3rd Circuit Court*
 *Kevin Mok — courier, not counsel. This is not legal advice.*
+
+---
+
+## EXHIBIT LIST (attached)
+
+| Exhibit | Description |
+|---------|-------------|
+| **A** | PCA corporate filing — LARA Entity 900072324. Officers: Moreland (Director), Miller (President), Johnson (Secretary). Confirms who controls the school. |
+| **B** | Brian Banks criminal record summary — 9 convictions, 6 felonies, including CSC. Never bar-admitted despite claiming to be an attorney. |
+| **C** | detroit.primals.eco — Corporate Network Analysis (LARA). Full entity map showing Banks's 12 entities, PCA board conflicts, vendor network. |
+| **D** | detroit.primals.eco — Institutional Capture Graph. Network visualization showing institutional relationships and captured positions. |
+| **E** | detroit.primals.eco — Agency Referrals. Summary of all complaints filed with AGC, JTC, and institutional notifications. |
