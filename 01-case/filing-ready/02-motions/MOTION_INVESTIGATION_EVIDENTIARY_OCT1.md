@@ -1,6 +1,6 @@
 # MOTION FOR CUSTODY INVESTIGATION AND EVIDENTIARY HEARING
 # Case No. 26-108221-DC — Smith v. Mitchell
-# FILE: Thursday October 1, 2026
+# FILE: Monday October 5, 2026
 
 ---
 
@@ -82,7 +82,17 @@ FACTS
    agreed to by Defendant. Defendant was not informed or
    consulted before any of these changes were made.
 
-6. No custody investigation has been conducted. No professional
+6. The school in which Plaintiff enrolled the children — without
+   Defendant's knowledge or consent — has since become the
+   subject of regulatory inquiries by multiple state agencies
+   and professional oversight bodies. The operator's
+   qualifications, board governance, and compliance with
+   charter authorization requirements are under review. These
+   concerns further underscore the need for a professional
+   custody investigation that includes assessment of the
+   children's school environment.
+
+7. No custody investigation has been conducted. No professional
    has visited either home, interviewed either parent, or
    assessed the children's needs or wishes.
 
@@ -90,24 +100,26 @@ ARGUMENT
 
 I. THE COURT SHOULD ORDER A FOC CUSTODY INVESTIGATION
 
-7. MCL 552.505(1)(g) provides that the Friend of the Court
+8. MCL 552.505(1)(g) provides that the Friend of the Court
    shall "investigate all relevant facts" and make a written
    report and recommendation on contested custody matters.
 
-8. MCL 552.505(1)(g) further provides that the investigation
+9. MCL 552.505(1)(g) further provides that the investigation
    "shall include a meeting with the party who requested the
    investigation, unless that party does not attend a
    scheduled meeting."
 
-9. Defendant requests that the Friend of the Court conduct a
-   full custody and parenting time investigation, including
-   home visits to both residences, interviews with both
-   parents and the children, and review of all relevant facts.
+10. Defendant requests that the Friend of the Court conduct a
+    full custody and parenting time investigation, including
+    home visits to both residences, interviews with both
+    parents and the children, review of all relevant facts,
+    and assessment of the children's current school
+    environment.
 
-10. Defendant requests that the investigation include a meeting
+11. Defendant requests that the investigation include a meeting
     with Defendant, as is his statutory right.
 
-11. Defendant further requests referral to the Family
+12. Defendant further requests referral to the Family
     Assessment, Mediation and Evaluation (F.A.M.E.) program
     for a comprehensive assessment of the children's best
     interests under the twelve factors set forth in
@@ -115,12 +127,12 @@ I. THE COURT SHOULD ORDER A FOC CUSTODY INVESTIGATION
 
 II. THE COURT MUST HOLD AN EVIDENTIARY HEARING
 
-12. MCR 3.210(C)(1) provides: "the court may not enter an
+13. MCR 3.210(C)(1) provides: "the court may not enter an
     order resolving the contested matter that changes a
     child's established custodial environment without first
     holding an evidentiary hearing."
 
-13. An established custodial environment existed in both
+14. An established custodial environment existed in both
     parents' homes. The children looked to both parents for
     guidance, discipline, the necessities of life, and
     parental comfort. See Berger v Berger, 277 Mich App 700,
@@ -128,18 +140,18 @@ II. THE COURT MUST HOLD AN EVIDENTIARY HEARING
     v Foskett, 247 Mich App 1, 10 (2001) (ECE can exist in
     both homes simultaneously).
 
-14. Plaintiff's Complaint for sole custody, if granted, would
+15. Plaintiff's Complaint for sole custody, if granted, would
     change the established custodial environment. Under
     Pierron v Pierron, 486 Mich 81, 92-93 (2010), the court
     must first determine whether an ECE exists, and if so,
     may only change it upon clear and convincing evidence that
     the change serves the children's best interests.
 
-15. MCR 3.210(C)(1) further provides that "a hearing on the
+16. MCR 3.210(C)(1) further provides that "a hearing on the
     matter must be held within 56 days" of the filing of the
     motion or response raising the contested issue.
 
-16. Defendant has fact witnesses with personal knowledge of
+17. Defendant has fact witnesses with personal knowledge of
     Defendant's parenting, including a witness who maintained
     a contemporaneous parenting journal with timestamped
     entries over the past year. These witnesses can only be
@@ -178,11 +190,11 @@ Lansing, MI 48910
 (313) 458-6982
 daseanmitchell1991@gmail.com
 
-Date: October 1, 2026
+Date: October 5, 2026
 
 CERTIFICATE OF SERVICE
 
-I certify that on October 1, 2026, I served a copy of this
+I certify that on October 5, 2026, I served a copy of this
 Motion on Plaintiff Shayla Smith by email to
 smith.shayla2013@yahoo.com and on the Wayne County Friend
 of the Court by email to FOC-HELP@3rdcc.org.
@@ -214,11 +226,18 @@ This motion puts TWO things on the court record BEFORE Oct 7:
    That's the hearing where Kevin, Deanna, and the full witness
    bench testify.
 
+3. **School environment** — ¶6 puts the school concerns on the
+   record WITHOUT naming Banks or making claims the court would
+   need to verify. It says "regulatory inquiries" and "under
+   review" — both factually true. This tells the F.A.M.E.
+   investigator to look at the school environment, which is
+   their job under MCL 722.23 Factor (h)/(l) anyway.
+
 ### At Oct 7, DaSean says:
 
-"Your Honor, I have filed a Motion for Custody Investigation
-and Evidentiary Hearing. It should be in the court file. I am
-requesting that the Friend of the Court investigate under
+"Your Honor, I filed a Motion for Custody Investigation and
+Evidentiary Hearing on Monday. It should be in the court file.
+I am requesting that the Friend of the Court investigate under
 MCL 552.505, and that this court schedule an evidentiary
 hearing under MCR 3.210(C)(1) within the 56-day period."
 
@@ -229,14 +248,20 @@ new — he's following up on something already filed.
 
 | Ex. | Document |
 |-----|----------|
-| A | Birth certificates (both children) |
-| B | Plaintiff's Complaint p.1 — ¶6 highlighted |
-| C | Plaintiff's Answer — ¶1 highlighted |
+| A | Birth certificates (both children) — if DaSean has copies |
+| B | Plaintiff's Complaint p.1 — ¶6 highlighted ("acknowledged paternity") |
+| C | Plaintiff's Answer — ¶1 highlighted ("Paternity was acknowledged") |
 | D | One-page timeline: Before Filing vs. After Filing |
 
-### Filing sequence — Oct 1:
+NOTE: Do NOT attach Banks/PCA evidence to THIS motion. That
+material goes through the F.A.M.E. investigation and the
+evidentiary hearing. This motion is about Shayla's conduct and
+DaSean's statutory rights. Banks is incidental context.
+
+### Filing sequence — Mon Oct 5:
 
 1. Morning: E-file this motion (with exhibits as one PDF)
+   → www.3rdcc.org — $100 via allpaid.com code 6223
 2. Morning: E-file witness notice (separate filing)
 3. Morning: Fax witness notice to FOC — (313) 237-9290
 4. Morning: Email motion + witness notice to Shayla + FOC
@@ -245,7 +270,14 @@ new — he's following up on something already filed.
 
 ### The 56-day clock
 
-Filed Oct 1 → evidentiary hearing must be held by Nov 26.
+Filed Oct 5 → evidentiary hearing must be held by Nov 30.
 That gives the FOC/F.A.M.E. time to investigate (4-8 weeks)
 and the evidentiary hearing lands right after the report.
 Perfect sequencing.
+
+### DaSean also calls FOC Monday morning:
+
+1-844-785-7593 — request F.A.M.E. investigation by phone
+Reference the filed motion. The phone call + filed motion
+together create belt-and-suspenders on the investigation
+request.
