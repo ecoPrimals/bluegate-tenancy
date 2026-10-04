@@ -92,11 +92,19 @@ and every FOIA/OSINT batch pulls multiple threads simultaneously.
 ## II. VALIDATION PRIORITIES (fix before next scrape)
 
 ### A. Must Resolve — Blocking
-1. **Inner Link Graphics owner** — $98K vendor, no owner identified
+1. ~~**Inner Link Graphics owner**~~ — ✅ RESOLVED: **LARRY THOMAS JR**, 17515 W 9 Mile Rd Ste 100, Southfield MI 48075 (LARA Entity ID 801470477, filed 2008)
 2. **Carles Whitlow** — $8,500 payee, zero identity
 3. **"Casab"** — Beeckman affidavit target, unknown person
 4. **Lee Wild** — wiretap target, unknown person
 5. **Venus Coleman case details** — 2:91-cr-80936, what was she convicted of?
+
+### A-PLUS. LARA Bombshells (Oct 4 2:29 PM)
+6. **Holland LIVES AT BANKS HOME** — 1968 Severn, Grosse Pointe Woods. LARA confirms.
+7. **Carlton Ross = Ross Catering = Right Turn Project treasurer** — PAC→charity→catering MONEY LOOP
+8. **Save Detroit Jobs officers ALL at 13560 E. McNichols** — shell nonprofit confirmed
+9. **Custom Promotions dissolved→reformed 3mo later** — Gordon family dodged investigation closure
+10. **Purpose Group LLC filed Nov 2024** — management company less than 1 year old, at school address
+11. **Banks Strategy AR overdue** — noncompliant with LARA filing requirements
 
 ### B. Should Confirm — Strengthens Existing
 6. **Holland MDOC 443789** — confirmed via OTIS, but need full criminal record text
