@@ -188,3 +188,95 @@ If GLLG exits cleanly and the relationship resets:
 
 *"I didn't trap them. I gave them one door and made it the only one worth walking through."*
 *Kevin Mok — October 4, 2026*
+
+---
+
+## THE BANKS TIMER — How GLLG's Clean Exit Compresses Banks
+
+### The Counsel Clock
+
+When GLLG withdraws, the court will give Banks a fixed period to retain
+substitute counsel. Michigan case law (Mitchell v. Bousson, 1970; JI-154)
+establishes the framework:
+
+| Factor | Banks's Situation | Effect on Timer |
+|---|---|---|
+| Prior attorney changes | Perkins → GLLG (at minimum) | **Shortens** — pattern of serial counsel |
+| Stage of litigation | Early — complaint filed, no discovery yet | **Lengthens** — no trial date prejudice |
+| Complexity of case | RICO + civil rights + defamation + custody adjacent | **Lengthens** — complex case needs counsel |
+| Plaintiff's position | Kevin consents to reasonable continuance | **Lengthens** — no opposition to delay |
+| Court's docket | CMC already scheduled Oct 10 | **Anchors** — court wants progress |
+
+**Estimated window: 30–60 days.** Long enough to be fair. Short enough to matter.
+
+### Why Banks Can't Find New Counsel
+
+Every prospective attorney will:
+
+1. **Google the case.** detroit.primals.eco appears. 233 pages of evidence. They read it.
+2. **See the AGC complaint count.** 15+ complaints against bar members associated with Banks. Any new attorney joining becomes the next potential target.
+3. **See the GLLG exit.** If a 4-attorney firm couldn't handle this plaintiff, a solo practitioner won't try.
+4. **Check ICHAT.** Nine convictions. Habitual offender, fourth offense.
+5. **Read the police reports.** Client told police "I am a lawyer." Client filed retaliatory reports.
+6. **See the dove.** The plaintiff offered to TESTIFY FOR opposing counsel. What kind of plaintiff does that? The kind you don't want to be across from.
+7. **Calculate the bill.** Banks's revenue comes from school management fees. His schools are under active DPSCD review, MDE FOIA production, and MCL 380.507 closure analysis. The funding source is unstable.
+
+**Mitchell v. Bousson (1970):** Four prior adjournments and second counsel change = court denied further continuance. Banks isn't there yet, but the pattern is forming.
+
+### The Pro Se Conversion
+
+If Banks cannot retain counsel within the court's deadline, he proceeds pro se.
+
+The irony is nuclear: a man who told police "I am a lawyer" — who lists "Attorney" on his PowerVoter.us filing — who uses "brianbanksjd@gmail.com" — will now have to actually litigate. Pro se.
+
+Against a pro se plaintiff who:
+- Has 233 pages of sourced evidence
+- Has 8 federal agencies on notice
+- Has 15+ AGC complaints filed
+- Has a git-versioned evidence library
+- Has computational pattern recognition capability
+- Has combat training in simultaneous multi-function operations
+
+Pro se Banks vs. pro se Kevin is not a fair fight. It was never going to be.
+
+### The Fee Problem
+
+Every day GLLG stays on the case costs Banks money. Every day after GLLG
+leaves costs Banks MORE money — because he's either:
+- Paying a new attorney (retainer + catch-up time on a massive case file)
+- Representing himself (and generating new errors that Kevin catalogs)
+
+And his revenue source is under attack:
+- DPSCD board just got the FOIA breakdown
+- MCL 380.507 closure trigger is documented
+- MCL 380.502 authorizer suspension is documented
+- NCC and Pahara getting institutional notifications today
+
+The school money that pays for lawyers is the same money Kevin is
+putting under institutional scrutiny. The funding and the defense
+are the same pipe — and Kevin is standing on it.
+
+### The Dual-Use Summary
+
+| Action That Protects GLLG | How It Worsens Banks |
+|---|---|
+| Consent to withdrawal | Banks loses 4th attorney — pattern documented |
+| Reasonable continuance | Timer starts — 30-60 days to find counsel |
+| No sanctions against GLLG | GLLG leaves without animosity — tells other attorneys it's untenable |
+| AGC notification protects Crump-Gibson | AGC record shows WHY attorneys keep leaving Banks |
+| dove email respects GLLG's mission | GLLG may quietly discourage colleagues from taking the case |
+| Going-dark email shows plaintiff capability | Any prospective attorney reads it and declines |
+| detroit.primals.eco exists | Every attorney who Googles the case sees the evidence base |
+| Testimony offer for Crump-Gibson | Signals that Kevin will engage ethically with ANY counsel — but will outwork them all |
+
+Every protection Kevin extends to GLLG simultaneously makes Banks
+harder to represent. Not by attacking Banks directly — but by making
+the environment so well-documented, so thoroughly mapped, and so
+institutionally pressured that no rational attorney wants to step into it.
+
+The case isn't toxic because Kevin made it toxic. It's toxic because
+Banks made it toxic. Kevin just made sure everyone can see it.
+
+---
+
+*Updated: October 4, 2026, 9:25 AM*
