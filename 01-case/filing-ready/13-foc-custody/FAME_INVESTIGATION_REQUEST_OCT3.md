@@ -1,33 +1,3 @@
-# F.A.M.E. INVESTIGATION REQUEST — PRIMARY FILING
-# Case No. 26-108221-DC — Smith v. Mitchell
-# FILE: Monday October 5, 2026
-# PRESENT TO REFEREE BIGGAR: Wednesday October 7, 2026
-
----
-
-## HOW TO FILE
-
-**E-File:** www.3rdcc.org/agency-resources → Domestic Case Filings
-  Case: 26-108221-DC (DC – Custody)
-  Format: PDF, black-and-white, single document
-  Combine motion + exhibits into one PDF
-
-**After filing is accepted:**
-  1. Oct 7 hearing already scheduled with Referee Biggar — no
-     new ePraecipe needed for this motion
-  2. Email copy to Referee Biggar's courtroom email
-     → Find at www.3rdcc.org/zoom/family-division-domestic
-  3. Serve on Shayla: smith.shayla2013@yahoo.com
-  4. CC: FOC-HELP@3rdcc.org
-  5. CC self: daseanmitchell1991@gmail.com
-
-**FILING FEE:** $100 via allpaid.com, code 6223 (or MC 20 fee
-waiver if applicable)
-
----
-
-## MOTION — COPY EVERYTHING BELOW THIS LINE
-
 STATE OF MICHIGAN
 IN THE THIRD JUDICIAL CIRCUIT COURT FOR WAYNE COUNTY
 FAMILY DIVISION
@@ -41,7 +11,7 @@ DaSEAN EDDIE MITCHELL,
     Defendant / Counter-Plaintiff.
 ________________________________________/
 
-DEFENDANT'S REQUEST FOR IMMEDIATE REFERRAL TO
+DEFENDANT'S MOTION FOR IMMEDIATE REFERRAL TO
 FAMILY ASSESSMENT, MEDIATION AND EVALUATION (F.A.M.E.)
 AND CUSTODY INVESTIGATION UNDER MCL 552.505(1)(g)
 
@@ -114,7 +84,7 @@ III. THE CUSTODIAL TIMELINE — CONTINUOUS AND UNBROKEN
 
 8. The parties shared a household until approximately
    February 2026. Both children attended MMSA (Michigan
-   Math and Science Academy) on Lorraine together, where
+   Math and Science Academy) Lorraine together, where
    Defendant participated actively in their education.
 
 9. In approximately early 2026, Plaintiff left the shared
@@ -368,15 +338,31 @@ _______________________________
 
 ## EXHIBITS — ATTACH AS SINGLE B&W PDF
 
-| Ex. | Document | What It Proves |
-|-----|----------|----------------|
-| A | Birth certificate — Sahana Mitchell (DOB 05/07/2017) | DaSean listed as father |
-| B | Birth certificate — Alianna Mitchell (DOB 01/14/2019) | DaSean listed as father |
-| C | Plaintiff's Complaint p.1 — ¶6 HIGHLIGHTED | "acknowledged paternity by signing an affidavit of parentage" |
-| D | Plaintiff's Answer — ¶1 HIGHLIGHTED | "Paternity was acknowledged" |
-| E | One-page timeline: Before Filing vs. After Filing | ECE disruption |
+**NOTE ON BIRTH CERTIFICATES:** Defendant possesses certified
+copies of both children's birth certificates and immunization
+records, obtained independently. Plaintiff provided no vital
+records or documentation — Defendant had only the children's
+names, dates of birth, and his status as their father. Certified
+copies are available to the Court or F.A.M.E. investigator upon
+request. They are not attached here to protect the children's
+personal information in a publicly accessible filing.
 
-**TOTAL: Motion (~4 pages) + Exhibits (~5 pages) = ~9 pages. One PDF.**
+| Ex. | Document | Source | What It Proves |
+|-----|----------|--------|----------------|
+| C | Plaintiff's Complaint — ¶6 | parentageConfessions03.pdf p.1 | "acknowledged paternity by signing an affidavit of parentage" |
+| D | Plaintiff's Answer to Counterclaim — ¶1 | parentageConfessions03.pdf p.5 | "Plaintiff admits that Defendant is the father" |
+| E | One-page timeline: Before Filing vs. After Filing | Created below | ECE disruption — what changed and who changed it |
+
+**PDF ASSEMBLY ORDER:**
+1. Signed motion (scanned, ~4 pages)
+2. Exhibit cover page (EXHIBIT C)
+3. parentageConfessions03.pdf page 1 — HIGHLIGHT ¶6
+4. Exhibit cover page (EXHIBIT D)
+5. parentageConfessions03.pdf page 5 — HIGHLIGHT ¶1
+6. Exhibit cover page (EXHIBIT E)
+7. Timeline (printed from below)
+
+**TOTAL: Motion (~4 pages) + Exhibits (~6 pages) = ~10 pages. One PDF.**
 
 ---
 
