@@ -1,33 +1,3 @@
-# F.A.M.E. INVESTIGATION REQUEST — PRIMARY FILING
-# Case No. 26-108221-DC — Smith v. Mitchell
-# FILE: Monday October 5, 2026
-# PRESENT TO REFEREE BIGGAR: Wednesday October 7, 2026
-
----
-
-## HOW TO FILE
-
-**E-File:** www.3rdcc.org/agency-resources → Domestic Case Filings
-  Case: 26-108221-DC (DC – Custody)
-  Format: PDF, black-and-white, single document
-  Combine motion + exhibits into one PDF
-
-**After filing is accepted:**
-  1. Oct 7 hearing already scheduled with Referee Biggar — no
-     new ePraecipe needed for this motion
-  2. Email copy to Referee Biggar's courtroom email
-     → Find at www.3rdcc.org/zoom/family-division-domestic
-  3. Serve on Shayla: smith.shayla2013@yahoo.com
-  4. CC: FOC-HELP@3rdcc.org
-  5. CC self: daseanmitchell1991@gmail.com
-
-**FILING FEE:** $100 via allpaid.com, code 6223 (or MC 20 fee
-waiver if applicable)
-
----
-
-## MOTION — COPY EVERYTHING BELOW THIS LINE
-
 STATE OF MICHIGAN
 IN THE THIRD JUDICIAL CIRCUIT COURT FOR WAYNE COUNTY
 FAMILY DIVISION
@@ -337,126 +307,17 @@ Date: _____________, 2026
 CERTIFICATE OF SERVICE
 
 I certify that on __________, 2026, I served a copy of this
-Request on Plaintiff Shayla Smith by email at
-smith.shayla2013@yahoo.com and on the Wayne County Friend
-of the Court by email at FOC-HELP@3rdcc.org.
+Request on Plaintiff Shayla Smith by:
+
+1. Email to smith.shayla2013@yahoo.com; and
+2. First class U.S. Mail to:
+   Shayla Smith
+   17378 Dresden St
+   Detroit, MI 48205
+
+and on the Wayne County Friend of the Court by email at
+FOC-HELP@3rdcc.org.
 
 _______________________________
-Kevin Mok (mailing/service only)
-(586) 453-7233
 
 
-## END OF MOTION — DO NOT COPY BELOW THIS LINE
-
----
-
-## EXHIBITS — ATTACH AS SINGLE B&W PDF
-
-| Ex. | Document | What It Proves |
-|-----|----------|----------------|
-| A | Birth certificate — Sahana Mitchell (DOB 05/07/2017) | DaSean listed as father |
-| B | Birth certificate — Alianna Mitchell (DOB 01/14/2019) | DaSean listed as father |
-| C | Plaintiff's Complaint p.1 — ¶6 HIGHLIGHTED | "acknowledged paternity by signing an affidavit of parentage" |
-| D | Plaintiff's Answer — ¶1 HIGHLIGHTED | "Paternity was acknowledged" |
-| E | One-page timeline: Before Filing vs. After Filing | ECE disruption |
-
-**TOTAL: Motion (~4 pages) + Exhibits (~5 pages) = ~9 pages. One PDF.**
-
----
-
-## INTERNAL NOTES — NOT FILED
-
-### ECE Timeline for oral presentation (DaSean's words)
-
-"Your Honor, let me walk you through the custodial history:
-
-For nine years I was the stay-at-home father. Shayla worked at
-Lake Trust Credit Union. I was home with the girls every day.
-
-We shared a home. The children attended Bradford Academy. I took
-them to school. I picked them up. I fed them dinner. I helped
-with homework. I put them to bed.
-
-When Shayla left, she took the children to her parents' house on
-Dresden. But I was still their father. I was still on the AOP.
-No court changed anything.
-
-When Shayla traveled to Senegal — and she has acknowledged this —
-the children came to stay with me at my mother's house on
-Cornerstone. I had them for the school year. I did everything.
-Meals, school, homework, bedtime. Everything.
-
-Through the summer, the children were with me more than half the
-time. This was our arrangement. This was normal.
-
-Then Shayla filed for sole custody. And AFTER she filed — not
-before — she took the children, changed their school without
-telling me, moved their residence, and cut off all my access.
-
-I went from being the person who fed my daughters breakfast
-every morning to not seeing them at all. In one month. With no
-court order. No hearing. No investigation. Just one parent
-deciding the other parent doesn't exist anymore.
-
-When this case was filed, the FOC process should have started.
-Shayla opted out. She avoided the investigation.
-
-I'm not opting out. I'm opting IN. I want F.A.M.E. I want a
-professional to come to my home, talk to me, talk to my
-daughters, visit both houses, look at the school she put them
-in without telling me, and tell this court what they find.
-
-She avoided investigation. I am demanding it.
-
-I have nothing to hide. I was their father for nine years.
-I'm still their father."
-
-### Why F.A.M.E. first, not GAL
-
-- F.A.M.E. is free or minimal cost — GAL is $2-10K
-- F.A.M.E. is the standard FOC process — referee expects it
-- F.A.M.E. visits BOTH homes — the investigator sees 641
-  Samantha AND Dresden AND PCA
-- F.A.M.E. findings become the professional foundation for
-  everything that follows — GAL, evidentiary hearing, custody
-  order
-- DaSean requesting F.A.M.E. shows the referee he WANTS
-  investigation, not avoidance
-- The investigator is a MANDATORY REPORTER (MCL 722.623) —
-  if they find harm at PCA or Dresden, they must report
-- GAL stays in pocket as escalation based on F.A.M.E. findings
-
-### The ECE argument in plain English
-
-DaSean was the PRIMARY source of:
-- FOOD — he cooked, he fed them, every day
-- COMFORT — he was home when they were sick, home when they
-  were scared, home when they needed a parent
-- EDUCATION — he took them to Bradford, helped with homework,
-  attended school events
-- GUIDANCE — he disciplined, he taught, he was present
-- STABILITY — nine years of the same father, every day
-
-These are the MCL 722.27(1)(c) factors. The children "naturally
-looked to" DaSean for all of them. The ECE was in BOTH homes
-because DaSean was the constant. Shayla was the breadwinner.
-DaSean was the parent who was HOME.
-
-Shayla disrupted this. Not DaSean. Shayla filed, then changed
-everything. The burden under Vodvarka and Pierron is on HER to
-prove by clear and convincing evidence that the disruption
-serves the children's best interests. She cannot meet that
-burden because the children were thriving with two involved
-parents and she destroyed that arrangement unilaterally.
-
-### Key statutes for DaSean's pocket card
-
-| Cite | What | When |
-|------|------|------|
-| MCL 552.505(1)(g) | FOC SHALL investigate if ordered | "I'm requesting the investigation" |
-| MCL 722.27(1)(c) | ECE — clear and convincing to change | "ECE existed in both homes" |
-| MCL 722.1003/1004 | AOP = full parental rights | "I am the legal father" |
-| MCL 722.1006 | Mother's initial custody "without prejudice" | "Does not affect my rights" |
-| MCL 722.23 | 12 best interest factors | "I want F.A.M.E. to assess all 12" |
-| MCR 3.210(C)(1) | Evidentiary hearing within 56 days | "Schedule the hearing" |
-| MCL 722.24 | GAL appointment | "Reserved — F.A.M.E. first" |
