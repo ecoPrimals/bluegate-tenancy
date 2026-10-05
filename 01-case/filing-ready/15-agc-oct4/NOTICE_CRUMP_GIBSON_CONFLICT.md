@@ -40,7 +40,7 @@ Mr. Meihn's testimony was a material factor in Banks receiving an administrator 
 
 ### 2. Lamar Dexter Moreland (P55993) — Already Subject of AGC Complaint (Sep 10, 2026) + Supplement
 
-Mr. Moreland is a sitting Assistant Attorney General whose office ARGUED AGAINST Banks's certificate at TCR 22-12. He now serves as Vice Chair of Purpose Charter Academy's board. His dual position creates an institutional conflict that compromises the AG's investigative capacity and taints any downstream legal representation associated with Banks.
+Mr. Moreland is a sitting Assistant Attorney General whose office ARGUED AGAINST Banks's certificate at TCR 22-12. LARA corporate filings (Entity 900072324, Purpose Charter Academy) confirm he serves as Director of the PCA board. He simultaneously serves as Banks's litigation attorney in Ingham County case 2026-4301-CZ. This triple conflict — AAG, board director, and Banks's attorney — compromises the AG's investigative capacity and taints any downstream legal representation associated with Banks.
 
 ### 3. Gary E. Perlmuter (~admitted 1992) — Already Subject of AGC Complaint (Sep 10, 2026)
 
@@ -89,17 +89,21 @@ The following complaints are already pending or being filed with the Commission:
 |---|---|---|---|
 | Brian Banks (UPL) | N/A (not admitted) | Aug 31, 2026 | MCL 450.681, unauthorized practice |
 | Cylenthia Miller | — | Sep 10, 2026 | MRPC 8.3(a), 8.4(a), 8.4(c) |
-| Lamar Moreland | P55993 | Sep 10, 2026 + supplement | MRPC 8.3(a), 8.4(d), 1.11, 1.7 |
+| Cylenthia Miller | — | Oct 5, 2026 (new) | MRPC 8.4(c), 8.4(d) — PCA Board President (LARA-confirmed) |
+| Lamar Moreland | P55993 | Sep 10 + Oct 5 supp. | MRPC 8.3(a), 8.4(d), 1.11, 1.7 — triple conflict (AAG + PCA Director + Banks atty) |
 | Todd Perkins | P55623 | Sep 10, 2026 | MRPC 8.4(a), 8.4(d), 1.6 |
+| Todd Perkins | P55623 | Oct 5, 2026 (new) | MRPC 8.4(d), 1.7 — Op Northern Hook, Fiore donations |
 | Gary Perlmuter | ~1992 | Sep 10, 2026 | MRPC 8.4(a), 8.3(a), 1.2(d) |
-| Gregory Meihn | P65372 | Oct 4, 2026 (new) | MRPC 3.3, 8.4(c), 1.13 |
-| Verkeydia Hall | TBD (~2018) | Oct 4, 2026 (new) | MRPC 8.4(c), 8.4(d) |
+| Gregory Meihn | P65372 | Oct 5, 2026 (new) | MRPC 3.3, 8.4(c), 1.13 |
+| Verkeydia Hall | TBD (~2018) | Oct 5, 2026 (new) | MRPC 8.4(c), 8.4(d) |
+| Jason Samuel Gordon | TBD (~1997) | Oct 5, 2026 (new) | MRPC 8.4(b), 8.4(c), 8.4(d) — FBI/IRS/DOL investigation, Custom Promotions |
 | Tenisha Yancey | — | Sep 10, 2026 | MRPC 8.3(a) |
 | Aliyah Sabree | — | Sep 10, 2026 | MRPC 8.3(a) |
 | Adam Sabree | — | Sep 10, 2026 | MRPC 8.3(a) |
 | Sean Perkins | — | Sep 10, 2026 | MRPC 8.3(a) |
 | Denise Langford Morris | — | Sep 16, 2026 | MRPC 8.3 |
 | Vonda Evans | — | Sep 16, 2026 | MRPC 8.3 |
+| **JTC:** Cylenthia Miller | — | Oct 5, 2026 (new) | Canon 2, 4(C), 7 — concurrent with AGC under MCR 9.116 |
 
 Ms. Crump-Gibson is the ONLY bar member in Banks's network for whom the complainant is seeking guidance rather than discipline. This distinction is intentional and reflects the complainant's assessment of relative culpability.
 
@@ -111,6 +115,8 @@ Ms. Crump-Gibson is the ONLY bar member in Banks's network for whom the complain
 4. Management Agreement §5.2 "No Related Parties" representation
 5. TCR 22-12 Final Decision and Order (Meihn testimony)
 6. detroit.primals.eco evidence library index
+7. LARA Entity 900072324 — Purpose Charter Academy board: Moreland (Director), Miller (President), Johnson (Secretary) — confirms structural capture of the school's governance
+8. detroit.primals.eco/analysis/corporate-network-lara/ — full LARA entity analysis (60+ entities across Banks network)
 
 ---
 
