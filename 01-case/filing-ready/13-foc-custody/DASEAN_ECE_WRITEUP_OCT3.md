@@ -86,7 +86,7 @@ Read the statutory language again, slowly:
 | ECE Factor | What the Law Considers | DaSean's Situation |
 |---|---|---|
 | **Age of child** | How old the children are | Sahana: 9. Allanna: 7. They have known no other arrangement. |
-| **Physical environment** | The home itself | You maintained their environment — Bradford apartment, Cornerstone during Shayla's Senegal trip, now 641 Samantha with bunk beds, washer/dryer, friends in the neighborhood. |
+| **Physical environment** | The home itself | You maintained their environment — MMSA on Lorraine, Cornerstone during Shayla's Senegal trip, now 641 Samantha with bunk beds, washer/dryer, friends in the neighborhood. |
 | **Inclination toward permanency** | Whether the relationship feels permanent to the child | Nine years. NINE. There is no question. |
 
 **The key case law:**
@@ -125,10 +125,10 @@ and why each one is already on your side:
 | (b) | Capacity to give love, affection, guidance | Each parent's ability to parent | You did it for nine years as the primary. You're doing it now from 100 miles away with zero court-ordered access. |
 | (c) | Capacity to provide food, clothing, medical, etc. | Can each parent provide material needs? | You have housing (641 Samantha), vehicle (2019 Equinox), employment (Uber ~$3,200/mo), bank accounts (NFCU), children's savings (MSUFCU UTMAs). You built all of this from zero in 7 months. |
 | (d) | Length of time in stable environment | How long the children have been in their current situation | They were in a stable dual-parent environment for NINE YEARS. Shayla disrupted it. |
-| (e) | Permanence of family unit | Stability of the proposed arrangement | You've never disrupted anything. She has. Twice — once when she left Bradford, once when she filed and changed everything. |
+| (e) | Permanence of family unit | Stability of the proposed arrangement | You've never disrupted anything. She has. Twice — once when she left, once when she filed and changed everything. |
 | (f) | Moral fitness | Each parent's conduct | You have zero criminal record. Army veteran. Eagle Scout. No bankruptcies. No convictions. |
 | (g) | Mental and physical health | Each parent's health | Healthy. Active. No conditions that affect parenting. |
-| (h) | Home, school, community record | The children's adjustment to their environment | They were adjusted to their school (Bradford), their neighborhood, their routine — until Shayla changed all of it without your input. |
+| (h) | Home, school, community record | The children's adjustment to their environment | They were adjusted to their school (MMSA on Lorraine), their neighborhood, their routine — until Shayla changed all of it without your input. |
 | (i) | Reasonable preference of child | What the children want (if old enough) | Sahana is 9. She can tell the F.A.M.E. investigator who her father is, who took care of her, and who she wants to see. That's why we want this investigation. |
 | (j) | Willingness to facilitate relationship | Is each parent willing to support the child's relationship with the other parent? | You have NEVER blocked Shayla. She has blocked YOU — completely. Since September 2, zero access. You went from 50%+ to ZERO. |
 | (k) | Domestic violence | Any history of violence | Leon A. Smith assaulted you at Cornerstone on September 2. Ring camera recorded it. Shayla brought Leon to the pickup. Leon is Shayla's father. |
@@ -153,7 +153,7 @@ investigation under MCL 552.505(1)(g). Here's what happens:
 | **Home visits** | Investigator visits BOTH homes | They see 641 Samantha — bunk beds, furnished, friends in the neighborhood. They see Dresden — Leon's house, Leon who assaulted DaSean on camera. |
 | **Child interviews** | Investigator talks to the children | Sahana and Allanna tell the investigator who fed them, who helped with homework, who put them to bed, who they miss. |
 | **School assessment** | Investigator looks at the children's school environment | They see Purpose Charter Academy — run by a nine-time convicted felon whose board includes his own attorney, a sitting judge, and a city council member. Seven AGC/JTC complaints have been filed. The site https://detroit.primals.eco documents everything. |
-| **Records review** | Investigator reviews relevant records | School records from Bradford (where DaSean was involved) vs. PCA (enrolled without his knowledge). |
+| **Records review** | Investigator reviews relevant records | School records from MMSA on Lorraine (where DaSean was involved) vs. PCA (enrolled without his knowledge). |
 | **Report to court** | Written recommendation to the referee/judge | Professional findings based on investigation, not just one parent's claims. |
 
 **Why you want this:** Because you have nothing to hide. Every

@@ -1,3 +1,33 @@
+# F.A.M.E. INVESTIGATION REQUEST — PRIMARY FILING
+# Case No. 26-108221-DC — Smith v. Mitchell
+# FILE: Monday October 5, 2026
+# PRESENT TO REFEREE BIGGAR: Wednesday October 7, 2026
+
+---
+
+## HOW TO FILE
+
+**E-File:** www.3rdcc.org/agency-resources → Domestic Case Filings
+  Case: 26-108221-DC (DC – Custody)
+  Format: PDF, black-and-white, single document
+  Combine motion + exhibits into one PDF
+
+**After filing is accepted:**
+  1. Oct 7 hearing already scheduled with Referee Biggar — no
+     new ePraecipe needed for this motion
+  2. Email copy to Referee Biggar's courtroom email
+     → Find at www.3rdcc.org/zoom/family-division-domestic
+  3. Serve on Shayla: smith.shayla2013@yahoo.com
+  4. CC: FOC-HELP@3rdcc.org
+  5. CC self: daseanmitchell1991@gmail.com
+
+**FILING FEE:** $100 via allpaid.com, code 6223 (or MC 20 fee
+waiver if applicable)
+
+---
+
+## MOTION — COPY EVERYTHING BELOW THIS LINE
+
 STATE OF MICHIGAN
 IN THE THIRD JUDICIAL CIRCUIT COURT FOR WAYNE COUNTY
 FAMILY DIVISION
@@ -46,21 +76,26 @@ I. STANDING — LEGAL FATHER BY ACKNOWLEDGMENT OF PARENTAGE
    to the birth parent and the acknowledged parent as a child
    born or conceived during a marriage."
 
-II. ESTABLISHED CUSTODIAL ENVIRONMENT — NINE YEARS IN BOTH HOMES
+II. ESTABLISHED CUSTODIAL ENVIRONMENT — NINE YEARS IN ONE HOUSEHOLD
 
 5. For the entire lives of both children — approximately
-   nine years — the parties co-parented without a court
-   order. An established custodial environment (ECE) existed
-   in BOTH parents' homes within the meaning of MCL
-   722.27(1)(c). The children "naturally look[ed] to the
-   custodian in that environment for guidance, discipline,
-   the necessities of life, and parental comfort."
+   nine years — the parties lived together as a family and
+   co-parented in a single household without a court order.
+   An established custodial environment (ECE) existed within
+   the meaning of MCL 722.27(1)(c). The children "naturally
+   look[ed] to the custodian in that environment for
+   guidance, discipline, the necessities of life, and
+   parental comfort." That custodian was Defendant.
 
 6. Defendant was the children's PRIMARY DAILY CARETAKER for
    the majority of their lives. The parties' arrangement was
    that Plaintiff worked outside the home as the breadwinner
    (employed at Lake Trust Credit Union) and Defendant served
-   as the stay-at-home parent. Defendant provided:
+   as the stay-at-home parent until both children started
+   school. Once both children were school-age, Defendant
+   began working as well — but continued to serve as the
+   children's primary caretaker. Even while employed,
+   Defendant provided:
 
    a. Daily feeding, bathing, and bedtime routines;
    b. School transportation and pickup;
@@ -78,15 +113,17 @@ II. ESTABLISHED CUSTODIAL ENVIRONMENT — NINE YEARS IN BOTH HOMES
 III. THE CUSTODIAL TIMELINE — CONTINUOUS AND UNBROKEN
 
 8. The parties shared a household until approximately
-   February 2026. Both children attended Bradford Academy
-   together, where Defendant participated actively in their
-   education.
+   February 2026. Both children attended MMSA (Michigan
+   Math and Science Academy) on Lorraine together, where
+   Defendant participated actively in their education.
 
 9. In approximately early 2026, Plaintiff left the shared
-   household and took the children to her parents' residence
-   (17370 Dresden, Detroit). At this time, Defendant
-   remained on the AOP and no court order modified his
-   parental rights. No custody proceeding existed.
+   household and took the children. Upon information and
+   belief, Plaintiff initially stayed with a friend for
+   approximately two weeks before moving to her parents'
+   residence (17370 Dresden, Detroit). At this time,
+   Defendant remained on the AOP and no court order modified
+   his parental rights. No custody proceeding existed.
 
 10. During the 2025-2026 school year, while Plaintiff
     traveled to Senegal for an extended period — as Plaintiff
@@ -112,7 +149,8 @@ III. THE CUSTODIAL TIMELINE — CONTINUOUS AND UNBROKEN
     b. Enrolled the children in a different school (Purpose
        Charter Academy) without Defendant's knowledge or
        consent;
-    c. Changed the children's primary residence; and
+    c. Changed the children's primary residence multiple
+       times without Defendant's knowledge; and
     d. Terminated all of Defendant's parenting time.
 
 13. None of these changes were ordered by a court. None
@@ -160,8 +198,10 @@ IV. WHY F.A.M.E. INVESTIGATION IS NECESSARY NOW
     specifically include:
 
     a. A meeting with Defendant at his home (641 Samantha
-       Ave, Lansing, MI 48910), as is his statutory right
-       under MCL 552.505(1)(g);
+       Ave, Lansing, MI 48910) and at his mother's home
+       (3409 Cornerstone Blvd, Detroit) where the children
+       have also resided, as is his statutory right under
+       MCL 552.505(1)(g);
 
     b. A meeting with Plaintiff at her current residence;
 
@@ -182,7 +222,7 @@ IV. WHY F.A.M.E. INVESTIGATION IS NECESSARY NOW
        experienced before Plaintiff's unilateral changes;
 
     g. Review of the children's school records from BOTH
-       Bradford Academy (where they attended with
+       MMSA on Lorraine (where they attended with
        Defendant's active involvement) and Purpose Charter
        Academy (where they were enrolled without
        Defendant's knowledge); and
@@ -321,3 +361,122 @@ FOC-HELP@3rdcc.org.
 _______________________________
 
 
+
+## END OF MOTION — DO NOT COPY BELOW THIS LINE
+
+---
+
+## EXHIBITS — ATTACH AS SINGLE B&W PDF
+
+| Ex. | Document | What It Proves |
+|-----|----------|----------------|
+| A | Birth certificate — Sahana Mitchell (DOB 05/07/2017) | DaSean listed as father |
+| B | Birth certificate — Alianna Mitchell (DOB 01/14/2019) | DaSean listed as father |
+| C | Plaintiff's Complaint p.1 — ¶6 HIGHLIGHTED | "acknowledged paternity by signing an affidavit of parentage" |
+| D | Plaintiff's Answer — ¶1 HIGHLIGHTED | "Paternity was acknowledged" |
+| E | One-page timeline: Before Filing vs. After Filing | ECE disruption |
+
+**TOTAL: Motion (~4 pages) + Exhibits (~5 pages) = ~9 pages. One PDF.**
+
+---
+
+## INTERNAL NOTES — NOT FILED
+
+### ECE Timeline for oral presentation (DaSean's words)
+
+"Your Honor, let me walk you through the custodial history:
+
+For nine years I was my daughters' primary caretaker. Shayla
+worked at Lake Trust Credit Union. Until both girls were in
+school, I was the stay-at-home father. Once they were both
+school-age, I started working too — but I was still the one
+doing everything. I was still the parent who was home.
+
+We shared a home. The children attended MMSA on Lorraine. I took
+them to school. I picked them up. I fed them dinner. I helped
+with homework. I put them to bed.
+
+When Shayla left, she stayed with a friend for about two weeks,
+then took the children to her parents' house on Dresden. But I
+was still their father. I was still on the AOP.
+No court changed anything.
+
+When Shayla traveled to Senegal — and she has acknowledged this —
+the children came to stay with me at my mother's house on
+Cornerstone. I had them for the school year. I did everything.
+Meals, school, homework, bedtime. Everything.
+
+Through the summer, the children were with me more than half the
+time. This was our arrangement. This was normal.
+
+Then Shayla filed for sole custody. And AFTER she filed — not
+before — she took the children, changed their school without
+telling me, moved their residence, and cut off all my access.
+
+I went from being the person who fed my daughters breakfast
+every morning to not seeing them at all. In one month. With no
+court order. No hearing. No investigation. Just one parent
+deciding the other parent doesn't exist anymore.
+
+When this case was filed, the FOC process should have started.
+Shayla opted out. She avoided the investigation.
+
+I'm not opting out. I'm opting IN. I want F.A.M.E. I want a
+professional to come to my home, talk to me, talk to my
+daughters, visit both houses, look at the school she put them
+in without telling me, and tell this court what they find.
+
+She avoided investigation. I am demanding it.
+
+I have nothing to hide. I was their father for nine years.
+I'm still their father."
+
+### Why F.A.M.E. first, not GAL
+
+- F.A.M.E. is free or minimal cost — GAL is $2-10K
+- F.A.M.E. is the standard FOC process — referee expects it
+- F.A.M.E. visits BOTH homes — the investigator sees 641
+  Samantha AND Dresden AND PCA
+- F.A.M.E. findings become the professional foundation for
+  everything that follows — GAL, evidentiary hearing, custody
+  order
+- DaSean requesting F.A.M.E. shows the referee he WANTS
+  investigation, not avoidance
+- The investigator is a MANDATORY REPORTER (MCL 722.623) —
+  if they find harm at PCA or Dresden, they must report
+- GAL stays in pocket as escalation based on F.A.M.E. findings
+
+### The ECE argument in plain English
+
+DaSean was the PRIMARY source of:
+- FOOD — he cooked, he fed them, every day
+- COMFORT — he was home when they were sick, home when they
+  were scared, home when they needed a parent
+- EDUCATION — he took them to MMSA, helped with homework,
+  attended school events
+- GUIDANCE — he disciplined, he taught, he was present
+- STABILITY — nine years of the same father, every day
+
+These are the MCL 722.27(1)(c) factors. The children "naturally
+looked to" DaSean for all of them. The ECE was in BOTH homes
+because DaSean was the constant. Shayla was the breadwinner.
+DaSean was the parent who was HOME.
+
+Shayla disrupted this. Not DaSean. Shayla filed, then changed
+everything. The burden under Vodvarka and Pierron is on HER to
+prove by clear and convincing evidence that the disruption
+serves the children's best interests. She cannot meet that
+burden because the children were thriving with two involved
+parents and she destroyed that arrangement unilaterally.
+
+### Key statutes for DaSean's pocket card
+
+| Cite | What | When |
+|------|------|------|
+| MCL 552.505(1)(g) | FOC SHALL investigate if ordered | "I'm requesting the investigation" |
+| MCL 722.27(1)(c) | ECE — clear and convincing to change | "ECE existed in both homes" |
+| MCL 722.1003/1004 | AOP = full parental rights | "I am the legal father" |
+| MCL 722.1006 | Mother's initial custody "without prejudice" | "Does not affect my rights" |
+| MCL 722.23 | 12 best interest factors | "I want F.A.M.E. to assess all 12" |
+| MCR 3.210(C)(1) | Evidentiary hearing within 56 days | "Schedule the hearing" |
+| MCL 722.24 | GAL appointment | "Reserved — F.A.M.E. first" |
