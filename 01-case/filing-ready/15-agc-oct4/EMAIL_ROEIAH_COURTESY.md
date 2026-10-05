@@ -11,9 +11,9 @@
 ---
 
 **TO:** Roeiah Ahmaliah Epps-Ward, Esq.
-- Via Michigan State Bar contact (Phone / Email on profile)
-- Via LinkedIn (if bar contact unresponsive)
-- Via NC State Bar contact (backup)
+- **Email:** eppsquire@outlook.com
+- **Phone/Cell:** (919) 526-0720
+- **Location:** Cary, NC 27518
 
 **CC:** Great Lakes Legal Group — admin@gllegalgroup.com
 - Jehan Crump-Gibson, Esq. (Hearing Panelist, Attorney Discipline Board)
@@ -49,13 +49,28 @@ I have no reason to believe you did anything wrong. You appear to have been a fr
 
 - Brian now operates two public charter schools in Detroit (MacDowell Preparatory Academy and Purpose Charter Academy) where he serves as superintendent under the title "Dr. Brian Banks, J.D., Ph.D." — credentials that include a law degree he cannot use. MacDowell's students test at 3% math proficiency. He extracts 72.67% of per-pupil funding through his management company.
 
-- I have filed **seven Attorney Grievance Commission complaints** and a **Judicial Tenure Commission supplement** against attorneys and judges in Brian's network. The JTC has confirmed investigations opened against network judges. The AGC complaints target attorneys who enabled his credential fraud.
+- The scope of action I have taken is extensive. As of this morning:
+  - **Seven Attorney Grievance Commission complaints** filed against attorneys in Brian's network — Gregory Meihn (P65372), Lamar Moreland (P55993), Verkeydia Hall, Jason Samuel Gordon, Todd Perkins (P55623), and a formal conflict notification to Jehan Crump-Gibson (CC'd on this email)
+  - **Judicial Tenure Commission supplement** filed against Judge Cylenthia Miller (PCA Board President) — the JTC has responded with a letter confirming **five case numbers** for investigations opened against network judges
+  - **Two civil lawsuits** pending in Ingham County Circuit Court (2026-4301-CZ and 2026-4349-CZ)
+  - **LARA corporate analysis** of 40+ entities connected to Brian's network, including dissolved-and-reformed entities, same-address clusters, and self-dealing loops
+  - **Institutional notification emails** sent to Wayne State University, Baker College, National Charter Collaborative, Pahara Institute, DPSCD Board, Chief Judge Ewell, and others — all CC'd to M.L. Elrick (Detroit Free Press), Clutch Justice (investigative journalism), and GLLG
+  - **A FOC/FAME investigation motion** filed in DaSean Mitchell's custody case (26-108221-DC, Wayne County) — hearing Wednesday Oct 8 at 11:15 AM
+  - **Subpoena preparation** for LARA credential records, DPSCD board minutes, and financial documents
+  - **320 pages of public evidence** published at **detroit.primals.eco** — including an annotated analysis of Brian's book that I published this morning. The site has no ads, no donations, no monetization. It is a public record.
 
 - The lunch at Brandy's restaurant — documented by Brian in his own book — describes a sitting judge discussing active cases with civilians. This is relevant to judicial conduct proceedings. **Your presence at that lunch is part of that documentation because Brian put it there.**
 
 - Brian's book is classified as a **party admission under Michigan Rule of Evidence 801(d)(2)(A)** in my pending litigation. Every word is admissible. Every name he wrote is in the evidentiary record.
 
-- A comprehensive public evidence repository exists at **detroit.primals.eco** — currently 320 pages of public records, court filings, LARA corporate records, and analysis. As of this morning, I published an annotated analysis of Brian's book. **Your name is referenced in the context of network mapping, but I have not published your full identity, your bar number, your address, or your employer.** I have no intention of doing so without speaking with you first.
+- **Please visit the evidence site directly:**
+  - **Full site:** [detroit.primals.eco](https://detroit.primals.eco)
+  - **Annotated book analysis:** [detroit.primals.eco/books/it-had-2-happen/](https://detroit.primals.eco/books/it-had-2-happen/)
+  - **Every person named in the book:** [detroit.primals.eco/books/it-had-2-happen-names/](https://detroit.primals.eco/books/it-had-2-happen-names/)
+  - **Network graph:** [detroit.primals.eco/network/](https://detroit.primals.eco/network/)
+  - **Corporate network (LARA):** [detroit.primals.eco/analysis/corporate-network-lara/](https://detroit.primals.eco/analysis/corporate-network-lara/)
+
+- **Your name is referenced in the book analysis in the context of network mapping, but I have not published your full identity, your bar number, your phone number, your address, or your employer.** I have no intention of doing so without speaking with you first. You are presumed to be a wronged party — someone whose name and reputation were used without her knowledge of what Brian would build on it.
 
 **What I am asking:**
 
