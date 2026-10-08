@@ -15,9 +15,25 @@ https://detroit.primals.eco/analysis/dykema-infrastructure/
 
 - Entity email: compliance@dykema.com
 - Assumed names: "Detroit Leaders" (2021), "Impact Detroit" (2018)
-- Officers: all at 13560 E. McNichols, Detroit 48205
+- Officers: Kenneth Daniels (President — convicted federal felon,
+  1yr prison for structuring $19K in transactions for Carlos Powell's
+  $21M drug ring. Former State Rep. Appointed by Kwame Kilpatrick
+  to Detroit Water & Sewerage Board.), Damian Mitchell (Treasurer),
+  Keenann Knox (rotating President), Renae Moore (Asst Secretary —
+  also Dykema employee and Duggan campaign compliance officer)
+- Incorporator: W. Alan Wilk (Dykema Gossett PLLC, Lansing).
+  Per Dykema's own announcement: Wilk "has incorporated hundreds
+  of nonprofit entities." Known Wilk-incorporated vehicles include:
+  Save Detroit Jobs (2016), Detroit Jobs First (2016), Our
+  Neighborhoods First (2020), Put Progress First (2023), Progress
+  Can't Wait (2025), Blue Mitten Action (2026), NERD Fund (2011,
+  compliance), Michiganders for Progressive Values Fund (2024),
+  Larry Deshazor Community Fund (2009)
 - Status: Active, Good standing
 - Registered agent: The Corporation Company (same as Dykema PLLC)
+- Carol Banks received $14,279 in 70 separate reimbursements from
+  this entity in November 2016. FBI raided her home August 2021.
+  Investigation closed January 2025 without charges.
 
 ## Purpose Foundation (LARA 803294855)
 
