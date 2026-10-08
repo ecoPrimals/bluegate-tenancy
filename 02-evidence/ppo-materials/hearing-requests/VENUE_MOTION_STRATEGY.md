@@ -27,7 +27,7 @@ in Wayne County — that's 6 business days post-acceptance. At that point:
 | 2020 – Feb 2026 | 37055 Bradford Rd Apt 214, Sterling Heights | **MACOMB** | ~6 years |
 | Feb 2026 | Shayla → 22237 Virginia Ave, Eastpointe | **MACOMB** | — |
 | Feb – Jun 2026 | Children split between Lansing/Detroit | Ingham/Wayne | Transitional |
-| Jun 13, 2026 → present | 641 Samantha Ave, Lansing | **INGHAM** | ~3 months |
+| Jun 13, 2026 → present | [REDACTED_ADDR_2], Lansing | **INGHAM** | ~3 months |
 | Jun 13, 2026 | Shayla files in Wayne using parents' address | **WAYNE** | "Temporary" |
 
 **6-month look-back from filing (Jun 13):** Dec 13, 2025 → Jun 13, 2026
@@ -41,7 +41,7 @@ in Wayne County — that's 6 business days post-acceptance. At that point:
 
 | Exhibit | What | Proves |
 |---------|------|--------|
-| A | DaSean's lease at 641 Samantha Ave | Ingham County residence |
+| A | DaSean's lease at [REDACTED_ADDR_2] | Ingham County residence |
 | B | MDHHS notices sent to Bradford (Dec 2025, Apr 2026) | Children's address was Macomb, not Wayne |
 | C | Walmart receipt delivered to Eastpointe (Feb 12, 2026) | Shayla was in Macomb, not Wayne |
 | D | Shayla's USPS COA to Dresden (~Apr 2026) | She redirected mail but wasn't physically there yet |

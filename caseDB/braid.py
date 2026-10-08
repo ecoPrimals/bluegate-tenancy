@@ -97,13 +97,13 @@ def cmd_hash(conn):
 
 
 def cmd_manifest(conn):
-    """Generate evidence-manifest.toml compatible with sporeGate pipeline."""
+    """Generate evidence-manifest.toml compatible with origin pipeline."""
     evidence = conn.execute("SELECT * FROM evidence ORDER BY date").fetchall()
     provenance = {row["record_id"]: dict(row) for row in
                   conn.execute("SELECT * FROM provenance WHERE record_type='evidence'").fetchall()}
 
     lines = [
-        "# Evidence Manifest — caseDB → sporeGate pipeline",
+        "# Evidence Manifest — caseDB → origin pipeline",
         f"# Generated: {datetime.now(timezone.utc).isoformat()}",
         f"# Source: northGate caseDB (bluegate-tenancy/caseDB/caseDB.sqlite)",
         f"# Hash: {'BLAKE3' if HAS_BLAKE3 else 'blake2b'}",
@@ -333,8 +333,8 @@ def cmd_status(conn):
             print(f"    {label:30} NOT GENERATED (run: python braid.py full)")
 
     print(f"\n  Mesh integration:")
-    print(f"    Git push → golgiBody:       Ready (token available)")
-    print(f"    WireGuard mesh → sporeGate: Not yet (northGate enrollment pending)")
+    print(f"    Git push → relay:       Ready (token available)")
+    print(f"    WireGuard mesh → origin: Not yet (northGate enrollment pending)")
     print(f"    evidence.ingest via UDS:    Not yet (cellMembrane command not built)")
     print(f"    Current path:               git push → evidence.push → braid")
 

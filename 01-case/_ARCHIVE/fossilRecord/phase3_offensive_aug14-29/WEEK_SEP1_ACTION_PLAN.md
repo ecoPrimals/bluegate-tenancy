@@ -82,7 +82,7 @@ every agency that regulates him.
 
 | # | Task | Where | Notes |
 |---|------|-------|------|
-| 1 | **Deanna briefing — BEGIN** | In person at Cornerstone or 641 Samantha | This is the hardest task of the week. She needs to understand what Shayla did to her, why it's illegal, what the case is worth, and how settlement protects her benefits. Go slow. Use DEANNA_BRIEFING.md and DEANNA_PRO_SE_SUPPORT.md. |
+| 1 | **Deanna briefing — BEGIN** | In person at Cornerstone or [REDACTED_ADDR_2] | This is the hardest task of the week. She needs to understand what Shayla did to her, why it's illegal, what the case is worth, and how settlement protects her benefits. Go slow. Use DEANNA_BRIEFING.md and DEANNA_PRO_SE_SUPPORT.md. |
 | 2 | **Amend Kevin v. Smith complaint** | Laptop | Add Banks as defendant (Count VI: Fraud, Count VII: Interference, Count VIII: Conspiracy). File amended complaint once Proofs of Service for original are in hand. |
 
 ---

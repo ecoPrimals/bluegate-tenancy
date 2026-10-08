@@ -141,8 +141,8 @@ and correct. MCR 2.114(C); 28 U.S.C. § 1746.
 
 _________________________________
 Kevin Mok
-4422 Southgate Ave, Lansing, MI 48910
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_ADDR_1], Lansing, MI 48910
+[REDACTED_PHONE] | eco.primal@pm.me
 
 Executed on ________________________, in Ingham County, Michigan.
 

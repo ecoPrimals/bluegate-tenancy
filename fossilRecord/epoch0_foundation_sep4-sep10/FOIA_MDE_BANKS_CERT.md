@@ -17,10 +17,10 @@ TO:     Michigan Department of Education
         Email: MDE-FOIA@michigan.gov
 
 FROM:   Kevin Mok
-        4422 Southgate Ave
-        Lansing, MI 48910
-        (586) 453-7233
-        mokkevin@msu.edu
+        [REDACTED_ADDR_1]
+        [REDACTED_CITY]
+        [REDACTED_PHONE]
+        eco.primal@pm.me
 
 DATE:   September 5, 2026
 
@@ -117,7 +117,7 @@ Dear Mr. Head:
     FORMAT AND DELIVERY
 
     I request these records in electronic format (PDF)
-    via email to mokkevin@msu.edu. If electronic delivery
+    via email to eco.primal@pm.me. If electronic delivery
     is not available, I will accept paper copies and will
     arrange pickup at MDE's Lansing office.
 

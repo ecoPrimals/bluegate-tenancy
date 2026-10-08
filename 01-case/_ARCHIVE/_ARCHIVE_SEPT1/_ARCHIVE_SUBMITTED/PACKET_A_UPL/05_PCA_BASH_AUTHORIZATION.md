@@ -74,7 +74,7 @@ Date
 
 
 Kevin Mok — Authorized Representative
-4422 Southgate Dr, Lansing, MI 48910
+[REDACTED_ADDR_1] Dr, [REDACTED_CITY]
 ```
 
 ---

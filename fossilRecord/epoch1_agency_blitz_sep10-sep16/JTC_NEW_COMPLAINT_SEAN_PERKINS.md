@@ -7,8 +7,8 @@ Court: 36th District Court, Detroit, Michigan
 ---
 
 **From:** Kevin Mok
-4422 Southgate Ave, Lansing, MI 48910
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_ADDR_1], [REDACTED_CITY]
+[REDACTED_PHONE] | eco.primal@pm.me
 
 **To:** Michigan Judicial Tenure Commission
 PO Box 30412, Lansing, MI 48909
@@ -221,7 +221,7 @@ Respectfully submitted,
 
 _________________________________
 Kevin Mok
-4422 Southgate Ave, Lansing, MI 48910
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_ADDR_1], [REDACTED_CITY]
+[REDACTED_PHONE] | eco.primal@pm.me
 
 Date: September 8, 2026

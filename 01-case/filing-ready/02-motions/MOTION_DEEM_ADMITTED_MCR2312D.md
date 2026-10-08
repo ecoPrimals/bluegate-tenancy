@@ -166,7 +166,7 @@ III. DEFENDANT SIMONE SMITH'S BLANKET DENIALS
     | # | Request | Why bare "DENIED" is insufficient |
     |---|---------|----------------------------------|
     | 22 | "Admit that DaSean Mitchell has provided childcare for your son Amir at Deanna Mitchell's residence on multiple occasions." | Simone has firsthand knowledge — she sent Amir there. |
-    | 23 | "Admit that you have sent your son Amir to Kevin Mok's residence at 641 Samantha Ave for childcare." | Simone either did or did not send her child there. Requires specific response. |
+    | 23 | "Admit that you have sent your son Amir to Kevin Mok's residence at [REDACTED_ADDR_2] for childcare." | Simone either did or did not send her child there. Requires specific response. |
     | 24 | "Admit that Kevin Mok provided childcare for your son Amir at no cost to you." | Same. |
     | 25 | "Admit that DaSean Mitchell has served as a father figure and mentor to your son Amir." | Amir called DaSean Mitchell while DaSean was at the MSUFCU branch — Amir maintains ongoing contact. |
     | 26 | "Admit that your son Amir has had contact with DaSean Mitchell since June 1, 2026." | Same — ongoing contact is documented. |
@@ -360,10 +360,10 @@ knowledge, information, and belief.
 
 _________________________________
 Kevin Mok, Plaintiff
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: September 28, 2026
 

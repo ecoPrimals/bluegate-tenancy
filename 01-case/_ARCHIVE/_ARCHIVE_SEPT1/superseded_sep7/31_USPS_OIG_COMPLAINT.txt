@@ -9,9 +9,9 @@ REPORTING PARTY
 =========================================================
 
 Name:       Kevin Mok
-Address:    4422 Southgate Dr, Lansing, MI 48910
-Phone:      (586) 453-7233
-Email:      mokkevin@msu.edu
+Address:    [REDACTED_ADDR_1] Dr, [REDACTED_CITY]
+Phone:      [REDACTED_PHONE]
+Email:      eco.primal@pm.me
 Date:       August 27, 2026
 
 =========================================================
@@ -405,9 +405,9 @@ I am filing this complaint because:
 Respectfully submitted,
 
 Kevin Mok
-4422 Southgate Dr
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1] Dr
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 Date: August 27, 2026
 

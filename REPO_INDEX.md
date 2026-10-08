@@ -15,7 +15,7 @@ This is the **inner membrane** — the full working archive. Contains ALL eviden
 Pre-litigation DaSean support materials. Archived, not active.
 - `02-parenting/` — custody calendar, journal, school research
 - `03-color/` — early Banks research ("Dear Brian" letter, opfor analysis)
-- `03-housing/` — lease for 641 Samantha
+- `03-housing/` — lease for [REDACTED_ADDR_2]
 - `04-school/` — DaSean's school prep (CompTIA, Python, study guides)
 - `05-community/` — parent info packets
 - `05-employment/` — DaSean's resume

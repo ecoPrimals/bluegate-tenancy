@@ -1,6 +1,6 @@
-# Routes & Resources — 641 Samantha Ave, Lansing MI 48910
+# Routes & Resources — [REDACTED_ADDR_2], [REDACTED_CITY]
 
-**From**: 641 Samantha Ave, Lansing MI 48910 (Old Everett neighborhood)
+**From**: [REDACTED_ADDR_2], [REDACTED_CITY] (Old Everett neighborhood)
 **Purpose**: Portfolio document showing proximity to schools, parks, community
 resources, enrichment, and daily necessities. All distances are estimates from
 web sources — verify with Google Maps / Waze from the exact address for
@@ -43,7 +43,7 @@ neighborhood park access.
 ### Enrollment
 
 **Lansing SD Central Enrollment**: (517) 755-2820
-**Address**: 2400 Pattengill Ave, Lansing MI 48910
+**Address**: 2400 Pattengill Ave, [REDACTED_CITY]
 **Attendance zone lookup**: [oaisd.org](https://www.oaisd.org/about-us/local-schools/resident-district-lookup/)
 **Bus eligibility**: Students >1–1.5 miles from assigned school qualify for bus service
 
@@ -133,7 +133,7 @@ neighborhood park access.
 
 ## TRANSPORTATION & ACCESS
 
-| Route | From 641 Samantha | Notes |
+| Route | From [REDACTED_ADDR_2] | Notes |
 |-------|-------------------|-------|
 | **Downtown Lansing** | ~4 mi / ~10 min | Via S Pennsylvania Ave or S Cedar St |
 | **East Lansing / MSU** | ~6 mi / ~15 min | Via Pennsylvania → Trowbridge or I-496 |
@@ -142,7 +142,7 @@ neighborhood park access.
 
 ---
 
-## ON-SITE ENRICHMENT (4422 Southgate — next door)
+## ON-SITE ENRICHMENT ([REDACTED_ADDR_1] — next door)
 
 This is not a community resource — this is the adjacent household.
 
@@ -184,7 +184,7 @@ This is not a community resource — this is the adjacent household.
 ## VERIFICATION NOTES
 
 - All distances are approximate from web research. For court filing, generate
-  exact routes using Google Maps from 641 Samantha Ave, Lansing MI 48910 to
+  exact routes using Google Maps from [REDACTED_ADDR_2], [REDACTED_CITY] to
   each destination. Screenshot each route with distance and time.
 - Print screenshots showing the route and the destination (school building,
   park entrance, etc.)

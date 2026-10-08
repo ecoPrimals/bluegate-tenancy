@@ -120,9 +120,9 @@ they lived at Dresden while knowing they were leaving with Kevin.
 |------|--------|------|
 | Custody requested | **SOLE legal and SOLE physical** to Plaintiff | Aggressive — not joint |
 | Child support | Per Michigan Child Support Formula | She lists income N/A, employer N/A, receiving public assistance |
-| DaSean's residence (per filing) | Mailing: 641 Samantha Ave, Lansing, MI 48810 (wrong zip — should be 48910). Residence: 3409 Cornerstone Blvd, Detroit, MI 48201 | Two different addresses listed. Lansing zip wrong. Detroit address may be stale. |
+| DaSean's residence (per filing) | Mailing: [REDACTED_ADDR_2], Lansing, MI 48810 (wrong zip — should be 48910). Residence: 3409 Cornerstone Blvd, Detroit, MI 48201 | Two different addresses listed. Lansing zip wrong. Detroit address may be stale. |
 | Jurisdiction claim | "Defendant is a resident of Wayne County, Michigan" | **Incorrect.** DaSean resides in Ingham County (Lansing). Attorney should evaluate venue challenge. |
-| Children's residence (per filing) | 17370 Dresden, Detroit, MI 48205 (Shayla's mother's house) | **False.** Children were with DaSean at Cornerstone (his mother's) for ~10 days while Shayla was in Senegal. The day she filed, they were physically at 641 Samantha, Lansing — with DaSean. Lansing arrival was delayed only due to her family's disruption tactics. Children have been with DaSean continuously. |
+| Children's residence (per filing) | 17370 Dresden, Detroit, MI 48205 (Shayla's mother's house) | **False.** Children were with DaSean at Cornerstone (his mother's) for ~10 days while Shayla was in Senegal. The day she filed, they were physically at [REDACTED_ADDR_2], Lansing — with DaSean. Lansing arrival was delayed only due to her family's disruption tactics. Children have been with DaSean continuously. |
 | Paternity | Acknowledged via affidavit for both Sahana and Allanna | DaSean is on birth certificates |
 | Health insurance | Shayla listed as policy holder; insurance company N/A, policy N/A | No current coverage documented |
 | International travel | Parenting time attachment requests Mother have authority to travel domestically and internationally, receive passport control | Given undisclosed Senegal trip, this is her trying to formalize unilateral international travel |
@@ -303,7 +303,7 @@ Dresden). If Shayla herself characterizes her family as unsupportive:
 
 1. How is her mother's house a suitable custodial environment?
 2. Why would the children be better off at an unsupportive family's
-   home vs. 641 Samantha where DaSean has a documented support
+   home vs. [REDACTED_ADDR_2] where DaSean has a documented support
    network?
 3. This undermines Factor (d) — permanence of the family unit —
    and Factor (h) — home, school, and community record.
@@ -663,7 +663,7 @@ the girls have the 4th. If her own parenting time proposal says
   for 8+ hours — triggering her own proposed 4-hour Right of
   First Refusal (IMG_5396). DaSean should be called first.
 - The girls don't have their own beds at 17370 Dresden (6+
-  adults in the house). At 641 Samantha they have their own room.
+  adults in the house). At [REDACTED_ADDR_2] they have their own room.
 - Transportation is Shayla's responsibility — she has a car,
   DaSean doesn't, Kevin and Heather are not obligated.
 - Shayla told Heather her family is "not supportive" — but her
@@ -691,7 +691,7 @@ historic incidents.*
 includes at minimum: Shayla's mom, Simone, Journey, Amir, and
 Shayla when she's there. That's 5+ people before adding Sahana
 and Allanna. The girls would not have their own beds or dedicated
-space. Compare to 641 Samantha where they have their own room.
+space. Compare to [REDACTED_ADDR_2] where they have their own room.
 
 *This is a court argument, NOT for the Messenger thread.*
 

@@ -1,7 +1,7 @@
 # Email to Elrick & Rita — September 12, 2026
 
 **To:** mlelrick@freepress.com; hello@clutchjustice.com
-**From:** mokkevin@msu.edu
+**From:** eco.primal@pm.me
 **Subject:** Banks management agreement + budget — the financial blueprint
 
 ---
@@ -55,6 +55,6 @@ with this plus the FOIA responses if they've arrived by then.
 Rita — this is the financial layer underneath the judge story.
 The management agreement shows why the board positions matter.
 
-Call or text anytime: (586) 453-7233.
+Call or text anytime: [REDACTED_PHONE].
 
 Kevin

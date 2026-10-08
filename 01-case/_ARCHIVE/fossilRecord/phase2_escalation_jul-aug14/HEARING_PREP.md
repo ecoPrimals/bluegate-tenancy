@@ -33,9 +33,9 @@ DaSean argues for everything filed. The court decides.
       not by caregiving choice)
 
 ### Tab 4: Housing & Stability
-- [ ] Lease — 641 Samantha Ave (Exhibit A — already filed)
+- [ ] Lease — [REDACTED_ADDR_2] (Exhibit A — already filed)
 - [ ] USPS change of address confirmation (federal record)
-- [ ] Photos of 641 Samantha (rooms, yard, neighborhood)
+- [ ] Photos of [REDACTED_ADDR_2] (rooms, yard, neighborhood)
 - [ ] Neighbor statements if available (Erin, Taylor/Leilani's mom)
 
 ### Tab 5: Employment & Education
@@ -98,7 +98,7 @@ DaSean argues for everything filed. The court decides.
 **Testimony points:**
 - "I have been the primary caregiver for my daughters since birth
   — approximately nine years."
-- "I have a home at 641 Samantha Ave with a signed lease."
+- "I have a home at [REDACTED_ADDR_2] with a signed lease."
 - "I am driving for Uber in the Lansing and Detroit areas and
   enrolled in DSDT College CySA+ program through the VA, with
   classes starting July 20. I chose Uber because it gives me
@@ -128,7 +128,7 @@ DaSean argues for everything filed. The court decides.
 
 ### Kevin Mok (Third-party witness — non-party)
 **Testimony points:**
-- "I am the homeowner of 641 Samantha Ave. I offered DaSean a
+- "I am the homeowner of [REDACTED_ADDR_2]. I offered DaSean a
   lease because he needed stable housing for his daughters."
 - "I have known DaSean for [X] years. We served together."
 - "I have witnessed DaSean as a father daily since mid-June 2026.

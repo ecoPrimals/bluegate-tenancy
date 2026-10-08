@@ -18,10 +18,10 @@ REMOVED (keeping Banks silo separate):
   X  Banks attachment — DROPPED
 
 CONTACT INFO (filled in EMAIL_BODY.txt):
-[✓] Phone: (586) 453-7233
-[✓] Email: mokkevin@msu.edu
+[✓] Phone: [REDACTED_PHONE]
+[✓] Email: eco.primal@pm.me
 [✓] BCC Shayla: smith.shayla2013@yahoo.com
-[✓] BCC Kevin: mokkevin@msu.edu
+[✓] BCC Kevin: eco.primal@pm.me
 
 BEFORE YOU SEND:
 [ ] Review email one final time

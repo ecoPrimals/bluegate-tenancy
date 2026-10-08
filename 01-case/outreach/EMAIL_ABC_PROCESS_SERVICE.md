@@ -55,8 +55,8 @@ from copies. I will also mail physical packets if needed.
 **My contact information:**
 
 Kevin Mok
-4422 Southgate Dr
-Lansing, MI 48910
+[REDACTED_ADDR_1] Dr
+[REDACTED_CITY]
 Phone: [YOUR PHONE]
 Email: [YOUR EMAIL]
 

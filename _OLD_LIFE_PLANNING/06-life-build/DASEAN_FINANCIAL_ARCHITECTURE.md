@@ -12,7 +12,7 @@ for her stability, her Section 8 protection, and the grandchildren.
 | Asset | Owner | Status | Value/Details |
 |-------|-------|--------|---------------|
 | 2019 Chevy Equinox | DaSean | Financed (6.1%, 60mo, ~$250/mo) | Depreciating, but builds credit + insurance history |
-| Lease at 641 Samantha Ave | DaSean (tenant), Kevin (owner) | Active, below-market rent ($0 currently) | Stable housing; children's residence |
+| Lease at [REDACTED_ADDR_2] | DaSean (tenant), Kevin (owner) | Active, below-market rent ($0 currently) | Stable housing; children's residence |
 | MSUFCU UTMA accounts (x2) | DaSean (custodian) for Sahana & Allanna | Opened Aug 22, 2026 | Building children's savings |
 | Uber income stream | DaSean | Active, ~$3,200/mo gross | Self-employment, no W-2 |
 | Credit profile | DaSean | Poor — 2 collections from Shayla's debts | Rebuilding via auto loan |
@@ -194,7 +194,7 @@ a permanent, stable, family-owned home with their grandmother.
 | Generational wealth | DaSean owns two properties eventually (Samantha lease → future purchase, Deanna's house). The Mitchell family goes from zero assets to two properties in 2 years. |
 | Cosigner strategy | Kevin cosigned Samantha. Kevin cosigns Deanna's house. Two properties, one cosigner, two borrowers building equity. |
 
-### Interim: DaSean Rents 641 Samantha Ave
+### Interim: DaSean Rents [REDACTED_ADDR_2]
 
 DaSean continues renting Samantha from Kevin. The lease formalizes
 over time:

@@ -1,7 +1,7 @@
 # CASH FOR KIDS 2: OPERATION DETROIT PLANTATION
 # Federal Intelligence Packet — Full Network Map
 ## To: FBI Detroit, DEA Detroit, IRS CI Detroit, DOE OIG, USAO E.D. Mich., FinCEN, MI AG, USTP
-## From: Kevin Mok | (586) 453-7233 | mokkevin@msu.edu
+## From: Kevin Mok | [REDACTED_PHONE] | eco.primal@pm.me
 ## Date: September 21, 2026 [Monday]
 
 ---

@@ -49,7 +49,7 @@ CUSTODY
    decision shall be final. No prior consultation is required.
 
 3. DaSean Mitchell shall have PRIMARY PHYSICAL CUSTODY. The
-   children's primary residence shall be 641 Samantha Ave,
+   children's primary residence shall be [REDACTED_ADDR_2],
    Lansing, MI 48910, or such other address as Defendant
    determines with fourteen (14) days' notice to Plaintiff.
 
@@ -83,7 +83,7 @@ PARENTING TIME
 6. Transportation to and from all parenting time exchanges shall
    be provided by Plaintiff. Plaintiff shall pick up the children
    from and return the children to the children's primary
-   residence (641 Samantha Ave, Lansing, MI 48910). Defendant
+   residence ([REDACTED_ADDR_2], Lansing, MI 48910). Defendant
    shall not be required to transport the children to Plaintiff
    or to meet at any alternate location.
 

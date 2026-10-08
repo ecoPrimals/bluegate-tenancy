@@ -8,7 +8,7 @@
 
 - **Rita Williams** (Clutch Justice): hello@clutchjustice.com — **Strategic partner (high trust)**. Has Kevin's transcript, resume, and sensitive materials. BCC'd on Cowley Drop 1. Regular text + briefing exchanges. Conceptually same position as Kevin (pro se vs. institutions) with different background (federal PM, criminal justice) and different result (MI Supreme Court remand). She is the only external person with near-complete case visibility.
 - **M.L. Elrick** (Free Press): mlelrick@freepress.com — Active ally, met Sep 15, thumb drive delivered
-- **Kevin sends from:** mokkevin@msu.edu
+- **Kevin sends from:** eco.primal@pm.me
 
 Rita and Elrick already receive joint emails (Sep 12 financial
 blueprint email). They know about each other. Rita sees more
@@ -59,7 +59,7 @@ than Elrick — she gets the sensitive operational materials too.
 ### Email: Cold Pitch (This Week)
 - **To:** ross.jones@wxyz.com
 - **Subject:** Judge Cylenthia Miller — additional information re: your ongoing coverage
-- **From:** mokkevin@msu.edu
+- **From:** eco.primal@pm.me
 - **Tone:** Respectful, source-offering. He's a TV reporter — give
   him the visual/narrative hook, not a document dump.
 

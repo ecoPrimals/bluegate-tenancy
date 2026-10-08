@@ -1,8 +1,8 @@
 Kevin Mok
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
 detroit.primals.eco
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 
 
@@ -137,7 +137,7 @@ email purge, and backup rotation schedules.
 ACKNOWLEDGMENT
 
 Please confirm receipt in writing within ten (10) days to:
-mokkevin@msu.edu
+eco.primal@pm.me
 
 Failure to respond does not relieve you of your obligations.
 
@@ -153,5 +153,5 @@ Pro Se Litigant / Authorized Representative
 Plaintiff, Mok v. Smith (2026-4301-CZ)
 Plaintiff, Mok v. Banks (2026-4349-CZ)
 Petitioner's Representative, DaSean Mitchell PPO cases
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 https://detroit.primals.eco

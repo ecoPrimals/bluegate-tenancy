@@ -4,7 +4,7 @@
 
 ---
 
-**FROM:** mokkevin@msu.edu
+**FROM:** eco.primal@pm.me
 **TO:** bbanks@macdowellprep.com
 **CC:** jehan@gllegalgroup.com; admin@gllegalgroup.com
 **CC:** smith.shayla2013@yahoo.com; oneomega1970@gmail.com; oneomega1993@gmail.com; smithsimone27@yahoo.com
@@ -348,8 +348,8 @@ Kevin Mok
 Plaintiff, Pro Se
 2026-4301-CZ / 2026-4349-CZ
 Ingham County Circuit Court
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ---
 

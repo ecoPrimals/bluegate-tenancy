@@ -91,8 +91,8 @@ pleading):
 
 | Name | Contact | Subjects |
 |------|---------|----------|
-| **Kevin Mok** (Plaintiff) | 4422 Southgate Ave, Lansing MI 48910; (586) 453-7233; mokkevin@msu.edu | All claims — personal knowledge of all facts, PCA visit, false police report, communications, financial expenditures, defamation |
-| **DaSean Eddie Mitchell** | 641 Samantha Ave, Lansing MI 48910; (313) 458-6982 | Parental rights, AOP, co-parenting history, school enrollment without notice, Plaintiff's authorized representative role |
+| **Kevin Mok** (Plaintiff) | [REDACTED_ADDR_1], Lansing MI 48910; [REDACTED_PHONE]; eco.primal@pm.me | All claims — personal knowledge of all facts, PCA visit, false police report, communications, financial expenditures, defamation |
+| **DaSean Eddie Mitchell** | [REDACTED_ADDR_2], Lansing MI 48910; (313) 458-6982 | Parental rights, AOP, co-parenting history, school enrollment without notice, Plaintiff's authorized representative role |
 | **Brian R. Banks** (Defendant) | 1968 Severn Rd, Grosse Pointe Woods MI 48236; bbanks@macdowellprep.com | All claims — false police report, false attorney claim, PCA operations, communications with Smith family, entity control, defamation, financial structure |
 | **Joseph Holland Jr.** (Defendant) | 1968 Severn Rd, Grosse Pointe Woods MI 48236 | Entity control — Purpose Foundation Secretary/Treasurer, PAC Treasurer, Trust Successor Trustee, joint property owner, bankruptcy history, financial management |
 | **Shayla Smith** | 17370 Dresden St, Detroit MI 48205; smith.shayla2013@yahoo.com | School enrollment of children at PCA, communications with Banks, custody dispute, Banks's role as advisor |
@@ -210,10 +210,10 @@ Respectfully submitted,
 _______________________________
 Kevin Mok
 Plaintiff, Pro Se
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: September 30, 2026
 

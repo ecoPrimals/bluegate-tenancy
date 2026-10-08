@@ -48,7 +48,7 @@ April 1, 2025 at 1:17 PM — Shayla replied:
 > alright."
 
 Then a recent message (Monday, time 19:46) from Kevin coordinating
-pickup, with a photo of the girls at 641 Samantha.
+pickup, with a photo of the girls at [REDACTED_ADDR_2].
 
 **What this establishes**:
 1. Shayla uses "Mitchell" (DaSean's name) — never legally married
@@ -454,7 +454,7 @@ beds, transportation, Right of First Refusal, or work schedule.
   for 8+ hours — triggering her own proposed 4-hour Right of
   First Refusal (IMG_5396). DaSean should be called first.
 - The girls don't have their own beds at 17370 Dresden (6+
-  adults in the house). At 641 Samantha they have their own room.
+  adults in the house). At [REDACTED_ADDR_2] they have their own room.
 - Transportation is Shayla's responsibility — she has a car,
   DaSean doesn't, Kevin and Heather are not obligated.
 - Shayla told Heather her family is "not supportive" — but her
@@ -531,7 +531,7 @@ historic incidents.*
 includes at minimum: Shayla's mom, Simone, Journey, Amir, and
 Shayla when she's there. That's 5+ people before adding Sahana
 and Allanna. The girls would not have their own beds or dedicated
-space. Compare to 641 Samantha where they have their own room.
+space. Compare to [REDACTED_ADDR_2] where they have their own room.
 
 *This is a court argument, NOT for the Messenger thread.*
 
@@ -677,7 +677,7 @@ entitled to DaSean borrowing Kevin's truck. She has a car. She
 drives to Lansing. She picks up.
 
 **Monday handoff plan:**
-- Girls packed and ready by 5 PM Monday at 641 Samantha
+- Girls packed and ready by 5 PM Monday at [REDACTED_ADDR_2]
 - Shayla drives to Lansing (she has a car, DaSean does not)
 - DaSean hands off cooperatively — documented
 - Kevin is home but not central to the exchange
@@ -686,7 +686,7 @@ drives to Lansing. She picks up.
 
 **Response plan**: Let today's message sit. Do NOT reply this
 weekend. Sunday night (~7-8 PM) send a one-line confirmation:
-"Hey Shayla — just confirming, 5 PM tomorrow at 641 Samantha.
+"Hey Shayla — just confirming, 5 PM tomorrow at [REDACTED_ADDR_2].
 Girls are packed and ready."
 
 Why wait: She has everything she needs from this morning's message.
@@ -718,7 +718,7 @@ makes the logistics confirmation feel natural, not cold.
 > morning! Leilani was teaching her and she just got it. I have a
 > video if you want to see it.
 >
-> Confirming 5 PM tomorrow at 641 Samantha. Girls will be packed
+> Confirming 5 PM tomorrow at [REDACTED_ADDR_2]. Girls will be packed
 > and ready. See you then!"
 
 **What this accomplishes**:
@@ -737,7 +737,7 @@ makes the logistics confirmation feel natural, not cold.
 **Parenting milestone documented**:
 - Allanna (age 7) learned to ride without training wheels
 - Sunday, June 28, 2026, morning
-- Location: 641 Samantha Ave, Lansing (neighborhood sidewalk)
+- Location: [REDACTED_ADDR_2], Lansing (neighborhood sidewalk)
 - Teacher: Leilani (neighbor, age ~10)
 - Unprompted — Leilani decided to teach, Allanna decided to try
 - Video on Kevin's phone — preserve for evidence
@@ -796,7 +796,7 @@ throughout dated evidence folders.
 | 15 | Jun 27, 9:27 AM | Shayla | Messenger | "So what day would you all be picking the girls up before the 4th or will you be picking them up in the 4th?" | Assumes she has girls. Transport burden on Kevin/DaSean. Still no answers to Kevin's questions. |
 | 16 | Jun 27, 10:30 AM | Kevin | Messenger | "Girls are excited to see you. Packed and ready Monday... 4th was just an open invite... Journey's birthday the 5th? I have a little gift for her." | Cooperative. 4th reframed as invitation. Journey birthday = natural exchange point. |
 | — | Jun 27–28 AM | Kevin | — | **Intentional silence.** Weekend with the girls. | Strategic patience. |
-| 17 | Jun 28, ~12:30 PM | Kevin | Messenger | Gifts photo (3 unwrapped). Allanna training wheels video offer. "Confirming 5 PM tomorrow at 641 Samantha. Girls will be packed and ready." | Goodwill + milestone + confirmation. Impossible to weaponize. |
+| 17 | Jun 28, ~12:30 PM | Kevin | Messenger | Gifts photo (3 unwrapped). Allanna training wheels video offer. "Confirming 5 PM tomorrow at [REDACTED_ADDR_2]. Girls will be packed and ready." | Goodwill + milestone + confirmation. Impossible to weaponize. |
 | 18 | Jun 28, ~evening | Shayla | Messenger | **Confirmed pickup within 30 minutes of Kevin's message.** | First prompt, cooperative response. No pushback on time/location. |
 
 ---
@@ -804,7 +804,7 @@ throughout dated evidence folders.
 ### Message #18 — Sunday June 28, evening — Shayla confirms
 
 Shayla responded to Kevin's goodwill message within approximately
-30 minutes, confirming the Monday 5 PM pickup at 641 Samantha.
+30 minutes, confirming the Monday 5 PM pickup at [REDACTED_ADDR_2].
 
 **Significance**: This is the first time in the entire communication
 timeline that Shayla has responded promptly and cooperatively to a

@@ -163,7 +163,7 @@ Senator Slotkin's office submitted a congressional inquiry to the U.S. Departmen
 I am available to provide any additional documentation. Thank you for your time.
 
 Kevin Mok
-mokkevin@msu.edu
+eco.primal@pm.me
 
 ---
 
@@ -198,7 +198,7 @@ Given your committee's oversight authority over MDE, I am requesting that you:
 I am available to provide full documentation. Thank you.
 
 Kevin Mok
-mokkevin@msu.edu
+eco.primal@pm.me
 
 ---
 
@@ -230,4 +230,4 @@ mokkevin@msu.edu
 
 6. **Attach the credential audit.** Every email should include: MOECS screenshots, the CREDENTIAL_AUDIT_RESULTS summary, and the CREDENTIAL_FINANCIAL_BRAID showing the extraction model.
 
-7. **BCC all emails to:** mokkevin@msu.edu, mlelrick@freepress.com, hello@clutchjustice.com
+7. **BCC all emails to:** eco.primal@pm.me, mlelrick@freepress.com, hello@clutchjustice.com

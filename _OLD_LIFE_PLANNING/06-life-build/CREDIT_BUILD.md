@@ -482,7 +482,7 @@ account, enroll in Experian Boost immediately (free, instant).
 
 ### Tradeline 5: Utility Bills (Phase 2, Month 4+)
 
-When DaSean takes over utilities at 641 Samantha (lease Phase 2):
+When DaSean takes over utilities at [REDACTED_ADDR_2] (lease Phase 2):
 - BWL (electric)
 - Consumers Energy (gas)
 - City of Lansing (water/sewer)
@@ -663,7 +663,7 @@ DaSean walks into a meeting with an MSHDA-participating lender:
 |------|--------|
 | Credit score | 640+ (12 months of perfect history) |
 | Income | Employed 12+ months (Homegrown + possibly Uber + VET TEC BAH) |
-| Housing history | 12 months documented tenancy at 641 Samantha |
+| Housing history | 12 months documented tenancy at [REDACTED_ADDR_2] |
 | Savings | $576 from Self builder + accumulated savings |
 | DPA pre-approved | Ingham County ($30K) + City of Lansing ($15K) + MSHDA ($10K) |
 | Property identified | 641 Spokane Ave — 3 bed, 2 story, same neighborhood |
@@ -690,7 +690,7 @@ DaSean walks into a meeting with an MSHDA-participating lender:
 
 | # | Action | Who | Notes |
 |---|--------|-----|-------|
-| 1 | **Open MSUFCU accounts** — Personal Checking + Child Support Operating Checking + Emergency Savings | DaSean + Kevin at MSUFCU branch | Use 641 Samantha address. Bring temp license + SSN + lease. |
+| 1 | **Open MSUFCU accounts** — Personal Checking + Child Support Operating Checking + Emergency Savings | DaSean + Kevin at MSUFCU branch | Use [REDACTED_ADDR_2] address. Bring temp license + SSN + lease. |
 | 2 | **Open Sahana UTMA custodial savings** at MSUFCU | DaSean (as custodian) | $10 opening deposit. Add SSN when obtained. |
 | 3 | **Open Allanna UTMA custodial savings** at MSUFCU | DaSean (as custodian) | $10 opening deposit. Add SSN when obtained. |
 | 4 | Set up MSUFCU online banking + mobile app | DaSean | Same visit |
@@ -730,7 +730,7 @@ DaSean walks into a meeting with an MSHDA-participating lender:
 
 Every piece of this financial architecture is evidence a court can see:
 
-- **Bank account at 641 Samantha** = proof of residency and financial
+- **Bank account at [REDACTED_ADDR_2]** = proof of residency and financial
   independence
 - **UTMA custodial accounts for each daughter** = DaSean is actively
   saving for their future. He opened these the same month he was served.

@@ -40,13 +40,13 @@ need to execute.
 | **School** | PCA first day Aug 31 (DaSean's week). Back to School Bash Aug 29 — DaSean + Kevin attending |
 | **Support** | IV-D filed; Motion for Interim Support ready (17) |
 | **Criminal exposure** | 8-10 felonies documented (see CRIMINAL_EXPOSURE_RUNDOWN.md) — all from her own exhibits |
-| **SOS** | DaSean updating DL to 641 Samantha TODAY |
+| **SOS** | DaSean updating DL to [REDACTED_ADDR_2] TODAY |
 | **DSDT** | Module 1 incomplete. Continuing for free knowledge. LCC spring 2027 plan active |
 
 ### DaSean's Advantages (Confirmed through Aug 20)
 
 - 9 years primary caregiver (Factor a, b, i)
-- Signed lease at 641 Samantha + girls' dedicated room (Factor d)
+- Signed lease at [REDACTED_ADDR_2] + girls' dedicated room (Factor d)
 - Uber + education path (DSDT → LCC spring 2027 → MSU) (Factor c)
 - Kevin/Heather support network — documented, active, warm (Factor i)
 - Her own exhibits prove he chaperoned field trips at MMSA
@@ -166,7 +166,7 @@ cross-reference against her prior statements.
 | ~~Aug 15~~ | ~~Preservation letters + Reply Brief~~ | ~~Kevin~~ | **DONE** |
 | ~~Aug 17~~ | ~~E-file Reply Brief + Preservation Notice~~ | ~~Kevin~~ | **DONE** |
 | **Aug 20 (TODAY)** | **E-file Default Withdrawal** | Kevin | **DONE** — filed as Pleading |
-| **Aug 20 (TODAY)** | **SOS: DL update to 641 Samantha + Vet ID + voter reg** | DaSean | **IN PROGRESS** |
+| **Aug 20 (TODAY)** | **SOS: DL update to [REDACTED_ADDR_2] + Vet ID + voter reg** | DaSean | **IN PROGRESS** |
 | **Aug 20** | **GAL MOTION (13) — E-FILED + certified mail to Shayla** | Kevin | **DONE** |
 | **Aug 20** | Criminal referral docs prepared (CRIMINAL_REFERRAL_STRATEGY.md) | Kevin | **DONE** |
 | **Aug 20** | Mail service copy: Default Withdrawal to Shayla | Kevin | TODAY |
@@ -486,7 +486,7 @@ gets worse. We don't stop."
 ### Non-Negotiable Goals (Post-Custody)
 
 1. Sole legal custody (DaSean final authority; Shayla consulted, no veto)
-2. Primary physical custody — 641 Samantha, Lansing
+2. Primary physical custody — [REDACTED_ADDR_2], Lansing
 3. Child support from her — MCSF with verified Lake Trust/City of Warren income
 4. ~30-35% parenting time for Shayla — structured, reliable
 5. Mutual passport restriction

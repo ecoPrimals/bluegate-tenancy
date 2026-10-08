@@ -1,6 +1,6 @@
 # PRESS KIT — New Media Outreach (Not Elrick/Rita)
 ## September 21-23, 2026
-## Contact: Kevin Mok | mokkevin@msu.edu | (586) 453-7233
+## Contact: Kevin Mok | eco.primal@pm.me | [REDACTED_PHONE]
 
 ---
 
@@ -32,7 +32,7 @@ Kevin Mok
 U.S. Army Veteran (Infantry, 2012-2015)
 M.S. Data Science, Michigan State University
 Sandia National Laboratories Fellow (2024)
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 [ATTACH: PRESS_RELEASE_1_SEP21.md as PDF]
 
@@ -134,7 +134,7 @@ Zero criminal history. Active litigant. Federal RICO filing planned October 15, 
 ### Monday Sep 21 (TODAY)
 - [x] Fax broadcast to 7 agencies (DONE — 3+ delivered)
 - [x] Certified mail to 7 agencies (DONE — mailed this morning)
-- [ ] **FOIA emails x6** — send NOW from mokkevin@msu.edu
+- [ ] **FOIA emails x6** — send NOW from eco.primal@pm.me
 - [ ] **MSU College of Law** verification request — send NOW
 - [ ] **Walden University** degree fraud notice — send NOW
 - [ ] **Mike Morse Law Firm** notice — send TODAY

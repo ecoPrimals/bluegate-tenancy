@@ -1,6 +1,6 @@
 # ELECTION NOTIFICATION PACKETS — Judicial Candidates on Nov 3 Ballot
 ## To be sent Thursday, September 24, 2026
-## From: Kevin Mok | mokkevin@msu.edu | (586) 453-7233
+## From: Kevin Mok | eco.primal@pm.me | [REDACTED_PHONE]
 
 ---
 
@@ -58,7 +58,7 @@ Kevin Mok
 U.S. Army Veteran (Infantry, 2012–2015)
 Sandia National Laboratories Fellow (2024)
 M.S. Data Science, Michigan State University
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 
@@ -97,7 +97,7 @@ Respectfully,
 Kevin Mok
 U.S. Army Veteran (Infantry, 2012–2015)
 M.S. Data Science, Michigan State University
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 
@@ -131,7 +131,7 @@ Kevin Mok
 U.S. Army Veteran (Infantry, 2012–2015)
 Sandia National Laboratories Fellow (2024)
 M.S. Data Science, Michigan State University
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 
@@ -161,7 +161,7 @@ All documentation is available on request. Everything cited is from public recor
 
 Respectfully,
 Kevin Mok
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 
@@ -182,7 +182,7 @@ The complete federal referral packet, PACER records, and all supporting document
 
 Respectfully,
 Kevin Mok
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 
@@ -203,7 +203,7 @@ Documentation available on request.
 
 Respectfully,
 Kevin Mok
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 
@@ -232,7 +232,7 @@ Board members who voted to authorize PCA may face questions from press, parents,
 
 Respectfully,
 Kevin Mok
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 
@@ -258,7 +258,7 @@ I am not requesting any action. I am providing notice.
 
 Respectfully,
 Kevin Mok
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 
@@ -281,7 +281,7 @@ Kevin Mok
 
 ```
 BCC (add to every email):
-  mokkevin@msu.edu
+  eco.primal@pm.me
   mlelrick@freepress.com
   hello@clutchjustice.com
 ```

@@ -77,4 +77,4 @@ and then moved into the office that handles complaints about it.
 
 **Kevin Mok**
 U.S. Army Veteran | COIST Analyst | Sandia Fellow | M.S. Data Science, MSU
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me

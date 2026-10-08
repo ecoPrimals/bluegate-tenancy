@@ -34,14 +34,14 @@ Support as follows:
 
 **1.** As to allegations regarding jurisdiction: **DENIED IN PART.**
 Defendant is NOT a resident of Wayne County, Michigan. Defendant
-resides at 641 Samantha Ave, Lansing, MI 48910, Ingham County,
+resides at [REDACTED_ADDR_2], [REDACTED_CITY], Ingham County,
 Michigan. Defendant has a documented residential lease at this
 address. Venue in Wayne County is improper. A Motion to Change
 Venue is filed simultaneously herewith.
 
 **2.** As to allegations regarding the children's residence:
 **DENIED.** The minor children, Sahana Saige Mitchell and Allanna
-Star Mitchell, reside with Defendant at 641 Samantha Ave, Lansing,
+Star Mitchell, reside with Defendant at [REDACTED_ADDR_2], Lansing,
 MI 48910, Ingham County. They do NOT reside at 17370 Dresden, Detroit, MI
 48205, which is Plaintiff's parents' residence. The children have
 resided with Defendant continuously since on or about June 13,
@@ -173,8 +173,8 @@ Respectfully submitted,
 
 _________________________________
 DaSean Mitchell, Defendant
-641 Samantha Ave
-Lansing, MI 48910
+[REDACTED_ADDR_2]
+[REDACTED_CITY]
 (313) 458-6982
 daseanmitchell1991@gmail.com
 
@@ -209,11 +209,11 @@ acknowledged via Affidavit of Parentage for both children. Defendant
 is named on both birth certificates. Defendant chose both children's
 names.
 
-**2.** Defendant resides at 641 Samantha Ave, Lansing, MI 48910,
+**2.** Defendant resides at [REDACTED_ADDR_2], [REDACTED_CITY],
 Ingham County, Michigan, pursuant to a documented residential lease.
 
-**3.** The minor children reside with Defendant at 641 Samantha Ave,
-Lansing, MI 48910, and have done so continuously since on or about
+**3.** The minor children reside with Defendant at [REDACTED_ADDR_2],
+[REDACTED_CITY], and have done so continuously since on or about
 June 13, 2026.
 
 **4.** Defendant has been the primary caregiver of both children
@@ -342,10 +342,10 @@ primary physical custody of Defendant, based on the following:
   vehicle for work commutes) and family tragedy, not inability
   or unwillingness to work.
 - **(d) Permanence of the family unit**: The children are settled
-  at 641 Samantha Ave with friends, activities, and community
+  at [REDACTED_ADDR_2] with friends, activities, and community
   integration. USPS change of address records (federal) confirm
   Defendant and both children changed their address from Detroit to
-  641 Samantha Ave, Lansing. The children have neighborhood friends,
+  [REDACTED_ADDR_2], Lansing. The children have neighborhood friends,
   participate in outdoor activities, and are known to and watched
   over by neighbors.
 - **(f) Moral fitness**: Plaintiff made material misrepresentations
@@ -381,7 +381,7 @@ WHEREFORE, Defendant/Counter-Plaintiff respectfully requests:
 
 **A.** Primary physical custody of the minor children, Sahana Saige
 Mitchell and Allanna Star Mitchell, with the children's primary residence
-at 641 Samantha Ave, Lansing, MI 48910.
+at [REDACTED_ADDR_2], [REDACTED_CITY].
 
 **B.** Sole legal custody with a consultation requirement: Defendant
 shall have final decision-making authority on all major decisions
@@ -420,8 +420,8 @@ Respectfully submitted,
 
 _________________________________
 DaSean Mitchell, Defendant/Counter-Plaintiff
-641 Samantha Ave
-Lansing, MI 48910
+[REDACTED_ADDR_2]
+[REDACTED_CITY]
 (313) 458-6982
 daseanmitchell1991@gmail.com
 
@@ -456,12 +456,12 @@ County Circuit Court, 30th Judicial Circuit, and states as follows:
 or about June 13, 2026.
 
 **2.** Defendant does NOT reside in Wayne County. Defendant resides
-at 641 Samantha Ave, Lansing, MI 48910, Ingham County, Michigan.
+at [REDACTED_ADDR_2], [REDACTED_CITY], Ingham County, Michigan.
 Defendant has a documented residential lease at this address.
 
 **3.** The minor children, Sahana Saige Mitchell and Allanna Star
 Mitchell, do NOT reside in Wayne County. They reside with Defendant at 641
-Samantha Ave, Lansing, MI 48910, Ingham County. They have resided
+Samantha Ave, [REDACTED_CITY], Ingham County. They have resided
 there continuously since on or about June 13, 2026.
 
 **4.** The Complaint lists the children's residence as 17370 Dresden,
@@ -475,7 +475,7 @@ Blvd, Detroit, MI 48201. This is Defendant's mother's address and
 is not Defendant's current residence.
 
 **6.** The Complaint's mailing address for Defendant lists the zip
-code as 48810. The correct zip code for 641 Samantha Ave, Lansing
+code as 48810. The correct zip code for [REDACTED_ADDR_2], Lansing
 is 48910. This error further demonstrates Plaintiff's lack of
 knowledge of Defendant's actual residence.
 
@@ -490,7 +490,7 @@ about picking up the children from Lansing on Monday, June 30,
 **9.** On June 26, 2026, Defendant filed three individual USPS
 Change of Address forms (PS Form 3575) — one for Defendant and one
 for each minor child — changing their address FROM 3409 Cornerstone
-Blvd, Detroit, MI TO 641 Samantha Ave, Lansing, MI 48910. These
+Blvd, Detroit, MI TO [REDACTED_ADDR_2], [REDACTED_CITY]. These
 are federal postal records confirming the actual prior address
 (Cornerstone, not Dresden) and the current address (Lansing).
 
@@ -536,8 +536,8 @@ Respectfully submitted,
 
 _________________________________
 DaSean Mitchell, Defendant
-641 Samantha Ave
-Lansing, MI 48910
+[REDACTED_ADDR_2]
+[REDACTED_CITY]
 (313) 458-6982
 daseanmitchell1991@gmail.com
 
@@ -571,7 +571,7 @@ restriction pending final hearing, and states as follows:
 
 **1. STATUS QUO.** Defendant has been the primary caregiver of the
 minor children since birth. The children currently reside with
-Defendant at 641 Samantha Ave, Lansing, MI 48910. They have been
+Defendant at [REDACTED_ADDR_2], [REDACTED_CITY]. They have been
 there continuously since on or about June 13, 2026. A temporary
 order preserving this status quo is in the children's best interest.
 
@@ -628,7 +628,7 @@ WHEREFORE, Defendant respectfully requests this Court enter the
 following temporary orders pending final hearing:
 
 **A.** Temporary primary physical custody of the minor children to
-Defendant at 641 Samantha Ave, Lansing, MI 48910.
+Defendant at [REDACTED_ADDR_2], [REDACTED_CITY].
 
 **B.** Temporary sole legal custody to Defendant, with a
 consultation requirement for Plaintiff on major decisions.
@@ -665,8 +665,8 @@ Respectfully submitted,
 
 _________________________________
 DaSean Mitchell, Defendant
-641 Samantha Ave
-Lansing, MI 48910
+[REDACTED_ADDR_2]
+[REDACTED_CITY]
 (313) 458-6982
 daseanmitchell1991@gmail.com
 
@@ -681,7 +681,7 @@ Date: _______________
 **Children's address history (past 5 years)**:
 
 **Sahana Saige Mitchell (DOB 05/07/2017)**:
-- June 13, 2026–present: 641 Samantha Ave, Lansing, MI 48910
+- June 13, 2026–present: [REDACTED_ADDR_2], [REDACTED_CITY]
   (with Defendant)
 - Feb 2026–June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201
   (with Defendant, at paternal grandmother's residence)
@@ -691,7 +691,7 @@ Date: _______________
 - Born at Henry Ford West Bloomfield Hospital
 
 **Allanna Star Mitchell (DOB 01/14/2019)**:
-- June 13, 2026–present: 641 Samantha Ave, Lansing, MI 48910
+- June 13, 2026–present: [REDACTED_ADDR_2], [REDACTED_CITY]
   (with Defendant)
 - Feb 2026–June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201
   (with Defendant, at paternal grandmother's residence)
@@ -715,7 +715,7 @@ Date: _______________
 - Name: DaSean Eddie Mitchell (alias: "Leo")
 - DOB: 08/08/1991
 - SSN: **ON FILE — fill by hand at printing, do NOT commit to repo**
-- Address: 641 Samantha Ave, Lansing, MI 48910
+- Address: [REDACTED_ADDR_2], [REDACTED_CITY]
 - Phone: (313) 458-6982
 - Email: daseanmitchell1991@gmail.com
 - Employer: Homegrown, Lansing, MI (starting June 30, 2026) +
@@ -751,13 +751,13 @@ Date: _______________
 - Sahana Saige Mitchell, DOB 05/07/2017, female
   - SSN: **In sole possession of Plaintiff. Defendant does not
     have access. Defendant requests Court order production.**
-  - Residential address: 641 Samantha Ave, Lansing, MI 48910
+  - Residential address: [REDACTED_ADDR_2], [REDACTED_CITY]
   - Born at Henry Ford West Bloomfield Hospital
 
 - Allanna Star Mitchell, DOB 01/14/2019, female
   - SSN: **In sole possession of Plaintiff. Defendant does not
     have access. Defendant requests Court order production.**
-  - Residential address: 641 Samantha Ave, Lansing, MI 48910
+  - Residential address: [REDACTED_ADDR_2], [REDACTED_CITY]
   - Born at Henry Ford West Bloomfield Hospital
 
 **Health care coverage**:
@@ -809,8 +809,8 @@ Detroit, MI 48205
 
 _________________________________
 DaSean Mitchell
-641 Samantha Ave
-Lansing, MI 48910
+[REDACTED_ADDR_2]
+[REDACTED_CITY]
 (313) 458-6982
 
 Date: _______________
@@ -842,7 +842,7 @@ Coleman A. Young Municipal Center, 2 Woodward Ave, Detroit 48226.
 
 | Exhibit | What | Copies |
 |---------|------|--------|
-| A | Copy of lease — 641 Samantha Ave | 3 |
+| A | Copy of lease — [REDACTED_ADDR_2] | 3 |
 | B | USPS Change of Address confirmation (if available) | 3 |
 | C | Shayla's June 26 message screenshot (retention attempt) | 3 |
 | D | DSDT College enrollment confirmation email | 3 |
@@ -886,7 +886,7 @@ Same day or next day:
 - [x] ~~DaSean's middle name~~ — **Eddie** (alias: "Leo")
 - [x] ~~Allanna's middle name~~ — **Star**
 - [x] ~~Sahana's middle name~~ — **Sage**
-- [x] ~~Prior addresses~~ — **8102 Maxwell, Warren (pre-2017–2020) → 37055 Bradford Apt 214, Sterling Heights (2020–Feb 2026) → 3409 Cornerstone, Detroit (Feb–June 2026) → 641 Samantha, Lansing (June 2026–present)**
+- [x] ~~Prior addresses~~ — **8102 Maxwell, Warren (pre-2017–2020) → 37055 Bradford Apt 214, Sterling Heights (2020–Feb 2026) → 3409 Cornerstone, Detroit (Feb–June 2026) → [REDACTED_ADDR_2], Lansing (June 2026–present)**
 - [x] ~~City/hospital of birth~~ — **Henry Ford West Bloomfield Hospital for both**
 - [x] ~~Police call details~~ — **Two incidents at Bradford, Sterling Heights. Incident 1: text threat → Shayla ambush with police. Incident 2: Shayla poking → called cops → detective call. No charges filed.**
 - [x] ~~Shayla's maiden name~~ — **Smith IS her maiden name**

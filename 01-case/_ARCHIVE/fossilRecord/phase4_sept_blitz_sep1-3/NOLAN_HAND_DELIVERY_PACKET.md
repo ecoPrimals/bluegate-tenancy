@@ -111,9 +111,9 @@ a tremendous professional courtesy.
 I can be reached at:
 
   Kevin Mok
-  4422 Southgate Ave, Lansing, MI 48910
-  (586) 453-7233
-  mokkevin@msu.edu
+  [REDACTED_ADDR_1], [REDACTED_CITY]
+  [REDACTED_PHONE]
+  eco.primal@pm.me
 
 Respectfully,
 
@@ -152,11 +152,11 @@ family court without counsel. His case is directly connected
 to the same institutional failures your client is challenging.
 Details are in the packet.
 
-I can be reached at this email or (586) 453-7233.
+I can be reached at this email or [REDACTED_PHONE].
 
 Respectfully,
 Kevin Mok
-mokkevin@msu.edu
+eco.primal@pm.me
 ```
 
 ---

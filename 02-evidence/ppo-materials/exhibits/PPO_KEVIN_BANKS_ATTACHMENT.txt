@@ -15,9 +15,9 @@ Lansing, MI 48933
 
 PETITIONER:
   Kevin Mok
-  4422 Southgate Ave
-  Lansing, MI 48910
-  (586) 453-7233
+  [REDACTED_ADDR_1]
+  [REDACTED_CITY]
+  [REDACTED_PHONE]
 
 RESPONDENT:
   Brian Roderick Banks
@@ -141,7 +141,7 @@ committed against the person closest to me in this matter.
 I ask the Court to order Brian Roderick Banks to:
   1. Not contact me directly or through any third party
   2. Not come within 500 feet of my residence at
-     4422 Southgate Ave, Lansing, MI 48910
+     [REDACTED_ADDR_1], [REDACTED_CITY]
   3. Not threaten, intimidate, or harass me
   4. Not contact any person associated with me for the purpose
      of threatening or intimidating me
@@ -159,9 +159,9 @@ Respectfully submitted,
 
 _________________________________
 Kevin Mok
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: September ___, 2026

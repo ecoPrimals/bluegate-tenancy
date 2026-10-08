@@ -18,13 +18,13 @@ Support as follows:
 
 1. As to allegations regarding jurisdiction: DENIED IN PART.
 Defendant is NOT a resident of Wayne County, Michigan. Defendant
-resides at 641 Samantha Ave, Lansing, MI 48910, Ingham County,
+resides at [REDACTED_ADDR_2], [REDACTED_CITY], Ingham County,
 Michigan. Defendant has a documented residential lease at this
 address.
 
 2. As to allegations regarding the children's residence: DENIED.
 The minor children, Sahana Saige Mitchell and Allanna Star Mitchell,
-reside with Defendant at 641 Samantha Ave, Lansing, MI 48910,
+reside with Defendant at [REDACTED_ADDR_2], [REDACTED_CITY],
 Ingham County. They do NOT reside at 17370 Dresden, Detroit, MI
 48205, which is Plaintiff's mother's residence. The children have
 resided with Defendant continuously since on or about June 13,
@@ -155,8 +155,8 @@ Respectfully submitted,
 
 _________________________________
 DaSean Mitchell, Defendant
-641 Samantha Ave
-Lansing, MI 48910
+[REDACTED_ADDR_2]
+[REDACTED_CITY]
 (313) 458-6982
 daseanmitchell1991@gmail.com
 

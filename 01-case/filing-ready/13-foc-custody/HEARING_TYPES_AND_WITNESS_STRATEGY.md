@@ -127,7 +127,7 @@ best-interest factors (MCL 722.23), separately for each child.
 |---------|---------------------|
 | **Kevin Mok** | Contemporaneous Parenting Journal (91KB, timestamped commits). Witnessed DaSean's daily parenting. Witnessed Sep 2 assault. Witnessed children's behavior. Witnessed DaSean building housing, vehicle, banking from zero. |
 | **Deanna Mitchell** (DaSean's mother) | Lifelong knowledge of DaSean as a father. Children at 3409 Cornerstone. DaSean's character. Shayla's behavior toward DaSean. |
-| **Heather Hannon** (landlord) | DaSean's lease at 641 Samantha. Home stability. Children's beds and living arrangements. DaSean's character as a tenant. |
+| **Heather Hannon** (landlord) | DaSean's lease at [REDACTED_ADDR_2]. Home stability. Children's beds and living arrangements. DaSean's character as a tenant. |
 | **Taylor** (neighbor) | Children made friends (Leilani) within 48 hours at Samantha Ave. Community integration. Children's behavior around DaSean. |
 | **DaSean himself** | 9 years of co-parenting. Stay-at-home father role. School changes he wasn't informed of. Access being cut off. |
 

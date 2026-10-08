@@ -5,7 +5,7 @@
 
 ## FOR ALL HEARINGS:
 
-- [ ] Police report — September 2, 2026 incident (Cornerstone/641 Samantha)
+- [ ] Police report — September 2, 2026 incident (Cornerstone/[REDACTED_ADDR_2])
 - [ ] Photos of any injuries from the assault
 - [ ] Copy of the original PPO petition (the one he filed)
 - [ ] Copy of the denial order (showing Judge Koenig's "request a hearing" notation)

@@ -118,9 +118,9 @@ Under MCL 15.235(2), a response is required within five (5) business days of rec
 | Field | Details |
 |-------|---------|
 | Name | Kevin Mok |
-| Address | 4422 Southgate Ave, Lansing, MI 48910 |
-| Phone | (586) 453-7233 |
-| Email | mokkevin@msu.edu |
+| Address | [REDACTED_ADDR_1], [REDACTED_CITY] |
+| Phone | [REDACTED_PHONE] |
+| Email | eco.primal@pm.me |
 
 ---
 
@@ -138,7 +138,7 @@ Respectfully,
 
 _________________________________
 Kevin Mok
-4422 Southgate Ave, Lansing, MI 48910
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_ADDR_1], [REDACTED_CITY]
+[REDACTED_PHONE] | eco.primal@pm.me
 
 Date: _____________

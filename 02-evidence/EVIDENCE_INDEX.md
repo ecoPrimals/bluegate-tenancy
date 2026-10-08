@@ -73,7 +73,7 @@
 | File | Content |
 |------|---------|
 | allPaid05.pdf, allPaidMotion.pdf | Fee payment confirmations |
-| bluegateLease.pdf | 641 Samantha Ave lease — Bluegate Management |
+| bluegateLease.pdf | [REDACTED_ADDR_2] lease — Bluegate Management |
 | childSupportIV-D.pdf | Child support IV-D documentation |
 | complaintResponse.pdf | DaSean's response to Shayla's complaint |
 | dd214Mitchell.pdf | DaSean's DD-214 (military discharge) |
@@ -109,8 +109,8 @@
 
 ---
 
-## 6. FATHER'S DAY @ 641 SAMANTHA (`father-day-641/`)
-**27 photos** — Father's Day gathering at 641 Samantha Ave
+## 6. FATHER'S DAY @ [REDACTED_ADDR_2] (`father-day-641/`)
+**27 photos** — Father's Day gathering at [REDACTED_ADDR_2]
 **Supports**: DaSean's active parenting, home environment, family engagement
 
 | Files | Content |
@@ -119,7 +119,7 @@
 
 **Key facts captured**:
 - DaSean actively hosting and cooking for family
-- 641 Samantha home environment
+- [REDACTED_ADDR_2] home environment
 - Children present and engaged
 - Counters any claim that DaSean is not an involved parent
 
@@ -210,7 +210,7 @@
 | 01_counterresponse_eavsdropping.pdf | Counterresponse re: eavesdropping issue |
 | caseSummary.pdf | Case summary document |
 | FOC23_Verified_Statement.pdf | Friend of the Court verified statement |
-| BluegateLease_641Samantha.pdf | Bluegate Management lease for 641 Samantha Ave |
+| BluegateLease_641Samantha.pdf | Bluegate Management lease for [REDACTED_ADDR_2] |
 | birthapp.pdf | Birth certificate application |
 | C0520-0492.pdf | Court/case document |
 | LLC file.pdf | LLC filing document (Banks-related entity?) |

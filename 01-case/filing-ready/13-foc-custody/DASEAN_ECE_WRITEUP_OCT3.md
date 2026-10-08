@@ -86,7 +86,7 @@ Read the statutory language again, slowly:
 | ECE Factor | What the Law Considers | DaSean's Situation |
 |---|---|---|
 | **Age of child** | How old the children are | Sahana: 9. Allanna: 7. They have known no other arrangement. |
-| **Physical environment** | The home itself | You maintained their environment — MMSA on Lorraine, Cornerstone during Shayla's Senegal trip, now 641 Samantha with bunk beds, washer/dryer, friends in the neighborhood. |
+| **Physical environment** | The home itself | You maintained their environment — MMSA on Lorraine, Cornerstone during Shayla's Senegal trip, now [REDACTED_ADDR_2] with bunk beds, washer/dryer, friends in the neighborhood. |
 | **Inclination toward permanency** | Whether the relationship feels permanent to the child | Nine years. NINE. There is no question. |
 
 **The key case law:**
@@ -123,7 +123,7 @@ and why each one is already on your side:
 |---|---|---|---|
 | (a) | Love, affection, emotional ties | The love between each parent and child | Nine years of daily caregiving. You are the parent they run to. |
 | (b) | Capacity to give love, affection, guidance | Each parent's ability to parent | You did it for nine years as the primary. You're doing it now from 100 miles away with zero court-ordered access. |
-| (c) | Capacity to provide food, clothing, medical, etc. | Can each parent provide material needs? | You have housing (641 Samantha), vehicle (2019 Equinox), employment (Uber ~$3,200/mo), bank accounts (NFCU), children's savings (MSUFCU UTMAs). You built all of this from zero in 7 months. |
+| (c) | Capacity to provide food, clothing, medical, etc. | Can each parent provide material needs? | You have housing ([REDACTED_ADDR_2]), vehicle (2019 Equinox), employment (Uber ~$3,200/mo), bank accounts (NFCU), children's savings (MSUFCU UTMAs). You built all of this from zero in 7 months. |
 | (d) | Length of time in stable environment | How long the children have been in their current situation | They were in a stable dual-parent environment for NINE YEARS. Shayla disrupted it. |
 | (e) | Permanence of family unit | Stability of the proposed arrangement | You've never disrupted anything. She has. Twice — once when she left, once when she filed and changed everything. |
 | (f) | Moral fitness | Each parent's conduct | You have zero criminal record. Army veteran. Eagle Scout. No bankruptcies. No convictions. |
@@ -150,7 +150,7 @@ investigation under MCL 552.505(1)(g). Here's what happens:
 | Step | What Happens | Why It Helps DaSean |
 |---|---|---|
 | **Parent interviews** | Investigator meets with each parent separately | DaSean tells his story. The investigator asks questions. DaSean answers honestly. |
-| **Home visits** | Investigator visits BOTH homes | They see 641 Samantha — bunk beds, furnished, friends in the neighborhood. They see Dresden — Leon's house, Leon who assaulted DaSean on camera. |
+| **Home visits** | Investigator visits BOTH homes | They see [REDACTED_ADDR_2] — bunk beds, furnished, friends in the neighborhood. They see Dresden — Leon's house, Leon who assaulted DaSean on camera. |
 | **Child interviews** | Investigator talks to the children | Sahana and Allanna tell the investigator who fed them, who helped with homework, who put them to bed, who they miss. |
 | **School assessment** | Investigator looks at the children's school environment | They see Purpose Charter Academy — run by a nine-time convicted felon whose board includes his own attorney, a sitting judge, and a city council member. Seven AGC/JTC complaints have been filed. The site https://detroit.primals.eco documents everything. |
 | **Records review** | Investigator reviews relevant records | School records from MMSA on Lorraine (where DaSean was involved) vs. PCA (enrolled without his knowledge). |
@@ -265,7 +265,7 @@ law already knows.**
 
 ## WHAT THE F.A.M.E. INVESTIGATOR WILL FIND
 
-### At DaSean's Home — 641 Samantha Ave, Lansing
+### At DaSean's Home — [REDACTED_ADDR_2], Lansing
 
 | What They'll See | Legal Factor |
 |---|---|
@@ -274,7 +274,7 @@ law already knows.**
 | Stable lease (Heather Hannon, landlord, Navy veteran) | Factor (d): length of time in stable environment |
 | Friends in the neighborhood (Leilani — Taylor's daughter) | Factor (h): community adjustment |
 | Children's savings accounts (MSUFCU UTMAs) | Factor (c): financial planning for children |
-| Kevin Mok next door (4422 Southgate, owner) — support network | Factor (e): permanence of family unit |
+| Kevin Mok next door ([REDACTED_ADDR_1], owner) — support network | Factor (e): permanence of family unit |
 | 2019 Chevy Equinox in driveway | Factor (c): transportation for school, appointments |
 | Lansing School District options researched | Factor (h): educational planning |
 | DaSean — calm, honest, no criminal record, Army veteran | Factor (f): moral fitness |
@@ -326,7 +326,7 @@ homework, bedtime. Shayla herself has acknowledged this trip."
 
 **"What is your current living situation?"**
 
-"I have a home at 641 Samantha Ave in Lansing. I have a lease.
+"I have a home at [REDACTED_ADDR_2] in Lansing. I have a lease.
 My landlord is Heather Hannon, a Navy veteran. The girls have
 bunk beds and a furnished room. I have a vehicle — a 2019
 Chevy Equinox, in my name. I have a job driving for Uber. I

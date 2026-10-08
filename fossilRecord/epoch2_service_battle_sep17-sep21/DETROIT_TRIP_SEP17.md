@@ -222,9 +222,9 @@ from the USPS. Quick drive-bys to document.
 
 ```
 Kevin Mok
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
 
 September 17, 2026
 
@@ -304,8 +304,8 @@ investigation.
 Respectfully,
 
 Kevin Mok
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Enclosures:
 1. Copy of USPS OIG complaint (original)

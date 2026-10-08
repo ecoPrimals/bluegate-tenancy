@@ -1,4 +1,4 @@
-TO: [SCAO appropriate contact — scaoweb@courts.mi.gov or specific ethics division]
+TO: scaoweb@courts.mi.gov
 CC: admin@gllegalgroup.com, hello@clutchjustice.com, [elrick]
 SUBJECT: Statutory Notification — Hon. Cylenthia LaToye Miller, Canon 4(C) and JI-66
 
@@ -70,11 +70,17 @@ concurrent AGC and JTC filings.
 
 ## WHAT HAS BEEN FILED
 
-- JTC Supplement: Judge Miller, Canon 2, 4(C), 7 (in mail today)
+- JTC Supplement: Judge Miller, Canon 2, 4(C), 7 (mailed Oct 5)
 - AGC Complaint: Judge Miller, MRPC 8.4(c), 8.4(d) — concurrent
-  with JTC under MCR 9.116 (in mail today)
+  with JTC under MCR 9.116 (mailed Oct 5)
 - Chief Judge Ewell: Professional courtesy notification
   (sent Oct 4)
+- Baker College: Permanent severance of relationship with
+  operator (confirmed Oct 5)
+- CMU Charter Schools Office: Authorization review notification
+  (sent Oct 6)
+- MDE Office of Educator Excellence: Supplemental credential
+  notification (sent Oct 6)
 
 ## EVIDENCE
 
@@ -84,5 +90,5 @@ Every claim is sourced to LARA, ICHAT, and court records.
 
 Kevin Mok
 eco.primal@pm.me
-(586) 453-7233
+[REDACTED_PHONE]
 https://detroit.primals.eco

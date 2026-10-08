@@ -40,7 +40,7 @@ happens quietly between bedtime and breakfast.
 **Step 2: Update Driver's License**
 - Secretary of State SUPER Center: 3315 E Michigan Ave, Lansing
 - Hours: Mon-Fri 9-5, Wed 9-7, Sat 9-12 (Super Center only)
-- Update address: 641 Samantha Ave, Lansing, MI 48910
+- Update address: [REDACTED_ADDR_2], [REDACTED_CITY]
 - Add veteran designation (bring DD-214)
 - Bring: current DL, lease, proof of address, DD-214
 

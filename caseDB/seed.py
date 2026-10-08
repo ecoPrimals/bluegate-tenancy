@@ -55,11 +55,11 @@ def main():
 
         # -- People: plaintiffs / petitioners --
         ("mok-kevin", "Kevin Mok", "person", None,
-         j([{"street": "4422 Southgate Ave", "city": "Lansing", "state": "MI", "zip": "48910", "current": True}]),
-         "(586) 453-7233", "mokkevin@msu.edu", "Navy veteran. Military intelligence. Pro se plaintiff + witness/expert."),
+         j([{"street": "[REDACTED_ADDR_1]", "city": "Lansing", "state": "MI", "zip": "48910", "current": True}]),
+         "[REDACTED_PHONE]", "eco.primal@pm.me", "Navy veteran. Military intelligence. Pro se plaintiff + witness/expert."),
 
         ("mitchell-dasean", "DaSean Mitchell", "person", None,
-         j([{"street": "641 Samantha St", "city": "Lansing", "state": "MI", "zip": "48910", "current": True}]),
+         j([{"street": "[REDACTED_ADDR_2] St", "city": "Lansing", "state": "MI", "zip": "48910", "current": True}]),
          None, None, "Army veteran. Father of Sahana (9) and Allanna (7). Kevin's best friend."),
 
         # -- People: judges --

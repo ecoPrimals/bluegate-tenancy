@@ -61,9 +61,9 @@ evidence that she possesses the documents she refused to produce.
 
 ---
 
-#### Para 2 — Residential Lease at 641 Samantha
+#### Para 2 — Residential Lease at [REDACTED_ADDR_2]
 **What she said**: "Without sufficient information to admit or deny whether
-Defendant currently maintains the residential lease alleged at 641 Samantha
+Defendant currently maintains the residential lease alleged at [REDACTED_ADDR_2]
 Ave., Lansing, Michigan, and therefore DENIES the allegation pending proof
 thereof."
 
@@ -76,9 +76,9 @@ look either uninformed or dishonest.
 
 ---
 
-#### Para 3 — Children's Residence at 641 Samantha
+#### Para 3 — Children's Residence at [REDACTED_ADDR_2]
 **What she said**: "Specifically denies that the minor children have
-continuously resided with Defendant at 641 Samantha Ave., Lansing, Michigan
+continuously resided with Defendant at [REDACTED_ADDR_2]., Lansing, Michigan
 since approximately June 13, 2026."
 
 Then claims she has "documentary evidence concerning the children's actual
@@ -1594,7 +1594,7 @@ and that DaSean was difficult/unreliable.
 **Instead, they prove:**
 1. DaSean had REGULAR, consistent parenting time
 2. Kevin was a polite, organized, family-oriented communicator
-3. The children were THRIVING at 641 Samantha (Lansing)
+3. The children were THRIVING at [REDACTED_ADDR_2] (Lansing)
 4. Communication was functional until SHE cut it off
 5. She demands "both parents be involved" in decisions — then unilaterally
    changes schools
@@ -1703,14 +1703,14 @@ Kevin:
 > of these are going with them tomorrow. The third is for Journey on the
 > 5th. Also - Allanna learned to ride without training wheels this morning!
 > Leilani was teaching her and she just got it. I have a video if you
-> want to see it. Confirming 5 PM tomorrow at 641 Samantha. Girls will
+> want to see it. Confirming 5 PM tomorrow at [REDACTED_ADDR_2]. Girls will
 > be packed and ready. See you then!"
 
 **OUR READ — THIS IS THE STRONGEST EXHIBIT IN THE WHOLE PACKET**:
 - Kevin sharing milestones with Shayla (riding without training wheels!)
 - Kevin's daughter Leilani teaching Allanna — sibling-like bond at 641
 - Kevin buying gifts for Shayla's nephew Journey — inclusive, generous
-- Girls are "packed and ready" at 641 Samantha — organized household
+- Girls are "packed and ready" at [REDACTED_ADDR_2] — organized household
 - Confirmations of time and location — professional communication
 - The children are THRIVING in Lansing
 
@@ -1729,7 +1729,7 @@ Shayla's exhibits prove DaSean's side was MORE cooperative than hers.
 
 **2. Factor (d) — Established Custodial Environment**
 
-The exhibits show the children had an ESTABLISHED LIFE at 641 Samantha:
+The exhibits show the children had an ESTABLISHED LIFE at [REDACTED_ADDR_2]:
 - Bikes, yard, activities
 - Leilani (Kevin's daughter) teaching Allanna
 - Cousin play dates (Amir, Journey)
@@ -1883,7 +1883,7 @@ pending GAL and MDHHS subpoena investigation.
 
 ---
 
-### Para 2 — Residential Lease at 641 Samantha
+### Para 2 — Residential Lease at [REDACTED_ADDR_2]
 
 **Original finding**: She denies DaSean's lease; trivially defeated.
 
@@ -1894,7 +1894,7 @@ in this document.
 
 ---
 
-### Para 3 — Children's Residence at 641 Samantha
+### Para 3 — Children's Residence at [REDACTED_ADDR_2]
 
 **Original finding**: Semantic dodge — denies "continuously" not "resided."
 

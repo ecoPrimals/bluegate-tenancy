@@ -55,13 +55,13 @@ Eastpointe is also located in MACOMB COUNTY.
 
     6.  Upon the dissolution of the Bradford household in February
 2026, the children's living arrangements became divided between
-Defendant (who had been offered a single family home at 641 Samantha Ave,
+Defendant (who had been offered a single family home at [REDACTED_ADDR_2],
 Lansing, Michigan 48910, in INGHAM COUNTY) and various temporary
 arrangements involving both parties. Neither party established a
 new residence in Wayne County.
 
     7.  From on or about June 13, 2026, to the present, the minor
-children have resided primarily with Defendant at 641 Samantha
+children have resided primarily with Defendant at [REDACTED_ADDR_2]
 Ave, Lansing, Michigan 48910, in INGHAM COUNTY. Defendant holds
 a signed residential lease at this address.
 
@@ -146,7 +146,7 @@ overwhelming balance of convenience favors transfer.
     17. Factors favoring transfer:
 
         a. CHILDREN'S CURRENT RESIDENCE: The children currently
-           reside at 641 Samantha Ave, Lansing (Ingham County);
+           reside at [REDACTED_ADDR_2], Lansing (Ingham County);
 
         b. DEFENDANT'S RESIDENCE: Defendant resides in Ingham
            County and has a signed lease;
@@ -156,7 +156,7 @@ overwhelming balance of convenience favors transfer.
 
         d. INCIDENT LOCATION: The September 2, 2026 assault by
            Leon A. Smith upon Defendant occurred in Ingham County
-           (641 Samantha Ave, Lansing);
+           ([REDACTED_ADDR_2], Lansing);
 
         e. POLICE REPORT: The police report for the September 2
            incident was filed in Ingham County;
@@ -221,8 +221,8 @@ Respectfully submitted,
 
 ____________________________________
 DaSean Mitchell, in propria persona
-641 Samantha Ave
-Lansing, MI 48910
+[REDACTED_ADDR_2]
+[REDACTED_CITY]
 (313) 460-1092
 daseanmitchell1991@gmail.com
 

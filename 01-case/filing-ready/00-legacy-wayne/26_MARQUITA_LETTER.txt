@@ -7,10 +7,10 @@ TO:     Marquita L. Smith
         Detroit, MI 48205
 
 FROM:   Kevin Mok
-        4422 Southgate Dr
+        [REDACTED_ADDR_1] Dr
         Lansing, MI 48910
-        (586) 453-7233
-        mokkevin@msu.edu
+        [REDACTED_PHONE]
+        eco.primal@pm.me
 
 DATE:   ________________, 2026
 
@@ -314,10 +314,10 @@ You have 24 hours.
 ===========================================================
 
 Kevin Mok
-4422 Southgate Dr
+[REDACTED_ADDR_1] Dr
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ENCLOSED:
 

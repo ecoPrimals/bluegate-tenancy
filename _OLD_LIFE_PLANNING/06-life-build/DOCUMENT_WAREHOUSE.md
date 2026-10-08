@@ -7,7 +7,7 @@ active efforts (custody, VA, discharge upgrade, employment, housing, education).
 Where to get each one, what it's used for, and where to store it.
 
 **Storage principle**: Every document exists in three forms:
-1. **Original** — physical paper, kept in a binder or fireproof box at 641 Samantha
+1. **Original** — physical paper, kept in a binder or fireproof box at [REDACTED_ADDR_2]
 2. **Digital scan** — photo or scan stored in `../records/` folder
 3. **Backup** — cloud backup (Google Drive, iCloud, or similar) in case of loss
 
@@ -19,10 +19,10 @@ Where to get each one, what it's used for, and where to store it.
 |----------|----------------|----------|--------|
 | **Birth certificate** | Michigan vital records or state of birth. Online: michigan.gov/mdhhs or VitalChek. Cost: ~$34. | Everything — ID, custody, VA, employment | ☐ |
 | **Social Security card** | SSA office or ssa.gov (replacement). Free. | Employment, VA, benefits | ☐ |
-| **Michigan driver's license** | Secretary of State office. Need proof of identity + residency. | Driving, Uber, employment, ID | **✅ DONE — Temp DL at 641 Samantha (Aug 20, 2026)** |
+| **Michigan driver's license** | Secretary of State office. Need proof of identity + residency. | Driving, Uber, employment, ID | **✅ DONE — Temp DL at [REDACTED_ADDR_2] (Aug 20, 2026)** |
 | **Passport** (if any) | State Dept. Not required but useful as backup ID. | Secondary ID | ☐ |
 | **Selective Service registration** | sss.gov — confirm registration. | Some employment/benefits require it | ☐ |
-| **Proof of residency** | Lease + USPS change of address + utility bill or bank statement at 641 Samantha | Custody, school enrollment, voter registration, driver's license | ☐ |
+| **Proof of residency** | Lease + USPS change of address + utility bill or bank statement at [REDACTED_ADDR_2] | Custody, school enrollment, voter registration, driver's license | ☐ |
 
 ---
 
@@ -50,7 +50,7 @@ Where to get each one, what it's used for, and where to store it.
 
 **This is the most critical category for custody.**
 
-**Updated August 20, 2026** — DaSean has temp DL at 641 Samantha.
+**Updated August 20, 2026** — DaSean has temp DL at [REDACTED_ADDR_2].
 All of these can now be obtained INDEPENDENTLY of Shayla. A demand
 letter will ALSO be sent to Shayla — her non-response = Factor (j)
 evidence. Getting them independently = Factor (c) evidence. Both matter.
@@ -140,7 +140,7 @@ If DaSean is **NOT on the birth certificate** and did not sign an Affidavit:
 | **USPS change of address confirmation** | USPS.com or post office. Cost: $1.10 (identity verification). | Residency proof | ☐ |
 | **Monthly rent receipts** | Create monthly — both parties sign, even at $0 | Unbroken tenancy record (critical for custody) | ☐ |
 | **Utility bills in DaSean's name** | Phase 2 (Month 4): transfer BWL, Consumers, City water/sewer | Residency proof, financial responsibility evidence | ☐ |
-| **Bank statement showing 641 Samantha address** | Update bank address after move-in | Additional residency proof | ☐ |
+| **Bank statement showing [REDACTED_ADDR_2] address** | Update bank address after move-in | Additional residency proof | ☐ |
 | **Renter's insurance** (recommended) | Any insurance provider. ~$15–$30/month. | Property protection + evidence of responsible tenancy | ☐ |
 
 ### Monthly Receipt Template
@@ -151,7 +151,7 @@ Even during the $0 phase, create and sign this monthly:
 RENT RECEIPT
 
 Date: _______________
-Property: 641 Samantha Ave, Lansing, MI 48910
+Property: [REDACTED_ADDR_2], [REDACTED_CITY]
 Tenant: DaSean Mitchell
 Landlord: Heather Hannon
 
@@ -259,7 +259,7 @@ Keep it factual. Not emotional. Not about the other parent. Just what happened.
 
 | Document | Where to Get It | Used For | Status |
 |----------|----------------|----------|--------|
-| **Bank account** (at 641 Samantha address) | Any bank — update address after move-in | Financial identity, residency proof | ☐ |
+| **Bank account** (at [REDACTED_ADDR_2] address) | Any bank — update address after move-in | Financial identity, residency proof | ☐ |
 | **Bank statements** (monthly) | Online banking — download/print | Income documentation for custody | ☐ |
 | **Tax returns** (last 2–3 years if available) | IRS.gov transcripts or filed copies | Financial history for custody | ☐ |
 | **Child support records** (if any payments made) | Court records or personal records | Documents financial contribution to children | ☐ |

@@ -35,7 +35,7 @@
 Each person has their own cause of action. This is not one case split into four — these are four genuinely separate injuries inflicted by the same family on different victims.
 
 ### Different courts, different judges
-- **Ingham County** — Kevin's suit + Children's suit + DaSean's civil suit (all three: DaSean and kids live at 641 Samantha, Kevin at 4422 Southgate, Lansing). The Smiths defend THREE separate civil cases in Lansing — three dockets, three judges, three response deadlines.
+- **Ingham County** — Kevin's suit + Children's suit + DaSean's civil suit (all three: DaSean and kids live at [REDACTED_ADDR_2], Kevin at [REDACTED_ADDR_1], Lansing). The Smiths defend THREE separate civil cases in Lansing — three dockets, three judges, three response deadlines.
 - **Wayne County** — Deanna's suit + DaSean's custody/estoppel + estoppel motion. Different judges, different dockets, different discovery schedules.
 - **Federal** — OIG investigation runs on its own timeline, outside the Smiths' control entirely.
 - **State** — MDHHS investigation is administrative, not court. No ability to "defend" it — it's an audit.

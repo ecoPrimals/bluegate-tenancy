@@ -7,7 +7,7 @@
 
 | Exhibit | Description | Proves | Source |
 |---------|-------------|--------|--------|
-| **A** | DaSean's signed lease at 641 Samantha Ave, Lansing MI | Defendant's Ingham County residence | DaSean's records |
+| **A** | DaSean's signed lease at [REDACTED_ADDR_2], Lansing MI | Defendant's Ingham County residence | DaSean's records |
 | **B** | MDHHS notice(s) sent to Bradford Rd, Sterling Heights (through April 2026) | Children's verified address was Macomb County, NOT Wayne | DaSean or Shayla's filings |
 | **C** | MMSA school enrollment records (2024-2025) — Warren, Macomb County | Children attended school in Macomb County | DaSean's records / school request |
 | **D** | USPS Change of Address record — Bradford to Dresden (~April 2026) | Shayla didn't move to Wayne until April at earliest; mail forward ≠ residence | DaSean's knowledge / USPS records |
@@ -43,7 +43,7 @@ Draw or print a map showing:
 ```
                     INGHAM COUNTY
                     ┌────────────────────┐
-                    │ 641 Samantha Ave   │ ← DaSean + Children
+                    │ [REDACTED_ADDR_2]   │ ← DaSean + Children
                     │ Lansing            │    (current residence)
                     │                    │
                     │ PPO Cases pending  │

@@ -141,7 +141,7 @@ Photos of the campus, the block, the surrounding buildings. Timestamped.
 - Neighborhood population: 754; median income: $21,103
 - Zip 48213: 38% poverty rate, 17.1% unemployment, median income $34,003
 
-### 641 Samantha Ave (DaSean) — Safety Grade: A-
+### [REDACTED_ADDR_2] (DaSean) — Safety Grade: A-
 
 | Crime Type | Index | vs National | vs Lansing | Risk |
 |---|---|---|---|---|
@@ -187,7 +187,7 @@ Photos of the campus, the block, the surrounding buildings. Timestamped.
 | Cornerstone (Deanna) | 3409 Cornerstone Blvd, Detroit | DaSean's Detroit base; girls' bedroom |
 | MMSA (old school) | 28501 Lorraine Ave, Warren 48093 | Where girls were — Macomb County |
 | MHTCA (rejected) | 229 Labrosse St, Detroit 48216 | What she wanted but couldn't afford |
-| 641 Samantha (DaSean) | Lansing 48910 | Primary residence — 90 min to PCA |
+| [REDACTED_ADDR_2] (DaSean) | Lansing 48910 | Primary residence — 90 min to PCA |
 
 **DaSean's Detroit solution**: Cornerstone + Deanna (childcare) + DSDT
 (M/T/W 1-4 PM, already in Detroit). School logistics work from Detroit

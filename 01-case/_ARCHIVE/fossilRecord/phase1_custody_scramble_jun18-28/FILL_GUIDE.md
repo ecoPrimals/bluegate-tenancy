@@ -29,16 +29,16 @@ Print this guide. Open each PDF. Type in the fields. Save. Print 3.
 
 Child 1:
 - Name: Sahana Saige Mitchell
-- Address: 641 Samantha Ave, Lansing, MI 48910
+- Address: [REDACTED_ADDR_2], [REDACTED_CITY]
 
 Child 2:
 - Name: Allanna Star Mitchell
-- Address: 641 Samantha Ave, Lansing, MI 48910
+- Address: [REDACTED_ADDR_2], [REDACTED_CITY]
 
 **Section 2 — Where children lived last 5 years:**
 
 Sahana Saige Mitchell (DOB 05/07/2017):
-- June 13, 2026–present: 641 Samantha Ave, Lansing, MI 48910
+- June 13, 2026–present: [REDACTED_ADDR_2], [REDACTED_CITY]
   (with Defendant)
 - Feb 2026–June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201
   (with Defendant, at paternal grandmother's residence)
@@ -48,7 +48,7 @@ Sahana Saige Mitchell (DOB 05/07/2017):
 - Born at Henry Ford West Bloomfield Hospital
 
 Allanna Star Mitchell (DOB 01/14/2019):
-- June 13, 2026–present: 641 Samantha Ave, Lansing, MI 48910
+- June 13, 2026–present: [REDACTED_ADDR_2], [REDACTED_CITY]
   (with Defendant)
 - Feb 2026–June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201
   (with Defendant, at paternal grandmother's residence)
@@ -66,7 +66,7 @@ NOTE: After Bradford apartment loss (Feb 2026), family split:
 
 **Section 3 — Custodians last 5 years:**
 
-- DaSean Mitchell (father) — 641 Samantha Ave, Lansing, MI 48910
+- DaSean Mitchell (father) — [REDACTED_ADDR_2], [REDACTED_CITY]
   (custodian throughout, all addresses)
 - Shayla Smith (mother) — 17370 Dresden, Detroit, MI 48205
   (co-resided with children at shared addresses prior to June 2026)
@@ -107,7 +107,7 @@ NOTE: After Bradford apartment loss (Feb 2026), family split:
 | 3 | Date of birth | 08/08/1991 |
 | 4 | Social security number | **ON FILE — fill by hand, do NOT commit to repo** |
 | 5 | Driver's license | [ASK DASEAN — MI license #] |
-| 6 | Mailing/residence address | 641 Samantha Ave, Lansing, MI 48910 |
+| 6 | Mailing/residence address | [REDACTED_ADDR_2], [REDACTED_CITY] |
 | 7 | Email | daseanmitchell1991@gmail.com |
 | 8 | Eye color | Brown (from Shayla's filing) |
 | 9 | Hair color | Brown/"BRO" (from Shayla's filing) |
@@ -163,7 +163,7 @@ NOTE: After Bradford apartment loss (Feb 2026), family split:
 | 47b DOB | 05/07/2017 | 01/14/2019 |
 | 47c Age | 9 | 7 |
 | 47d SSN | In sole possession of Plaintiff — Defendant does not have access | In sole possession of Plaintiff — Defendant does not have access |
-| 47e Address | 641 Samantha Ave, Lansing, MI 48910 | 641 Samantha Ave, Lansing, MI 48910 |
+| 47e Address | [REDACTED_ADDR_2], [REDACTED_CITY] | [REDACTED_ADDR_2], [REDACTED_CITY] |
 
 **Field 48 — Other minor children of either party:**
 - **None.** Journey and Amir are Simone Smith's children (Shayla's
@@ -182,8 +182,8 @@ NOTE: After Bradford apartment loss (Feb 2026), family split:
 - [DASEAN'S MOM NAME], 3409 Cornerstone Blvd, Detroit, MI 48201
   (paternal grandmother — has historically provided childcare and
   may continue to do so during class days or as needed)
-- Kevin Mok, 4422 Southgate Dr, Lansing, MI 48910 (provides
-  childcare at 641 Samantha Ave during Defendant's class days)
+- Kevin Mok, [REDACTED_ADDR_1] Dr, [REDACTED_CITY] (provides
+  childcare at [REDACTED_ADDR_2] during Defendant's class days)
 
 **Signature**: DaSean Mitchell + Date (can pre-sign, no notary needed)
 
@@ -200,14 +200,14 @@ NOTE: After Bradford apartment loss (Feb 2026), family split:
 | Court address | 2 Woodward Ave, Detroit, MI 48226 |
 | Court phone | (313) 224-5261 |
 | Plaintiff name/address/phone | Shayla Smith, 17370 Dresden, Detroit MI 48205, (313) 957-1802 |
-| Defendant name/address/phone | DaSean Mitchell, 641 Samantha Ave, Lansing MI 48910, (313) 458-9882 |
+| Defendant name/address/phone | DaSean Mitchell, [REDACTED_ADDR_2], [REDACTED_CITY], (313) 458-9882 |
 
 **Check option 3**: "I am unable to pay the fees"
 - Gross household income: $0 per month (or VET TEC BAH if receiving)
 - Number in household: 3 (DaSean + 2 daughters)
 - Source of income: None currently / VA VET TEC housing allowance (starting July 20)
 - Assets: None / minimal
-- Obligations: Rent at 641 Samantha Ave (amount per lease)
+- Obligations: Rent at [REDACTED_ADDR_2] (amount per lease)
 
 **Name line**: DaSean Mitchell
 **Signature**: DaSean Mitchell + Date
@@ -231,7 +231,7 @@ NOTE: After Bradford apartment loss (Feb 2026), family split:
 **Section B — Father's Information:**
 - Name: DaSean Mitchell
 - SSN: [ASK DASEAN]
-- Address: 641 Samantha Ave, Lansing, MI 48910
+- Address: [REDACTED_ADDR_2], [REDACTED_CITY]
 - Phone: (313) 458-6982
 
 **Section C — Family Violence:**

@@ -1,7 +1,7 @@
 # CASH FOR KIDS 2: OPERATION DETROIT PLANTATION
 # Federal Intelligence Packet — Full Network Map
 ## To: FBI Detroit, DEA Detroit, IRS CI Detroit, DOE OIG, USAO E.D. Mich., FinCEN, MI AG, USTP
-## From: Kevin Mok | (586) 453-7233 | mokkevin@msu.edu
+## From: Kevin Mok | [REDACTED_PHONE] | eco.primal@pm.me
 ## Date: September 22, 2026 [Tuesday]
 
 ---
@@ -470,7 +470,7 @@ everything in this packet.** He has received a full evidence thumb drive.
 >
 > Kevin Mok
 > U.S. Army Veteran | COIST Analyst | Sandia Fellow | M.S. Data Science, MSU
-> (586) 453-7233 | mokkevin@msu.edu
+> [REDACTED_PHONE] | eco.primal@pm.me
 
 #### WHY THIS MATTERS TO YOUR INVESTIGATION
 
@@ -2288,7 +2288,7 @@ this reaches the level of formal investigation that triggers accountability.
 | **Pre-Nov 3** | Election Impact Brief — What voters need to know about Miller + A. Sabree | MI AG, JTC, FBI |
 
 **My contact for supplements:**
-Kevin Mok | (586) 453-7233 | mokkevin@msu.edu
+Kevin Mok | [REDACTED_PHONE] | eco.primal@pm.me
 Forgejo Public Record: git.primals.eco/publicRecord/detroit (tamper-evident, cryptographically timestamped)
 
 ---

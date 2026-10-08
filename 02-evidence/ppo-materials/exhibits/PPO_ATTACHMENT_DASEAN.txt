@@ -171,7 +171,7 @@ last. I have had zero contact with my children since September
 2. I do not know where they are or whether they are safe.
 
 I ask the Court to prohibit each respondent from contacting me,
-coming near my residences (641 Samantha Ave, Lansing MI 48910
+coming near my residences ([REDACTED_ADDR_2], [REDACTED_CITY]
 and 3409 Cornerstone Blvd, Detroit MI 48201), and removing my
 children.
 
@@ -181,8 +181,8 @@ Respectfully submitted,
 
 _________________________________
 DaSean Mitchell
-641 Samantha Ave
-Lansing, MI 48910
+[REDACTED_ADDR_2]
+[REDACTED_CITY]
 (313) 458-6982
 
 Date: September ___, 2026

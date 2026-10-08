@@ -44,7 +44,7 @@ After the parties separated from their shared Macomb County residence at 37055 B
 | Period | Address | County |
 |--------|---------|--------|
 | Feb – Jun 2026 | 3409 Cornerstone Blvd, Detroit 48224 (mother Deanna Mitchell's home) | **Wayne** |
-| Jun 2026 – present | 641 Samantha Ave, Lansing 48910 | **Ingham** |
+| Jun 2026 – present | [REDACTED_ADDR_2], Lansing 48910 | **Ingham** |
 
 3409 Cornerstone is not a fictitious listing. Deanna Mitchell — DaSean's mother — owns and occupies that Detroit home. DaSean's grandmother also resides there. DaSean lived at Cornerstone for approximately four months after leaving Bradford. That is a real, established Wayne County residence with family ties, not a post-hoc complaint address.
 
@@ -52,7 +52,7 @@ After the parties separated from their shared Macomb County residence at 37055 B
 
 ### B. DaSean Filed in Ingham County Because That Is Where the Children Resided
 
-DaSean did not exploit his Wayne County address. He filed his personal protection proceedings in **Ingham County** — where the minor children were actually living with him at 641 Samantha Avenue, Lansing, from June 2026 forward.
+DaSean did not exploit his Wayne County address. He filed his personal protection proceedings in **Ingham County** — where the minor children were actually living with him at [REDACTED_ADDR_2]nue, Lansing, from June 2026 forward.
 
 That choice reflects exactly what **MCL 722.26(2)** requires: file where the child resides. From June through September 2, 2026, the children resided primarily with DaSean in Ingham County. DaSean acted in good faith, selecting the county of the children's home rather than the county of his mother's address.
 
@@ -83,7 +83,7 @@ A Change of Address form is not residency. A complaint caption is not residency.
 
 After leaving 37055 Bradford Road in February 2026, Shayla moved to **22237 Virginia Avenue, Eastpointe 48021** — the home of Tunezha Crowder — in **Macomb County**. That is where she actually lived during the period she now claims Wayne County standing.
 
-The children, meanwhile, were split between parents in Macomb and Ingham — and from June 2026 until September 2, 2026, resided primarily with DaSean in **Ingham County** at 641 Samantha Avenue. On September 2, 2026, Shayla removed the children to 17370 Dresden during an assault incident. That event does not retroactively establish six months of residence or transform Leon's house into the children's established home under **MCL 722.1102(g)**.
+The children, meanwhile, were split between parents in Macomb and Ingham — and from June 2026 until September 2, 2026, resided primarily with DaSean in **Ingham County** at [REDACTED_ADDR_2]nue. On September 2, 2026, Shayla removed the children to 17370 Dresden during an assault incident. That event does not retroactively establish six months of residence or transform Leon's house into the children's established home under **MCL 722.1102(g)**.
 
 ### C. Shayla Listed Wayne County Because It Serves Her Strategy — Not Because She Lives There
 
@@ -125,7 +125,7 @@ At no point before filing did Shayla establish the kind of settled, independent 
 
 ### A. Custody Must Be Heard Where the Children Live — and Ingham Is That County
 
-As of June 17, 2026, the minor children's established residence was **Ingham County**. They had lived with DaSean at 641 Samantha Avenue since June 2026. Before that, their home state under **MCL 722.1102(g)** was **Macomb County** (Bradford Road, six consecutive months). At no point does the record support Wayne County as the county where the children "reside or may be found." **MCL 722.26(2)**.
+As of June 17, 2026, the minor children's established residence was **Ingham County**. They had lived with DaSean at [REDACTED_ADDR_2]nue since June 2026. Before that, their home state under **MCL 722.1102(g)** was **Macomb County** (Bradford Road, six consecutive months). At no point does the record support Wayne County as the county where the children "reside or may be found." **MCL 722.26(2)**.
 
 Shayla's Wayne County filing forces a father whose children live in Lansing to litigate custody in downtown Detroit — approximately **ninety miles** and **ninety minutes** each way — for every hearing, emergency motion, status conference, and Friend of the Court appointment.
 

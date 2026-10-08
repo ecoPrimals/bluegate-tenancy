@@ -1,7 +1,7 @@
 FOR IMMEDIATE RELEASE
 September 21, 2026
 
-Contact: Kevin Mok | (586) 453-7233 | mokkevin@msu.edu
+Contact: Kevin Mok | [REDACTED_PHONE] | eco.primal@pm.me
 
 # Army Veteran Delivers 243-Page Federal RICO Referral to Seven Agencies Simultaneously, Alleging Institutional Capture Across Detroit Schools, Courts, and Treasury
 
@@ -61,7 +61,7 @@ Kevin Mok is a U.S. Army veteran (Infantry, 2012-2015), former Company Intellige
 
 ## For Press Inquiries
 
-Kevin Mok | (586) 453-7233 | mokkevin@msu.edu
+Kevin Mok | [REDACTED_PHONE] | eco.primal@pm.me
 Full packet available on request or at git.primals.eco/publicRecord/detroit
 
 Prior investigative coverage: ML Elrick, Detroit Free Press (2012, 2022, 2023); Rita Williams, Clutch Justice (September 2026); FOX 2 Detroit (2017).

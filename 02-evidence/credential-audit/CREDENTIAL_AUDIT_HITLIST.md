@@ -175,8 +175,8 @@ I request a written response at your earliest convenience. This matter is connec
 Respectfully,
 
 Kevin Mok
-mokkevin@msu.edu
-(586) 453-7233
+eco.primal@pm.me
+[REDACTED_PHONE]
 detroit.primals.eco
 
 ---

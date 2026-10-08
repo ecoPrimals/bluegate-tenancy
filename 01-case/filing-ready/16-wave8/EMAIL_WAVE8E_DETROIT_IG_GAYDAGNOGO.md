@@ -1,4 +1,4 @@
-TO: [Detroit Office of Inspector General — oig@detroitmi.gov or appropriate]
+TO: oig@detroitmi.gov
 CC: hello@clutchjustice.com, [elrick]
 BCC: eco.primal@pm.me
 SUBJECT: Citizen Complaint — City Ombudsman Sherry Gay-Dagnogo, Documented Quid Pro Quo
@@ -78,6 +78,11 @@ The full network is documented at https://detroit.primals.eco
 | DPSCD Board | Institutional notification | Sent Oct 4 |
 | Ingham County | 2 civil cases | Pending |
 | Mayor Sheffield | Professional courtesy (network intersections) | Pending |
+| Baker College | **Permanent severance** of relationship with operator | Confirmed Oct 5 |
+
+**Note:** At least one notified institution — Baker College —
+conducted its own review and permanently severed its relationship
+with the operator within 48 hours of receiving this evidence.
 
 ## WHAT I AM ASKING
 
@@ -102,5 +107,5 @@ LARA, and ICHAT records.
 
 Kevin Mok
 eco.primal@pm.me
-(586) 453-7233
+[REDACTED_PHONE]
 https://detroit.primals.eco

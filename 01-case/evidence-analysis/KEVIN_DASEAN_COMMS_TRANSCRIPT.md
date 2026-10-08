@@ -20,11 +20,11 @@
 | **Malik** | DaSean's younger brother | Has visited Lansing (Oct 2025) |
 | **TJ** | DaSean's nephew | One of multiple extended family children DaSean helps care for at Deanna's |
 | **Simone** | Shayla's sister | 13370 Dresden / formerly Cornerstone area. Served custody papers on Father's Day. |
-| **Amir** | Simone's son (Shayla's nephew) | Has visited 641 Samantha. DaSean lent Amir his phone; discovered Amir accessed inappropriate sites. DaSean parented the situation. **This is likely the origin of Shayla's "sexually derogatory comments" allegation (Doc 1, Factor b)** — she reframed DaSean's appropriate parental guidance of Amir into a sexual misconduct claim. |
+| **Amir** | Simone's son (Shayla's nephew) | Has visited [REDACTED_ADDR_2]. DaSean lent Amir his phone; discovered Amir accessed inappropriate sites. DaSean parented the situation. **This is likely the origin of Shayla's "sexually derogatory comments" allegation (Doc 1, Factor b)** — she reframed DaSean's appropriate parental guidance of Amir into a sexual misconduct claim. |
 | **Journi** | Simone's daughter | 2nd birthday July 5, 2026 in Lincoln Park. DaSean attended. |
 | **Leon A. Smith** | Shayla's father | 13370 Dresden |
 | **Marquita L. Smith** | Shayla's mother | 13370 Dresden |
-| **Heather (Hannon)** | Kevin's partner | Co-prepared 641 Samantha for the girls. Gifted Cinderella tickets (Dec 2025). Coordinated Father's Day pickup. |
+| **Heather (Hannon)** | Kevin's partner | Co-prepared [REDACTED_ADDR_2] for the girls. Gifted Cinderella tickets (Dec 2025). Coordinated Father's Day pickup. |
 
 ---
 
@@ -37,11 +37,11 @@
 | IMG_5566–5567 | Server motherboard listing (Gigabyte MU72-SU0, $789) | Same |
 | IMG_5568–5578 | Server/GPU setup photos (Ubuntu GRUB, NVIDIA TITAN V + Tesla K80 passthrough, Raspberry Pi 4, painted parking meters) | Kevin's technical work environment |
 | IMG_5579 | **Envelope in mailbox**: DaSean Mitchell, Lansing MI → Shayla Smith, 17320 Dresden St, Detroit MI 48205 | **Physical mail service documentation** |
-| IMG_5585 | Master Lock keybox on door (641 Samantha) | Secure key access for DaSean |
+| IMG_5585 | Master Lock keybox on door ([REDACTED_ADDR_2]) | Secure key access for DaSean |
 | IMG_5592 | TruBolt house key | Key cut for DaSean |
 | IMG_5594 | Outdoor storage shed (Costco) | Property improvements |
 | IMG_5595 | Docsbook email re: wateringHole docs | Kevin's professional work (unrelated) |
-| IMG_5598 | Front door with smart deadbolt (641 Samantha) | Home security — stable environment |
+| IMG_5598 | Front door with smart deadbolt ([REDACTED_ADDR_2]) | Home security — stable environment |
 | IMG_5602–5604 | Electrical panels/breaker boxes | House renovation |
 
 ---
@@ -66,7 +66,7 @@
 ### March 2023
 
 **IMG_5609** — iMessage
-- DaSean visits Kevin at **4422 Southgate Ave, Lansing**.
+- DaSean visits Kevin at **[REDACTED_ADDR_1], Lansing**.
 - Kevin shares keypad code: **3823**
 - Warm exchange — DaSean comfortable in Kevin's home.
 
@@ -115,7 +115,7 @@
 
 **IMG_5621** — iMessage
 - DaSean's car gets on the road with Kevin's help.
-- Kevin invites DaSean to help with house projects at **641 Samantha Ave** (newly acquired).
+- Kevin invites DaSean to help with house projects at **[REDACTED_ADDR_2]** (newly acquired).
 
 ---
 
@@ -133,7 +133,7 @@
 - Visit continues. Kevin and DaSean working on house together.
 
 **IMG_5625** — iMessage
-- Kevin provides keypad code **1983** (641 Samantha).
+- Kevin provides keypad code **1983** ([REDACTED_ADDR_2]).
 - DaSean has independent access to the house.
 
 **IMG_5626** — iMessage
@@ -145,7 +145,7 @@
 
 **IMG_5627** — iMessage
 - Kevin invites DaSean and the girls for **Halloween trick-or-treating** in Lansing.
-- Address confirmed: **641 Samantha Ave**.
+- Address confirmed: **[REDACTED_ADDR_2]**.
 
 **IMG_5628** — iMessage
 - DaSean has a **tire issue** on the way. Kevin helps troubleshoot.
@@ -193,7 +193,7 @@
 ### May 2026 — Summer Visit Begins
 
 **IMG_5640** — iMessage
-- Kevin shares **house improvement photos** (TV setup, washer/dryer installation at 641 Samantha).
+- Kevin shares **house improvement photos** (TV setup, washer/dryer installation at [REDACTED_ADDR_2]).
 - Creating a proper family environment.
 
 **IMG_5641** — iMessage
@@ -208,7 +208,7 @@
 ### Late May 2026 — Preparing for Family
 
 **IMG_5643** — iMessage
-- **MASSIVE EVIDENCE**: Kevin shares photos of **kids' furniture set up in the basement** of 641 Samantha.
+- **MASSIVE EVIDENCE**: Kevin shares photos of **kids' furniture set up in the basement** of [REDACTED_ADDR_2].
 - Kevin: **"we have plenty of room, and have been preparing for yall to come up."**
 - CASE SIGNIFICANCE: Kevin and Heather proactively prepared a child-friendly space BEFORE any custody filing. Beds, furniture, organized living area. This is intentional family support, not a kidnapping plot.
 
@@ -252,7 +252,7 @@
 ### June 17, 2026
 
 **IMG_5651** — iMessage
-- Kevin brings **chargers** to 641 Samantha Ave.
+- Kevin brings **chargers** to [REDACTED_ADDR_2].
 
 **IMG_5652** — iMessage
 - DaSean reports **internet/TV down** at the house.
@@ -285,7 +285,7 @@
 ### June 22, 2026 — The Lease
 
 **IMG_5657** — iMessage
-- Kevin sends DaSean a **lease document** for the Bluegate property (641 Samantha Ave).
+- Kevin sends DaSean a **lease document** for the Bluegate property ([REDACTED_ADDR_2]).
 - CASE SIGNIFICANCE: The lease is signed ONE DAY after service. The "summer visit" became permanent housing in direct response to being served. Not pre-planned.
 
 **IMG_5658** — iMessage
@@ -297,7 +297,7 @@
 ### June 25, 2026
 
 **IMG_5659** — iMessage
-- DaSean starts job at **"Home Grown"** (dispensary, walkable from 641 Samantha).
+- DaSean starts job at **"Home Grown"** (dispensary, walkable from [REDACTED_ADDR_2]).
 - Employment secured within days of lease signing.
 
 ---
@@ -446,7 +446,7 @@
 
 **IMG_5580** (converted HEIC) — Monitor screenshot
 - Full text of **Communications Protocol — Send Guide**, dated **August 11, 2026 (Morning)**.
-- **MESSAGE 1 (DaSean → Shayla via text)**: "Going forward I need all communication about the girls to come to me directly or to Kevin at (586) 453-7233... I need at least 24 hours' notice before any appointments... I also need the girls' birth certificates, immunization records, and school records."
+- **MESSAGE 1 (DaSean → Shayla via text)**: "Going forward I need all communication about the girls to come to me directly or to Kevin at [REDACTED_PHONE]... I need at least 24 hours' notice before any appointments... I also need the girls' birth certificates, immunization records, and school records."
 - **MESSAGE 2 (Kevin → Shayla via Messenger)**: "DaSean has told me you've had him blocked at times... DaSean and I are the points of contact for scheduling, medical decisions, school enrollment... If they're not currently enrolled, we need their records so DaSean can get that handled."
 - **Response matrix** prepared for all possible Shayla reactions.
 - CASE SIGNIFICANCE: Structured, documented, good-faith attempt at parallel parenting communication. Not harassment — protocol.
@@ -461,7 +461,7 @@
 - Kevin's message at **10:31**: Full text of Communication Protocol Message 2 — requesting consistent communication, noting DaSean is blocked, asking for at least one channel to remain open.
 
 **IMG_5584** (original PNG) — Messenger
-- Kevin's phone number **(586) 453-7233** sent as contact card. **Seen** by Shayla.
+- Kevin's phone number **[REDACTED_PHONE]** sent as contact card. **Seen** by Shayla.
 
 **IMG_5586** (original PNG) — Shayla's Response on Messenger
 - **Shayla Mitchell** responds: "Kevin, I received your message. Please do not contact me regarding custody, school enrollment, medical decisions, the girls' records, or other parental decision-making matters going forward. Dasean and I have continued to communicate regarding the children since our separation, both directly when appropriate and through family members. When direct communication has not been appropriate, Dasean has communicated through my mother and sister, and I have communicated through his mother, DeAnna. Therefore, there is no need for you to serve as an additional point of contact or intermediary."
@@ -512,7 +512,7 @@
 - **Key terms**:
   1. DaSean Mitchell → **SOLE LEGAL CUSTODY** of Sahana Saige Mitchell (DOB 05/07/2017) and Allanna Star Mitchell (DOB 01/14/2019)
   2. DaSean → **final decision-making authority** on health, education, welfare (consult Plaintiff, but Defendant's decision final)
-  3. DaSean → **PRIMARY PHYSICAL CUSTODY** at **641 Samantha Ave, Lansing MI 48910**
+  3. DaSean → **PRIMARY PHYSICAL CUSTODY** at **[REDACTED_ADDR_2], [REDACTED_CITY]**
   4. Shayla → alternating-week parenting time; **she provides transportation**
   5. Exchanges → **Sunday at 6:00 PM** at mutually agreed neutral location
   6. Holiday/school break → alternate per Wayne County FOC standard guidelines

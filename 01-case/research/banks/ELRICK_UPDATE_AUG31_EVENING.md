@@ -90,8 +90,8 @@ timing — I know the holiday weekend may affect your schedule. The
 September 18 coffee still works for me if it works for you.
 
 Kevin Mok
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 

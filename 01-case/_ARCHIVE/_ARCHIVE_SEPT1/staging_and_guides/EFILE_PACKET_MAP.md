@@ -27,7 +27,7 @@ version. Write SSN by hand on the 2 physical copies only.
 
 **Single combined PDF — Temporary Order Motion + exhibits**:
 1. Motion for Temporary Order (tempOrder.pdf — signed)
-2. Exhibit A: Lease (bluegateLease.pdf — 641 Samantha Ave)
+2. Exhibit A: Lease (bluegateLease.pdf — [REDACTED_ADDR_2])
 3. Exhibit B: DSDT College enrollment email (screenshot)
 4. Exhibit C: Shayla's Verified Statement showing blank fields
    (IMG_5397 — photo of her actual filing)
@@ -56,7 +56,7 @@ Everything above, printed:
 
 | ID | Description | Source | Status |
 |----|-------------|--------|--------|
-| A | Lease — 641 Samantha Ave, Lansing | bluegateLease.pdf (scanned) | READY |
+| A | Lease — [REDACTED_ADDR_2], Lansing | bluegateLease.pdf (scanned) | READY |
 | B | DSDT enrollment email | dsdt_enrollment_email.png (screenshot) | READY |
 | C | Shayla's Verified Statement (blank fields) | IMG_5397.jpeg | READY |
 | D | DD-214 — military service | dd214Mitchell.pdf (scanned) | READY |

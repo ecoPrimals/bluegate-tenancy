@@ -5,8 +5,8 @@ Court: Third Judicial Circuit Court, Criminal Division, Detroit, Michigan
 ---
 
 **From:** Kevin Mok
-4422 Southgate Ave, Lansing, MI 48910
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_ADDR_1], [REDACTED_CITY]
+[REDACTED_PHONE] | eco.primal@pm.me
 
 **To:** Michigan Judicial Tenure Commission
 3034 W. Grand Blvd., Suite 8-350
@@ -201,7 +201,7 @@ Respectfully submitted,
 
 _________________________________
 Kevin Mok
-4422 Southgate Ave, Lansing, MI 48910
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_ADDR_1], [REDACTED_CITY]
+[REDACTED_PHONE] | eco.primal@pm.me
 
 Date: September 9, 2026

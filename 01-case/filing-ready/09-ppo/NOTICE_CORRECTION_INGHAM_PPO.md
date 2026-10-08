@@ -371,7 +371,7 @@ the sole cause of delay.
 _______________________________
 DaSean Eddie Mitchell
 Petitioner, Pro Se
-641 Samantha Ave, Lansing, MI 48910
+[REDACTED_ADDR_2], Lansing, MI 48910
 (313) 458-6982
 daseanmitchell1991@gmail.com
 
@@ -442,7 +442,7 @@ when it arrives from any of the three tracks.**
 PII filing:
 - Shayla: DOB 08/17/1995, 17370 Dresden Detroit 48205,
   (313) 957-1802, smith.shayla2013@yahoo.com
-- DaSean: DOB 08/08/1991, Mailing 641 Samantha Ave Lansing 48810,
+- DaSean: DOB 08/08/1991, Mailing [REDACTED_ADDR_2] Lansing 48810,
   Residence 3409 Cornerstone Blvd Detroit 48201, (313) 458-6982,
   daseanmitchell1991@gmail.com
 - Sahana Mitchell: F, DOB 05/07/2017, 17370 Dresden Detroit 48205

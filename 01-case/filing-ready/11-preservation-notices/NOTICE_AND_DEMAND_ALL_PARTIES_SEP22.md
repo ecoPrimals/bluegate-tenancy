@@ -150,8 +150,8 @@ Sandia National Laboratories Graduate Research Fellow (2024) — 1 of 11 nationa
 U.S. Army Veteran — Infantry (11B), 25th Infantry Division, COIST (2012–2015)
 Founder, ecoPrimals — 3.6M LOC · 175+ papers reproduced · 93,700+ tests · primals.eco
 
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 **Public Evidence Archive:** detroit.primals.eco
 **Source Repository:** Self-hosted, self-owned, cryptographically timestamped, seven-node compute mesh

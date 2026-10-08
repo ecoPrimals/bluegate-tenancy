@@ -105,7 +105,7 @@ states as follows:
 7. Defendant DaSean Mitchell has filed a Motion to Change
    Venue seeking transfer of that action to this Court,
    based on:
-   - Defendant resides in Ingham County (641 Samantha Ave,
+   - Defendant resides in Ingham County ([REDACTED_ADDR_2],
      Lansing)
    - The minor children resided in Ingham County from June
      through September 2, 2026
@@ -341,10 +341,10 @@ Respectfully submitted,
 
 ______________________________
 Kevin Mok, Plaintiff (Pro Se)
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: _____________, 2026
 

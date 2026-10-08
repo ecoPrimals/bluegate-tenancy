@@ -29,10 +29,10 @@ commits, third-party witness observations with photos).
 
 | Item | Feb 2026 (split) | Sep 2026 (now) | Evidence |
 |------|-----------------|----------------|----------|
-| Address | Displaced to Cornerstone (mother's house), no car | 641 Samantha Ave, Lansing MI 48910 | Lease agreement |
+| Address | Displaced to Cornerstone (mother's house), no car | [REDACTED_ADDR_2], Lansing MI 48910 | Lease agreement |
 | Lease | None — staying at grandmother's | Formal lease with Heather Hannon (property owner), executed June 22, 2026 | LEASE_641_SAMANTHA.md |
 | Landlord | N/A | Heather Hannon — US Navy veteran, Tenant Resource Center employee | Lease document |
-| Adjacent to | N/A | 4422 Southgate Ave (Kevin Mok, owner) — immediate support network | Property records |
+| Adjacent to | N/A | [REDACTED_ADDR_1] (Kevin Mok, owner) — immediate support network | Property records |
 | Girls' beds | None at new location | Full bunk beds, furnished, dedicated children's sleeping area | Lease (Section 2) — bunk beds listed as landlord-provided |
 | Appliances | None | Washer/dryer, refrigerator, stove/oven, microwave (all landlord-provided) | Lease inventory |
 | Community | Isolated at Cornerstone, no car, no neighbors | Sahana and Allanna made friends (Leilani, neighbor girl) within 48 hours of arrival. Leilani's mother (Taylor) gave DaSean her number after one conversation | Parenting Journal, June 22-23 entries |
@@ -93,7 +93,7 @@ commits, third-party witness observations with photos).
 | DaSean (documented, transparent) | Shayla (opaque, non-compliant) |
 |---|---|
 | 9 years primary caretaker — stay-at-home father | 9 years breadwinner who now claims sole custody |
-| Lease at 641 Samantha — girls have bunk beds, bikes, friends | Lives at parents' house (17370 Dresden) — parents in bankruptcy |
+| Lease at [REDACTED_ADDR_2] — girls have bunk beds, bikes, friends | Lives at parents' house (17370 Dresden) — parents in bankruptcy |
 | 2019 Chevy Equinox — financed, cosigned, insured | Left DaSean without a car, charged him for hers |
 | NFCU banking — checking, savings, auto-transfers | Swore income "N/A" on court filing while employed at Lake Trust CU |
 | 2 UTMA accounts in daughters' names | Collected SNAP/Medicaid/FIP for children in DaSean's care |
@@ -102,7 +102,7 @@ commits, third-party witness observations with photos).
 | CompTIA education path — building IT career | Left the country (Senegal) without telling co-parent |
 | Kevin Mok's contemporaneous parenting journal | Enrolled girls at school run by 9x convicted felon |
 | Neighbor mom trusted DaSean within 10 minutes | Filed retaliatory PPO before any triggering event |
-| Offered Shayla + Simone overnight access to 641 Samantha | Sent Leon to assault DaSean at his mother's house |
+| Offered Shayla + Simone overnight access to [REDACTED_ADDR_2] | Sent Leon to assault DaSean at his mother's house |
 | Named both daughters (Sahana and Allanna) | Filed for sole custody of children raised by their father |
 
 ---
@@ -119,7 +119,7 @@ commits, third-party witness observations with photos).
 - [ ] Authorized user on Kevin's USAA card — reporting?
 - [ ] Secured credit card — opened? Which one?
 - [ ] Self Credit Builder — enrolled? Months paid?
-- [ ] 641 Samantha utilities — in DaSean's name yet?
+- [ ] [REDACTED_ADDR_2] utilities — in DaSean's name yet?
 - [ ] Insurance — Progressive, current monthly rate?
 - [ ] Homegrown (dispensary) — did this employment work out, or is Uber primary?
 - [ ] Girls' school plan for Lansing — specific schools identified?
@@ -138,7 +138,7 @@ commits, third-party witness observations with photos).
    playground at Kendon Elementary, Father's Day smores
 
 ### Proving financial progress:
-5. Lease agreement (641 Samantha)
+5. Lease agreement ([REDACTED_ADDR_2])
 6. Auto loan documents (2019 Equinox)
 7. Bank statements (NFCU checking — 3 months deposit history)
 8. UTMA account statements (Sahana + Allanna)

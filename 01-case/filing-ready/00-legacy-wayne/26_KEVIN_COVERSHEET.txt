@@ -10,9 +10,9 @@ TO:     Shayla Smith
         Detroit, MI 48205
 
 FROM:   Kevin Mok, Plaintiff
-        4422 Southgate Dr
+        [REDACTED_ADDR_1] Dr
         Lansing, MI 48910
-        (586) 453-7233
+        [REDACTED_PHONE]
 
 DATE:   ________________, 2026
 
@@ -112,7 +112,7 @@ RE:     Kevin Mok v. Shayla Smith, Leon A. Smith, Marquita L.
 
     CASE 3 — Heather Hannon v. Shayla Smith, Leon A. Smith,
     Marquita L. Smith, Simone Smith
-    Claims: Unjust Enrichment. Heather owns 641 Samantha Ave.
+    Claims: Unjust Enrichment. Heather owns [REDACTED_ADDR_2].
     She subsidized the housing where your grandchildren lived.
     She fed them. She never asked for a dollar. She got
     nothing but "wife of friend" in return.

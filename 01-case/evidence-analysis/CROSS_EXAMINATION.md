@@ -45,7 +45,7 @@ documents showing HER side — and they're the ones that destroy her case.
 | Her Paper Says | Her Own Exhibits Prove | Our Evidence Shows |
 |---|---|---|
 | "Substantially involved in education, school enrollment, communication with teachers, medical and dental care, clothing, food, school supplies, activities" | Her involvement = PURCHASING and SCHEDULING — receipts (Doc 4 pp.15-16), school emails, medical forms. Zero evidence of hands-on daily caregiving. | DaSean's 9 years of daily caregiving: meals, bathing, bedtime, school transport, homework, bedtime stories. Her "involvement" is provider/decider role — not caregiver role. |
-| Claims it's "breadwinner AND caregiver" | Doc 7 (her own texts) show DaSean doing pickups, Kevin coordinating logistics, children at 641 Samantha with bikes/yard/activities | Kevin's messages (M-40): "Allanna learned to ride without training wheels this morning! Leilani was teaching her." Kids are LIVING at 641 — not visiting. |
+| Claims it's "breadwinner AND caregiver" | Doc 7 (her own texts) show DaSean doing pickups, Kevin coordinating logistics, children at [REDACTED_ADDR_2] with bikes/yard/activities | Kevin's messages (M-40): "Allanna learned to ride without training wheels this morning! Leilani was teaching her." Kids are LIVING at 641 — not visiting. |
 | Admits being "breadwinner" but says it doesn't diminish her | **This admission cements the distinction**: she earns, he raises. Factor (b) = capacity to provide love, guidance, affection. That's caregiving. | DaSean's daily routine is the case. She buys things online. |
 
 **Verdict**: Her own framing proves our argument. She's the earner. He's the parent.
@@ -129,8 +129,8 @@ documents showing HER side — and they're the ones that destroy her case.
 
 | Her Paper Says | Her Own Exhibits Prove | Our Evidence Shows |
 |---|---|---|
-| Admits housing at parents' is "temporary" and she's "working toward permanent residence" | Doc 5: Sterling Heights address (March 2025). Doc 4: Eastpointe address (May-June 2026). Now Dresden (June-Aug 2026). THREE addresses in 16 months. | 641 Samantha: Signed lease, bunk beds, art station, fenced yard, bikes, trampoline. DaSean has been there since June 2026 with a lease. |
-| Claims "longstanding community connections in Detroit metro area" | Doc 4: Girls attended MMSA in WARREN — that's Macomb County, not Detroit. She moved them TO Detroit (PCA) when SHE moved to Dresden. | DaSean has TWO homes with girls' rooms — 641 Samantha (primary) and 3409 Cornerstone (Deanna's). She has zero. |
+| Admits housing at parents' is "temporary" and she's "working toward permanent residence" | Doc 5: Sterling Heights address (March 2025). Doc 4: Eastpointe address (May-June 2026). Now Dresden (June-Aug 2026). THREE addresses in 16 months. | [REDACTED_ADDR_2]: Signed lease, bunk beds, art station, fenced yard, bikes, trampoline. DaSean has been there since June 2026 with a lease. |
+| Claims "longstanding community connections in Detroit metro area" | Doc 4: Girls attended MMSA in WARREN — that's Macomb County, not Detroit. She moved them TO Detroit (PCA) when SHE moved to Dresden. | DaSean has TWO homes with girls' rooms — [REDACTED_ADDR_2] (primary) and 3409 Cornerstone (Deanna's). She has zero. |
 | Claims stability | Her moves: Bradford apt (Sterling Heights) → friend's (~2 weeks) → Dresden (parents') → ??? ("working toward" permanent) | Girls now at: new school (3 weeks), new home (temporary, overcrowded), new city (different from where they lived all of 2025-26). ALL changes made by HER. |
 
 **Verdict**: She is the source of ALL instability in the children's lives. Every move, every school change, every address change was HER decision. DaSean's situation has been stable since June 2026.
@@ -142,7 +142,7 @@ documents showing HER side — and they're the ones that destroy her case.
 | Her Paper Says | Her Own Exhibits Prove | Our Evidence Shows |
 |---|---|---|
 | Minimizes Kevin as "Defendant's friend" — implies inappropriate outside involvement | Doc 7, Ex. M-40: Kevin sends Shayla: photo of gifts for Journey (her nephew), reports Allanna learned to ride without training wheels, Leilani teaching her. Confirms 5 PM pickup. | Kevin is DaSean's landlord, closest friend, and family support. He provided laptop, filing fees, housing, strategic support. Factor (i) — custodial environment. |
-| Minimizes Heather as "wife of friend" | Doc 7, Ex. M-13: Shayla texts Heather directly: "I don't have any ill feelings toward you or Kevin" — she was FINE with them in June | Kevin's household (641 Samantha) IS the custodial environment. His daughter Leilani treats the girls like sisters. This is family. |
+| Minimizes Heather as "wife of friend" | Doc 7, Ex. M-13: Shayla texts Heather directly: "I don't have any ill feelings toward you or Kevin" — she was FINE with them in June | Kevin's household ([REDACTED_ADDR_2]) IS the custodial environment. His daughter Leilani treats the girls like sisters. This is family. |
 | Implies this intermediary communication is problematic | Doc 7, Ex. M-32, M-37: Shayla COOPERATED with Kevin throughout June — responded to his messages, coordinated pickups, made plans for July 4 | She only objected to Kevin AFTER he became effective at supporting DaSean's legal position. The "objection" is strategic, not genuine. |
 
 **Verdict**: Her own exhibits prove Kevin was the gold-standard co-parenting communicator — and she participated willingly until it no longer served her.
@@ -284,7 +284,7 @@ These items appear nowhere in her 192 pages:
 | Primary caregiver | "Both parents substantially involved" | Receipts, scheduling = provider role | 9 years daily caregiving | **DaSean** |
 | Income disclosure | "N/A" for DaSean | MDHHS shows 4 employers, $4,250+/qtr | Her own docs prove she knew | **DaSean** |
 | School stability | "Children remain enrolled in current school" | Enrolled at PCA July 22 — 3 weeks before filing | MMSA was their real school; DaSean was active there | **DaSean** |
-| Housing stability | "Working toward permanent residence" | 3 addresses in 16 months | Signed lease at 641 Samantha since June 2026 | **DaSean** |
+| Housing stability | "Working toward permanent residence" | 3 addresses in 16 months | Signed lease at [REDACTED_ADDR_2] since June 2026 | **DaSean** |
 | Communication | "Facilitated through family" | Her exhibits show functional direct comms she ended | Protocol established, she refused | **DaSean** |
 | Cooperation | Demands "both parents involved" | Changed schools, waivers, medical alone | 50/50 offered in Counterclaim | **DaSean** |
 | Kevin as communicator | "Just a friend" — inappropriate | Her own M-32, M-37, M-40 show him as exemplary | Milestone sharing, family inclusion | **DaSean** |
@@ -367,7 +367,7 @@ has not directly informed Defendant where his children go to school."
 
 ### Cornerstone Erasure
 
-Defendant's filings establish two residences: 641 Samantha Ave, Lansing
+Defendant's filings establish two residences: [REDACTED_ADDR_2], Lansing
 (primary, signed lease) AND 3409 Cornerstone Blvd, Detroit (Defendant's
 mother's home, dedicated bedroom for the girls, planned childcare).
 

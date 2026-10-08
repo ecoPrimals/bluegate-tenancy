@@ -113,7 +113,7 @@ For each defendant, prepare:
    - Case number: [assigned at filing]
    - Plaintiff: Kevin Mok
    - Defendant: [individual name]
-   - Attorney for plaintiff: Pro Se — Kevin Mok, 4422 Southgate Ave, Lansing MI 48910, (586) 453-7233
+   - Attorney for plaintiff: Pro Se — Kevin Mok, [REDACTED_ADDR_1], [REDACTED_CITY], [REDACTED_PHONE]
 
 2. **Complaint** — Certified copy of filed RICO complaint
 

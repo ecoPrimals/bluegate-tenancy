@@ -36,8 +36,8 @@ This isn't a tip. It's a sourced package. I've been building it methodically bec
 I'd welcome the chance to walk you through all of it on the 18th.
 
 Kevin Mok
-mokkevin@msu.edu
-(586) 453-7233
+eco.primal@pm.me
+[REDACTED_PHONE]
 Lansing, MI
 
 ---

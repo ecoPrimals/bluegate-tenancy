@@ -36,7 +36,7 @@ and Motion to Change Venue.**
 
 The minor children, Sahana Mitchell (DOB 05/07/2017) and Allanna
 Mitchell (DOB [CONFIRM]), have been residing with their father,
-DaSean Mitchell, at 641 Samantha Ave, Lansing, MI 48910 (Ingham
+DaSean Mitchell, at [REDACTED_ADDR_2], [REDACTED_CITY] (Ingham
 County) continuously since on or about June 13, 2026.
 
 DaSean has been the primary caregiver of both children since birth.
@@ -163,7 +163,7 @@ temporary orders pending final hearing:
 ### A. Temporary Physical Custody
 
 Award temporary primary physical custody of the minor children to
-DaSean Mitchell at 641 Samantha Ave, Lansing, MI 48910.
+DaSean Mitchell at [REDACTED_ADDR_2], [REDACTED_CITY].
 
 ### B. Temporary Legal Custody
 
@@ -214,7 +214,7 @@ reported on her Verified Statement.
 
 | Evidence | Description | Location |
 |----------|-------------|----------|
-| Residential lease | 641 Samantha Ave — documented lease with phased terms | `03-housing/LEASE_641_SAMANTHA.md` |
+| Residential lease | [REDACTED_ADDR_2] — documented lease with phased terms | `03-housing/LEASE_641_SAMANTHA.md` |
 | Property photos | 27+ photos of children's living space, bedroom, play areas | `02-evidence/photos/641samanthafathersday/` |
 | Parenting journal | Daily contemporaneous entries by third-party witness | `02-parenting/PARENTING_JOURNAL.md` |
 | Custody calendar | Day-by-day record showing DaSean ~25 days, Shayla ~4 days in June | `02-parenting/CUSTODY_CALENDAR.md` |

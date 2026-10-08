@@ -8,8 +8,8 @@ These letters provide notice to each respondent that a Request for Investigation
 ## LETTER 1: Hon. Cylenthia LaToye Miller
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 September 10, 2026
 
@@ -41,16 +41,16 @@ This communication is provided for notice purposes only. It is not legal advice,
 Respectfully,
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 ---
 
 ## LETTER 2: Lamar Moreland, AAG
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 September 10, 2026
 
@@ -80,16 +80,16 @@ This communication is provided for notice purposes only. It is not legal advice,
 Respectfully,
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 ---
 
 ## LETTER 3: Todd R. Perkins, Esq. (P55623)
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 September 10, 2026
 
@@ -121,16 +121,16 @@ This communication is provided for notice purposes only. It is not legal advice,
 Respectfully,
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 ---
 
 ## LETTER 4: Hon. Tenisha R. Yancey
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 September 10, 2026
 
@@ -160,16 +160,16 @@ This communication is provided for notice purposes only. It is not legal advice,
 Respectfully,
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 ---
 
 ## LETTER 5: Hon. Aliyah Sabree
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 September 10, 2026
 
@@ -199,16 +199,16 @@ This communication is provided for notice purposes only. It is not legal advice,
 Respectfully,
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 ---
 
 ## LETTER 6: Hon. Adam Sabree
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 September 10, 2026
 
@@ -238,16 +238,16 @@ This communication is provided for notice purposes only. It is not legal advice,
 Respectfully,
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 ---
 
 ## LETTER 7: Hon. Sean B. Perkins
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 September 10, 2026
 
@@ -279,16 +279,16 @@ This communication is provided for notice purposes only. It is not legal advice,
 Respectfully,
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 ---
 
 ## LETTER 8: Jehan Crump-Gibson, Esq. (P73178)
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 September 10, 2026
 
@@ -318,16 +318,16 @@ This communication is provided for notice purposes only. It is not legal advice,
 Respectfully,
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 ---
 
 ## LETTER 9: Gary E. Perlmuter, Esq. (admitted 1992)
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 September 10, 2026
 
@@ -357,5 +357,5 @@ This communication is provided for notice purposes only. It is not legal advice,
 Respectfully,
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]

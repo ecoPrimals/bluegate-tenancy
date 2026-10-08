@@ -20,7 +20,7 @@
 - Ayanna Alcendor, Esq.
 - Kieara Harmon, Esq.
 
-**FROM:** Kevin Mok — eco.primal@pm.me / (586) 453-7233
+**FROM:** Kevin Mok — eco.primal@pm.me / [REDACTED_PHONE]
 
 **SUBJECT:** Urgent — Your Name Appears 33 Times in Brian Banks's Published Book — Attorneys Who Can Help Are on This Email
 
@@ -90,7 +90,7 @@ None of my positions have changed. The filings continue. The site grows. But I w
 **Contact:**
 Kevin Mok
 eco.primal@pm.me
-(586) 453-7233 (phone/WhatsApp)
+[REDACTED_PHONE] (phone/WhatsApp)
 detroit.primals.eco
 
 ---

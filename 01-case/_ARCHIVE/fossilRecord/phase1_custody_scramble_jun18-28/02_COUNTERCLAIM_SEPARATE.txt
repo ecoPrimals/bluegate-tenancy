@@ -22,12 +22,12 @@ Mitchell (DOB 05/07/2017) and Allanna Star Mitchell (DOB
 for both children. Defendant is named on both birth certificates.
 Defendant chose both children's names.
 
-2. Defendant resides at 641 Samantha Ave, Lansing, MI 48910,
+2. Defendant resides at [REDACTED_ADDR_2], [REDACTED_CITY],
 Ingham County, Michigan, pursuant to a documented residential
 lease.
 
-3. The minor children reside with Defendant at 641 Samantha Ave,
-Lansing, MI 48910, and have done so continuously since on or about
+3. The minor children reside with Defendant at [REDACTED_ADDR_2],
+[REDACTED_CITY], and have done so continuously since on or about
 June 13, 2026.
 
 4. Defendant has been the primary caregiver of both children since
@@ -195,10 +195,10 @@ primary physical custody of Defendant, based on the following:
   her vehicle for work commutes) and family tragedy, not inability
   or unwillingness to work.
 - (d) Permanence of the family unit: The children are settled at
-  641 Samantha Ave with friends, activities, and community
+  [REDACTED_ADDR_2] with friends, activities, and community
   integration. USPS change of address records (federal) confirm
   Defendant and both children changed their address from Detroit
-  to 641 Samantha Ave, Lansing. The children have neighborhood
+  to [REDACTED_ADDR_2], Lansing. The children have neighborhood
   friends, participate in outdoor activities, and are known to
   and watched over by neighbors.
 - (f) Moral fitness: Plaintiff made material misrepresentations
@@ -243,7 +243,7 @@ WHEREFORE, Defendant/Counter-Plaintiff respectfully requests:
 
 A. Primary physical custody of the minor children, Sahana Saige
 Mitchell and Allanna Star Mitchell, with the children's primary
-residence at 641 Samantha Ave, Lansing, MI 48910.
+residence at [REDACTED_ADDR_2], [REDACTED_CITY].
 
 B. Sole legal custody with a consultation requirement: Defendant
 shall have final decision-making authority on all major decisions
@@ -284,8 +284,8 @@ Respectfully submitted,
 
 _________________________________
 DaSean Mitchell, Defendant/Counter-Plaintiff
-641 Samantha Ave
-Lansing, MI 48910
+[REDACTED_ADDR_2]
+[REDACTED_CITY]
 (313) 458-6982
 daseanmitchell1991@gmail.com
 

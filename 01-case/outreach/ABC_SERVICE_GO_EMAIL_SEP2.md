@@ -1,7 +1,7 @@
 # ABC Process Service — GO Email (September 2, 2026)
 
 **To:** abc@abcprocessservice.com
-**From:** Kevin Mok (mokkevin@msu.edu)
+**From:** Kevin Mok (eco.primal@pm.me)
 **Subject:** Payment Auth Attached — Two Cases Ready for Service
 
 ---
@@ -90,10 +90,10 @@ for each defendant.
 ## RETURN ALL PROOFS OF SERVICE TO:
 
 Kevin Mok
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 **File proofs with:**
 Ingham County Circuit Court Clerk

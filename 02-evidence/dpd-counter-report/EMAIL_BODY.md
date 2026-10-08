@@ -19,7 +19,7 @@
 ---
 
 **TO:** whitel154@detroitmi.gov; whiter637@detroitmi.gov
-**FROM:** mokkevin@msu.edu
+**FROM:** eco.primal@pm.me
 **SUBJECT:** Response to PPO Notification — Kevin Mok / Formal
 Counter-Report with Video Evidence — Assault & Custodial
 Interference, September 2, 2026
@@ -271,14 +271,14 @@ physical confrontation.
    Cornerstone Blvd (report number from that response
    unknown — requesting it be located).
 
-I am available at (586) 453-7233 or mokkevin@msu.edu at any
+I am available at [REDACTED_PHONE] or eco.primal@pm.me at any
 time, including today and tomorrow. DaSean Mitchell is also
 available to provide his statement.
 
 Respectfully,
 
 Kevin Mok
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me

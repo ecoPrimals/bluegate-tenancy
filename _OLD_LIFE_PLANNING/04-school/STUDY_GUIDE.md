@@ -3,7 +3,7 @@
 **Status**: In class at DSDT (started ~Sep 2026)
 **Course**: CompTIA certification track (confirm which cert is current)
 **School Lab**: Hack The Box Enterprise (Academy modules, Dedicated Labs, Pwnbox)
-**Home Station**: Swiftgate (dedicated computer at 641 Samantha)
+**Home Station**: Swiftgate (dedicated computer at [REDACTED_ADDR_2])
 **Mentor**: Kevin Mok (hardware, networking, mesh lab)
 
 ---
@@ -408,8 +408,8 @@ These come up on EVERY CompTIA exam. DaSean needs these cold.
 | Name | Device | Location | Role |
 |------|--------|----------|------|
 | **Southgate** | Kevin's work machines | Kevin's basement | Development, AI, EcoPrimals |
-| **Bluegate** | Kid-friendly space | 641 Samantha (upstairs) | Family, homework |
-| **Swiftgate** | DaSean's study computer | 641 Samantha (dedicated) | DSDT coursework, HTB, study |
+| **Bluegate** | Kid-friendly space | [REDACTED_ADDR_2] (upstairs) | Family, homework |
+| **Swiftgate** | DaSean's study computer | [REDACTED_ADDR_2] (dedicated) | DSDT coursework, HTB, study |
 | **Tasknode** | Intel NUC, 16GB DDR3, 250GB SSD | Wherever it's plugged in | Ephemeral lab — hacklab, SIEM, scanner, experiments. See `TASKNODE_SETUP.md` |
 
 ---

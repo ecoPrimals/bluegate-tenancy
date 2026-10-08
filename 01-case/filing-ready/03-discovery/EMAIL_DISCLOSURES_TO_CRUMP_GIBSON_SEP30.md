@@ -4,11 +4,11 @@
 
 ---
 
-**FROM:** mokkevin@msu.edu
+**FROM:** eco.primal@pm.me
 **TO:** jehan@gllegalgroup.com; admin@gllegalgroup.com
 **CC:** smith.shayla2013@yahoo.com; oneomega1970@gmail.com;
        oneomega1993@gmail.com; smithsimone27@yahoo.com
-**BCC:** mokkevin@msu.edu
+**BCC:** eco.primal@pm.me
 
 **Subject:** RE: Case Nos. 2026-4301-CZ and 2026-4349-CZ —
 Initial Disclosures (MCR 2.302(A))
@@ -59,7 +59,7 @@ Respectfully,
 
 Kevin Mok
 Plaintiff, Pro Se
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me

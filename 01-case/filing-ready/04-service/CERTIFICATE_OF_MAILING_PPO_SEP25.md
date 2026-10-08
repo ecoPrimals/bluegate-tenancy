@@ -103,10 +103,10 @@ I certify that the above is a true and accurate record of all service attempts a
 
 _________________________________
 Kevin Mok
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: September ___, 2026
 

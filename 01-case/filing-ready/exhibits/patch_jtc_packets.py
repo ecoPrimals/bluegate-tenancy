@@ -160,8 +160,8 @@ BAR_COMPLAINT = """<div class="page-break"></div>
 <p style="text-align:center;">Attorney Grievance Commission / Michigan Attorney Discipline Board</p>
 
 <p><strong>From:</strong> Kevin Mok<br>
-4422 Southgate Ave, Lansing, MI 48910<br>
-(586) 453-7233 | mokkevin@msu.edu</p>
+[REDACTED_ADDR_1], Lansing, MI 48910<br>
+[REDACTED_PHONE] | eco.primal@pm.me</p>
 
 <p><strong>To:</strong> Attorney Grievance Commission<br>
 755 W. Big Beaver Rd., Suite 2100, Troy, MI 48084</p>

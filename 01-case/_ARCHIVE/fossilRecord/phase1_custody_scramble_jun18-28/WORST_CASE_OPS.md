@@ -170,7 +170,7 @@ is no confirmed pickup to cancel. Kevin controls the next message.
 
 ---
 
-## Phase 3B: If Shayla Shows Up Unannounced at 641 Samantha
+## Phase 3B: If Shayla Shows Up Unannounced at [REDACTED_ADDR_2]
 
 **ASSUME THIS WILL HAPPEN.** She has the address from her own
 filing. She may show up any day — Monday, before Monday, after
@@ -249,7 +249,7 @@ without a hearing. Police know this.
 5. If things get heated, Kevin can say: "Hey, the kids are
    watching. Why don't we step outside and talk?"
 
-### Physical Security — 641 Samantha
+### Physical Security — [REDACTED_ADDR_2]
 
 - Kevin's property. He controls access
 - Front door stays locked when not actively in use
@@ -318,7 +318,7 @@ Coleman A. Young Municipal Center
 - Notice of Hearing (3 copies)
 - Fee Waiver Request (if applicable)
 - DaSean's photo ID
-- Lease copy (641 Samantha — as exhibit)
+- Lease copy ([REDACTED_ADDR_2] — as exhibit)
 - One-page case summary (for the clerk's reference)
 - Cash/money order for filing fees (if fee waiver denied)
 - Photos of Shayla's message proposing "until the 12th" (printed)

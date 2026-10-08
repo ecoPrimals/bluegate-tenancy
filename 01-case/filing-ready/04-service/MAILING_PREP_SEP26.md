@@ -8,7 +8,7 @@
 
 ```
 Kevin Mok
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
 detroit.primals.eco
 ```
@@ -187,7 +187,7 @@ RE: Public Record — MacDowell Preparatory Academy Board
 
 ```
                                           Kevin Mok
-                                          4422 Southgate Ave
+                                          [REDACTED_ADDR_1]
                                           Lansing, MI 48910
                                           detroit.primals.eco
 
@@ -240,7 +240,7 @@ Pre-print Saturday morning. One sheet per set.
 ### Sheet 1: Return Address Labels (all envelopes)
 ```
 Kevin Mok
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
 detroit.primals.eco
 ```

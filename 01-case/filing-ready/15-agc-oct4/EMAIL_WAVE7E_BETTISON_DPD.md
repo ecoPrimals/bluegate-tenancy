@@ -1,4 +1,4 @@
-TO: [Board of Police Commissioners — detroitpolicecommission@detroitmi.gov or appropriate]
+TO: bopc@detroitmi.gov
 CC: admin@gllegalgroup.com, hello@clutchjustice.com, [elrick]
 SUBJECT: Citizen Concern — DPD Response to False Attorney Claims and Retaliatory Reports
 
@@ -86,5 +86,5 @@ court filings, and campaign finance records.
 
 Kevin Mok
 eco.primal@pm.me
-(586) 453-7233
+[REDACTED_PHONE]
 https://detroit.primals.eco

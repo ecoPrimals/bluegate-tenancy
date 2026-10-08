@@ -773,7 +773,7 @@ body, investigative institution, and academic resource relevant
 to the Banks investigation is within driving distance of his
 front door.
 
-### Walking/biking distance from 641 Samantha Ave
+### Walking/biking distance from [REDACTED_ADDR_2]
 
 | Institution | Address | Distance | What Kevin can do there |
 |-------------|---------|----------|----------------------|

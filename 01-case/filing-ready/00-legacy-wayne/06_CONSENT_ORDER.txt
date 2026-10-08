@@ -33,7 +33,7 @@ making such decisions.
 
 2. PHYSICAL CUSTODY: Defendant/Counter-Plaintiff DaSean Mitchell
 shall have primary physical custody of the minor children. The
-children's primary residence shall be 641 Samantha Ave, Lansing,
+children's primary residence shall be [REDACTED_ADDR_2], Lansing,
 MI 48910. The children's secondary residence shall be 3409
 Cornerstone Blvd, Detroit, MI 48201 (paternal grandmother,
 Deanna Mitchell).
@@ -43,7 +43,7 @@ PARENTING TIME
 3. REGULAR SCHEDULE: Plaintiff Shayla Smith shall have parenting
 time on an alternating-week basis, beginning on _____________.
 Exchanges shall occur on Sundays at 5:00 PM. Plaintiff shall
-pick up the children at 641 Samantha Ave, Lansing, MI 48910 or
+pick up the children at [REDACTED_ADDR_2], Lansing, MI 48910 or
 at 3409 Cornerstone Blvd, Detroit, MI 48201 as coordinated with
 Defendant. Defendant shall have the children ready for pickup at
 the designated time.

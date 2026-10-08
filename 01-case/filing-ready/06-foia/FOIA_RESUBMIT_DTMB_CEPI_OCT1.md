@@ -5,7 +5,7 @@
 
 ---
 
-**FROM:** mokkevin@msu.edu
+**FROM:** eco.primal@pm.me
 **TO:** DTMB@michigan.gov
 **SUBJECT:** Resubmission — FOIA Request: MacDowell Preparatory Academy & Purpose Charter Academy Academic Data (Original: Sep 25, 2026)
 
@@ -26,10 +26,10 @@ information.
 **Requesting Person:**
 
 Kevin Mok
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ---
 
@@ -84,10 +84,10 @@ business days as required by statute.
 Respectfully,
 
 Kevin Mok
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ## END OF EMAIL — DO NOT COPY BELOW THIS LINE
 

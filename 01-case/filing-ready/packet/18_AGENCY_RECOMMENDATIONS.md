@@ -153,7 +153,7 @@ this reaches the level of formal investigation that triggers accountability.
 | **Pre-Nov 3** | Election Impact Brief — What voters need to know about Miller + A. Sabree | MI AG, JTC, FBI |
 
 **My contact for supplements:**
-Kevin Mok | (586) 453-7233 | mokkevin@msu.edu
+Kevin Mok | [REDACTED_PHONE] | eco.primal@pm.me
 Forgejo Public Record: git.primals.eco/publicRecord/detroit (tamper-evident, cryptographically timestamped)
 
 ---

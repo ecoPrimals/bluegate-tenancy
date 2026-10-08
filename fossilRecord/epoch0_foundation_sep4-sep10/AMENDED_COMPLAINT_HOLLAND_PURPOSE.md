@@ -60,10 +60,10 @@ Respectfully submitted,
 
 _________________________________  
 **Kevin Mok**, Plaintiff Pro Se  
-4422 Southgate Ave  
-Lansing, MI 48910  
-(586) 453-7233  
-mokkevin@msu.edu
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]  
+[REDACTED_PHONE]  
+eco.primal@pm.me
 
 **Date:** September 2, 2026
 
@@ -116,7 +116,7 @@ Plaintiff Kevin Mok, appearing pro se, files this First Amended Complaint agains
 
 ### PARTIES
 
-**1.** Plaintiff Kevin Mok is an adult resident of Ingham County, Michigan, residing at 4422 Southgate Ave, Lansing, MI 48910. Plaintiff holds a Master of Science in Data Science and a Bachelor of Science in Microbiology from Michigan State University. He served as a U.S. Army Infantryman and intelligence analyst. He has professional experience as a Research Fellow at Sandia National Laboratories. Plaintiff is the owner of the property at 641 Samantha Ave, Lansing, MI 48910, where his close friend DaSean Mitchell resides with his minor children during parenting time.
+**1.** Plaintiff Kevin Mok is an adult resident of Ingham County, Michigan, residing at [REDACTED_ADDR_1], [REDACTED_CITY]. Plaintiff holds a Master of Science in Data Science and a Bachelor of Science in Microbiology from Michigan State University. He served as a U.S. Army Infantryman and intelligence analyst. He has professional experience as a Research Fellow at Sandia National Laboratories. Plaintiff is the owner of the property at [REDACTED_ADDR_2], [REDACTED_CITY], where his close friend DaSean Mitchell resides with his minor children during parenting time.
 
 **2.** Defendant Brian Roderick Banks (DOB: November 15, 1976) is an adult resident of Wayne County, Michigan, residing at 1968 Severn Road, Grosse Pointe Woods, MI 48236. Banks is the founder of Purpose Charter Academy, the Superintendent and Chief Academic Officer of MacDowell Preparatory Academy, and the Managing Member of The Purpose Group Michigan LLC. Banks introduces himself as "Dr. Banks" based on a Ph.D. from Walden University, an online for-profit institution, and holds a J.D. from Michigan State University College of Law. Banks has never been admitted to the Michigan Bar. Banks has never held a license to practice law in any jurisdiction. In 2017, Banks pled guilty to eight (8) felony counts of fraud in Wayne County Circuit Court arising from an indictment by the Michigan Attorney General. Banks holds a Michigan School Administrator Certificate issued August 7, 2023, which carries a special condition prohibiting him from handling cash — a restriction he is currently violating by exercising financial control over approximately $7–8 million in annual public school funds across two charter schools and a management company. Banks is President and registered agent of Defendant Purpose Foundation.
 
@@ -474,10 +474,10 @@ I, Kevin Mok, state under penalty of perjury that the facts stated in this First
 
 _________________________________  
 **Kevin Mok**, Plaintiff  
-4422 Southgate Ave  
-Lansing, MI 48910  
-(586) 453-7233  
-mokkevin@msu.edu
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]  
+[REDACTED_PHONE]  
+eco.primal@pm.me
 
 **Date:** September 2, 2026
 

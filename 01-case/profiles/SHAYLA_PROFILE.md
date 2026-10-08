@@ -210,7 +210,7 @@ Shayla is a registered MLO at the same institution (NMLS#2649162).
 | **Leon A. Smith** | Father | **USPS Mail Carrier (mailman)** — federal employee, $45-65K est. | Property owner at Dresden. Income unreported to MDHHS. **Previous LinkedIn showed W Industries (welder) — INCORRECT per DaSean. Leon is and has been a mailman.** | DaSean statement (Aug 20); property records |
 | **Marquita L. Smith** | Mother | Unknown | Property owner at Dresden. Tagged Shayla on FB Feb 2025. Son: Tae Reed | Facebook; property records |
 | **Simone Smith** | Sister | Unknown | Lives at Dresden with Amir + Journi. Served DaSean on Father's Day. Communication intermediary | Filing; Kevin witness |
-| **Amir** | Nephew (Simone's son) | N/A (child) | Has visited 641 Samantha. DaSean parented him (phone incident → Shayla reframed as "sexually derogatory") | Kevin witness; DaSean statement |
+| **Amir** | Nephew (Simone's son) | N/A (child) | Has visited [REDACTED_ADDR_2]. DaSean parented him (phone incident → Shayla reframed as "sexually derogatory") | Kevin witness; DaSean statement |
 | **Journi** | Niece (Simone's daughter) | N/A (child, ~2 yrs) | 2nd birthday Jul 5, 2026. DaSean attended | Kevin witness |
 | **Robert Hill** | Unknown | Unknown | Appears at Dresden Dec 2025. Relationship unconfirmed | Property report |
 | **Tae Reed** | Brother (Marquita's son) | Unknown | Tagged on Marquita's FB. At "Boots on the Ground" with Shayla Feb 2025 | Facebook |
@@ -220,7 +220,7 @@ Shayla is a registered MLO at the same institution (NMLS#2649162).
 
 **Household count at Dresden**: Minimum 6 adults + children in a
 3-bedroom, 1-bathroom house. Shayla herself calls it "temporary" (Doc 1).
-Girls would not have dedicated beds or space. Compare: 641 Samantha has
+Girls would not have dedicated beds or space. Compare: [REDACTED_ADDR_2] has
 their own room.
 
 ---

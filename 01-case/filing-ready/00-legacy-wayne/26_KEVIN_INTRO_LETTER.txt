@@ -7,7 +7,7 @@ TO:     The Smith Household
         Detroit, MI 48205
 
 FROM:   Kevin Mok
-        4422 Southgate Dr
+        [REDACTED_ADDR_1] Dr
         Lansing, MI 48910
 
 DATE:   ________________, 2026
@@ -39,7 +39,7 @@ DATE:   ________________, 2026
     2024 — Sahana and Allanna were flower girls.
 
     Heather Hannon — my partner — was a witness at one of the
-    ceremonies. She owns the house at 641 Samantha Ave in
+    ceremonies. She owns the house at [REDACTED_ADDR_2] in
     Lansing where DaSean and the girls live during his
     parenting time. Shayla has been to that house. She
     visited in 2025 when we bought it. The family spent
@@ -556,7 +556,7 @@ DATE:   ________________, 2026
     produces them while I drink my coffee. It runs while
     I sleep. It runs while I work on science. It runs
     while I play with your granddaughters in the yard at
-    641 Samantha.
+    [REDACTED_ADDR_2].
 
     I am not a lawyer who bills by the hour and moves on
     to the next client. I am a scientist who built a
@@ -590,10 +590,10 @@ DATE:   ________________, 2026
 
     ____________________________________
     Kevin Mok
-    4422 Southgate Dr
+    [REDACTED_ADDR_1] Dr
     Lansing, MI 48910
-    (586) 453-7233
-    mokkevin@msu.edu
+    [REDACTED_PHONE]
+    eco.primal@pm.me
 
     Date: _______________
 

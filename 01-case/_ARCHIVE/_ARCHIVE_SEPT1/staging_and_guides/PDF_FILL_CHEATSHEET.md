@@ -19,27 +19,27 @@ each field. Print 1 copy. DaSean signs in blue ink.
 
 Child 1:
 - Name: Sahana Saige Mitchell - DOB: 05/07/2017
-- Present address: 641 Samantha Ave, Lansing, MI 48910
+- Present address: [REDACTED_ADDR_2], [REDACTED_CITY]
 
 Child 2:
 - Name: Allanna Star Mitchell - DOB: 01/14/2019
-- Present address: 641 Samantha Ave, Lansing, MI 48910
+- Present address: [REDACTED_ADDR_2], [REDACTED_CITY]
 
 **Section 2 — Where children lived last 5 years:**
 
 Sahana Saige Mitchell:
-- June 13, 2026 to present: 641 Samantha Ave, Lansing, MI 48910 (with Defendant)
+- June 13, 2026 to present: [REDACTED_ADDR_2], [REDACTED_CITY] (with Defendant)
 - Feb 2026 to June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201 (with Defendant, paternal grandmother's residence)
 - 2020 to Feb 2026: 37055 Bradford Rd Apt 214, Sterling Heights, MI (with both parents)
 
 Allanna Star Mitchell:
-- June 13, 2026 to present: 641 Samantha Ave, Lansing, MI 48910 (with Defendant)
+- June 13, 2026 to present: [REDACTED_ADDR_2], [REDACTED_CITY] (with Defendant)
 - Feb 2026 to June 2026: 3409 Cornerstone Blvd, Detroit, MI 48201 (with Defendant, paternal grandmother's residence)
 - 2020 to Feb 2026: 37055 Bradford Rd Apt 214, Sterling Heights, MI (with both parents)
 
 **Section 3 — Custodians last 5 years:**
 
-- DaSean Mitchell (Father/Defendant) — 641 Samantha Ave, Lansing, MI 48910
+- DaSean Mitchell (Father/Defendant) — [REDACTED_ADDR_2], [REDACTED_CITY]
 - Shayla Smith (Mother/Plaintiff) — 17370 Dresden, Detroit, MI 48205
 - Deanna Mitchell (paternal grandmother / biological mother) — 3409 Cornerstone Blvd, Detroit, MI 48201
 
@@ -85,8 +85,8 @@ Leave unchecked.
 | 2. Other names | Leo |
 | 3. Date of birth | 08/08/1991 |
 | 4. Social security number | **FILL BY HAND IN BLUE INK** |
-| 5. Driver's license | M 324 135 169 620 — **FILL BY HAND IN BLUE INK** (Chauffeur's License, issued 04/23/2025, exp 08/08/2029. NOTE: Address on license is still Bradford — update to 641 Samantha before court date) |
-| 6. Mailing/residence | 641 Samantha Ave, Lansing, MI 48910 |
+| 5. Driver's license | M 324 135 169 620 — **FILL BY HAND IN BLUE INK** (Chauffeur's License, issued 04/23/2025, exp 08/08/2029. NOTE: Address on license is still Bradford — update to [REDACTED_ADDR_2] before court date) |
+| 6. Mailing/residence | [REDACTED_ADDR_2], [REDACTED_CITY] |
 | 7. Email | daseanmitchell1991@gmail.com |
 | 8. Eye color | Brown |
 | 9. Hair color | Brown |
@@ -144,7 +144,7 @@ Leave unchecked.
 | 47b. Birth date | 05/07/2017 | 01/14/2019 |
 | 47c. Age | 9 | 7 |
 | 47d. SSN | In sole possession of Plaintiff | Same |
-| 47e. Address | 641 Samantha Ave, Lansing, MI 48910 | Same |
+| 47e. Address | [REDACTED_ADDR_2], [REDACTED_CITY] | Same |
 
 **Field 48 — Other minor children:**
 NONE.
@@ -166,7 +166,7 @@ DaSean signs and dates. This is under penalty of perjury.
 ## DHS-1201D — APPLICATION FOR IV-D CHILD SUPPORT SERVICES
 
 **Applicant:** DaSean Eddie Mitchell
-**Address:** 641 Samantha Ave, Lansing, MI 48910
+**Address:** [REDACTED_ADDR_2], [REDACTED_CITY]
 **Phone:** (313) 458-6982
 **SSN:** FILL BY HAND IN BLUE INK
 
@@ -244,7 +244,7 @@ DaSean signs under oath. No notary needed (FOC 23 = perjury, not notarized).
 
 ### Updated MC 416 (UCCJEA) — What Changed
 
-Children at 641 Samantha for ~2 months (Jun 13 onward).
+Children at [REDACTED_ADDR_2] for ~2 months (Jun 13 onward).
 Update Section 2 address history. Add: Lansing School District enrollment (once enrolled).
 Must be NOTARIZED. DaSean needs a notary.
 

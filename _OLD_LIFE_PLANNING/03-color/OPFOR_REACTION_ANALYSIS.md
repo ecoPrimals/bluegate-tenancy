@@ -405,7 +405,7 @@ Banks has **three options**, and none are good:
 
 ### The Asymmetry
 
-Kevin Mok's name is on **every piece of paper** Banks is holding. Every complaint, every exhibit, every letter to every agency. "Kevin Mok, 4422 Southgate Ave, Lansing, MI 48910, (586) 453-7233, mokkevin@msu.edu." Full identity, full contact, zero hiding.
+Kevin Mok's name is on **every piece of paper** Banks is holding. Every complaint, every exhibit, every letter to every agency. "Kevin Mok, [REDACTED_ADDR_1], [REDACTED_CITY], [REDACTED_PHONE], eco.primal@pm.me." Full identity, full contact, zero hiding.
 
 But `primals.eco` — the 3.5-million-line project, the 175+ reproduced papers, the 20,695 validation checks, the 952 GPU compute shaders — **Kevin Mok's name doesn't appear on it.**
 

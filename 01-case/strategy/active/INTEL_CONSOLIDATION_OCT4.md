@@ -336,7 +336,7 @@ Sincerely,
 Kevin Mok
 [Address]
 eco.primal@pm.me
-(586) 453-7233
+[REDACTED_PHONE]
 ```
 
 For federal FOIAs, substitute 5 U.S.C. § 552 and 20 business day response.

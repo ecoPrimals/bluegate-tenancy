@@ -10,7 +10,7 @@ environments. This is preparation material for attorney review, not a filing.
 attended a charter school in Warren, MI. Bio mom has returned to her parents'
 house at 17370 Dresden St, Detroit 48205, and is switching the girls to a
 local school (zone: Brenda Scott Academy, GS 3/10). DaSean is establishing
-independent housing at 641 Samantha Ave, Lansing MI 48910 (~90 miles from
+independent housing at [REDACTED_ADDR_2], [REDACTED_CITY] (~90 miles from
 Detroit), zone: Cavanaugh STEAM Elementary (GS 6/10).
 
 ---
@@ -23,7 +23,7 @@ An attorney will decide what is relevant and how to present it.
 
 ---
 
-## Father's Proposed Residence — 641 Samantha Ave, Lansing MI 48910
+## Father's Proposed Residence — [REDACTED_ADDR_2], [REDACTED_CITY]
 
 | Category | Detail |
 |----------|--------|
@@ -32,7 +32,7 @@ An attorney will decide what is relevant and how to present it.
 | **Lease** | Formal residential lease, phased terms (see `../03-housing/LEASE_641_SAMANTHA.md`) |
 | **Occupants** | DaSean Mitchell + children during parenting time |
 | **Children's space** | Dedicated bedroom with beds and storage |
-| **Adjacent support** | Kevin Mok & Heather Hannon at 4422 Southgate (next door) |
+| **Adjacent support** | Kevin Mok & Heather Hannon at [REDACTED_ADDR_1] (next door) |
 | **Relationship** | Long-standing friendship (Army) |
 | **Yard** | Private yard |
 | **Neighborhood** | Old Everett, South Lansing |
@@ -45,7 +45,7 @@ An attorney will decide what is relevant and how to present it.
 |--------|---------|--------|----------|--------|-------|
 | **Cavanaugh STEAM Elementary** | 300 W Cavanaugh Rd | **PK–4** | **0.4 mi (walkable)** | **GS 6/10, MSS 8.6/10 (#124 in MI)** | STEAM focus, Gifted & Talented, 15:1 ratio, 271 students. **Both girls fit (2nd & 4th grade).** Student progress 8.9/10 (Excellent). |
 
-### K–12 Pathway from 641 Samantha
+### K–12 Pathway from [REDACTED_ADDR_2]
 
 | Level | School | Grades | Distance | Notes |
 |-------|--------|--------|----------|-------|
@@ -71,7 +71,7 @@ available for Lewton, Post Oak, and Wexford regardless of neighborhood.
 
 ### Old Everett Neighborhood Profile
 
-641 Samantha and 4422 Southgate are in the **Old Everett** neighborhood of
+[REDACTED_ADDR_2] and [REDACTED_ADDR_1] are in the **Old Everett** neighborhood of
 South Lansing — bounded by Greenlawn Ave (north), MLK Jr. Blvd/Washington Ave
 (west), Jolly Rd (south), and Sycamore Creek (east). Approximately 4,361
 households, ~18,834 residents.
@@ -112,7 +112,7 @@ walkable daily-life amenities — not special trips.
 
 ### Community Integration Contrast
 
-| | Old Everett (641 Samantha) | 17370 Dresden, Detroit 48205 |
+| | Old Everett ([REDACTED_ADDR_2]) | 17370 Dresden, Detroit 48205 |
 |---|---------------------------|-------------------------------------|
 | **Children outside** | Kids playing outside daily in the neighborhood | Girls did not know the children across the way (per DaSean's report) |
 | **Neighbor relationships** | Established — Kevin & Heather next door, active neighborhood | 62-unit complex, no reported community ties |
@@ -180,13 +180,13 @@ different commute — even though both are in metro Detroit.
 
 ---
 
-## Support Network at 641 Samantha — Adjacent Household
+## Support Network at [REDACTED_ADDR_2] — Adjacent Household
 
-The property at 641 Samantha is adjacent to 4422 Southgate, occupied by
+The property at [REDACTED_ADDR_2] is adjacent to [REDACTED_ADDR_1], occupied by
 Kevin Mok and Heather Hannon. This is not a landlord-only relationship — it is
 a long-standing Army friendship with direct educational and childcare capacity.
 
-### Kevin Mok (4422 Southgate — next door)
+### Kevin Mok ([REDACTED_ADDR_1] — next door)
 
 | Category | Detail |
 |----------|--------|
@@ -198,20 +198,20 @@ a long-standing Army friendship with direct educational and childcare capacity.
 | **Technical background** | Computational biology, sovereign computing infrastructure |
 | **Willingness to testify** | Has stated willingness to appear before the court on DaSean's behalf |
 
-### Heather Hannon (4422 Southgate — next door, owner of 641 Samantha)
+### Heather Hannon ([REDACTED_ADDR_1] — next door, owner of [REDACTED_ADDR_2])
 
 | Category | Detail |
 |----------|--------|
 | **Relationship** | Landlord, neighbor, Shayla's wedding witness (Hawaii). Kevin & Heather married April 28, 2024 at Hawk Island — DaSean and Shayla attended; **Sahana and Allanna were flower girls.** |
 | **Military service** | **US Navy veteran** |
 | **Employment** | **Tenant Resource Center of Mid-Michigan** — professional housing stability organization |
-| **Professional relevance** | Heather works in tenant services professionally. The lease at 641 Samantha was prepared by someone whose career is housing stability — not a casual favor from a friend. |
+| **Professional relevance** | Heather works in tenant services professionally. The lease at [REDACTED_ADDR_2] was prepared by someone whose career is housing stability — not a casual favor from a friend. |
 | **Schedule** | Full flexibility — can adjust hours around children's needs |
 | **Childcare note** | Can bring children to her workplace when needed |
 
-### Critical Context: 641 Samantha Was Offered to BOTH Parents
+### Critical Context: [REDACTED_ADDR_2] Was Offered to BOTH Parents
 
-**641 Samantha was offered to DaSean and Shayla as a couple before the
+**[REDACTED_ADDR_2] was offered to DaSean and Shayla as a couple before the
 separation.** Kevin and Heather extended the offer of the property when
 it was clear the family needed stable housing.
 
@@ -222,7 +222,7 @@ After the relationship broke down:
 - Shayla declined every time.
 - DaSean accepted.
 - **During the June pickup in Detroit** (the day before Shayla filed),
-  Kevin told Shayla's sister Simone directly that 641 Samantha was a
+  Kevin told Shayla's sister Simone directly that [REDACTED_ADDR_2] was a
   safe spot for any of the kids. He offered to **put it on paper that
   the space was for the girls over the summer** — Shayla and Simone
   could visit whenever, even overnight. DaSean would make himself
@@ -264,7 +264,7 @@ dependency exists regardless of which city the children are in.
 
 ## Enrichment Resources — Lansing Area
 
-These are verified, currently operating programs accessible from 641 Samantha.
+These are verified, currently operating programs accessible from [REDACTED_ADDR_2].
 They document that the children's educational and extracurricular needs can be
 met or exceeded in Lansing without a school change.
 
@@ -303,7 +303,7 @@ have access to in Lansing — enrichment that supports their development without
 requiring a 90-mile relocation and school disruption.
 
 The argument is not that Lansing schools are better than Detroit schools.
-The argument is that the *total environment* at 641 Samantha — a mathematician
+The argument is that the *total environment* at [REDACTED_ADDR_2] — a mathematician
 next door who can tutor, a biologist who can run real experiments, flexible
 after-school care from three adults across two households, plus a deep bench
 of community programs — provides educational enrichment that a school building
@@ -387,8 +387,8 @@ Texts and messages are best. This pattern is attorney material.
 | Route | Distance | Drive Time |
 |-------|----------|------------|
 | **Warren (charter school) → Cornerstone Estates (Detroit)** | ~18–19 mi | ~20–30 min |
-| **641 Samantha (Lansing) → Cornerstone Estates (Detroit)** | ~85–90 mi | ~1.5 hours |
-| **641 Samantha (Lansing) → Warren (charter school)** | ~90 mi | ~1.5 hours |
+| **[REDACTED_ADDR_2] (Lansing) → Cornerstone Estates (Detroit)** | ~85–90 mi | ~1.5 hours |
+| **[REDACTED_ADDR_2] (Lansing) → Warren (charter school)** | ~90 mi | ~1.5 hours |
 
 **Two disruptions are happening simultaneously:**
 
@@ -509,9 +509,9 @@ File nothing without counsel.
 
 ## Factual Contrast Summary
 
-| Factor | 641 Samantha Ave, Lansing (Father) | 17370 Dresden St, Detroit (Mother) |
+| Factor | [REDACTED_ADDR_2], Lansing (Father) | 17370 Dresden St, Detroit (Mother) |
 |--------|----------------------|--------------------------|
-| **Housing type** | Single-family house (1 bed/1 bath, 641 Samantha) | Single-family bungalow (3 bed/1 bath, parents' house) |
+| **Housing type** | Single-family house (1 bed/1 bath, [REDACTED_ADDR_2]) | Single-family bungalow (3 bed/1 bath, parents' house) |
 | **Tenure** | Named on lease, sole tenant | Living with parents (Leon & Marquita Smith). Not on title. Returned after leaving 2023. |
 | **Occupants** | DaSean + children during parenting time | Potentially 6–7 people: grandparents (57, 55), aunt (~32), displaced nephew, Shayla, + 2 girls |
 | **Bathroom** | 1 (sole tenant + 2 children) | **1 bathroom for 6–7 people** |

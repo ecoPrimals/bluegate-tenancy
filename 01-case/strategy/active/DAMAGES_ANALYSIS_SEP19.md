@@ -103,7 +103,7 @@ deception support a high multiplier.
 
 | Asset | Purchase Value | Current Value | Depreciation During Disruption | Notes |
 |-------|---------------|---------------|-------------------------------|-------|
-| **Gate hardware** (12 gates) | Document from purchase records | Straight-line depreciation | Accelerated by non-use | List each gate: sporeGate, blueGate, etc. |
+| **Gate hardware** (12 gates) | Document from purchase records | Straight-line depreciation | Accelerated by non-use | List each gate: origin, blueGate, etc. |
 | **GPU compute** (Titan V, RTX 4070, etc.) | Document | GPUs depreciate 30-40%/yr | Sitting idle = wasted compute life | |
 | **Networking** (CRS310, Omada, etc.) | Document | | | |
 | **TOTAL HARDWARE** | Need purchase records | | **Est. $5,000-15,000** | Conservative; depends on asset list |

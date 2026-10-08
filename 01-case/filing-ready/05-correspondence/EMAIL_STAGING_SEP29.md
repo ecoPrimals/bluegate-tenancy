@@ -19,7 +19,7 @@
 ## EMAIL 1 — TONIGHT (Sep 29, ~9-10 PM)
 ## Demand for Production to Banks + Reference Package
 
-**FROM:** mokkevin@msu.edu
+**FROM:** eco.primal@pm.me
 **TO:** bbanks@macdowellprep.com
 **CC:** smith.shayla2013@yahoo.com; oneomega1970@gmail.com; oneomega1993@gmail.com; smithsimone27@yahoo.com
 **SUBJECT:** Demand for Production of Evidence — Ingham County Case Nos.
@@ -72,8 +72,8 @@ Respectfully,
 
 Kevin Mok
 Plaintiff, Pro Se
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ---
 
@@ -87,7 +87,7 @@ mokkevin@msu.edu
 ## EMAIL 2 — TOMORROW 6:00 AM (Sep 30)
 ## PPO Hearing Notice + Supplement
 
-**FROM:** mokkevin@msu.edu
+**FROM:** eco.primal@pm.me
 **TO:** bbanks@macdowellprep.com
 **CC:** smith.shayla2013@yahoo.com; oneomega1970@gmail.com; oneomega1993@gmail.com; smithsimone27@yahoo.com
 **SUBJECT:** PPO Hearing — 30th Circuit Court, Ingham County — Mok v.
@@ -132,8 +132,8 @@ Respectfully,
 
 Kevin Mok
 Petitioner, Pro Se
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ---
 

@@ -111,7 +111,7 @@ that form the basis of this Complaint.
                     A. Plaintiff
 
     7. Plaintiff KEVIN MOK is an adult individual
-residing at 4422 Southgate Ave, Lansing, Michigan
+residing at [REDACTED_ADDR_1], Lansing, Michigan
 48910. Plaintiff is a veteran of the United States
 Army. Plaintiff is a party to pending litigation
 in this Court: Case No. 2026-4349-CZ (Kevin Mok
@@ -710,10 +710,10 @@ Respectfully submitted,
 
 ____________________________________
 Kevin Mok, Pro Se Plaintiff
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, Michigan 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Dated: _________________, 2026
 ```

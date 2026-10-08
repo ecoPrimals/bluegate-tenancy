@@ -44,7 +44,7 @@ Once granted (can be granted EX PARTE — same day, no hearing):
 ## CC 375 FILL GUIDE — DaSean v. Shayla (Domestic)
 
 **Page 1:**
-- Petitioner: DaSean Mitchell, 641 Samantha Ave, Lansing MI 48910, (313) 458-6982
+- Petitioner: DaSean Mitchell, [REDACTED_ADDR_2], [REDACTED_CITY], (313) 458-6982
 - Respondent: Shayla Smith, 17370 Dresden St, Detroit MI 48205
 - Relationship: ☑ "Have a child in common" — Sahana (DOB 8/18/2017), Allanna (DOB 1/11/2019)
 
@@ -67,7 +67,7 @@ On September 1, 2026, the school administrator (Banks) called me to threaten me,
 ## CC 376 FILL GUIDE — DaSean v. Leon (Non-Domestic Stalking)
 
 **Page 1:**
-- Petitioner: DaSean Mitchell, 641 Samantha Ave, Lansing MI 48910
+- Petitioner: DaSean Mitchell, [REDACTED_ADDR_2], [REDACTED_CITY]
 - Respondent: Leon A. Smith, 17370 Dresden St, Detroit MI 48205
 - Relationship: None (Respondent is the grandfather of Petitioner's children)
 
@@ -114,7 +114,7 @@ I am in fear that Respondent will return to my home. I am a Section 8 tenant and
 4. CC 376 — DaSean v. Simone (stalking)
 
 **ALL 4 PPOs list BOTH protected locations:**
-- 641 Samantha Ave, Lansing MI 48910 (DaSean's residence)
+- [REDACTED_ADDR_2], [REDACTED_CITY] (DaSean's residence)
 - 3409 Cornerstone Blvd, Detroit MI 48201 (assault location, children's
   grandmother's residence, where children visit)
 
@@ -160,7 +160,7 @@ Each PPO is a SEPARATE case number. If all are granted:
 
 If Shayla tries to communicate through Leon again → Leon violates his PPO.
 If Leon shows up at Cornerstone → arrested on the spot.
-If Shayla shows up at 641 Samantha (Lansing) → arrested.
+If Shayla shows up at [REDACTED_ADDR_2] (Lansing) → arrested.
 
 PPO violations are CRIMINAL. MCL 600.2950(23): up to 93 days jail and/or $500 fine for first offense. If the violation includes assault, it's a felony — up to 2 years.
 

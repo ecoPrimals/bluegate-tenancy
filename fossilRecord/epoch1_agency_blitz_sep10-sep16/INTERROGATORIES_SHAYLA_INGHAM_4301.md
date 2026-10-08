@@ -147,7 +147,7 @@ answer, so state and provide all information currently available.
         September 10, 2026;
     (b) First class mail from Kevin Mok in a coral-colored
         envelope;
-    (c) Email from Kevin Mok at mokkevin@msu.edu to
+    (c) Email from Kevin Mok at eco.primal@pm.me to
         smith.shayla2013@yahoo.com regarding PPO hearing notices;
     (d) Text messages from Kevin Mok regarding this lawsuit.
 
@@ -193,10 +193,10 @@ Respectfully submitted,
 
 ______________________________
 Kevin Mok, Plaintiff (Pro Se)
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: September 16, 2026
 

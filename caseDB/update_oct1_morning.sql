@@ -140,7 +140,7 @@ WHERE id = 'banks-brian';
 UPDATE entities SET notes = 'FOIA responded Sep 25. David Head coordinator. Second request Oct 1 (compliance verifications). Formal complaint filed Oct 1.'
 WHERE id = 'mde';
 
-UPDATE entities SET email = 'mokkevin@msu.edu', notes = 'Army veteran. Eagle Scout. Background: bioethics, genetics, computational biology. Pro se plaintiff + witness. Zero convictions, zero bankruptcies. Father: Dr. Charles Mok (board-certified surgeon).'
+UPDATE entities SET email = 'eco.primal@pm.me', notes = 'Army veteran. Eagle Scout. Background: bioethics, genetics, computational biology. Pro se plaintiff + witness. Zero convictions, zero bankruptcies. Father: Dr. Charles Mok (board-certified surgeon).'
 WHERE id = 'mok-kevin';
 
 UPDATE entities SET notes = 'MacDowell Board Chair (co-chair with Wells Stallworth). 36th District. Campaign paid Banks Strategy $383.82.'

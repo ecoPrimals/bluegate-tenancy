@@ -9,7 +9,7 @@ REPORTING PARTY
 =========================================================
 
 Name:       DaSean Mitchell
-Address:    641 Samantha Ave, Lansing, MI 48910
+Address:    [REDACTED_ADDR_2], [REDACTED_CITY]
 Phone:      [PHONE NUMBER]
 Relation:   Father of the minor children on the benefits case
 
@@ -249,8 +249,8 @@ it from me now or from a subpoena later.
 Respectfully submitted,
 
 DaSean Mitchell
-641 Samantha Ave
-Lansing, MI 48910
+[REDACTED_ADDR_2]
+[REDACTED_CITY]
 [PHONE NUMBER]
 Date: _______________
 

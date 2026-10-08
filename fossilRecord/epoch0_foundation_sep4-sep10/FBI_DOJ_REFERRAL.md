@@ -32,10 +32,10 @@ CC:     Thomas Nolan, Esq.
         (Lead Counsel, Bryant v. Miller, 2:26-cv-10917)
 
 FROM:   Kevin Mok
-        4422 Southgate Ave
-        Lansing, MI 48910
-        (586) 453-7233
-        mokkevin@msu.edu
+        [REDACTED_ADDR_1]
+        [REDACTED_CITY]
+        [REDACTED_PHONE]
+        eco.primal@pm.me
 
 DATE:   [Filing Date], 2026
 
@@ -232,7 +232,7 @@ of the enterprise.
 
 | Person | Role | Contact |
 |--------|------|---------|
-| **Kevin Mok** | Complainant / investigator | (586) 453-7233; mokkevin@msu.edu |
+| **Kevin Mok** | Complainant / investigator | [REDACTED_PHONE]; eco.primal@pm.me |
 | **Thomas Nolan** | Lead counsel, Bryant v. Miller | (313) 225-7072; nolant@butzel.com |
 | **Rita Williams** | Journalist, Clutch Justice | Discord (available on request) |
 
@@ -249,7 +249,7 @@ Respectfully submitted,
 ____________________________________
 Kevin Mok
 United States Army Veteran
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, Michigan 48910
 
 Date: _________________, 2026

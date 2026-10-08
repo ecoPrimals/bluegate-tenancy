@@ -1,5 +1,5 @@
 # FOIA EMAILS — Ready to Send September 21, 2026
-## Copy-paste each email body. Send from mokkevin@msu.edu.
+## Copy-paste each email body. Send from eco.primal@pm.me.
 ## TRIPLE DELIVERY: Email + Online Portal + Print/Mail tomorrow
 
 ---
@@ -8,7 +8,7 @@
 
 **To:** foia.request@detroitk12.org
 **CC:** cash.caldwell@detroitk12.org (FOIA Coordinator direct)
-**BCC:** mokkevin@msu.edu, mlelrick@freepress.com, hello@clutchjustice.com
+**BCC:** eco.primal@pm.me, mlelrick@freepress.com, hello@clutchjustice.com
 **Subject:** FOIA Request — Brian Banks / MacDowell Preparatory Academy / Purpose Charter Academy
 **Portal:** https://www.detroitk12.org/services-and-supports/services/foia (also submit here)
 **Fax alt:** (313) 873-4564
@@ -32,21 +32,21 @@ I request a fee waiver under MCL 15.234(1) because this request serves the publi
 
 If any records are exempt from disclosure, please provide a detailed written explanation of the exemption claimed for each withheld record, as required by MCL 15.235(5).
 
-If you have questions, please contact me at mokkevin@msu.edu or (586) 453-7233.
+If you have questions, please contact me at eco.primal@pm.me or [REDACTED_PHONE].
 
 Thank you for your prompt attention. I expect a response within five business days as required by statute.
 
 Respectfully,
 Kevin Mok
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ---
 
 ## EMAIL 2: Michigan Attorney General
 
 **To:** miag@michigan.gov
-**BCC:** mokkevin@msu.edu, mlelrick@freepress.com, hello@clutchjustice.com
+**BCC:** eco.primal@pm.me, mlelrick@freepress.com, hello@clutchjustice.com
 **Subject:** FOIA Request — Campaign Finance Referrals / Banks Charitable Registrations / UPL
 **Portal:** https://www.michigan.gov/ag/contact/foia (also submit here)
 
@@ -68,15 +68,15 @@ Thank you for your prompt attention. I expect a response within five business da
 
 Respectfully,
 Kevin Mok
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ---
 
 ## EMAIL 3: Michigan Department of Education
 
 **To:** MDE-FOIA@michigan.gov
-**BCC:** mokkevin@msu.edu, mlelrick@freepress.com, hello@clutchjustice.com
+**BCC:** eco.primal@pm.me, mlelrick@freepress.com, hello@clutchjustice.com
 **Subject:** FOIA Request — Brian Banks Administrator Certification #AD0000048782 / MacDowell / PCA
 **Portal:** https://www.michigan.gov/mde/about/foia (also submit here)
 
@@ -98,15 +98,15 @@ Thank you for your prompt attention. I expect a response within five business da
 
 Respectfully,
 Kevin Mok
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ---
 
 ## EMAIL 4: DOE Office of Inspector General (Federal FOIA)
 
 **To:** oig.foia@ed.gov
-**BCC:** mokkevin@msu.edu, mlelrick@freepress.com, hello@clutchjustice.com
+**BCC:** eco.primal@pm.me, mlelrick@freepress.com, hello@clutchjustice.com
 **Subject:** FOIA Request — Brian Banks / MacDowell Preparatory Academy / Purpose Charter Academy / The Purpose Group LLC
 **Portal:** https://www2.ed.gov/policy/gen/leg/foia/request-foia.html (also submit here)
 
@@ -132,15 +132,15 @@ Thank you. I expect a response within twenty business days.
 
 Respectfully,
 Kevin Mok
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ---
 
 ## EMAIL 5: City of Detroit
 
 **To:** cityclerk@detroitmi.gov
-**BCC:** mokkevin@msu.edu, mlelrick@freepress.com, hello@clutchjustice.com
+**BCC:** eco.primal@pm.me, mlelrick@freepress.com, hello@clutchjustice.com
 **Subject:** FOIA Request — Selection of Sherry Gay-Dagnogo as Detroit Ombudsman
 **Portal:** https://detroitmi.gov/government/city-clerk/foia-requests (also submit here)
 
@@ -163,15 +163,15 @@ Thank you. I expect a response within five business days.
 
 Respectfully,
 Kevin Mok
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ---
 
 ## EMAIL 6: Wayne County Treasurer
 
 **To:** treasurer@waynecounty.com
-**BCC:** mokkevin@msu.edu, mlelrick@freepress.com, hello@clutchjustice.com
+**BCC:** eco.primal@pm.me, mlelrick@freepress.com, hello@clutchjustice.com
 **Subject:** FOIA Request — Tax Foreclosure Auction Records / Sabree Family Purchases
 **Portal:** https://www.waynecounty.com/elected/treasurer/foia.aspx (also submit here)
 
@@ -191,8 +191,8 @@ Thank you. I expect a response within five business days.
 
 Respectfully,
 Kevin Mok
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ---
 
@@ -213,4 +213,4 @@ mokkevin@msu.edu
 3. 📬 Print + certified mail tomorrow — starts second statutory clock
 
 **BCC on ALL emails:**
-mokkevin@msu.edu, mlelrick@freepress.com, hello@clutchjustice.com
+eco.primal@pm.me, mlelrick@freepress.com, hello@clutchjustice.com

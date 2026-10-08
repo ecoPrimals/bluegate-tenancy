@@ -791,7 +791,7 @@ Continuation from batch 2 partial August section; **168** files on disk minus ro
 
 | Filename | Date | Category | Description (≈10 words) | Move? |
 |----------|------|----------|---------------------------|-------|
-| Screenshot 2026-08-01 190339.png | 2026-08-01 | PERSONAL | Discord or chat sidebar sporegate flockgate servers | Yes → `screenshots-misc/` |
+| Screenshot 2026-08-01 190339.png | 2026-08-01 | PERSONAL | Discord or chat sidebar origin flockgate servers | Yes → `screenshots-misc/` |
 | Screenshot 2026-08-01 181546.png | 2026-08-01 | PERSONAL | Discord or chat application server list capture | Yes → `screenshots-misc/` |
 
 ## Category summary — batch 3
@@ -838,7 +838,7 @@ All remaining `Screenshot 2025-*` and `Screenshot 2026-01` through `2026-07-*` P
 | Screenshot 2026-07-28 110053.png | 2026-07-28 | SOCIAL_MEDIA | LinkedIn profile edit MSU Lansing 48910 | Yes → `screenshots-web/` |
 | Screenshot 2026-07-28 110046.png | 2026-07-28 | SOCIAL_MEDIA | LinkedIn profile edit MSU Lansing 48910 | Yes → `screenshots-web/` |
 | Screenshot 2026-07-28 104238.png | 2026-07-28 | SOCIAL_MEDIA | LinkedIn eco Primal profile Lansing ecoPrimals | Yes → `screenshots-web/` |
-| Screenshot 2026-07-28 091134.png | 2026-07-28 | WEB_CAPTURE | RustDesk network ID relay 157.230.3.183 custom key | Yes → `screenshots-web/` |
+| Screenshot 2026-07-28 091134.png | 2026-07-28 | WEB_CAPTURE | RustDesk network ID relay [RELAY_PUBLIC] custom key | Yes → `screenshots-web/` |
 
 ### 2026-07-26
 
@@ -863,8 +863,8 @@ All remaining `Screenshot 2025-*` and `Screenshot 2026-01` through `2026-07-*` P
 
 | Filename | Date | Category | Description (≈10 words) | Move? |
 |----------|------|----------|---------------------------|-------|
-| Screenshot 2026-07-19 084618.png | 2026-07-19 | WEB_CAPTURE | RustDesk ID relay server dialog 157.230.3.183 | Yes → `screenshots-web/` |
-| Screenshot 2026-07-19 083744.png | 2026-07-19 | WEB_CAPTURE | RustDesk ID relay server dialog 157.230.3.183 | Yes → `screenshots-web/` |
+| Screenshot 2026-07-19 084618.png | 2026-07-19 | WEB_CAPTURE | RustDesk ID relay server dialog [RELAY_PUBLIC] | Yes → `screenshots-web/` |
+| Screenshot 2026-07-19 083744.png | 2026-07-19 | WEB_CAPTURE | RustDesk ID relay server dialog [RELAY_PUBLIC] | Yes → `screenshots-web/` |
 | Screenshot 2026-07-19 073615.png | 2026-07-19 | WEB_CAPTURE | sporePrint primals.eco homepage sovereign scientific computing | Yes → `screenshots-web/` |
 | Screenshot 2026-07-19 073105.png | 2026-07-19 | WEB_CAPTURE | sporePrint primals.eco homepage sovereign scientific computing | Yes → `screenshots-web/` |
 | Screenshot 2026-07-19 072751.png | 2026-07-19 | WEB_CAPTURE | sporePrint primals.eco homepage sovereign scientific computing | Yes → `screenshots-web/` |
@@ -876,8 +876,8 @@ All remaining `Screenshot 2025-*` and `Screenshot 2026-01` through `2026-07-*` P
 | Screenshot 2026-07-18 171156.png | 2026-07-18 | WEB_CAPTURE | webb.primals.eco JSON-RPC esotericWebb service health | Yes → `screenshots-web/` |
 | Screenshot 2026-07-18 164639.png | 2026-07-18 | WEB_CAPTURE | Garage Power JSON-RPC parse error response capture | Yes → `screenshots-web/` |
 | Screenshot 2026-07-18 111727.png | 2026-07-18 | WEB_CAPTURE | sporePrint site map ecosystem ecoPrimals syntheticChemistry | Yes → `screenshots-web/` |
-| Screenshot 2026-07-18 095449.png | 2026-07-18 | MAP | FootPrint GIS search 641 Samantha Lansing parcel layers | Yes → `screenshots-misc/` |
-| Screenshot 2026-07-18 095428.png | 2026-07-18 | MAP | FootPrint GIS search 641 Samantha Lansing parcel layers | Yes → `screenshots-misc/` |
+| Screenshot 2026-07-18 095449.png | 2026-07-18 | MAP | FootPrint GIS search [REDACTED_ADDR_2] Lansing parcel layers | Yes → `screenshots-misc/` |
+| Screenshot 2026-07-18 095428.png | 2026-07-18 | MAP | FootPrint GIS search [REDACTED_ADDR_2] Lansing parcel layers | Yes → `screenshots-misc/` |
 
 ### 2026-07-15
 
@@ -931,7 +931,7 @@ All remaining `Screenshot 2025-*` and `Screenshot 2026-01` through `2026-07-*` P
 
 | Filename | Date | Category | Description (≈10 words) | Move? |
 |----------|------|----------|---------------------------|-------|
-| Screenshot 2026-07-11 152930.png | 2026-07-11 | WEB_CAPTURE | Lab.primals.eco credentials sporegate — redact password before share | Yes → `screenshots-web/` |
+| Screenshot 2026-07-11 152930.png | 2026-07-11 | WEB_CAPTURE | Lab.primals.eco credentials origin — redact password before share | Yes → `screenshots-web/` |
 | Screenshot 2026-07-11 145932.png | 2026-07-11 | WEB_CAPTURE | Porkbun DNSSEC digest FAEC02C57A94 for primals.eco | Yes → `screenshots-web/` |
 | Screenshot 2026-07-11 145813.png | 2026-07-11 | WEB_CAPTURE | Porkbun DNSSEC digest FAEC02C57A94 for primals.eco | Yes → `screenshots-web/` |
 | Screenshot 2026-07-11 145754.png | 2026-07-11 | WEB_CAPTURE | Porkbun DNSSEC digest FAEC02C57A94 for primals.eco | Yes → `screenshots-web/` |
@@ -962,10 +962,10 @@ All remaining `Screenshot 2025-*` and `Screenshot 2026-01` through `2026-07-*` P
 |----------|------|----------|---------------------------|-------|
 | Screenshot 2026-07-09 175458.png | 2026-07-09 | COURT_RECORD | FOC IV-D child support application Mitchell Smith 26-108221-DC | Yes → `screenshots-court/` |
 | Screenshot 2026-07-09 174222.png | 2026-07-09 | COURT_RECORD | FOC IV-D child support application Mitchell Smith 26-108221-DC | Yes → `screenshots-court/` |
-| Screenshot 2026-07-09 125817.png | 2026-07-09 | WEB_CAPTURE | Gate mesh topology dashboard sporeGate ironGate NUCLEUS | Yes → `screenshots-web/` |
-| Screenshot 2026-07-09 122555.png | 2026-07-09 | WEB_CAPTURE | Gate mesh topology dashboard sporeGate ironGate NUCLEUS | Yes → `screenshots-web/` |
-| Screenshot 2026-07-09 122417.png | 2026-07-09 | WEB_CAPTURE | Gate mesh topology dashboard sporeGate ironGate NUCLEUS | Yes → `screenshots-web/` |
-| Screenshot 2026-07-09 121747.png | 2026-07-09 | WEB_CAPTURE | Gate mesh topology dashboard sporeGate ironGate NUCLEUS | Yes → `screenshots-web/` |
+| Screenshot 2026-07-09 125817.png | 2026-07-09 | WEB_CAPTURE | Gate mesh topology dashboard origin ironGate NUCLEUS | Yes → `screenshots-web/` |
+| Screenshot 2026-07-09 122555.png | 2026-07-09 | WEB_CAPTURE | Gate mesh topology dashboard origin ironGate NUCLEUS | Yes → `screenshots-web/` |
+| Screenshot 2026-07-09 122417.png | 2026-07-09 | WEB_CAPTURE | Gate mesh topology dashboard origin ironGate NUCLEUS | Yes → `screenshots-web/` |
+| Screenshot 2026-07-09 121747.png | 2026-07-09 | WEB_CAPTURE | Gate mesh topology dashboard origin ironGate NUCLEUS | Yes → `screenshots-web/` |
 | Screenshot 2026-07-09 102728.png | 2026-07-09 | WEB_CAPTURE | primals.eco infrastructure or gate dashboard capture | Yes → `screenshots-web/` |
 
 ### 2026-07-08
@@ -1017,8 +1017,8 @@ All remaining `Screenshot 2025-*` and `Screenshot 2026-01` through `2026-07-*` P
 
 | Filename | Date | Category | Description (≈10 words) | Move? |
 |----------|------|----------|---------------------------|-------|
-| Screenshot 2026-06-17 092334.png | 2026-06-17 | MAP | Google Maps 641 Samantha Ave Lansing DaSean residence | Yes → `screenshots-misc/` |
-| Screenshot 2026-06-17 092123.png | 2026-06-17 | MAP | Google Maps 641 Samantha Ave Lansing DaSean residence | Yes → `screenshots-misc/` |
+| Screenshot 2026-06-17 092334.png | 2026-06-17 | MAP | Google Maps [REDACTED_ADDR_2] Lansing DaSean residence | Yes → `screenshots-misc/` |
+| Screenshot 2026-06-17 092123.png | 2026-06-17 | MAP | Google Maps [REDACTED_ADDR_2] Lansing DaSean residence | Yes → `screenshots-misc/` |
 
 ### 2026-06-13
 
@@ -1082,7 +1082,7 @@ All remaining `Screenshot 2025-*` and `Screenshot 2026-01` through `2026-07-*` P
 
 | Filename | Date | Category | Description (≈10 words) | Move? |
 |----------|------|----------|---------------------------|-------|
-| Screenshot 2026-05-15 114215.png | 2026-05-15 | WEB_CAPTURE | DigitalOcean membrane-relay droplets NYC1 157.230.3.183 | Yes → `screenshots-web/` |
+| Screenshot 2026-05-15 114215.png | 2026-05-15 | WEB_CAPTURE | DigitalOcean membrane-relay droplets NYC1 [RELAY_PUBLIC] | Yes → `screenshots-web/` |
 
 ### 2026-05-13
 
@@ -1192,7 +1192,7 @@ All remaining `Screenshot 2025-*` and `Screenshot 2026-01` through `2026-07-*` P
 
 | Filename | Date | Category | Description (≈10 words) | Move? |
 |----------|------|----------|---------------------------|-------|
-| Screenshot 2026-02-12 115413.png | 2026-02-12 | WEB_CAPTURE | Cloudflare DNS nestgate.io A record 162.226.225.148 | Yes → `screenshots-web/` |
+| Screenshot 2026-02-12 115413.png | 2026-02-12 | WEB_CAPTURE | Cloudflare DNS nestgate.io A record [NUCLEUS_WAN] | Yes → `screenshots-web/` |
 
 ### 2026-02-07
 

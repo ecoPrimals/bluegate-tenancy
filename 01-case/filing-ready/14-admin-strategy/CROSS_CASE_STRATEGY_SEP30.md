@@ -174,8 +174,8 @@ Kevin Mok
 Plaintiff, Pro Se
 2026-4301-CZ / 2026-4349-CZ
 Ingham County Circuit Court
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ---
 

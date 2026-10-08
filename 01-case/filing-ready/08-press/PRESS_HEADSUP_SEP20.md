@@ -40,5 +40,5 @@ Everything sourced from public records. The Forgejo repo is live: git.primals.ec
 Call me if you need anything.
 
 Kevin Mok
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me

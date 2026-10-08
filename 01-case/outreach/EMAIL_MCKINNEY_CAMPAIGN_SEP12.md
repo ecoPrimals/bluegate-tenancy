@@ -2,7 +2,7 @@
 
 **To:** info@donavanforcongress.com; press@donavanforcongress.com
 **CC:** mckinneyforstaterep@gmail.com
-**From:** mokkevin@msu.edu
+**From:** eco.primal@pm.me
 **Subject:** Information regarding your September 18 CBC event host — Brian Banks
 
 ---
@@ -57,8 +57,8 @@ I'm happy to provide supporting documentation if helpful.
 Respectfully,
 
 Kevin Mok
-4422 Southgate Ave, Lansing, MI 48910
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_ADDR_1], [REDACTED_CITY]
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 

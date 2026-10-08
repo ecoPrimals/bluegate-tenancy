@@ -5,7 +5,7 @@
 Kevin opened NFCU membership (Aug 25) for co-sign capability.
 MSUFCU REJECTED — DaSean's credit too low to open accounts
 (attempted Detroit branch, Aug 25). Uber income flowing. Temp
-driver's license in hand (641 Samantha address). Credit report
+driver's license in hand ([REDACTED_ADDR_2] address). Credit report
 pulled (Equifax) — two collections identified ($347 Allstate,
 $792 Portfolio Recovery).
 
@@ -92,7 +92,7 @@ This is the court-facing account. When child support is ordered:
 - The surplus flows to the UTMAs — savings in their names
 
 **Legitimate expenses from this account:**
-- 641 Samantha rent (children's housing)
+- [REDACTED_ADDR_2] rent (children's housing)
 - Groceries for the girls
 - Deanna Mitchell — childcare compensation (she provides care
   during DaSean's parenting time; this is a child expense)

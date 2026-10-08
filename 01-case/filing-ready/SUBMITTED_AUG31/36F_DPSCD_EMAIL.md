@@ -1,5 +1,5 @@
 TO: dpscd.compliance@detroitk12.org
-FROM: mokkevin@msu.edu
+FROM: eco.primal@pm.me
 SUBJECT: Complaint — Purpose Charter Academy — Operator Fitness and Compliance (Brian Roderick Banks)
 
 ---
@@ -149,10 +149,10 @@ Additional exhibits available upon request:
 Respectfully submitted,
 
 Kevin Mok
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: August 31, 2026
 

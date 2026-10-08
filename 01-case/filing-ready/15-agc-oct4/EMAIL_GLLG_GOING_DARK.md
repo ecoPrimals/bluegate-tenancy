@@ -69,8 +69,8 @@ I am reachable through any of the following:
 
 Kevin Mok
 Email: eco.primal@pm.me
-Phone: (586) 453-7233
-WhatsApp: (586) 453-7233
+Phone: [REDACTED_PHONE]
+WhatsApp: [REDACTED_PHONE]
 Discord: .tamison (server: https://discord.gg/XSY4xbVcx)
 Site: https://detroit.primals.eco
 

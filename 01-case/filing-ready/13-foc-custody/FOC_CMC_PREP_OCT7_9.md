@@ -92,7 +92,7 @@ a Guardian Ad Litem for the minor children, Sahana Mitchell (DOB
 ### MOTION 2: VENUE TRANSFER TO INGHAM COUNTY
 
 **Why venue transfer matters:**
-- DaSean lives in Ingham County (641 Samantha Ave, Lansing)
+- DaSean lives in Ingham County ([REDACTED_ADDR_2], Lansing)
 - The assault occurred in Ingham County (3409 Cornerstone Blvd — 
   this is DaSean's mother's home in Detroit, ERRATA: actually Detroit,
   see note below)
@@ -119,7 +119,7 @@ transfer this matter to the 30th Circuit Court, Ingham County,
 and states:
 
 1. **Defendant resides in Ingham County.** Defendant's address is
-   641 Samantha Ave, Lansing, MI 48910. He has resided in Ingham
+   [REDACTED_ADDR_2], Lansing, MI 48910. He has resided in Ingham
    County continuously.
 
 2. **The children's father, school, and support network are in

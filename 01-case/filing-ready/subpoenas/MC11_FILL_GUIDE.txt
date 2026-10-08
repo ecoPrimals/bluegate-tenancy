@@ -27,13 +27,13 @@ CHECK BOX:
 FIELD 5 (Date/Time/Place to produce):
   Date: 14 days from date of service
   Time: 5:00 PM
-  Place: Kevin Mok, 4422 Southgate Ave, Lansing MI 48910
+  Place: Kevin Mok, [REDACTED_ADDR_1], Lansing MI 48910
   (or: "produce by mail to address below")
 
 FIELD 8 (Person requesting subpoena):
   Kevin Mok
-  (586) 453-7233
-  4422 Southgate Ave
+  [REDACTED_PHONE]
+  [REDACTED_ADDR_1]
   Lansing, MI 48910
 
 FIELD 9 (Signature):

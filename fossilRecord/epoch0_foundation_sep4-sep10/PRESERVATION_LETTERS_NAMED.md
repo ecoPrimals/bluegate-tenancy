@@ -1,6 +1,6 @@
 # PRESERVATION DEMAND LETTERS — NAMED PARTIES
-**Kevin Mok | 4422 Southgate Ave, Lansing MI 48910**
-**(586) 453-7233 | mokkevin@msu.edu**
+**Kevin Mok | [REDACTED_ADDR_1], [REDACTED_CITY]**
+**[REDACTED_PHONE] | eco.primal@pm.me**
 **Re: Kevin Mok v. Shayla Smith et al., Case No. 2026-4301-CZ**
 **Ingham County Circuit Court, 30th Judicial Circuit**
 **and related / anticipated litigation**
@@ -56,7 +56,7 @@ This is not a discovery request. You are not required to produce
 documents at this time. You ARE required to preserve them.
 
 Kevin Mok
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 [ ] First-Class Mail + PS Form 3817 (Certificate of Mailing)
 Date mailed: ___________   3817 receipt #: ___________
@@ -110,7 +110,7 @@ this letter may constitute spoliation and may result in adverse
 inference, sanctions, or criminal liability.
 
 Kevin Mok
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 [ ] First-Class Mail + PS Form 3817 (Certificate of Mailing)
 Date mailed: ___________   3817 receipt #: ___________
@@ -163,7 +163,7 @@ of relevant evidence after receipt of this letter may constitute
 spoliation.
 
 Kevin Mok
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 [ ] First-Class Mail + PS Form 3817 (Certificate of Mailing)
 Date mailed: ___________   3817 receipt #: ___________
@@ -213,7 +213,7 @@ Destruction or alteration of relevant evidence after receipt of
 this letter may constitute spoliation.
 
 Kevin Mok
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 [ ] First-Class Mail + PS Form 3817 (Certificate of Mailing)
 Date mailed: ___________   3817 receipt #: ___________
@@ -260,7 +260,7 @@ Destruction or alteration of relevant evidence after receipt of
 this letter may constitute spoliation.
 
 Kevin Mok
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 [ ] First-Class Mail + PS Form 3817 (Certificate of Mailing)
 Date mailed: ___________   3817 receipt #: ___________
@@ -308,7 +308,7 @@ Destruction or alteration of relevant evidence after receipt of
 this letter may constitute spoliation.
 
 Kevin Mok
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 [ ] First-Class Mail + PS Form 3817 (Certificate of Mailing)
 Date mailed: ___________   3817 receipt #: ___________
@@ -359,7 +359,7 @@ Destruction or alteration of relevant evidence after receipt of
 this letter may constitute spoliation.
 
 Kevin Mok
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 [ ] First-Class Mail + PS Form 3817 (Certificate of Mailing)
 Date mailed: ___________   3817 receipt #: ___________

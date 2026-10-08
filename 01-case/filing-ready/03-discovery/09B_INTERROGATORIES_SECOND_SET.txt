@@ -429,7 +429,7 @@ INTERROGATORIES
     Hawk Island. Heather stayed with you at Bradford for
     approximately one week in October 2025, during which she
     observed the household dynamics firsthand. In June 2026,
-    Kevin offered summer housing at 641 Samantha Ave to YOU
+    Kevin offered summer housing at [REDACTED_ADDR_2] to YOU
     and the children — before offering it to Defendant. In
     your August 12 filing, you refer to Kevin as "Defendant's
     friend" and Heather as "wife of friend." Explain why you
@@ -438,7 +438,7 @@ INTERROGATORIES
     witness — to "wife of friend" in a court document, and
     state whether this characterization was made to minimize
     the support network available to Defendant and the
-    children at 641 Samantha Ave.
+    children at [REDACTED_ADDR_2].
 
 31. On June 12, 2026, Kevin Mok drove to Cornerstone when you
     returned from Senegal. He offered Lansing as a safe space
@@ -456,7 +456,7 @@ INTERROGATORIES
     Kevin becoming effective at supporting Defendant's legal
     position.
 
-32. In the summer of 2025, you visited 641 Samantha Ave with
+32. In the summer of 2025, you visited [REDACTED_ADDR_2] with
     Defendant and the children as a family — the home was
     already partially furnished with a bedroom and kitchen.
     You saw the property, the neighborhood, and the
@@ -485,7 +485,7 @@ INTERROGATORIES
 
 34. Defendant has provided childcare for both of Simone Smith's
     children — Amir and Journey — at Deanna Mitchell's home on
-    Cornerstone. Simone has sent Amir to 641 Samantha Ave in
+    Cornerstone. Simone has sent Amir to [REDACTED_ADDR_2] in
     Lansing. On June 12, 2026, when you returned from Senegal,
     Kevin Mok spent hours at Cornerstone with your entire
     family — including Simone, Amir, and Journey. Simone
@@ -494,7 +494,7 @@ INTERROGATORIES
     Simone — and offered to teach Amir computers. Kevin
     purchased gifts for Journey. State whether Simone Smith has
     ever expressed concern about Defendant's caregiving for her
-    children or about the environment at 641 Samantha Ave, and
+    children or about the environment at [REDACTED_ADDR_2], and
     whether Simone's willingness to send Amir to Defendant's
     home is consistent with your claim that Defendant is an
     unfit or uninvolved parent.
@@ -594,7 +594,7 @@ INTERROGATORIES
     an overdose, and he lost his supervisor position as a
     result. Kevin Mok — the man you now call "Defendant's
     friend" — drove to Detroit, picked Defendant up, and
-    brought him to 641 Samantha Ave. He gave Defendant a room,
+    brought him to [REDACTED_ADDR_2]. He gave Defendant a room,
     a laptop, and a path forward. You gave Defendant nothing.
     State what you provided to Defendant or the children
     between February 2026 and June 13, 2026 — beyond the last
@@ -677,7 +677,7 @@ Respectfully submitted,
 
 ____________________________________
 DaSean Mitchell, Defendant/Counter-Plaintiff
-641 Samantha Ave
+[REDACTED_ADDR_2]
 Lansing, MI 48910
 (313) 458-6982
 daseanmitchell1991@gmail.com

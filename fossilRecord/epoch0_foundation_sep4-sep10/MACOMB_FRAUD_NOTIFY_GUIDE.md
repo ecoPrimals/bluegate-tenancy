@@ -47,8 +47,8 @@ Once the trustee supplement is received (by Sep 14), the Smiths may attempt emer
 - May also be linked from the main search page
 
 ### Step 3: Create an Account
-- Email: mokkevin@msu.edu
-- Phone: (586) 453-7233
+- Email: eco.primal@pm.me
+- Phone: [REDACTED_PHONE]
 
 ### Step 4: Add Properties by Parcel Number
 - Enter each parcel number from the table above

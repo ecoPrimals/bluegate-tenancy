@@ -34,7 +34,7 @@ In Detroit, 11 out of every 100 drop out.
 
 | Detail | Value |
 |--------|-------|
-| **Address** | Lansing, MI (zoned for 641 Samantha Ave) |
+| **Address** | Lansing, MI (zoned for [REDACTED_ADDR_2]) |
 | **Grades** | PreK-4 |
 | **Enrollment** | 242 students |
 | **Student-Teacher Ratio** | 15:1 |
@@ -121,7 +121,7 @@ Eligibility Provision (CEP), which means:
 | **Lansing Promise** | Up to $20K for MSU | No equivalent program |
 | **MSU proximity** | 10 minutes | 90 minutes |
 | **LCC proximity** | 15 minutes (DaSean walked the campus today) | — |
-| **Father's home** | 641 Samantha — in district | 90 miles away |
+| **Father's home** | [REDACTED_ADDR_2] — in district | 90 miles away |
 | **Bus service** | Free, neighborhood pickup | Zoned only |
 | **Library** | Walkable (0.5 mi) | — |
 | **Friend (Leilani)** | Next door | — |
@@ -152,7 +152,7 @@ PCA — which is 5 miles from *her* parents, not from theirs.
 
 | Question | Answer |
 |----------|--------|
-| Where do the girls live? | **641 Samantha Ave, Lansing** |
+| Where do the girls live? | **[REDACTED_ADDR_2], Lansing** |
 | Which district graduates more kids? | **Lansing — 93.81% vs 83.2%** |
 | Which district loses fewer kids? | **Lansing — 1.75% dropout vs 10.6%** |
 | Which district has a college scholarship? | **Lansing — up to $20K at MSU** |

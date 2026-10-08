@@ -1,8 +1,8 @@
 # DaSean Mitchell — Lansing Onboarding & Life-Build Plan
 
 **Date**: June 18, 2026
-**Location**: 641 Samantha Ave, Lansing MI 48910 (Old Everett)
-**Support**: Kevin Mok (4422 Southgate, next door), Heather Hannon
+**Location**: [REDACTED_ADDR_2], [REDACTED_CITY] (Old Everett)
+**Support**: Kevin Mok ([REDACTED_ADDR_1], next door), Heather Hannon
 
 ---
 
@@ -11,12 +11,12 @@
 ### Michigan Works! — Already in Contact
 
 **Capital Area Michigan Works! (CAMW)**
-2110 S. Cedar Street, Lansing MI 48910
+2110 S. Cedar Street, [REDACTED_CITY]
 Phone: (517) 492-5500 | Toll-free: 1-800-285-WORK (9675)
 Email: LansingGreeter@camw.net
 Hours: Mon–Fri 8am–5pm (computers close 4:30pm)
 
-**Distance from 641 Samantha**: ~1 mile / ~3 min drive (same zip code)
+**Distance from [REDACTED_ADDR_2]**: ~1 mile / ~3 min drive (same zip code)
 
 Kevin's contact is employed there and is already interacting with DaSean.
 
@@ -355,7 +355,7 @@ of the module outcome.
 **School**: Lansing Community College
 **Program**: Cybersecurity AAS (Program 1832) — ~60 credits
 **Designation**: **NSA/DHS Center of Academic Excellence in Cyber Defense**
-**Distance**: ~4 miles from 641 Samantha Ave
+**Distance**: ~4 miles from [REDACTED_ADDR_2]
 **Funding**: GI Bill (if discharge upgraded) or Pell Grant + MI veteran benefits
 **Contact**: 517-267-6406 (CIT program)
 
@@ -429,8 +429,8 @@ training — industry-standard platform.
 | Day | Location | Activity |
 |-----|----------|----------|
 | Mon–Wed | Detroit (COMMUTE — Kevin's truck) | Classes at DSDT |
-| Mon–Wed childcare | Lansing (641 Samantha) | Girls stay with Kevin/Heather |
-| Thu–Sun | Lansing (641 Samantha) | Parenting, employment, community |
+| Mon–Wed childcare | Lansing ([REDACTED_ADDR_2]) | Girls stay with Kevin/Heather |
+| Thu–Sun | Lansing ([REDACTED_ADDR_2]) | Parenting, employment, community |
 
 **Updated from original plan**: DaSean commutes to Detroit for
 class days and returns to Lansing. Girls do NOT go to Detroit for
@@ -534,8 +534,8 @@ If filing pro se, July 13 aligns perfectly:
 
 | Priority | Action | Target | Status |
 |----------|--------|--------|--------|
-| **P0** | Sign lease at 641 Samantha | This week | ☐ |
-| **P0** | USPS change of address to 641 Samantha | This week | ☐ |
+| **P0** | Sign lease at [REDACTED_ADDR_2] | This week | ☐ |
+| **P0** | USPS change of address to [REDACTED_ADDR_2] | This week | ☐ |
 | **P0** | ~~Confirm VET TEC program details~~ | **DONE** | ✅ DSDT College, Detroit. Classes July 20. Orientation July 13/16 |
 | **P0** | Private-pay tinnitus screening (audiogram) — $0–$120 | This week | ☐ |
 | **P1** | File Intent to File for VA tinnitus at va.gov (cite VET TEC COD precedent) | This week | ☐ |
@@ -544,7 +544,7 @@ If filing pro se, July 13 aligns perfectly:
 | **P1** | Acquire vehicle (manual, 2010+, Uber-eligible) | Next 2–3 weeks | ☐ |
 | **P2** | Activate Uber driver account in Michigan | After vehicle | ☐ |
 | **P2** | Classes begin at DSDT (Detroit) — VET TEC funded, enrolled | **July 20** | ✅ Enrolled. Orientation July 13 or 16 |
-| **P2** | Photo documentation of 641 Samantha (children's room, safety) | Before girls visit | ☐ |
+| **P2** | Photo documentation of [REDACTED_ADDR_2] (children's room, safety) | Before girls visit | ☐ |
 | **P3** | Attorney consultation (family law) | Before any filing | ☐ |
 | **P3** | Utility accounts in DaSean's name | Month 4 (Phase 2 of lease) | ☐ |
 | **P3** | Begin secondary VA claims (hearing loss, etc.) | After tinnitus is rated | ☐ |

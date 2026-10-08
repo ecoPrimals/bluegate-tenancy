@@ -1,5 +1,5 @@
 # FOIA BATCH 1 — Filed September 21, 2026
-## All requests by Kevin Mok | mokkevin@msu.edu | (586) 453-7233
+## All requests by Kevin Mok | eco.primal@pm.me | [REDACTED_PHONE]
 
 Fee waiver requested on all: public interest / journalism / active litigation.
 

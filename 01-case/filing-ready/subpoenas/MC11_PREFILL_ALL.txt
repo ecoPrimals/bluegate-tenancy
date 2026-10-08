@@ -49,8 +49,8 @@ correct case number and defendants. Print two batches.
 
 PAGE 2 -- FIELD 8 (same on all):
   Person requesting subpoena: Kevin Mok
-  Telephone: (586) 453-7233
-  Address: 4422 Southgate Ave
+  Telephone: [REDACTED_PHONE]
+  Address: [REDACTED_ADDR_1]
   City: Lansing  State: MI  Zip: 48910
 
 FIELD 9: Sign and date each one.

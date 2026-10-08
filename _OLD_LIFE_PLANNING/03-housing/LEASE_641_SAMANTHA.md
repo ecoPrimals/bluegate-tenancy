@@ -1,6 +1,6 @@
 # RESIDENTIAL LEASE AGREEMENT
 
-**Property**: 641 Samantha Ave, Lansing, MI 48910
+**Property**: [REDACTED_ADDR_2], [REDACTED_CITY]
 **Landlord**: Heather Hannon (property owner)
 **Tenant**: DaSean Mitchell
 
@@ -11,7 +11,7 @@
 This Residential Lease Agreement ("Lease") is entered into on **June 22, 2026**,
 between:
 
-**LANDLORD**: Heather Hannon, owner of 641 Samantha Ave, Lansing, MI 48910
+**LANDLORD**: Heather Hannon, owner of [REDACTED_ADDR_2], [REDACTED_CITY]
 ("Landlord")
 
 **TENANT**: DaSean Mitchell ("Tenant")
@@ -22,7 +22,7 @@ between:
 
 Landlord leases to Tenant the residential property located at:
 
-> **641 Samantha Ave, Lansing, Michigan 48910**
+> **[REDACTED_ADDR_2], Lansing, Michigan 48910**
 
 A **one-bedroom, one-bathroom** single-family dwelling, including all rooms,
 fixtures, and appurtenances therein, together with use of the yard and
@@ -287,7 +287,7 @@ of receipts is evidence of legitimate, ongoing tenancy.*
 
 | | |
 |---|---|
-| **Property** | 641 Samantha Ave, Lansing, MI 48910 |
+| **Property** | [REDACTED_ADDR_2], [REDACTED_CITY] |
 | **Month/Year** | ______________________ |
 | **Tenant** | DaSean Mitchell |
 | **Landlord** | Heather Hannon |
@@ -332,7 +332,7 @@ of receipts is evidence of legitimate, ongoing tenancy.*
 
 **After signing:**
 
-- DaSean files USPS change of address to 641 Samantha Ave immediately
+- DaSean files USPS change of address to [REDACTED_ADDR_2] immediately
 - DaSean updates address with: bank, Uber account, Michigan Works, VA
 - First monthly receipt: sign today. Sign one on the 1st of every month going forward.
 - Start the photo documentation (children's room, kitchen, yard, safety features)

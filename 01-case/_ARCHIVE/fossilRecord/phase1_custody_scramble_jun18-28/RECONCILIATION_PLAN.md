@@ -50,8 +50,8 @@ outcome is:
 
 | Area | What's Available | Why It Helps |
 |------|-----------------|--------------|
-| **Employment** | Lake Trust Credit Union has a branch near 641 Samantha (Miller Rd area, ~1 mile south). Shayla could transfer. | She maintains her career, her income, and proximity to her daughters. No job change required — same employer, different branch. |
-| **Housing** | 641 Samantha was offered to Shayla multiple times before DaSean. The offer still stands conceptually — Lansing has affordable housing. Kevin and Heather's network includes Tenant Resource Center of Mid-Michigan (Heather's employer). | Professional housing assistance from someone who was once her wedding witness. Not charity — professional resources. |
+| **Employment** | Lake Trust Credit Union has a branch near [REDACTED_ADDR_2] (Miller Rd area, ~1 mile south). Shayla could transfer. | She maintains her career, her income, and proximity to her daughters. No job change required — same employer, different branch. |
+| **Housing** | [REDACTED_ADDR_2] was offered to Shayla multiple times before DaSean. The offer still stands conceptually — Lansing has affordable housing. Kevin and Heather's network includes Tenant Resource Center of Mid-Michigan (Heather's employer). | Professional housing assistance from someone who was once her wedding witness. Not charity — professional resources. |
 | **Therapy / Mental Health** | Kevin and Heather are both veterans who have done their own mental health work. Kevin uses the Sinclair method. Heather is 80% VA-rated. They understand the stigma and the need. | Shayla's behavior pattern — the Facebook campaign, the police calls, the control dynamics, the Senegal trip — suggests someone in crisis, not someone who is evil. Therapy could help her be a better co-parent. |
 | **Co-parenting structure** | Generous parenting time (~30-35%). Structured schedule. Neutral exchange points (Hawk Island, parks). Kevin as third-party facilitator if needed. | Predictability reduces conflict. The girls know when they're with mom and when they're with dad. No more "at her mercy" scheduling. |
 | **Family reconnection** | Kevin already offered to teach Amir (Simone's son) tech. Already played with Journey. Already offered Samantha as a safe space for all the kids. Camping trips were offered to Shayla and Simone directly. | The extended family doesn't have to be enemies. Kevin has demonstrated good faith to Simone's children. If Shayla cooperates, the cousins play together. |
@@ -177,7 +177,7 @@ The only question is whether Shayla is willing to accept it.
 
 ## The Safe Space Covenant — Kevin Mok
 
-When Kevin told Simone at Cornerstone that 641 Samantha is a safe
+When Kevin told Simone at Cornerstone that [REDACTED_ADDR_2] is a safe
 space for the kids — all of them — that was a **verbal contract**.
 Not with Simone. With himself. A unilateral binding of his own
 property.
@@ -201,7 +201,7 @@ their legal marriage and as a professional in housing stability.
 
 Kevin holds himself accountable to this covenant. And because it is
 his property and his word, he can hold DaSean accountable to honor
-it as a condition of the lease. DaSean living at 641 Samantha means
+it as a condition of the lease. DaSean living at [REDACTED_ADDR_2] means
 DaSean honors the safe space — which means facilitating his
 daughters' relationship with their mother, even when it's hard.
 

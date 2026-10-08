@@ -1,6 +1,6 @@
 # INVESTIGATIVE PRESS PITCH — September 21, 2026
 # For: Chalkbeat Detroit, Bridge Michigan, Ross Jones (WXYZ), Detroit News, investigative desks
-# From: Kevin Mok | mokkevin@msu.edu | (586) 453-7233
+# From: Kevin Mok | eco.primal@pm.me | [REDACTED_PHONE]
 # NOT for Elrick/Rita — they're already briefed separately
 
 ---
@@ -121,8 +121,8 @@ That's the story: **A convicted felon throws open-bar parties for Congress while
 Kevin Mok. U.S. Army veteran (Infantry, 2012-2015). Michigan State University (M.S. Data Science, B.S. Microbiology). Sandia National Laboratories Fellow (2024). I am also a father involved in custody litigation that intersected with Banks' charter school network — which is how I discovered the fraud. I am transparent about my standing: I am a complainant, not a neutral observer. But every claim in the packet is sourced to public records, PACER filings, LARA registrations, or Banks' own published admissions.
 
 Kevin Mok
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 git.primals.eco/publicRecord/detroit
 
 ---

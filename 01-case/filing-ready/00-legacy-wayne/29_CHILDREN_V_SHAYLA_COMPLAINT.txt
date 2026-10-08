@@ -26,11 +26,11 @@ Complaint against Defendant Shayla Smith and state as follows:
 PARTIES
 
 1. Plaintiff Sahana Saige Mitchell is a minor child, born
-   May 7, 2017, currently residing at 641 Samantha Ave,
+   May 7, 2017, currently residing at [REDACTED_ADDR_2],
    Lansing, MI 48910, with her father DaSean Mitchell.
 
 2. Plaintiff Allanna Star Mitchell is a minor child, born
-   January 14, 2019, currently residing at 641 Samantha Ave,
+   January 14, 2019, currently residing at [REDACTED_ADDR_2],
    Lansing, MI 48910, with her father DaSean Mitchell.
 
 3. DaSean Eddie Mitchell is the father of both Plaintiffs and
@@ -50,7 +50,7 @@ JURISDICTION AND VENUE
    MCL 600.605.
 
 6. Venue is proper in Ingham County because the minor
-   Plaintiffs currently reside in Ingham County (641 Samantha
+   Plaintiffs currently reside in Ingham County ([REDACTED_ADDR_2]
    Ave, Lansing, MI 48910) and the ongoing harm to their
    identities, benefits, and vital documents affects them at
    their current residence.
@@ -109,7 +109,7 @@ What Their Father Did for Them
     possible.
 
 13. Allanna learned to ride a bicycle without training wheels
-    in the driveway of 641 Samantha Ave, Lansing, this summer.
+    in the driveway of [REDACTED_ADDR_2], Lansing, this summer.
     Her father was there. Her mother was in Senegal.
 
 14. Sahana learned to spell her middle name — "Saige" — and
@@ -176,7 +176,7 @@ What Defendant Did in Their Names
     approximately February 2026, the children alternated weeks
     between their father and Defendant. From approximately
     June 2026, the children have resided primarily with their
-    father at 641 Samantha Ave, Lansing.
+    father at [REDACTED_ADDR_2], Lansing.
 
 18. Defendant collected benefits designated for these children
     and used them for herself or the Smith household at 17370
@@ -457,7 +457,7 @@ Respectfully submitted,
 ____________________________________
 DaSean Mitchell, Father and Next Friend
 of Sahana Saige Mitchell and Allanna Star Mitchell
-641 Samantha Ave
+[REDACTED_ADDR_2]
 Lansing, MI 48910
 (313) 458-6982
 daseanmitchell1991@gmail.com

@@ -49,9 +49,9 @@ Referee Biggar.
 WITNESS:
 
     Name:         Kevin Mok
-    Address:      4422 Southgate Ave, Lansing, MI 48910
-    Phone:        (586) 453-7233
-    Email:        mokkevin@msu.edu
+    Address:      [REDACTED_ADDR_1], Lansing, MI 48910
+    Phone:        [REDACTED_PHONE]
+    Email:        eco.primal@pm.me
     Relationship: Close friend; U.S. Army veteran
 
     Expected Testimony:
@@ -70,7 +70,7 @@ Respectfully submitted,
 _______________________________
 DaSean Eddie Mitchell
 Defendant, Pro Se
-641 Samantha Ave
+[REDACTED_ADDR_2]
 Lansing, MI 48910
 (313) 458-6982
 daseanmitchell1991@gmail.com

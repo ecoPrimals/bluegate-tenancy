@@ -215,7 +215,7 @@ engineered that.
 
 **Venue options**:
 - Wayne County (where she lives — 17370 Dresden)
-- Ingham County (where he lives — 641 Samantha)
+- Ingham County (where he lives — [REDACTED_ADDR_2])
 - Wayne County may be preferred because the custody case is
   already there and the same court has context
 

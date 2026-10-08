@@ -192,13 +192,13 @@ Respectfully submitted,
 
 ______________________________
 DaSean Mitchell, Petitioner
-641 Samantha Ave
-Lansing, MI 48910
+[REDACTED_ADDR_2]
+[REDACTED_CITY]
 
 Prepared with the assistance of:
 Kevin Mok
-4422 Southgate Ave
-Lansing, MI 48910
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
 
 Date: _____________, 2026
 

@@ -23,7 +23,7 @@ PART 1 — APPLICANT INFORMATION
 Applicant's First Name: DaSean
 Middle: Eddie
 Last: Mitchell
-Mailing Address: 641 Samantha Ave
+Mailing Address: [REDACTED_ADDR_2]
 City: Lansing    State: MI    Zip: 48910
 Daytime Phone: (313) 458-6982
 Email: daseanmitchell1991@gmail.com
@@ -68,7 +68,7 @@ PART 1 — APPLICANT INFORMATION
 Applicant's First Name: DaSean
 Middle: Eddie
 Last: Mitchell
-Mailing Address: 641 Samantha Ave
+Mailing Address: [REDACTED_ADDR_2]
 City: Lansing    State: MI    Zip: 48910
 Daytime Phone: (313) 458-6982
 Email: daseanmitchell1991@gmail.com
@@ -149,7 +149,7 @@ my two children from the Michigan Care Improvement Registry."
 - Born at: Henry Ford West Bloomfield Hospital, West Bloomfield, MI
 - Relationship: Father
 - Father's name: DaSean Eddie Mitchell, DOB 08/08/1991
-- Father's address: 641 Samantha Ave, Lansing MI 48910
+- Father's address: [REDACTED_ADDR_2], [REDACTED_CITY]
 - Father's phone: (313) 458-6982
 - My SSN: [DaSean provides if asked]
 
@@ -169,7 +169,7 @@ OR fax to: 517-335-9855
 OR mail to: MDHHS Immunization Program, PO Box 30195,
 Lansing MI 48909
 
-Allow 14 business days. Records mailed to 641 Samantha.
+Allow 14 business days. Records mailed to [REDACTED_ADDR_2].
 
 ---
 
@@ -226,8 +226,8 @@ APPLICATION FOR A SOCIAL SECURITY CARD (Form SS-5)
 15. DAYTIME PHONE: (313) 458-6982
 
 16. MAILING ADDRESS:
-    641 Samantha Ave
-    Lansing, MI 48910
+    [REDACTED_ADDR_2]
+    [REDACTED_CITY]
 
 17. SIGNATURE: [DaSean signs]
 
@@ -282,8 +282,8 @@ APPLICATION FOR A SOCIAL SECURITY CARD (Form SS-5)
 15. DAYTIME PHONE: (313) 458-6982
 
 16. MAILING ADDRESS:
-    641 Samantha Ave
-    Lansing, MI 48910
+    [REDACTED_ADDR_2]
+    [REDACTED_CITY]
 
 17. SIGNATURE: [DaSean signs]
 
@@ -303,7 +303,7 @@ APPLICATION FOR A SOCIAL SECURITY CARD (Form SS-5)
 - They only accept **originals or certified copies** — not photocopies
 - The certified birth certificates from Vital Records satisfy BOTH
   "proof of relationship" AND "child's identity"
-- Cards are mailed to 641 Samantha in 7-14 days
+- Cards are mailed to [REDACTED_ADDR_2] in 7-14 days
 - This is a REPLACEMENT card — the girls already have SSNs assigned
 - Schedule the appointment NOW (call 877-512-5944) for a few days
   after the Vital Records trip
@@ -340,7 +340,7 @@ APPLICATION FOR A SOCIAL SECURITY CARD (Form SS-5)
 - [ ] Submit Form D (Sahana SSN card)
 - [ ] Submit Form E (Allanna SSN card)
 - [ ] Free
-- [ ] Cards arrive at 641 Samantha in 7-14 days
+- [ ] Cards arrive at [REDACTED_ADDR_2] in 7-14 days
 
 ---
 

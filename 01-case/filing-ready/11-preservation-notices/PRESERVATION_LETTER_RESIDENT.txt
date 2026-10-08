@@ -1,8 +1,8 @@
                                         Kevin Mok
-                                        4422 Southgate Ave
+                                        [REDACTED_ADDR_1]
                                         Lansing, MI 48910
-                                        (586) 453-7233
-                                        mokkevin@msu.edu
+                                        [REDACTED_PHONE]
+                                        eco.primal@pm.me
 
                                         September 9, 2026
 
@@ -97,10 +97,10 @@ information that may be relevant to the proceedings referenced
 above, you may contact me:
 
     Kevin Mok
-    4422 Southgate Ave
+    [REDACTED_ADDR_1]
     Lansing, MI 48910
-    Phone: (586) 453-7233
-    Email: mokkevin@msu.edu
+    Phone: [REDACTED_PHONE]
+    Email: eco.primal@pm.me
 
 If you are contacted by a bankruptcy trustee or court officer,
 I encourage you to cooperate fully. You may also wish to

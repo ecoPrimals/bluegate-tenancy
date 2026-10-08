@@ -2,7 +2,7 @@
 
 **To:** David Head, FOIA Coordinator — HeadD1@michigan.gov
 **CC:** Jennifer Cook — CookJ9@michigan.gov
-**From:** Kevin Mok — mokkevin@msu.edu
+**From:** Kevin Mok — eco.primal@pm.me
 **Date:** September 25, 2026
 **Subject:** RE: FOIA Response — Mok / Banks PSAs — Thank You & Follow-Up
 
@@ -29,6 +29,6 @@ Thank you again for your professionalism and your service to public transparency
 Respectfully,
 
 Kevin Mok
-mokkevin@msu.edu
-(586) 453-7233
+eco.primal@pm.me
+[REDACTED_PHONE]
 detroit.primals.eco

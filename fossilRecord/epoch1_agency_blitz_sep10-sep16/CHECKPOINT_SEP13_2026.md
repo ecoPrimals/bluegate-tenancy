@@ -9,9 +9,9 @@
 | Field | Value |
 |-------|-------|
 | Name | Kevin Mok |
-| Address | 4422 Southgate Ave, Lansing, MI 48910 |
-| Phone | (586) 453-7233 |
-| Email | mokkevin@msu.edu |
+| Address | [REDACTED_ADDR_1], [REDACTED_CITY] |
+| Phone | [REDACTED_PHONE] |
+| Email | eco.primal@pm.me |
 | Education | M.S. Data Science, Michigan State University (2025) |
 | Education | B.S. Microbiology, Michigan State University (2018) |
 | Fellowship | Sandia National Laboratories Research Fellow (2024) |

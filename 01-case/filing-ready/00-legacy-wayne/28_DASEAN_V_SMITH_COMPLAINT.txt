@@ -27,7 +27,7 @@ Marquita L. Smith, and Simone Smith, and states as follows:
 PARTIES
 
 1. Plaintiff DaSean Eddie Mitchell is an adult resident of
-   Ingham County, Michigan, residing at 641 Samantha Ave,
+   Ingham County, Michigan, residing at [REDACTED_ADDR_2],
    Lansing, MI 48910. He is a United States Army veteran
    (honorably discharged). He is the father and primary
    caregiver of Sahana Saige Mitchell (DOB 05/07/2017) and
@@ -73,7 +73,7 @@ JURISDICTION AND VENUE
    Ingham County, the ongoing harm to Plaintiff's parental
    rights and personal property affects him at his current
    residence, and the eavesdropping targeted communications
-   occurring in Ingham County (641 Samantha Ave, Lansing).
+   occurring in Ingham County ([REDACTED_ADDR_2], Lansing).
    MCL 600.1629.
 
 RELATED PROCEEDINGS
@@ -205,7 +205,7 @@ The Eavesdropping
     admitted that she "personally overheard" private
     conversations between Plaintiff and Kevin Mok conducted
     via FaceTime. These conversations took place in Plaintiff's
-    home at 641 Samantha Ave, Lansing, MI 48910.
+    home at [REDACTED_ADDR_2], Lansing, MI 48910.
 
 27. Defendant monitored these conversations through the minor
     children's devices. She did not have consent from Plaintiff.
@@ -442,7 +442,7 @@ COUNT IV — EAVESDROPPING
     devices without the consent of either participant.
 
 65. Plaintiff's conversations took place in his home at
-    641 Samantha Ave, Lansing, MI 48910 — in Ingham County.
+    [REDACTED_ADDR_2], Lansing, MI 48910 — in Ingham County.
     He had a reasonable expectation of privacy in his own home.
 
 66. Defendant admitted to this monitoring in her sworn filing
@@ -635,7 +635,7 @@ Respectfully submitted,
 
 ____________________________________
 DaSean Eddie Mitchell, Plaintiff, In Pro Per
-641 Samantha Ave
+[REDACTED_ADDR_2]
 Lansing, MI 48910
 (313) 458-6982
 daseanmitchell1991@gmail.com

@@ -1,7 +1,7 @@
 Kevin Mok
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 detroit.primals.eco
 
 October 1, 2026
@@ -90,4 +90,4 @@ Respectfully,
 
 Kevin Mok
 Federal Complainant — USPS OIG Cases #174517, #202990, #208322
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me

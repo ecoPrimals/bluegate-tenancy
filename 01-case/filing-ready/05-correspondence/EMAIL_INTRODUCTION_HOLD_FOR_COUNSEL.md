@@ -6,7 +6,7 @@
 
 ---
 
-**FROM:** mokkevin@msu.edu
+**FROM:** eco.primal@pm.me
 **TO:** jehan@gllegalgroup.com
 **CC:** admin@gllegalgroup.com
 **SUBJECT:** RE: [her subject line] — Introduction
@@ -136,10 +136,10 @@ Respectfully,
 
 Kevin Mok
 Plaintiff, Pro Se
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 U.S. Army Veteran
 M.S., Michigan State University

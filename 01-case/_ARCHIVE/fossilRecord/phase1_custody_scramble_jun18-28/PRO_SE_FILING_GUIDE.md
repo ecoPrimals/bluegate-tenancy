@@ -105,7 +105,7 @@ https://michiganlegalhelp.org/resources/family/do-it-yourself-answer-and-counter
 
 **Step 2: Prepare venue challenge**
 - Draft Motion to Change Venue citing:
-  - Children reside in Ingham County (641 Samantha Ave, Lansing)
+  - Children reside in Ingham County ([REDACTED_ADDR_2], Lansing)
   - DaSean resides in Ingham County (lease documented)
   - Complaint lists incorrect/stale address for DaSean
   - Children were physically in Ingham County at time of filing
@@ -146,8 +146,8 @@ For each paragraph in Shayla's complaint, DaSean responds:
 
 | Shayla's Allegation | Response | Reasoning |
 |---------------------|----------|-----------|
-| Children's residence is 17370 Dresden | **DENY** | Children reside at 641 Samantha, Lansing, MI 48910 with DaSean |
-| DaSean's address is [stale Detroit address] | **DENY** | DaSean resides at 641 Samantha, Lansing, MI 48910 |
+| Children's residence is 17370 Dresden | **DENY** | Children reside at [REDACTED_ADDR_2], [REDACTED_CITY] with DaSean |
+| DaSean's address is [stale Detroit address] | **DENY** | DaSean resides at [REDACTED_ADDR_2], [REDACTED_CITY] |
 | Income "N/A" | **DENY** | Shayla is employed at Lake Trust Credit Union — verifiable |
 | Request for sole legal custody | **DENY** | DaSean seeks sole legal custody with consultation requirement |
 | Request for sole physical custody | **DENY** | DaSean is primary physical custodian and has been since birth |
@@ -182,12 +182,12 @@ This form asks for each child's addresses for the past 5 years.
 DaSean needs to list:
 
 **Sahana (DOB 05/07/2017)**:
-- Current: 641 Samantha Ave, Lansing, MI 48910 (with DaSean)
+- Current: [REDACTED_ADDR_2], [REDACTED_CITY] (with DaSean)
 - Prior: [Detroit addresses — confirm with DaSean]
 - `[CONFIRM]`: Complete 5-year address history
 
 **Allanna (DOB [CONFIRM])**:
-- Current: 641 Samantha Ave, Lansing, MI 48910 (with DaSean)
+- Current: [REDACTED_ADDR_2], [REDACTED_CITY] (with DaSean)
 - Prior: [Detroit addresses — confirm with DaSean]
 - `[CONFIRM]`: Complete 5-year address history
 
@@ -218,12 +218,12 @@ DaSean must provide:
 
 1. Plaintiff filed this action in Wayne County Circuit Court.
 
-2. Defendant resides at 641 Samantha Ave, Lansing, Ingham County,
+2. Defendant resides at [REDACTED_ADDR_2], Lansing, Ingham County,
    MI 48910. Defendant has a documented residential lease at this
    address. (Attach lease as exhibit.)
 
 3. The minor children, Sahana Mitchell and Allanna Mitchell, currently
-   reside with Defendant at 641 Samantha Ave, Lansing, Ingham County.
+   reside with Defendant at [REDACTED_ADDR_2], Lansing, Ingham County.
    They have resided there continuously since on or about June 13,
    2026, the date Plaintiff signed the Complaint.
 

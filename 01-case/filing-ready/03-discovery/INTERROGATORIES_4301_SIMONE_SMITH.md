@@ -114,7 +114,7 @@ RELATIONSHIP WITH DaSEAN MITCHELL
 
 10. You denied (RFA #23) that you sent Amir to Kevin Mok's
     residence for childcare. Has your son Amir ever been to
-    641 Samantha Ave, Lansing, MI? If so, on how many
+    [REDACTED_ADDR_2], Lansing, MI? If so, on how many
     occasions, and who arranged it?
 
 11. You denied (RFA #27) that you served Kevin Mok with court
@@ -169,10 +169,10 @@ Respectfully submitted,
 
 _________________________________
 Kevin Mok, Plaintiff (Pro Se)
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: September 28, 2026
 

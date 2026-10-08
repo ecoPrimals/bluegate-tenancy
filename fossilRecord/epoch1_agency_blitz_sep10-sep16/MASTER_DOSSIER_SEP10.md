@@ -30,9 +30,9 @@
 | Field | Value |
 |-------|-------|
 | Full Name | Kevin Mok |
-| Address | 4422 Southgate Ave, Lansing, MI 48910 |
-| Phone | (586) 453-7233 |
-| Email | mokkevin@msu.edu |
+| Address | [REDACTED_ADDR_1], [REDACTED_CITY] |
+| Phone | [REDACTED_PHONE] |
+| Email | eco.primal@pm.me |
 | Education | MS Bioengineering (MSU); BS (MSU); Infantry veteran |
 | Pro Se Cases | Mok v. Smith (2026-4301-CZ), Mok v. Banks (2026-4349-CZ) |
 | Role | Pro se litigant, DaSean's intelligence/strategy support |

@@ -162,7 +162,7 @@ The OIG form will ask:
 1. **ZIP code where the problem occurred:** 48225 (Harper Woods)
    and 48205 (Dresden/Detroit)
 2. **Are you a USPS employee?** No — select "Member of the Public"
-3. **Your contact info:** Kevin Mok, 4422 Southgate Dr, Lansing MI
+3. **Your contact info:** Kevin Mok, [REDACTED_ADDR_1] Dr, Lansing MI
    48910, phone, email
 4. **Type of complaint:** Fraud / Mail Theft
 5. **Description:** Paste the narrative from

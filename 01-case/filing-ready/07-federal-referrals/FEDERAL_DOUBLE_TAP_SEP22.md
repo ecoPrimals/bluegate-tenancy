@@ -57,8 +57,8 @@ Respectfully,
 
 Kevin Mok
 [address]
-mokkevin@msu.edu
-(586) 453-7233
+eco.primal@pm.me
+[REDACTED_PHONE]
 
 ---
 
@@ -121,7 +121,7 @@ A 243-page federal RICO referral packet was delivered to the DEA Detroit Divisio
 
 Banks is also the subject of active UPL complaints (State Bar of Michigan), OIG complaints (USPS OIG #174517, #178446, #208322; DOE OIG; DPSCD OIG), and multiple state court proceedings in Ingham and Wayne Counties.
 
-Contact: Kevin Mok, mokkevin@msu.edu, (586) 453-7233
+Contact: Kevin Mok, eco.primal@pm.me, [REDACTED_PHONE]
 
 ---
 
@@ -180,7 +180,7 @@ Respectfully,
 Kevin Mok
 U.S. Army Veteran (25th ID, 2012-2015)
 M.S. Data Science, Michigan State University
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 ---
 
@@ -220,7 +220,7 @@ Respectfully,
 Kevin Mok
 U.S. Army Veteran (25th Infantry Division, 2012-2015)
 M.S. Data Science, Michigan State University
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 **ATTACHMENTS:**
 1. 9-LINE Situation Report (COVER_9LINE.md — 3 pages)
@@ -261,7 +261,7 @@ Respectfully,
 Kevin Mok
 U.S. Army Veteran (25th Infantry Division, 2012-2015)
 M.S. Data Science, Michigan State University
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 ---
 

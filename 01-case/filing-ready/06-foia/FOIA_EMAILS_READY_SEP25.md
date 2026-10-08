@@ -30,8 +30,8 @@ Thank you again for your professionalism and your service to public transparency
 Respectfully,
 
 Kevin Mok
-mokkevin@msu.edu
-(586) 453-7233
+eco.primal@pm.me
+[REDACTED_PHONE]
 detroit.primals.eco
 
 ---
@@ -69,8 +69,8 @@ I am making this request in connection with active litigation in Ingham County C
 Thank you for your assistance.
 
 Kevin Mok
-mokkevin@msu.edu
-(586) 453-7233
+eco.primal@pm.me
+[REDACTED_PHONE]
 detroit.primals.eco
 
 ---
@@ -113,8 +113,8 @@ I request that responsive records be provided electronically where possible. I r
 Under MCL 15.235(2), a response is required within 5 business days of receipt.
 
 Kevin Mok
-mokkevin@msu.edu
-(586) 453-7233
+eco.primal@pm.me
+[REDACTED_PHONE]
 detroit.primals.eco
 
 ---
@@ -152,8 +152,8 @@ I request electronic delivery where possible and a fee waiver or reduction as th
 Under MCL 15.235(2), a response is required within 5 business days of receipt.
 
 Kevin Mok
-mokkevin@msu.edu
-(586) 453-7233
+eco.primal@pm.me
+[REDACTED_PHONE]
 detroit.primals.eco
 
 ---

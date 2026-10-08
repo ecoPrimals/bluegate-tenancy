@@ -6,7 +6,7 @@
 
 SENDER:
   Kevin Mok
-  4422 Southgate Ave
+  [REDACTED_ADDR_1]
   Lansing, MI 48910
 
 DATE OF MAILING: September 28, 2026
@@ -91,4 +91,4 @@ COST: 19 × ~$1.00 ≈ $19-20
 19. Moreland — AG Office, PO Box 30212, Lansing 48909
 
 Return address (all 19):
-  Kevin Mok / 4422 Southgate Ave / Lansing MI 48910 / detroit.primals.eco
+  Kevin Mok / [REDACTED_ADDR_1] / Lansing MI 48910 / detroit.primals.eco

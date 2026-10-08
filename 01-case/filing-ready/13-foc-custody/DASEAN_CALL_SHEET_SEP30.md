@@ -92,7 +92,7 @@ pay by check, money order, or credit/debit card.
 Thank you.
 
 DaSean Eddie Mitchell
-641 Samantha Ave
+[REDACTED_ADDR_2]
 Lansing, MI 48910
 (313) 458-6982
 daseanmitchell1991@gmail.com"
@@ -190,8 +190,8 @@ two still count. Belt AND suspenders AND duct tape.
   stays off this notice (we subpoena her later).
 - [ ] Text Simone Smith — get current address and phone. If she
   doesn't respond, leave her off. She's a subpoena target later.
-- [ ] Confirm Kevin's info is correct: 4422 Southgate Ave,
-  Lansing, MI 48910 / (586) 453-7233 / mokkevin@msu.edu
+- [ ] Confirm Kevin's info is correct: [REDACTED_ADDR_1],
+  Lansing, MI 48910 / [REDACTED_PHONE] / eco.primal@pm.me
 
 ---
 

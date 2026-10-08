@@ -277,7 +277,7 @@ and obstructed.
 > stay-at-home parent.
 >
 > Since February, I have built a complete life for my daughters
-> here in Lansing. I have a lease at 641 Samantha Avenue. I
+> here in Lansing. I have a lease at [REDACTED_ADDR_2]nue. I
 > have a car — financed, insured, in my name. I have bank
 > accounts, including custodial savings accounts in each
 > daughter's name. I have employment. My best friend — Mr. Mok,
@@ -386,7 +386,7 @@ father and primary caretaker resides.
 > There is a custody case pending in Wayne County — case number
 > 26-108221-DC, before Judge Triplett. Shayla filed that case
 > in Wayne County. But, Your Honor, I don't live in Wayne County.
-> I live here in Ingham County — at 641 Samantha Avenue, Lansing.
+> I live here in Ingham County — at [REDACTED_ADDR_2]nue, Lansing.
 > My daughters' home is here. Their beds are here. Their bicycles
 > are here. Their neighborhood friends are here.
 >
@@ -442,7 +442,7 @@ community integration within 48 hours of arrival]**
 
 ### Why Ingham is proper:
 
-1. **DaSean resides in Ingham** — 641 Samantha Ave, Lansing
+1. **DaSean resides in Ingham** — [REDACTED_ADDR_2], Lansing
 2. **Children's home infrastructure is in Ingham** — beds, bikes, friends, school options
 3. **5 PPO cases in Ingham** (Koenig) — all about custody-related conduct
 4. **2 civil cases in Ingham** (Stokes) — same defendants, same conduct
@@ -479,7 +479,7 @@ community integration within 48 hours of arrival]**
 > me and the children. That filing is at Tab 4A. It is 192 pages."
 
 **Q: "Why Ingham County and not Wayne County?"**
-> "Your Honor, I reside in Lansing — 641 Samantha Avenue. The
+> "Your Honor, I reside in Lansing — [REDACTED_ADDR_2]nue. The
 > assault occurred at my mother's house here in the Lansing area.
 > Ingham County has jurisdiction over my person and over events
 > that occurred here. My daughters' home is here — their beds,
@@ -505,7 +505,7 @@ community integration within 48 hours of arrival]**
 > we shared — in Warren, in Sterling Heights, and then at my
 > mother's house here in Lansing after the split. The children's
 > established home was always with me. Their beds, their bikes,
-> their neighborhood friends — all of that is now at 641 Samantha
+> their neighborhood friends — all of that is now at [REDACTED_ADDR_2]
 > in Lansing. My best friend and his wife — both veterans — live
 > next door."
 

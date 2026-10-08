@@ -1,4 +1,4 @@
-TO: [James Tate Jr. council email — likely tatelj@detroitmi.gov or via office]
+TO: councilmembertate@detroitmi.gov
 CC: admin@gllegalgroup.com, hello@clutchjustice.com, [elrick]
 SUBJECT: Professional Courtesy — Council Member Latisha Johnson, PCA Board Secretary
 
@@ -54,6 +54,12 @@ operated by a nine-time convicted felon — alongside an AAG
 under AGC investigation and a judge under JTC investigation —
 creates institutional exposure for the entire council body.
 
+At least one institution that was notified — Baker College —
+conducted its own review and **permanently severed** its
+relationship with the operator within 48 hours. That decision
+was made independently, based on the same public-record evidence
+linked below.
+
 I am not asking you to take action against Council Member
 Johnson. I am informing you so that the council can make
 informed decisions about its members' outside affiliations.
@@ -66,5 +72,5 @@ Every claim is sourced to public records.
 
 Kevin Mok
 eco.primal@pm.me
-(586) 453-7233
+[REDACTED_PHONE]
 https://detroit.primals.eco

@@ -34,6 +34,6 @@ Date:
 
 _______________________________
 DaSean Eddie Mitchell
-641 Samantha Ave
+[REDACTED_ADDR_2]
 Lansing, MI 48910
 (313) 458-6982

@@ -5,7 +5,7 @@
 
 ## REPLY 1: TO BANKS — "That's right"
 
-**FROM:** mokkevin@msu.edu
+**FROM:** eco.primal@pm.me
 **TO:** bbanks@macdowellprep.com
 **CC:** smith.shayla2013@yahoo.com; oneomega1970@gmail.com; oneomega1993@gmail.com; smithsimone27@yahoo.com
 **SUBJECT:** RE: RE: RE: Demand for Production of Evidence
@@ -57,7 +57,7 @@ Ingham County Circuit Court
 
 ## REPLY 2: TO LEON — "just like the last one"
 
-**FROM:** mokkevin@msu.edu
+**FROM:** eco.primal@pm.me
 **TO:** oneomega1970@gmail.com
 **CC:** bbanks@macdowellprep.com; smith.shayla2013@yahoo.com; oneomega1993@gmail.com; smithsimone27@yahoo.com
 **SUBJECT:** RE: RE: Demand for Production of Evidence
@@ -90,14 +90,14 @@ intercepted his mail. You can stop at any time. But every time you
 email a threat instead, you make the case stronger.
 
 Kevin Mok
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ---
 
 ## REPLY 3: TO SHAYLA — "You were not granted permission"
 
-**FROM:** mokkevin@msu.edu
+**FROM:** eco.primal@pm.me
 **TO:** smith.shayla2013@yahoo.com
 **CC:** bbanks@macdowellprep.com; oneomega1970@gmail.com; oneomega1993@gmail.com; smithsimone27@yahoo.com
 **SUBJECT:** RE: RE: Demand for Production of Evidence
@@ -146,13 +146,13 @@ Michigan Court Rules — including mail, email, and personal service.
 You do not get to choose how you are served. The Court Rules do.
 
 Kevin Mok
-mokkevin@msu.edu
+eco.primal@pm.me
 
 ---
 
 ## REPLY 4: TO BANKS — "My having a law degree"
 
-**FROM:** mokkevin@msu.edu
+**FROM:** eco.primal@pm.me
 **TO:** bbanks@macdowellprep.com
 **CC:** smith.shayla2013@yahoo.com; oneomega1970@gmail.com; oneomega1993@gmail.com; smithsimone27@yahoo.com
 **SUBJECT:** RE: RE: RE: RE: Demand for Production of Evidence
@@ -201,7 +201,7 @@ Ingham County Circuit Court
 
 ## REPLY 5: TO BANKS — "Double Doctor"
 
-**FROM:** mokkevin@msu.edu
+**FROM:** eco.primal@pm.me
 **TO:** bbanks@macdowellprep.com
 **CC:** smith.shayla2013@yahoo.com; oneomega1970@gmail.com; oneomega1993@gmail.com; smithsimone27@yahoo.com
 **SUBJECT:** RE: RE: RE: RE: RE: Demand for Production of Evidence

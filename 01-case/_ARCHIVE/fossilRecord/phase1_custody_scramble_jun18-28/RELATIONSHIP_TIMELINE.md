@@ -29,7 +29,7 @@ present it.
 
 - DaSean invites Kevin to his wedding. Kevin accepts.
 - Kevin then learns the wedding is in **Hawaii**.
-- Kevin's context: recently bought 4422 Southgate (2020), stabilizing
+- Kevin's context: recently bought [REDACTED_ADDR_1] (2020), stabilizing
   relationship with Heather, in recovery from alcohol (Sinclair method),
   Hawaii carries painful memories from military service. Commits to going.
 - `[CONFIRM WITH DASEAN]`: Exact year of wedding invitation? Was this
@@ -146,7 +146,7 @@ girls have a documented, joyful connection to this home.
 
 **For attorney**: The girls' attachment to Kevin and Heather is
 established over years, reported by both parents independently. This
-supports the argument that 641 Samantha (adjacent to Kevin and Heather)
+supports the argument that [REDACTED_ADDR_2] (adjacent to Kevin and Heather)
 is not a stranger's house — it's a home next to people the girls have
 known and loved for most of their lives.
 
@@ -211,7 +211,7 @@ underlying question was: if the apartment is gone, the girls are
 changing schools anyway, and the logistics from Detroit are brutal — why
 didn't you move to Lansing when we offered it to you first? Heather had
 seen firsthand how unsustainable Shayla's arrangement was. The offer of
-641 Samantha wasn't abstract — it was informed by Heather's direct
+[REDACTED_ADDR_2] wasn't abstract — it was informed by Heather's direct
 experience of how hard Shayla's logistics were.
 
 ### ~October 2025 — Financial Abuse Escalates
@@ -231,9 +231,9 @@ experience of how hard Shayla's logistics were.
 
 ---
 
-## Key Context: 641 Samantha Offered to Both Parents
+## Key Context: [REDACTED_ADDR_2] Offered to Both Parents
 
-Before the full collapse, Kevin and Heather offered 641 Samantha to
+Before the full collapse, Kevin and Heather offered [REDACTED_ADDR_2] to
 DaSean and Shayla **as a couple** — as a housing option when instability
 was escalating. After the split:
 
@@ -244,7 +244,7 @@ was escalating. After the split:
   at 17370 Dresden.
 - DaSean accepted.
 - **During the June pickup**, Kevin told Simone (Shayla's sister) directly
-  that 641 Samantha was a safe spot for any of the kids. He offered to
+  that [REDACTED_ADDR_2] was a safe spot for any of the kids. He offered to
   put it on paper that the space was for the girls over the summer —
   Shayla and Simone could visit whenever, even overnight. DaSean would
   make himself scarce (sleep in Kevin's basement). **Kevin offered them
@@ -606,7 +606,7 @@ While waiting for Shayla, Kevin interacted with Simone and her children
 (Amir and Journey), who were also at Cornerstone:
 
 - **Amir**: Kevin and Amir already have a rapport from prior visits to
-  641 Samantha with DaSean and the girls. Amir asks Kevin about tech.
+  [REDACTED_ADDR_2] with DaSean and the girls. Amir asks Kevin about tech.
   Had a Nintendo Switch with a broken joycon — he'd tried to take it
   apart himself. Kevin offered to show him how to build computers.
 - **Journey (Amir's sister)**: Was constantly playing with DaSean and
@@ -617,7 +617,7 @@ While waiting for Shayla, Kevin interacted with Simone and her children
   later extended to Sahana and Allanna by purchasing three ukuleles
   from Music Manor on June 25. The enrichment is consistent and
   predates the custody filing.
-- **Kevin told Simone directly** that 641 Samantha is a safe spot for
+- **Kevin told Simone directly** that [REDACTED_ADDR_2] is a safe spot for
   any of the kids. He offered to **put it on paper that the space is
   for the girls over the summer** — Shayla and Simone could visit
   whenever they wanted, even overnight. DaSean would make himself
@@ -630,7 +630,7 @@ While waiting for Shayla, Kevin interacted with Simone and her children
 | Time | Event |
 |------|-------|
 | ~5–6 PM | Shayla arrives at Cornerstone (2–3 hours after her reported 3 PM flight arrival). |
-| | Asks the KIDS if they're hungry (not DaSean, not Kevin). Orders Domino's pizza — further delays departure. Kevin had food at 641 Samantha but they'd been delayed for hours. **The pizza was served to the children on a towel on the kitchen floor at Cornerstone.** Sahana did not eat pizza — she had noodles instead. No table, no place settings. This is the standard of care Shayla provided at the handoff. |
+| | Asks the KIDS if they're hungry (not DaSean, not Kevin). Orders Domino's pizza — further delays departure. Kevin had food at [REDACTED_ADDR_2] but they'd been delayed for hours. **The pizza was served to the children on a towel on the kitchen floor at Cornerstone.** Sahana did not eat pizza — she had noodles instead. No table, no place settings. This is the standard of care Shayla provided at the handoff. |
 | | **At no point does Shayla discuss future plans with Kevin** — while Kevin has been sharing his and DaSean's plans openly. Information flows one direction: out from Kevin, in to Shayla. |
 | | **Talks negatively about DaSean to Kevin's face, in front of her daughter**: "He hasn't been sending me money." "He hasn't taken the girls." |
 | | Kevin's observation: DaSean lives at his mother's house. DaSean's mother IS the caregiver. The claims don't match reality. |
@@ -647,7 +647,7 @@ Meanwhile, outside/downstairs, Kevin was talking with Shayla and Simone
 about **summer camping plans** — Kevin offered to organize a group
 camping trip as another neutral-ground activity where both parents and
 extended family could be around the kids together. This was the same
-spirit as the 641 Samantha offer: Kevin facilitating co-parenting, not
+spirit as the [REDACTED_ADDR_2] offer: Kevin facilitating co-parenting, not
 taking sides.
 
 ### Shayla's Final Question — The Day Before Filing
@@ -723,7 +723,7 @@ schools and the apartment is gone, why didn't Shayla move to Lansing
 when it was offered to her first?** Heather had spent a week in Shayla's
 apartment (~Oct 2025) and seen firsthand how unsustainable the logistics
 were — 45-min drives to cheerleading, hour-long drives to other events.
-Heather knew the arrangement was strained. She knew 641 Samantha had
+Heather knew the arrangement was strained. She knew [REDACTED_ADDR_2] had
 been offered. The question about sleeping arrangements was rooted in
 direct experience, not judgment.
 
@@ -757,10 +757,10 @@ evidence:
 | **Disparagement in front of children** | Kevin witnessed Shayla criticizing DaSean to his face in front of daughter during June pickup. Shayla criticized him for not making money with kids present (per DaSean). | (a), (j) |
 | **Mental health under duress** | DaSean was suicidal during the worst period but sought and utilized VA therapy. Learned coping skills. Did not abandon his children. | (b), (e) |
 | **Kevin & Heather as longstanding support** | Relationship spans years. Both parents valued it. Girls were flower girls at Kevin & Heather's wedding (April 2024). Heather was Shayla's own wedding witness (Hawaii). Shayla attended Kevin & Heather's wedding 14 months before filing. Not a new or manufactured support system. | (a), (d) |
-| **641 Samantha offered to both parents** | Kevin and Heather offered the same space to Shayla — sometimes before DaSean. She declined repeatedly. He accepted. The support network was equally available. Only one parent used it. | (a), (d), (j) |
+| **[REDACTED_ADDR_2] offered to both parents** | Kevin and Heather offered the same space to Shayla — sometimes before DaSean. She declined repeatedly. He accepted. The support network was equally available. Only one parent used it. | (a), (d), (j) |
 | **Professional credentials of support network** | Heather: Navy veteran + Tenant Resource Center of Mid-Michigan (professional housing stability). Kevin: math/microbiology/computation, willing to testify. The lease and support structure were built by professionals, not improvised by friends. | (a), (d) |
 | **Public defamation & harassment campaign** | Shayla posted about DaSean on Facebook. Third parties sent him threats. He deleted his account under duress. She then went private — content still exists on Meta servers, subpoena-accessible. | (a), (j) |
-| **Intelligence-gathering before filing** | Day before filing, Shayla asked Kevin about DaSean's summer plans. Disclosed nothing about custody complaint. Kevin was offering her family co-parenting housing at 641 Samantha while she was preparing to cut DaSean out via court. | (a), (j) |
+| **Intelligence-gathering before filing** | Day before filing, Shayla asked Kevin about DaSean's summer plans. Disclosed nothing about custody complaint. Kevin was offering her family co-parenting housing at [REDACTED_ADDR_2] while she was preparing to cut DaSean out via court. | (a), (j) |
 | **Shayla's pattern of control** | Phone plan dependency. Car access control. Food access control. Delay tactics for pickup. Paper trail construction (soiled underwear). Filing without notice. Service on Father's Day. Social media campaign. | (j), (k) |
 | **DaSean's resilience** | Despite suicidal ideation, car theft, financial abuse, grandmother's death, and a public defamation campaign generating threats — he continued parenting, attended therapy, worked Uber, and made a plan to build stability for his daughters. | (b), (l) |
 

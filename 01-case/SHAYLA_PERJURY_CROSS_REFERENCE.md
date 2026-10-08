@@ -70,13 +70,13 @@ Answer ¶6 in the Ingham case, filed the same month.
 | **D** (RFA #2, Sep 22) | "17370 Dresden Street is Defendant's family residence/current residence" | Under oath |
 | **D** (RFA #3, Sep 22) | ADMITS "resided at Bradford Drive Apartment 214 during part of the period beginning January 1, 2026" | Under oath |
 | **D** (RFA #8, Sep 22) | "The children have resided full-time at 17370 Dresden Street since Defendant left the Bradford residence" | Under oath |
-| **Real** | Children were with DaSean at Cornerstone (Jun 5-12) while Shayla was in Senegal. Kevin picked up DaSean + girls Jun 12 for Lansing. Children at 641 Samantha Jun 13 onward | Parenting Journal, Kevin witness |
+| **Real** | Children were with DaSean at Cornerstone (Jun 5-12) while Shayla was in Senegal. Kevin picked up DaSean + girls Jun 12 for Lansing. Children at [REDACTED_ADDR_2] Jun 13 onward | Parenting Journal, Kevin witness |
 
 **THE PERJURY**: She listed Dresden as the children's residence on
 June 13 — the SAME DAY she signed the custody complaint. But on
 June 12, Kevin picked up DaSean and the girls from Cornerstone
 (not Dresden) and drove them to Lansing. The children were
-physically at 641 Samantha in Lansing on the day she swore they
+physically at [REDACTED_ADDR_2] in Lansing on the day she swore they
 lived at Dresden.
 
 She also admits (RFA #3) that the family lived at Bradford Dr
@@ -192,11 +192,11 @@ date right — not realizing that Aug 24 is MORE damning, not less.
 | **C** (Emergency Motion, Sep 5) | "Plaintiff does not seek to exclude Defendant from the children's lives" | Filed with court |
 | **C** (Emergency Motion, Sep 5) | ¶9: "Defendant shall not exercise parenting time at a residence occupied by [Kevin or Heather]" — bans his Lansing home | Filed with court |
 | **C** (Emergency Motion, Sep 5) | ¶11: "Heather Hannon and Kevin Mok shall have no direct or indirect contact with the minor children" — bans his support network | Filed with court |
-| **Real** | DaSean's only stable housing is 641 Samantha (leased from Heather, adjacent to Kevin). Banning the Lansing residence = banning his home | Lease, property records |
+| **Real** | DaSean's only stable housing is [REDACTED_ADDR_2] (leased from Heather, adjacent to Kevin). Banning the Lansing residence = banning his home | Lease, property records |
 
 **THE PERJURY**: She writes "does not seek to exclude Defendant"
 in the same motion that asks the court to ban DaSean from using
-his own house for parenting time. 641 Samantha is his LEASE. It
+his own house for parenting time. [REDACTED_ADDR_2] is his LEASE. It
 is his HOME. Banning Kevin and Heather from the children means
 banning DaSean's entire housing and support infrastructure.
 
@@ -213,7 +213,7 @@ to make it physically impossible for him to parent.
 |-------|----------------------|----------------------|---------|
 | Employment | "N/A" | "Defendant was at work on August 29" | Lake Trust CU employee |
 | Income | "N/A" | Can "maintain/pay for aftercare" | Employed, earning |
-| Children's home | "17370 Dresden St" | "Dresden = family residence" | Children were at 641 Samantha with DaSean |
+| Children's home | "17370 Dresden St" | "Dresden = family residence" | Children were at [REDACTED_ADDR_2] with DaSean |
 | Custody authority | Requests "SOLE legal and SOLE physical" | Admits "no custody order" (RFA #18) | None. Zero. 9 years without legal authority |
 | Primary caretaker | "Plaintiff maintained primary weekday routine" | "Defendant was at work" on a weekday | DaSean was home. She was at work. Always. |
 | Sep 2 | Not mentioned in 192-page emergency motion | Admits going to Cornerstone, admits Leon there, admits no police report | Leon assaulted DaSean on Ring camera |
@@ -252,7 +252,7 @@ different person.
 
 | She wrote (Sep 5) | What she was doing |
 |---|---|
-| "Plaintiff does not seek to exclude Defendant from the children's lives" | Requested order banning DaSean from his own home (641 Samantha) |
+| "Plaintiff does not seek to exclude Defendant from the children's lives" | Requested order banning DaSean from his own home ([REDACTED_ADDR_2]) |
 | "she seeks immediate structure" | Requested Kevin and Heather — DaSean's ENTIRE support network — banned from children |
 | "preserving frequent and meaningful parenting time" | Proposed order: DaSean gets 2 weekday overnights + alternating weekends. That's 30% parenting time for the stay-at-home father |
 | "Defendant may pick the children up from school/aftercare on school days, including every school day if he chooses" | The school is PCA — run by a 9x convicted felon 80 miles from Lansing. DaSean doesn't know where it is. She never told him |
@@ -401,7 +401,7 @@ Jun 17    → Picks up kids from DaSean. Has summons in hand.
 Jun 21    → Serves DaSean via her sister. FATHER'S DAY.
              After DaSean drove 90 min at 9:30 AM and waited
              5 hours. Papers served at the moment of exchange.
-Jul-Aug   → Kevin builds 641 Samantha for DaSean + girls.
+Jul-Aug   → Kevin builds [REDACTED_ADDR_2] for DaSean + girls.
              Beds, bikes, helmets, lease, banking, school research.
 Aug 24    → FILES PPO AGAINST KEVIN. Before school visit (Aug 29).
              Before complaint filed (Aug 27). Before assault (Sep 2).
@@ -1041,7 +1041,7 @@ full-time at 17370 Dresden Street" (RFA #8):
 | Children at Dresden (Shayla's parents) | Children at Cornerstone (Deanna's) |
 |---------------------------------------|-------------------------------------|
 | Shayla controls access completely | DaSean has access through his mother |
-| DaSean must drive 80 miles to see them | DaSean lives adjacent (641 Samantha) or nearby |
+| DaSean must drive 80 miles to see them | DaSean lives adjacent ([REDACTED_ADDR_2]) or nearby |
 | No leverage point for DaSean | Children are with family who loves DaSean |
 | Leon + Marquita are present as gatekeepers | Deanna facilitates DaSean's parenting |
 | School is PCA (Banks' school, 80 miles from Lansing) | Lansing schools are DaSean's choice |
@@ -1069,7 +1069,7 @@ the location is "unsafe"
 Either way, Shayla controls the outcome. The only escape is
 what DaSean actually did: establish independent housing at 641
 Samantha, adjacent to Kevin, in a different city. That's why
-Shayla's emergency motion targets 641 Samantha — it's the one
+Shayla's emergency motion targets [REDACTED_ADDR_2] — it's the one
 location she can't control:
 
 - She can't engineer DV there (it's Kevin and Heather's property,
@@ -1080,7 +1080,7 @@ location she can't control:
   parenting time at a residence occupied by Kevin Mok or Heather
   Hannon" (Emergency Motion ¶9)
 
-**She can't control 641 Samantha, so she asks the court to
+**She can't control [REDACTED_ADDR_2], so she asks the court to
 eliminate it.**
 
 ---
@@ -1160,7 +1160,7 @@ She just never included the children's father.
 │  ├── Leon = muscle for enforcement               │
 │  ├── Children at Dresden = total control          │
 │  ├── Children at Cornerstone = leveraged control  │
-│  ├── 641 Samantha = uncontrollable → ban it      │
+│  ├── [REDACTED_ADDR_2] = uncontrollable → ban it      │
 │  └── She "seeks structure" by eliminating         │
 │       DaSean's only safe parenting location       │
 │                                                  │

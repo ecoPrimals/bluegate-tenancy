@@ -100,7 +100,7 @@ Respectfully submitted,
 
 _________________________________
 Kevin Mok, Pro Se Plaintiff / Non-Attorney Filing Representative
-4422 Southgate Ave, Lansing, MI 48910
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_ADDR_1], Lansing, MI 48910
+[REDACTED_PHONE] | eco.primal@pm.me
 
 Date: September ___, 2026

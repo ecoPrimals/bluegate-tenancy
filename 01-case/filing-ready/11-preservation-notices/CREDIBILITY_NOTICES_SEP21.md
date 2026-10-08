@@ -1,6 +1,6 @@
 # CREDIBILITY NOTICES — Organizations That Lent Banks Legitimacy
 ## To be sent Thursday, September 24, 2026
-## From: Kevin Mok | mokkevin@msu.edu | (586) 453-7233
+## From: Kevin Mok | eco.primal@pm.me | [REDACTED_PHONE]
 
 ---
 
@@ -31,7 +31,7 @@ Respectfully,
 Kevin Mok
 U.S. Army Veteran (Infantry, 2012-2015)
 M.S. Data Science, Michigan State University
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 
@@ -67,7 +67,7 @@ Kevin Mok
 U.S. Army Veteran (Infantry, 2012-2015)
 Sandia National Laboratories Fellow (2024)
 M.S. Data Science, Michigan State University
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 
@@ -90,7 +90,7 @@ I am writing because your organization's endorsement is part of the credibility 
 
 Respectfully,
 Kevin Mok
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 
@@ -124,7 +124,7 @@ Kevin Mok
 U.S. Army Veteran (Infantry, 2012-2015)
 Sandia National Laboratories Fellow (2024)
 M.S. Data Science, Michigan State University
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 
@@ -162,7 +162,7 @@ Kevin Mok
 Michigan State University alumnus (M.S. Data Science, B.S. Microbiology)
 Sandia National Laboratories Fellow (2024)
 U.S. Army Veteran (Infantry, 2012-2015)
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 
@@ -170,7 +170,7 @@ U.S. Army Veteran (Infantry, 2012-2015)
 
 ```
 BCC (add to every email):
-  mokkevin@msu.edu
+  eco.primal@pm.me
   mlelrick@freepress.com
   hello@clutchjustice.com
 ```

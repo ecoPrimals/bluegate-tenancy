@@ -1,7 +1,7 @@
-# Property Assessment — 641 Spokane Ave, Lansing MI 48910
+# Property Assessment — 641 Spokane Ave, [REDACTED_CITY]
 
 **Purpose**: Long-term acquisition target. If purchased, provides DaSean's girls
-their own bedrooms — significant custody upgrade over current 641 Samantha.
+their own bedrooms — significant custody upgrade over current [REDACTED_ADDR_2].
 **Assessed by**: Kevin Mok
 **Date**: June 18, 2026
 **Source**: Ingham County BS&A Online assessor records
@@ -12,7 +12,7 @@ their own bedrooms — significant custody upgrade over current 641 Samantha.
 
 | Field | Detail |
 |-------|--------|
-| **Address** | 641 Spokane Ave, Lansing MI 48910 |
+| **Address** | 641 Spokane Ave, [REDACTED_CITY] |
 | **Parcel** | 33-01-01-33-479-081 |
 | **Owner** | McNichol, Kathryn A |
 | **Owner since** | August 13, 2015 (11 years) |
@@ -119,12 +119,12 @@ it).
 
 ## Why This Property Fits
 
-| Factor | 641 Samantha (current) | 641 Spokane (target) |
+| Factor | [REDACTED_ADDR_2] (current) | 641 Spokane (target) |
 |--------|----------------------|---------------------|
 | Bedrooms | Limited (girls share) | 3 — each girl gets her own room |
 | Stories | 1 (assumed) | 2 — more separation of space |
 | Basement | Unknown | 440 sq ft — storage or finishing potential |
-| Distance from 4422 Southgate | Adjacent (next door) | Same neighborhood (~0.25 mi) |
+| Distance from [REDACTED_ADDR_1] | Adjacent (next door) | Same neighborhood (~0.25 mi) |
 | School district | Lansing SD | Lansing SD (same) |
 | Proximity to everything | All documented in ROUTES_AND_RESOURCES.md | Same distances — same neighborhood |
 
@@ -178,7 +178,7 @@ of a family with kids moving in.
 3. **Write a letter**: Direct, respectful, neighbor-to-neighbor. She works for
    the city — she'll appreciate straightforwardness, not a sales pitch.
 
-   > "Dear Ms. McNichol, My name is Kevin Mok — I live at 4422 Southgate, a
+   > "Dear Ms. McNichol, My name is Kevin Mok — I live at [REDACTED_ADDR_1], a
    > few streets over. I walk past your property at 641 Spokane regularly and
    > noticed it appears unoccupied. I have a close friend who is a veteran
    > relocating to Lansing with his two daughters, and your house would be an
@@ -245,7 +245,7 @@ would be ~$45K. Monthly payment on a $45K FHA mortgage at 7% is roughly
 | 12 | Make private offer on 641 Spokane | Armed with pre-approval + stacked DPA |
 
 **CAHP Contact**: Capital Area Housing Partnership
-1900 S. Cedar Street, Suite C3, Lansing MI 48910
+1900 S. Cedar Street, Suite C3, [REDACTED_CITY]
 (517) 332-4663 | dpa@capitalareahousing.org
 
 **Homebuyer Education**: Required before closing. Find a HUD-approved class
@@ -266,7 +266,7 @@ General Under Honorable or Honorable before the purchase:
 #### If Kevin/Heather Purchase Instead
 
 Alternative: Kevin or Heather buys 641 Spokane as an investment property and
-rents to DaSean at cost (same model as 641 Samantha). This:
+rents to DaSean at cost (same model as [REDACTED_ADDR_2]). This:
 - Bypasses DaSean's credit/COD limitations
 - Keeps the property in the support network
 - Can transfer to DaSean later via land contract or sale when he's ready
@@ -286,6 +286,6 @@ rents to DaSean at cost (same model as 641 Samantha). This:
 ---
 
 *This is a long-term planning document. No action is urgent. The immediate
-priority remains 641 Samantha (lease, move-in, custody preparation). 641
+priority remains [REDACTED_ADDR_2] (lease, move-in, custody preparation). 641
 Spokane is the next step — when the foundation is solid.*
 

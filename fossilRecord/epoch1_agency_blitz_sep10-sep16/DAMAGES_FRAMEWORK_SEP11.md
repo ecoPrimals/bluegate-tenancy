@@ -140,7 +140,7 @@ when Banks' conduct forced Kevin's intervention.
 | flockGate | i9-13900K | RTX 3070 Ti | 64 GB DDR5 | NYC WAN mesh validation |
 | kinGate | i7-6700K | RTX 3070 | 32 GB DDR4 | Staging/utility |
 | blueGate | TBD | — | 128 GB DDR4 | Expansion |
-| sporeGate | Ryzen 5 6600H | — | 28 GB DDR5 | Router/firewall/NUCLEUS |
+| origin | Ryzen 5 6600H | — | 28 GB DDR5 | Router/firewall/NUCLEUS |
 | 3× Intel NUC | Celeron J3455 | — | — | Relay/discovery nodes |
 | grapheneGate | Tensor G3 | — | — | Mobile mesh (Pixel 8a/GrapheneOS) |
 
@@ -357,7 +357,7 @@ demonstrate a pattern of knowing misconduct.
 |----------|----------|--------|
 | GitHub commit history (all 44 repos) | github.com/ecoPrimals, syntheticChemistry, sporeGarden | ✅ Public, immutable |
 | GitHub contribution graph (visual) | GitHub profile | ✅ Screenshot needed |
-| Gonzales email chain | mokkevin@msu.edu | ✅ Preserve |
+| Gonzales email chain | eco.primal@pm.me | ✅ Preserve |
 | Gonzales meeting notes (Jun 5) | whitePaper/attsi/non-anon/contact/gonzales/ | ✅ On disk |
 | Murillo email | whitePaper/attsi/non-anon/contact/murillo/ | ✅ On disk |
 | Jones emails | whitePaper/attsi/non-anon/contact/pfas/ | ✅ On disk |

@@ -10,7 +10,7 @@ I am Kevin Mok, a pro se plaintiff in two civil cases in Ingham
 County Circuit Court (2026-4301-CZ and 2026-4349-CZ). I am
 writing to you because your City Attorney, Todd Russell Perkins
 (P55623), is the subject of an Attorney Grievance Commission
-complaint I filed today, and I believe you are entitled to know
+complaint I filed on October 5, 2026, and I believe you are entitled to know
 why your chief legal officer is under professional review.
 
 ## WHO TODD PERKINS REPRESENTED
@@ -77,5 +77,5 @@ site against the state databases it cites.
 
 Kevin Mok
 eco.primal@pm.me
-(586) 453-7233
+[REDACTED_PHONE]
 https://detroit.primals.eco

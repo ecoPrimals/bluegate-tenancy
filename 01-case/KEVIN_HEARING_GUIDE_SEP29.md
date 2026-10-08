@@ -60,7 +60,7 @@ communication protects him LEGALLY for Oct 7 and Oct 9.
 under MCR 3.205(d) before Oct 7, communicating:
 1. Five PPO cases are pending/entered in Ingham regarding the
    same parties and children
-2. DaSean resides in Ingham — 641 Samantha Ave
+2. DaSean resides in Ingham — [REDACTED_ADDR_2]
 3. The assault occurred in Ingham — 3409 Cornerstone Blvd
 4. Two related civil cases before Judge Stokes in Ingham
 5. The custody respondent's father assaulted the petitioner

@@ -32,10 +32,10 @@ Grosse Pointe Woods, MI 48236
 **FROM:**
 
 Kevin Mok, Plaintiff, Pro Se
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 **RE:** Litigation Hold — Preservation of Documents, Electronically Stored Information, and Tangible Things
 **Case:** *Kevin Mok v. Shayla Smith, et al.*, Case No. 2026-4301-CZ, Ingham County Circuit Court, 30th Judicial Circuit, and any related or anticipated litigation
@@ -84,7 +84,7 @@ You are directed to preserve **ALL** documents, ESI, and tangible things, in wha
 
 ### Category 1 — Property and Tenancy Records
 
-All documents relating to the real property at 4422 Southgate Avenue, Lansing, MI 48910, including leases, rental agreements, property management records, maintenance records, inspection reports, communications with tenants, co-defendants, contractors, and all related financial records.
+All documents relating to the real property at [REDACTED_ADDR_1]nue, [REDACTED_CITY], including leases, rental agreements, property management records, maintenance records, inspection reports, communications with tenants, co-defendants, contractors, and all related financial records.
 
 ### Category 2 — Financial Records
 
@@ -92,7 +92,7 @@ All bank account records, wire transfers, ACH transactions, check images, deposi
 
 ### Category 3 — Communications
 
-All communications — including but not limited to email, text messages, direct messages, social media messages, voicemails, call logs, and meeting notes — between you and any co-defendant, any tenant or former tenant, and any person or entity involved in the management, ownership, or operation of the property at 4422 Southgate Avenue.
+All communications — including but not limited to email, text messages, direct messages, social media messages, voicemails, call logs, and meeting notes — between you and any co-defendant, any tenant or former tenant, and any person or entity involved in the management, ownership, or operation of the property at [REDACTED_ADDR_1]nue.
 
 ### Category 4 — Entity Records
 
@@ -141,10 +141,10 @@ Respectfully submitted,
 
 _________________________________
 **Kevin Mok**, Plaintiff, Pro Se
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: September 2, 2026
 

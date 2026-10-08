@@ -36,8 +36,8 @@ Harper Woods, Birmingham, Southfield, Dearborn.
 | Field | Value |
 |-------|-------|
 | Name | Kevin Mok |
-| Phone | (586) 453-7233 |
-| Email | mokkevin@msu.edu |
+| Phone | [REDACTED_PHONE] |
+| Email | eco.primal@pm.me |
 | Public Record | detroit.primals.eco |
 | Status | Active litigant — § 1983 + Civil RICO filing Oct 15, 2026 (E.D. Mich.) |
 
@@ -149,7 +149,7 @@ school financials, book transcripts, campaign finance records**
 ---
 
 **Kevin Mok — September 25, 2026** (updated from Sep 21 original)
-**(586) 453-7233 | mokkevin@msu.edu**
+**[REDACTED_PHONE] | eco.primal@pm.me**
 **Evidence library: detroit.primals.eco** (97 pages, live, indexed by Google)
 
 > *In a MEDEVAC, the 9-line gets a helicopter in the air before the medic*

@@ -32,9 +32,9 @@ Case No:    [BLANK — Clerk assigns]
 Case Type:  CZ (General Civil)
 
 Plaintiff:  Kevin Mok
-            4422 Southgate Dr
-            Lansing, MI 48910
-            (586) 453-7233
+            [REDACTED_ADDR_1] Dr
+            [REDACTED_CITY]
+            [REDACTED_PHONE]
 
 Defendants: Shayla Smith
             Leon A. Smith

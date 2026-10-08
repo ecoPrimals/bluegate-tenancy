@@ -5,7 +5,7 @@
 
 SENDER:
   Kevin Mok
-  4422 Southgate Ave
+  [REDACTED_ADDR_1]
   Lansing, MI 48910
 
 DATE OF MAILING: October __, 2026
@@ -57,4 +57,4 @@ Recipients: #1-8 (all attorneys, MDE, auditor)
 8. Alan C. Young & Assoc PC / 7310 Woodward Ave Ste 740 / Detroit MI 48202
 
 Return address labels:
-  Kevin Mok / 4422 Southgate Ave / Lansing MI 48910 / detroit.primals.eco
+  Kevin Mok / [REDACTED_ADDR_1] / Lansing MI 48910 / detroit.primals.eco

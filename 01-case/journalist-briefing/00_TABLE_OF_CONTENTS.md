@@ -58,4 +58,4 @@ This print package is the narrative layer on top.
 
 ---
 
-*Kevin Mok | (586) 453-7233 | mokkevin@msu.edu*
+*Kevin Mok | [REDACTED_PHONE] | eco.primal@pm.me*

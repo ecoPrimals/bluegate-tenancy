@@ -17,7 +17,7 @@
 - mlelrick@freepress.com (M.L. Elrick, Detroit Free Press)
 - [Rita Williams, Clutch Justice — confirm email]
 
-**FROM:** mokkevin@msu.edu
+**FROM:** eco.primal@pm.me
 **SUBJECT:** Pre-Filing Notice — Brian Banks Credential Fraud &
 Active Proceedings — Opportunity to Review and Correct
 
@@ -198,10 +198,10 @@ takes no action.
 ### VI. Contact
 
 Kevin Mok
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Enclosure references available upon request.
 

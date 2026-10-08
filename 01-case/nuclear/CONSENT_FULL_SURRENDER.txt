@@ -29,8 +29,8 @@ CUSTODY
    with Plaintiff is required.
 
 3. The children's sole residence shall be with Defendant at such
-   address as Defendant determines, currently 641 Samantha Ave,
-   Lansing, MI 48910.
+   address as Defendant determines, currently [REDACTED_ADDR_2],
+   [REDACTED_CITY].
 
 PARENTING TIME
 

@@ -57,7 +57,7 @@ has a full pro se response packet ready for your review.
 
 | ID | Description | Status |
 |----|-------------|--------|
-| A | Lease — 641 Samantha Ave, Lansing | Ready |
+| A | Lease — [REDACTED_ADDR_2], Lansing | Ready |
 | B | Residency evidence (resume, employment) | Ready |
 | C | Shayla's "until the 12th" message | Ready |
 | D | DSDT enrollment email | Ready |
@@ -76,7 +76,7 @@ has a full pro se response packet ready for your review.
 - DSDT College CySA+ via VA VET TEC 2.0 (classes July 20).
   BAH: $2,361/mo at E-5 w/dependents rate.
 - Navy Federal account (overdrawn — negative balance)
-- Lives at 641 Samantha Ave, Lansing (documented lease, Kevin
+- Lives at [REDACTED_ADDR_2], Lansing (documented lease, Kevin
   Mok homeowner). USPS change of address filed for DaSean +
   both children.
 - Neighborhood integrated: friends, park, campfires, community

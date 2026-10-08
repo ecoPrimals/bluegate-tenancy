@@ -25,13 +25,13 @@ against the above-named Defendants and states as follows:
 PARTIES
 
 1. Plaintiff Kevin Mok is an adult resident of Ingham County,
-   Michigan, residing at 4422 Southgate Ave, Lansing, MI 48910.
+   Michigan, residing at [REDACTED_ADDR_1], [REDACTED_CITY].
    Plaintiff holds a Master of Science in Data Science and a
    Bachelor of Science in Microbiology from Michigan State
    University. He served as a U.S. Army Infantryman and
    intelligence analyst. He has professional experience as a
    Research Fellow at Sandia National Laboratories. Plaintiff
-   is the owner of the property at 641 Samantha Ave, Lansing,
+   is the owner of the property at [REDACTED_ADDR_2], Lansing,
    MI 48910, where his close friend DaSean Mitchell resides
    with his minor children during parenting time.
 
@@ -593,10 +593,10 @@ my knowledge, information, and belief.
 
 _________________________________
 Kevin Mok, Plaintiff
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: _______________
 

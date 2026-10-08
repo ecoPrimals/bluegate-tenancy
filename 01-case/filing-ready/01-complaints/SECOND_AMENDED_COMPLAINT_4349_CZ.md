@@ -30,7 +30,7 @@ to MCR 2.118 and states as follows:
 PARTIES
 
 1. Plaintiff Kevin Mok is an adult resident of Ingham County,
-   Michigan, residing at 4422 Southgate Ave, Lansing, MI 48910.
+   Michigan, residing at [REDACTED_ADDR_1], Lansing, MI 48910.
    Plaintiff is a United States Army veteran, holds an advanced
    degree from Michigan State University, and is a scientist by
    training. Plaintiff brings this action to recover for injuries
@@ -808,9 +808,9 @@ the best of my knowledge, information, and belief.
 
 _________________________________
 Kevin Mok, Plaintiff
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: _____________, 2026

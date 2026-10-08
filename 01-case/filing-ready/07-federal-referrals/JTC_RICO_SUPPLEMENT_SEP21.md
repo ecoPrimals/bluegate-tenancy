@@ -118,7 +118,7 @@ Kevin Mok (signature — to be notarized)
 Michigan State University alumnus (M.S. Data Science, B.S. Microbiology)
 Sandia National Laboratories Fellow (2024)
 U.S. Army Veteran (Infantry, 2012-2015)
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 State of Michigan  )
                    ) ss.

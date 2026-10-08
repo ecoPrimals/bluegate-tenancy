@@ -143,7 +143,7 @@ After LCC's AAS, DaSean can transfer to MSU for a bachelor's:
 | 3 | Bachelor's degree | ~2 more years (with transfer credits) |
 | 4 | Career floor with BS + certs + veteran status | $70K–$120K |
 
-MSU is 6 miles from 641 Samantha. DaSean can pursue a bachelor's
+MSU is 6 miles from [REDACTED_ADDR_2]. DaSean can pursue a bachelor's
 degree while his daughters are in Lansing schools. The entire
 education path — LCC through MSU — happens within 10 miles of home.
 
@@ -543,7 +543,7 @@ discount with LCC student ID (~40% off) or Michigan Works WIOA.
 **NSA/DHS designated Center of Academic Excellence in Cyber Defense.**
 
 This is a massive credential for the school AND for any student who
-attends. LCC is ~4 miles from 641 Samantha.
+attends. LCC is ~4 miles from [REDACTED_ADDR_2].
 
 | Program | Credits | Key Courses | Notes |
 |---------|---------|-------------|-------|
@@ -557,7 +557,7 @@ DSDT reframed as free prep class. LCC is now the primary degree path.
 
 **Spring 2027 enrollment** — Associate of Applied Science in
 Cybersecurity (Program 1832). ~60 credits. NSA/DHS designated.
-4 miles from 641 Samantha. GI Bill eligible (pending COD/upgrade).
+4 miles from [REDACTED_ADDR_2]. GI Bill eligible (pending COD/upgrade).
 Pell Grant eligible regardless of discharge status.
 
 An NSA-designated cybersecurity AAS + DSDT networking fundamentals +

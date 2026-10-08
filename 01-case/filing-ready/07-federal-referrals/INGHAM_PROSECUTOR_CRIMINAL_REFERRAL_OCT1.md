@@ -1,7 +1,7 @@
 Kevin Mok
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 detroit.primals.eco
 
 October 1, 2026
@@ -279,7 +279,7 @@ Kevin Mok
 Pro Se Plaintiff
 Mok v. Smith, 2026-4301-CZ (Ingham County)
 Mok v. Banks, 2026-4349-CZ (Ingham County)
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 https://detroit.primals.eco
 
 Enclosures:

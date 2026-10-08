@@ -37,10 +37,10 @@ start associating their color with incoming fire.
 
 | Envelope | Neon label (TO) | Neon label (FROM) | Cardstock color |
 |----------|----------------|-------------------|-----------------|
-| 1 | Shayla Smith, 17370 Dresden St, Detroit MI 48205 | Kevin Mok, 4422 Southgate Dr, Lansing MI 48910 | Coral |
-| 2 | Leon A. Smith, 17370 Dresden St, Detroit MI 48205 | Kevin Mok, 4422 Southgate Dr, Lansing MI 48910 | Goldenrod |
-| 3 | Marquita L. Smith, 17370 Dresden St, Detroit MI 48205 | Kevin Mok, 4422 Southgate Dr, Lansing MI 48910 | Baby Blue |
-| 4 | Simone Smith, 17370 Dresden St, Detroit MI 48205 | Kevin Mok, 4422 Southgate Dr, Lansing MI 48910 | Mint |
+| 1 | Shayla Smith, 17370 Dresden St, Detroit MI 48205 | Kevin Mok, [REDACTED_ADDR_1] Dr, [REDACTED_CITY] | Coral |
+| 2 | Leon A. Smith, 17370 Dresden St, Detroit MI 48205 | Kevin Mok, [REDACTED_ADDR_1] Dr, [REDACTED_CITY] | Goldenrod |
+| 3 | Marquita L. Smith, 17370 Dresden St, Detroit MI 48205 | Kevin Mok, [REDACTED_ADDR_1] Dr, [REDACTED_CITY] | Baby Blue |
+| 4 | Simone Smith, 17370 Dresden St, Detroit MI 48205 | Kevin Mok, [REDACTED_ADDR_1] Dr, [REDACTED_CITY] | Mint |
 
 White 10x13 envelope, Avery 5978 neon shipping label, Avery
 18163 return address label.

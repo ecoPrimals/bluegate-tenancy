@@ -13,10 +13,10 @@
 
 ### BCC
 - Shayla Smith — smith.shayla2013@yahoo.com
-- Kevin Mok — mokkevin@msu.edu
+- Kevin Mok — eco.primal@pm.me
 
 ### FROM
-Kevin Mok — mokkevin@msu.edu — (586) 453-7233
+Kevin Mok — eco.primal@pm.me — [REDACTED_PHONE]
 
 ### SUBJECT LINE
 Notice to Counsel — Concealment of Assets and Pending Civil Litigation Against Your Clients (Smith Family)

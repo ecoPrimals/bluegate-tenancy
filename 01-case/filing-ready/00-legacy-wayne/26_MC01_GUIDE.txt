@@ -21,8 +21,8 @@ Court address:  313 W Kalamazoo St, Lansing, MI 48933
 Phone:          (517) 483-6500
 
 Plaintiff:      Kevin Mok
-Address:        4422 Southgate Dr, Lansing, MI 48910
-Phone:          (586) 453-7233
+Address:        [REDACTED_ADDR_1] Dr, Lansing, MI 48910
+Phone:          [REDACTED_PHONE]
 
 Defendant 1:    Shayla Smith
                 17370 Dresden St, Detroit, MI 48205

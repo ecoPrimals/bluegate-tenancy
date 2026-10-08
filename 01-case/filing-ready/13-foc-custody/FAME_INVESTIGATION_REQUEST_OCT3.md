@@ -167,7 +167,7 @@ IV. WHY F.A.M.E. INVESTIGATION IS NECESSARY NOW
 18. Defendant requests that the F.A.M.E. investigation
     specifically include:
 
-    a. A meeting with Defendant at his home (641 Samantha
+    a. A meeting with Defendant at his home ([REDACTED_ADDR_2]
        Ave, Lansing, MI 48910) and at his mother's home
        (3409 Cornerstone Blvd, Detroit) where the children
        have also resided, as is his statutory right under
@@ -307,7 +307,7 @@ Respectfully submitted,
 _______________________________
 DaSean Eddie Mitchell
 Defendant / Counter-Plaintiff, Pro Se
-641 Samantha Ave
+[REDACTED_ADDR_2]
 Lansing, MI 48910
 (313) 458-6982
 daseanmitchell1991@gmail.com

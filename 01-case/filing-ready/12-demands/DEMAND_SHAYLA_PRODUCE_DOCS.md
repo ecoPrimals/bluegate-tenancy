@@ -207,7 +207,7 @@ service.
 
 **DaSean Eddie Mitchell**
 Defendant/Counter-Plaintiff, Pro Se
-641 Samantha Ave
+[REDACTED_ADDR_2]
 Lansing, MI 48910
 (313) 458-6982
 daseanmitchell1991@gmail.com

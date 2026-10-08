@@ -1,7 +1,7 @@
 # Reply to Rita Williams — September 2, 2026
 
 **To:** Rita Williams (269-274-9808)
-**From:** Kevin Mok (mokkevin@msu.edu)
+**From:** Kevin Mok (eco.primal@pm.me)
 **Subject:** RE: [original thread]
 
 ---
@@ -64,7 +64,7 @@ producing data faster than I can email it, and I want the
 people who are going to use it to have real-time access.
 
 I'm available to text by phone anytime today. Best number to
-reach me: (586) 453-7233.
+reach me: [REDACTED_PHONE].
 
 Looking forward to it,
 Kevin

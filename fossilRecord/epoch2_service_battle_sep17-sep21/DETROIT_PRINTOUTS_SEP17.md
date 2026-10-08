@@ -107,12 +107,12 @@ September 2, 2026
 
 VICTIM: DaSean Mitchell
 DOB: [DaSean's DOB]
-Address: 641 Samantha Ave, Lansing, MI 48910
+Address: [REDACTED_ADDR_2], [REDACTED_CITY]
 Phone: [DaSean's phone]
 
 REPORTING PARTY: Kevin Mok
-Address: 4422 Southgate Ave, Lansing, MI 48910
-Phone: (586) 453-7233
+Address: [REDACTED_ADDR_1], [REDACTED_CITY]
+Phone: [REDACTED_PHONE]
 Relationship: Authorized representative / father figure
                to victim's children
 

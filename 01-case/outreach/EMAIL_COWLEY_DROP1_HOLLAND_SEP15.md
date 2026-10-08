@@ -418,8 +418,8 @@ your direct line.
 Respectfully,
 
 Kevin Mok
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 U.S. Army Veteran (11B, 2012-2015)
 M.S. Data Science / B.S. Microbiology, Michigan State

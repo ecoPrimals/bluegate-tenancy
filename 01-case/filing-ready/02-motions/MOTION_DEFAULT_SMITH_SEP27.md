@@ -197,8 +197,8 @@ Respectfully submitted,
 _________________________________
 Kevin Mok, Pro Se Plaintiff
 [Address]
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: ________________
 

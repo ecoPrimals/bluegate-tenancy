@@ -14,7 +14,7 @@
 ## EMAIL TO DPD
 
 **TO:** DPDFOIA@detroitmi.gov
-**FROM:** mokkevin@msu.edu
+**FROM:** eco.primal@pm.me
 **SUBJECT:** FOIA Request — Four Police Reports — Kevin Mok
 
 ---
@@ -135,11 +135,11 @@ yet been able to identify by number.
 ## DELIVERY
 
 Please provide all responsive records electronically via email to:
-mokkevin@msu.edu
+eco.primal@pm.me
 
 If electronic delivery is not available, please mail to:
 Kevin Mok
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
 
 ## FEES
@@ -158,8 +158,8 @@ available upon request.
 Thank you for your prompt attention to this matter.
 
 Kevin Mok
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ---
 ---

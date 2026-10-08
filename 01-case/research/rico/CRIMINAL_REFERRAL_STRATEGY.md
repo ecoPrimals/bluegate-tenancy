@@ -535,7 +535,7 @@ exit strategy.
   Detroit for school. The quality of the school didn't matter. The
   fact of enrollment did.
 
-**What Lansing offers within 2 miles of 641 Samantha**:
+**What Lansing offers within 2 miles of [REDACTED_ADDR_2]**:
 - Cavanaugh Elementary (top-ranked, 14:1 ratio)
 - Forest View (Environmental Science Magnet, 12:1, has playground
   playdates for families)
@@ -661,7 +661,7 @@ the perfect metaphor — someone else's resources, Shayla's credit.
 
 - Two parents at Bradford
 - MMSA school with friends, Girl Scouts, teachers who knew them
-- Kevin, Heather, Leilani at 641 Samantha for visits
+- Kevin, Heather, Leilani at [REDACTED_ADDR_2] for visits
 - Simone, Amir, Journey as cousins
 - Deanna at Cornerstone — the safe house
 - Museums, Hawk Island, bike rides, holidays together
@@ -670,7 +670,7 @@ the perfect metaphor — someone else's resources, Shayla's credit.
 **What they have now (Aug 2026)**:
 
 - Mother at temporary housing (Dresden, 6-8 people, 3BR/1BA)
-- Father at 641 Samantha (stable, their own room, Leilani)
+- Father at [REDACTED_ADDR_2] (stable, their own room, Leilani)
 - New school they've never seen (PCA, no playground, abandoned block)
 - Old school lost (MMSA — friends, troop, teachers, gone)
 - Father blocked from mother's phone
@@ -812,7 +812,7 @@ HOLD              Lake Trust / NCUA compliance referral       Kevin    AFTER sub
 
 ### Before Arrival
 
-- DaSean has: temp DL at 641 Samantha, case file number, girls' names/DOBs
+- DaSean has: temp DL at [REDACTED_ADDR_2], case file number, girls' names/DOBs
 - Kevin has: camera (phone), printed CRIMINAL_REFERRAL_STRATEGY.md DaSean
   memo section, Interrogatories envelope (restricted certified), CMC
   statement printout

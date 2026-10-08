@@ -66,7 +66,7 @@ pre-fills. DaSean signs.
 
 | Exhibit | Source | Print | Status |
 |---------|--------|-------|--------|
-| A — Lease (641 Samantha) | Kevin's files | 3 copies | [ ] |
+| A — Lease ([REDACTED_ADDR_2]) | Kevin's files | 3 copies | [ ] |
 | B — USPS Change of Address receipts | From today's post office run | 3 copies | [ ] |
 | C — Shayla's June 26 message (retention attempt) | Screenshot on Kevin's phone | 3 copies | [ ] |
 | D — DSDT enrollment email | DaSean forwarded to Kevin | 3 copies | [ ] |

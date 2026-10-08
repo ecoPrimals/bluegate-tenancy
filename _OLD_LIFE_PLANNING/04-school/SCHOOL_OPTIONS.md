@@ -2,7 +2,7 @@
 
 **For**: Sahana Mitchell (age 9, DOB 05/07/2017, entering 4th grade)
         Allanna Mitchell (age 7, DOB 01/14/2019, entering 2nd grade)
-**Home**: 641 Samantha Ave, Lansing, MI 48910 (Old Everett neighborhood)
+**Home**: [REDACTED_ADDR_2], [REDACTED_CITY] (Old Everett neighborhood)
 **District**: Lansing School District (open enrollment)
 **Updated: August 16, 2026**
 
@@ -22,9 +22,9 @@ DaSean Mitchell (DSDT digital technology program) — present parent.
 
 | Detail | Info |
 |--------|------|
-| **Address** | 827 Kendon Dr, Lansing MI 48910 |
+| **Address** | 827 Kendon Dr, [REDACTED_CITY] |
 | **Phone** | (517) 755-5706 |
-| **Distance from 641 Samantha** | **~0.3 miles (6-8 min walk)** |
+| **Distance from [REDACTED_ADDR_2]** | **~0.3 miles (6-8 min walk)** |
 | **Grades** | K-5 (some sources say PK-3; confirm with school) |
 | **Enrollment** | ~159-224 students |
 | **Student-Teacher Ratio** | **12:1** |
@@ -55,9 +55,9 @@ enrichment.
 
 | Detail | Info |
 |--------|------|
-| **Address** | 300 W Cavanaugh Rd, Lansing MI 48910 |
+| **Address** | 300 W Cavanaugh Rd, [REDACTED_CITY] |
 | **Phone** | (517) 755-1250 |
-| **Distance from 641 Samantha** | **~0.4 miles (walkable)** |
+| **Distance from [REDACTED_ADDR_2]** | **~0.4 miles (walkable)** |
 | **Grades** | PK-3 (confirm — some sources say PK-4) |
 | **Enrollment** | ~245 students |
 | **Student-Teacher Ratio** | 14:1 |
@@ -84,7 +84,7 @@ Sahana may need a different school. Allanna fits either way.
 
 | Detail | Info |
 |--------|------|
-| **Address** | 3119 Stoneleigh Dr, Lansing MI 48910 |
+| **Address** | 3119 Stoneleigh Dr, [REDACTED_CITY] |
 | **Phone** | (517) 755-1330 |
 | **Distance from home** | ~1 mile |
 | **Grades** | PK-4 |
@@ -104,7 +104,7 @@ but still accessible.
 
 | Detail | Info |
 |--------|------|
-| **Address** | 1810 Harding Ave, Lansing MI 48910 |
+| **Address** | 1810 Harding Ave, [REDACTED_CITY] |
 | **Phone** | (517) 755-1550 |
 | **Distance from home** | ~1.5 miles |
 | **Enrollment** | ~323 students |
@@ -163,7 +163,7 @@ already live in.
 
 | Item | Status | Action Needed |
 |------|--------|---------------|
-| Lease at 641 Samantha | **SIGNED** | Done |
+| Lease at [REDACTED_ADDR_2] | **SIGNED** | Done |
 | Birth certificates (both girls) | Shayla has them ("safekeeping") | **Get certified copies — Wayne County Clerk or MI Vital Records** |
 | Immunization records | Need from MMSA or health dept | **Request from Ingham County Health Dept (MCIR)** |
 | Previous school records / transcripts | Need from MMSA Lorraine (Warren) | **Call (586) 920-2163** |
@@ -203,7 +203,7 @@ DaSean walks into the CMC with this:
 > serve students experiencing homelessness, chronic absenteeism, and
 > juvenile justice involvement. My daughters are none of those things.
 >
-> My home at 641 Samantha Ave is 0.3 miles from Kendon Elementary and
+> My home at [REDACTED_ADDR_2] is 0.3 miles from Kendon Elementary and
 > 0.4 miles from Cavanaugh STEAM Elementary, which is rated 6/10 on
 > GreatSchools with a student progress score of 8.9/10. Cavanaugh's
 > math proficiency is 45-49%. My support network includes a household

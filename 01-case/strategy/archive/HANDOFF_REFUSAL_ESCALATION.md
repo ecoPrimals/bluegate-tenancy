@@ -56,7 +56,7 @@ at the end of the conversation, not the beginning. Let the
 conversation happen first.
 
 **After pickup:**
-- DaSean takes girls to 641 Samantha
+- DaSean takes girls to [REDACTED_ADDR_2]
 - Normal parenting time — dinner, homework prep, settling in
 - Document the transition (calm, stable, no drama)
 - Girls see their room, their space, Leilani
@@ -123,7 +123,7 @@ Every word they send is an exhibit.
 
 1. No custody order exists
 2. Father has been the primary caregiver (years at Bradford)
-3. Father has stable housing (641 Samantha, Lansing)
+3. Father has stable housing ([REDACTED_ADDR_2], Lansing)
 4. Mother's location is unknown — not at court-filed address
    (Dresden), not at previous addresses (Eastpointe, Bradford)
 5. Father cannot locate his children

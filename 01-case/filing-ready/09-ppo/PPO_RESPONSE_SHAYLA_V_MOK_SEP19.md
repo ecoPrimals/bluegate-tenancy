@@ -318,8 +318,8 @@ Respectfully submitted,
 
 KEVIN MOK, Pro Se Respondent
 [Address]
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Dated: September __, 2026
 

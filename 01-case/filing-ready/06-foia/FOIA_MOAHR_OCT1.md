@@ -46,10 +46,10 @@ filed by MOAHR."
 **Requestor Information:**
 
 Kevin Mok
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 I am willing to pay reasonable FOIA processing fees. Please
 notify me if the estimated cost exceeds $50 before

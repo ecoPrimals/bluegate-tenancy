@@ -173,7 +173,7 @@ AFTER SUBPOENAS:
 - Judge hears the GAL motion
 - DaSean (and Kevin, remotely for Kevin's sister's wedding) present
 - GAL is appointed to investigate BOTH households
-- GAL will visit 641 Samantha (clean, stable, dedicated room) and 17370 Dresden (overcrowded, "temporary," disputed occupancy)
+- GAL will visit [REDACTED_ADDR_2] (clean, stable, dedicated room) and 17370 Dresden (overcrowded, "temporary," disputed occupancy)
 - GAL will visit PCA (no playground, boarded-up buildings, 67-day-old school)
 
 ### Smith household reactions
@@ -211,7 +211,7 @@ Each envelope contains:
 Leon is a USPS Mail Carrier. He handles certified mail every
 day. There is a nonzero chance he sees FOUR certified mail
 pieces addressed to FOUR members of his household — from
-"Kevin Mok, 4422 Southgate Dr, Lansing" — while sorting or
+"Kevin Mok, [REDACTED_ADDR_1] Dr, Lansing" — while sorting or
 at the carrier station. He knows Kevin's name from the
 preservation letters. He knows what certified mail is.
 
@@ -777,7 +777,7 @@ being defendants in Ingham County when the rest hits:
 | Case | Plaintiff | Defendants | What it says |
 |------|-----------|------------|-------------|
 | DaSean v. Smiths | DaSean | Shayla, Leon, Marquita, Simone | 9 years stolen. Identity theft. Conversion. 5 counts. |
-| Heather v. Smiths | Heather | Shayla, Leon, Marquita, Simone | She owns 641 Samantha. The Smiths owe her. |
+| Heather v. Smiths | Heather | Shayla, Leon, Marquita, Simone | She owns [REDACTED_ADDR_2]. The Smiths owe her. |
 | Deanna v. Smiths | Deanna | Shayla, Simone | The grandmother strikes back. EBT theft. Childcare. |
 | Children v. Shayla | Sahana + Allanna (by DaSean) | Shayla | Her own daughters. Identity exploitation. Benefits conversion. |
 

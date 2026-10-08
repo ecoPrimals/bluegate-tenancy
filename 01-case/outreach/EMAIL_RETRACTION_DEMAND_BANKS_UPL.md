@@ -8,7 +8,7 @@ brittnee@publiccharters.org
 ellrickm@msu.edu; info.blackcaucus@mail.house.gov;
 Press.BlackCaucus@mail.house.gov;
 Sean.Cowley@usdoj.gov
-**FROM:** mokkevin@msu.edu
+**FROM:** eco.primal@pm.me
 **SUBJECT:** Notification — Brian Banks UPL Complaint & Credential
 Exposure Risk
 
@@ -91,8 +91,8 @@ reply, I am happy to provide them.
 Thank you for your time.
 
 Kevin Mok
-4422 Southgate Ave, Lansing, MI 48910
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_ADDR_1], [REDACTED_CITY]
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 

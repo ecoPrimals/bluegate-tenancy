@@ -4,7 +4,7 @@
 **To:** Thomas Patrick Nolan (P83002)
 **Firm:** Butzel Long, 150 W. Jefferson Ave, Suite 100, Detroit MI 48226
 **Phone:** 313-225-7072
-**From:** Kevin Mok (mokkevin@msu.edu)
+**From:** Kevin Mok (eco.primal@pm.me)
 **Date:** September 2, 2026
 
 ---
@@ -103,7 +103,7 @@ I can be reached at this email or by phone at [YOUR PHONE].
 Respectfully,
 
 Kevin Mok
-mokkevin@msu.edu
+eco.primal@pm.me
 
 ---
 

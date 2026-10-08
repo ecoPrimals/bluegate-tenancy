@@ -280,4 +280,4 @@ That's why I'm here.
 ---
 
 *Kevin Mok — September 15, 2026*
-*(586) 453-7233 | mokkevin@msu.edu*
+*[REDACTED_PHONE] | eco.primal@pm.me*

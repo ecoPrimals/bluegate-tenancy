@@ -130,8 +130,8 @@ I would welcome the opportunity to discuss this with you.
 Respectfully,
 
 Kevin Mok
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ---
 

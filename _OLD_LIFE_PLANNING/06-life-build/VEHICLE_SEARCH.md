@@ -21,7 +21,7 @@ DaSean is earning with Uber within days. No car purchase needed yet.
 | 2 | Background check clears (3–7 days, sometimes same day) | Uber | ☐ Wait |
 | 3 | Open **Discover it Secured credit card** — $200 deposit, reports to all 3 bureaus | DaSean | ☐ This week |
 | 4 | Sign up for **Self credit builder** (self.inc) — $25/month, second tradeline | DaSean | ☐ This week |
-| 5 | Set up **rent reporting** for 641 Samantha lease (RentReporters, $9.95/mo) — third tradeline | DaSean | ☐ After lease signed |
+| 5 | Set up **rent reporting** for [REDACTED_ADDR_2] lease (RentReporters, $9.95/mo) — third tradeline | DaSean | ☐ After lease signed |
 | 6 | Once Uber approved: Driver app → Account → Vehicles → **View rental options** | DaSean | ☐ Day of approval |
 | 7 | Reserve Hertz/Avis at **4100 Capital City Blvd (LAN airport)**, ~15 min from house | DaSean + Kevin | ☐ Same day |
 | 8 | Kevin provides $1,000 for first week (deposit + rental + fuel) | Kevin | ☐ Pickup day |
@@ -47,7 +47,7 @@ Insurance does NOT report to credit bureaus. These do:
 |-----------|------|-----------|-------------|
 | Discover it Secured card | $200 deposit (refundable) | All 3 bureaus | Primary builder |
 | Self credit builder loan | $25/month | All 3 bureaus | Second tradeline = faster score |
-| Rent reporting (641 Samantha) | $9.95/month | All 3 bureaus | Third tradeline + housing stability |
+| Rent reporting ([REDACTED_ADDR_2]) | $9.95/month | All 3 bureaus | Third tradeline + housing stability |
 
 **Timeline**: Score appears ~month 6. By month 12: 650–680 (mortgage-ready
 for FHA/MSHDA on Spokane house).
@@ -452,7 +452,7 @@ the same day.
 **Pickup Location**:
 - **Hertz / Avis** — Capital Region International Airport (LAN)
 - **4100 Capital City Blvd, Lansing, MI 48906**
-- ~15 min from 641 Samantha Ave
+- ~15 min from [REDACTED_ADDR_2]
 - Hertz phone: (517) 321-1445
 
 **Kevin's $1,000 Covers**:

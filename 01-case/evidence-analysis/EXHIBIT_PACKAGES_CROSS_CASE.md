@@ -83,7 +83,7 @@ documented by Defendant herself.
 | OIG forwarding (Aug 27) | Forwarded to USPS Delivery Control, Michigan 1 | Escalated to regional office |
 | Lake Trust CU mortgage | $68K mortgage recorded Jun 30, 2025 | Dresden property records; NCUA exposure |
 | Property records — Dresden | Ownership (Leon/Marquita) | Household economy |
-| Property records — 641 Samantha | Ownership (Kevin Mok) | Kevin's standing; children's residence |
+| Property records — [REDACTED_ADDR_2] | Ownership (Kevin Mok) | Kevin's standing; children's residence |
 | MSUFCU UTMA accounts (Aug 22) | Custodial savings for both children | DaSean as active financial parent |
 
 ---

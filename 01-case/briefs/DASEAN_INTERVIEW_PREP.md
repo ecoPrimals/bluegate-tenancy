@@ -245,7 +245,7 @@ she lit the match and photographed the fire.
 **Context (Kevin's direct knowledge — not a question for DaSean):**
 
 The Tuesday and Wednesday after Father's Day service (Jun 24-25, 2026),
-Kevin was at 641 Samantha in person. Kevin and DaSean talked about the
+Kevin was at [REDACTED_ADDR_2] in person. Kevin and DaSean talked about the
 case, the past, and next steps. DaSean was holding back tears. The girls
 were outside playing and learning to ride bikes — DaSean has always made
 an effort to keep adult conversations separate from the children. Kevin
@@ -343,7 +343,7 @@ narrative but surface new questions only DaSean can answer.
 
 | Topic | What the Screenshots Prove | Source |
 |-------|---------------------------|--------|
-| Lansing visits started 2023+ | Keypad codes shared Mar 2023 (4422 Southgate) and Oct 2025 (641 Samantha) | IMG_5609, 5625 |
+| Lansing visits started 2023+ | Keypad codes shared Mar 2023 ([REDACTED_ADDR_1]) and Oct 2025 ([REDACTED_ADDR_2]) | IMG_5609, 5625 |
 | Kevin welcomed Shayla | She and girls hosted at Lansing house Oct 2025 | IMG_5622 |
 | Halloween 2025 visit | Girls trick-or-treated in Lansing, stayed weekend | IMG_5627-5630 |
 | "Zero dollars" crisis May 2026 | DaSean's own words — Kevin rescued, not recruited | IMG_5637 |

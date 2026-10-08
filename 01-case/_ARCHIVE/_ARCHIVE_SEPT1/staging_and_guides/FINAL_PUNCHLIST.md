@@ -29,7 +29,7 @@
 
 ## EXHIBITS TO PRINT (3 copies each)
 
-- [ ] Exhibit A: Lease (641 Samantha Ave) — photo or scan
+- [ ] Exhibit A: Lease ([REDACTED_ADDR_2]) — photo or scan
 - [ ] Exhibit B: Shayla's "until the 12th" message — screenshot
 - [ ] Exhibit C: DSDT enrollment/acceptance email
 - [ ] Exhibit D: Shayla's Verified Statement (IMG_5397) — shows blank fields
@@ -66,7 +66,7 @@ We file July 1, serve Wednesday July 9 (8-day gap). Mirror image.
 | **Wed July 2** | Wed | Verify filing accepted (check email from court). |
 | **Fri July 4** | Fri | July 4th — girls with Shayla. |
 | **Sat July 5** | Sat | Journey's birthday — natural exchange. Girls return to DaSean. |
-| **Sun July 6** | Sun | Girls settled back at 641 Samantha. |
+| **Sun July 6** | Sun | Girls settled back at [REDACTED_ADDR_2]. |
 | **Mon July 7** | Mon | Confirm girls are home. Prep certified mail packet. |
 | **Wed July 9** | Wed | **SERVE SHAYLA** — mail certified copies to 17370 Dresden. Keep tracking number. Fill Proof of Service. |
 | **Thu July 10** | Thu | E-file Proof of Service on 3rdcc.org. |
@@ -107,7 +107,7 @@ response. Multi-objective:
 - [ ] Compare filed original to served copy
 - [ ] Birth certificates at Wayne County Clerk ($34 x 2 = $68)
 - [ ] DSDT orientation July 13 or 16 (virtual — can do from Lansing)
-- [ ] Update DaSean's Chauffeur's License address from Bradford to 641 Samantha (Secretary of State) — BEFORE court date
+- [ ] Update DaSean's Chauffeur's License address from Bradford to [REDACTED_ADDR_2] (Secretary of State) — BEFORE court date
 
 ## AFTER FILING (same day)
 

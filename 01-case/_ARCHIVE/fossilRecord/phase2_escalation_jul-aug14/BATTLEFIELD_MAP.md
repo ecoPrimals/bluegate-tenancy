@@ -52,7 +52,7 @@
 | **This week** | Enroll girls in Lansing School District | DaSean/Kevin | She confirmed they're NOT enrolled in Detroit |
 | **This week** | Kevin texts Simone — maintain relationship, offer Amir computer time | Kevin | Warm, no case discussion |
 | **Late Aug** | Lansing schools open — girls attending | DaSean | Powerful establishment of primary residence |
-| **Before Oct 9** | DL updated to 641 Samantha | DaSean | Secretary of State |
+| **Before Oct 9** | DL updated to [REDACTED_ADDR_2] | DaSean | Secretary of State |
 | **Before Oct 9** | CMC binder prepared (print all filings + evidence) | Kevin | Zoom-ready but have physical copies |
 | **Before Oct 9** | VA disability claim filed (10% rating for GI Bill) | DaSean | Separate workstream |
 | **Oct 9, 12:00 PM** | **Case Management Conference — Zoom** | Both | Judge Triplett. This is the main event. |
@@ -172,7 +172,7 @@ A competent attorney will advise settlement. An incompetent one
 will cost her $5K-10K+ to lose. Either way: good for DaSean.
 
 **WEAPONIZES INSTITUTIONS** (still possible)
-CPS visit or police wellness check at 641 Samantha. Response
+CPS visit or police wellness check at [REDACTED_ADDR_2]. Response
 unchanged: cooperate fully, house is clean and documented,
 Kevin present as homeowner. Get names and badge numbers.
 
@@ -196,7 +196,7 @@ what I'm asking for." But we no longer offer it — she asks for it.
 
 1. **Be a father first.** Every day with the girls is evidence. Park, meals, bedtime, homework. The routine IS the case.
 
-2. **Document everything.** One line per day minimum: "Girls with me at 641 Samantha. Park. Dinner. Bedtime routine." Custody calendar stays current.
+2. **Document everything.** One line per day minimum: "Girls with me at [REDACTED_ADDR_2]. Park. Dinner. Bedtime routine." Custody calendar stays current.
 
 3. **Every text is a court exhibit.** Before sending, ask: "Would I want a judge to read this?" If no, don't send.
 
@@ -206,7 +206,7 @@ what I'm asking for." But we no longer offer it — she asks for it.
 
 6. **Keep working.** Uber + DSDT = trajectory. Every paycheck and every class strengthens Factor (c). Flexibility is an asset — you work around your daughters' schedule because you prioritize them.
 
-7. **Keep the house clean.** CPS could knock any day. 641 Samantha should always be presentable. Not spotless — lived in. Kids' stuff around. Food in the fridge. Beds made.
+7. **Keep the house clean.** CPS could knock any day. [REDACTED_ADDR_2] should always be presentable. Not spotless — lived in. Kids' stuff around. Food in the fridge. Beds made.
 
 8. **Accept help but make decisions.** Kevin builds the tools. You decide when and how to use them. This is YOUR case about YOUR daughters.
 
@@ -298,7 +298,7 @@ post office generating a documented delay.
 | Priority | Task | Owner | Status |
 |----------|------|-------|--------|
 | **HIGH** | Girls enrolled and attending Lansing schools | DaSean | Before school starts |
-| **HIGH** | Update DL to 641 Samantha (Secretary of State) | DaSean | Before Sept |
+| **HIGH** | Update DL to [REDACTED_ADDR_2] (Secretary of State) | DaSean | Before Sept |
 | **HIGH** | Call Wayne County FOC — confirm IV-D is processing | Kevin | Before Sept |
 | **MED** | Open MSUFCU account + direct deposit for Uber | DaSean/Kevin | Before Sept |
 | **MED** | Order birth certificates from Wayne County Clerk ($34 x 2) | Kevin | Next Detroit trip |
@@ -351,7 +351,7 @@ to know:
 
 > "Your Honor, I am the primary caregiver for both of my
 > daughters and have been for approximately nine years. They
-> live with me at 641 Samantha Ave in Lansing, where they are
+> live with me at [REDACTED_ADDR_2] in Lansing, where they are
 > enrolled in school. I filed an Answer, Counterclaim, and
 > Motion for Temporary Order on July 10. I served Plaintiff by
 > certified mail. She acknowledged receipt and refused my offer
@@ -388,7 +388,7 @@ to know:
 
 ### DaSean's Advantages
 - 9 years as primary caregiver (Factor a, b, i)
-- Stable housing with lease at 641 Samantha (Factor d)
+- Stable housing with lease at [REDACTED_ADDR_2] (Factor d)
 - Employment: Uber (flexible around parenting + school) (Factor c)
 - Education: DSDT College — scholarship, actively attending (Factor c)
 - Support network: Kevin, Heather, neighborhood (Factor i)
@@ -460,7 +460,7 @@ Her counterresponse frames her role as PROVIDER/DECIDER exclusively:
 
 ### Side-by-Side
 
-| | DaSean — 641 Samantha, Lansing | DaSean — 3409 Cornerstone, Detroit (Deanna's) | Shayla — 17370 Dresden, Detroit (Parents') |
+| | DaSean — [REDACTED_ADDR_2], Lansing | DaSean — 3409 Cornerstone, Detroit (Deanna's) | Shayla — 17370 Dresden, Detroit (Parents') |
 |---|---|---|---|
 | **Lease/Ownership** | Signed lease, 6/22/26 (photographed) | Deanna's home — grandmother's house | Parents' house. No lease. No ownership. |
 | **Girls' sleeping** | Dedicated bedroom, bunk beds (IMG_5372-73) | Own room at grandmother's | No beds of their own. Co-sleep with Shayla in Amir's displaced room. |
@@ -477,12 +477,12 @@ Her counterresponse frames her role as PROVIDER/DECIDER exclusively:
 - **The girls don't have beds at their mother's home.** They co-sleep with Shayla in a room that was taken from their cousin (Amir).
 - **3BR/1BA with ~9 occupants.** A home study evaluator counts heads and beds. This ratio is a Factor (b) and Factor (d) problem.
 - **Shayla displaced Simone's son.** This creates internal household tension that could surface at any time. If Simone pushes back, Shayla's living situation collapses.
-- **DaSean has TWO documented homes where the girls have their own room** — 641 Samantha (primary) and 3409 Cornerstone (secondary, grandmother's). Shayla has ZERO.
+- **DaSean has TWO documented homes where the girls have their own room** — [REDACTED_ADDR_2] (primary) and 3409 Cornerstone (secondary, grandmother's). Shayla has ZERO.
 
 ### What a Home Study Reveals
 
 If FOC or the court orders a home investigation:
-- **641 Samantha**: 400+ lines of photographic evidence already cataloged. Fenced yard, bunk beds, art station, food in the fridge, lease on file. Evaluator walks into a prepared, child-centered home.
+- **[REDACTED_ADDR_2]**: 400+ lines of photographic evidence already cataloged. Fenced yard, bunk beds, art station, food in the fridge, lease on file. Evaluator walks into a prepared, child-centered home.
 - **17370 Dresden**: 3BR/1BA, overcrowded, no dedicated children's space, girls sleeping in a displaced child's room, no lease documentation. Evaluator sees instability.
 - **The contrast speaks for itself.** DaSean doesn't need to criticize Shayla's housing — the evaluator draws the conclusion.
 

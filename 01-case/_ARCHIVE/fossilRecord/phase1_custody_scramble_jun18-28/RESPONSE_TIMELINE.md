@@ -40,7 +40,7 @@ Track B is the attorney's work, informed by the binder.**
 | Task | Track | Owner | Status |
 |------|-------|-------|--------|
 | Read and analyze court papers | A | Kevin | DONE |
-| Photo-document 641 Samantha | A | Kevin | DONE |
+| Photo-document [REDACTED_ADDR_2] | A | Kevin | DONE |
 | Start PARENTING_JOURNAL | A | Kevin | DONE |
 | Buy bikes + helmets for girls | A | DaSean | DONE |
 | Homegrown interview/callback | A | DaSean | IN PROGRESS |
@@ -71,7 +71,7 @@ Track B is the attorney's work, informed by the binder.**
 | Attorney consultation (if retained or consult scheduled) | B | DaSean | P0 |
 | If no attorney yet: widen search. Michigan Legal Help (michiganlegalhelp.org), Ingham County Bar referral, VA legal clinic | B | DaSean/Kevin | P0 |
 | If Homegrown offers: accept. Get start date in writing. | A | DaSean | P1 |
-| If no Homegrown: apply to 3+ backup positions (walking distance from 641 Samantha or bus-accessible) | A | DaSean | P1 |
+| If no Homegrown: apply to 3+ backup positions (walking distance from [REDACTED_ADDR_2] or bus-accessible) | A | DaSean | P1 |
 | Begin organizing physical binder per DOCUMENT_WAREHOUSE.md | A+B | DaSean/Kevin | P2 |
 | If no Shayla response to Messenger: send follow-up via TEXT (different platform = documented repeated attempts) | A | Kevin | P2 |
 
@@ -151,7 +151,7 @@ for discussion — Kevin's recon, not legal advice.
 ### 2. Counter-Petition for Custody
 
 **Physical custody**: Primary physical custody to DaSean. Children reside
-at 641 Samantha Ave, Lansing MI 48910. Attend school in Lansing School
+at [REDACTED_ADDR_2], [REDACTED_CITY]. Attend school in Lansing School
 District (Cavanaugh STEAM Elementary, zone school, 0.4 mi walk).
 
 **Legal custody**: **Sole legal custody to DaSean with consultation
@@ -417,7 +417,7 @@ perjury, her exclusion of the father, and her pattern of control.
 
 | Category | June 21 (Service Day) | July 14 (Response Day) |
 |----------|----------------------|----------------------|
-| Housing | At mother's house, no fixed address | 641 Samantha, documented lease, inspected |
+| Housing | At mother's house, no fixed address | [REDACTED_ADDR_2], documented lease, inspected |
 | Employment | Unemployed, car stolen | Employed (Homegrown or equivalent), working |
 | Transportation | None | Rental or bike commute (0.5 mi to work) |
 | Phone | On Shayla's family plan | Own prepaid line |
@@ -445,7 +445,7 @@ perjury, her exclusion of the father, and her pattern of control.
 
 ## Emergency Triggers (Escalate to Attorney Immediately)
 
-- Shayla shows up at 641 Samantha unannounced
+- Shayla shows up at [REDACTED_ADDR_2] unannounced
 - Shayla files an emergency motion or ex parte order
 - Police contact regarding the children
 - Any communication from Shayla's attorney (means she hired one)

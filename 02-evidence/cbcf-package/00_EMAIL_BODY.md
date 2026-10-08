@@ -3,7 +3,7 @@
 
 **To:** eventsupport@cbcfinc.org
 **CC:** info.blackcaucus@mail.house.gov; Press.BlackCaucus@mail.house.gov; Jessica.Myers@mail.house.gov; linto.thomas2@mail.house.gov; SummerLeePress@mail.house.gov; Pressley.Press@mail.house.gov; Jacklyn.Rogers@mail.house.gov; lateefahsimonpress@mail.house.gov; Sameen.Jahangir@mail.house.gov; senator@peters.senate.gov; partyaffairs@michigandems.com; press@michigandems.com; info@donavanforcongress.com; press@donavanforcongress.com
-**From:** mokkevin@msu.edu
+**From:** eco.primal@pm.me
 **Subject:** Unauthorized "Michigan CBC" events during ALC — hosted by convicted felon Brian Banks
 
 **⚠️ Sen. Slotkin:** senator@slotkin.senate.gov BOUNCED — no public
@@ -278,8 +278,8 @@ will be used to suggest endorsement where none exists.
 Respectfully,
 
 Kevin Mok
-4422 Southgate Ave, Lansing, MI 48910
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_ADDR_1], [REDACTED_CITY]
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 

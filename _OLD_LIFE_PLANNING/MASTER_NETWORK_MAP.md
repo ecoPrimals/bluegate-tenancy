@@ -176,8 +176,8 @@ PCA CHARTER (authorized by DPSCD Jul 2025)
 
 | Person | Role | Contact | Notes |
 |--------|------|---------|-------|
-| Kevin Mok | Pro se plaintiff; OSINT lead; Army vet | 4422 Southgate, Lansing; (586) 453-7233 | Both civil cases; all subpoenas |
-| DaSean Mitchell | Father; pro se (custody/PPO) | 641 Samantha, Lansing | Custody, emergency order, PPOs |
+| Kevin Mok | Pro se plaintiff; OSINT lead; Army vet | [REDACTED_ADDR_1], Lansing; [REDACTED_PHONE] | Both civil cases; all subpoenas |
+| DaSean Mitchell | Father; pro se (custody/PPO) | [REDACTED_ADDR_2], Lansing | Custody, emergency order, PPOs |
 | Deanna Mitchell | Grandmother; witness | 3409 Cornerstone, Detroit | Ring video; PPO witness |
 | Rita Williams (Clutch Justice) | Journalist | Discord | MacDowell check register; article published |
 | Thomas Nolan (Butzel) | Potential allied counsel | 313-225-7072 | Bryant v. Miller plaintiff attorney; Nolan packet prepped |

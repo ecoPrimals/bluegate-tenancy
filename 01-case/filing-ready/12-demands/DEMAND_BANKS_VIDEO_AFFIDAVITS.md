@@ -266,9 +266,9 @@ Your response is due within twenty-one (21) days of service.
 
 **Kevin Mok**
 Plaintiff, Pro Se
-4422 Southgate Ave.
+[REDACTED_ADDR_1].
 Lansing, MI 48910
-mokkevin@msu.edu
+eco.primal@pm.me
 
 ---
 

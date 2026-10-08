@@ -15,11 +15,11 @@ Alt: Email to upl@michbar.org
 | Field | Write |
 |-------|-------|
 | Your name | **Kevin Mok** |
-| Your address | **4422 Southgate Ave** |
+| Your address | **[REDACTED_ADDR_1]** |
 | City | **Lansing** |
 | State | **MI** |
 | Zip code | **48910** |
-| Your telephone (h) | **(586) 453-7233** |
+| Your telephone (h) | **[REDACTED_PHONE]** |
 | Your telephone (w) | *(leave blank or same)* |
 
 ### Page 1 — NON-LAWYER INFO:
@@ -86,10 +86,10 @@ Detroit MI 48202
 | Title | **Mr.** (check box) |
 | First & Last Name | **Kevin Mok** |
 | Inmate # | **Does not apply** (check box) |
-| Address | **4422 Southgate Ave** |
-| City/State/Zip | **Lansing, MI 48910** |
-| Phone | **(586) 453-7233** |
-| Email | **mokkevin@msu.edu** |
+| Address | **[REDACTED_ADDR_1]** |
+| City/State/Zip | **[REDACTED_CITY]** |
+| Phone | **[REDACTED_PHONE]** |
+| Email | **eco.primal@pm.me** |
 | 2nd Grievant | *(leave blank — or add DaSean at notary if he's there)* |
 
 ### Page 2 — PART II (Allegations):
@@ -130,7 +130,7 @@ Same form, second copy. Same procedure — notarized.
 
 ### Page 1 — PART I (About You):
 
-**Same as Form 2** (Kevin Mok, 4422 Southgate Ave, etc.)
+**Same as Form 2** (Kevin Mok, [REDACTED_ADDR_1], etc.)
 
 ### Page 2 — PART II (Allegations):
 

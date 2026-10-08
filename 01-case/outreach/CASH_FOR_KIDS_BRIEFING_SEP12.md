@@ -589,8 +589,8 @@ ELRICK_SEP16/
 
 # CONTACTS
 
-**Kevin Mok** — (586) 453-7233 | mokkevin@msu.edu
-4422 Southgate Ave, Lansing, MI 48910
+**Kevin Mok** — [REDACTED_PHONE] | eco.primal@pm.me
+[REDACTED_ADDR_1], [REDACTED_CITY]
 *Pro se litigant, data scientist, lightning rod*
 
 **Elrick Meeting:** Tuesday, September 16, 2026

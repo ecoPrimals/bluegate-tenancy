@@ -1,6 +1,6 @@
 # DASEAN EDDIE MITCHELL
 
-641 Samantha Ave, Lansing, MI 48910 | (313) 458-6982 | daseanmitchell1991@gmail.com
+[REDACTED_ADDR_2], [REDACTED_CITY] | (313) 458-6982 | daseanmitchell1991@gmail.com
 
 ---
 

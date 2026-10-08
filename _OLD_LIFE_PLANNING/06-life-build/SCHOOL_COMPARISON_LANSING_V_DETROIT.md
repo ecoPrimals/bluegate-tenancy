@@ -13,7 +13,7 @@ cities where the children have family.
 On August 28, 2026, DaSean Mitchell:
 
 1. Visited the **Capital Area District Library, South Lansing Branch**
-   (3500 S Cedar St) — walkable from 641 Samantha Ave. Obtained a
+   (3500 S Cedar St) — walkable from [REDACTED_ADDR_2]. Obtained a
    library card.
 
 2. Visited **Lansing School District enrollment locations**:
@@ -37,7 +37,7 @@ On August 28, 2026, DaSean Mitchell:
 
 ---
 
-## OPTION 1: LANSING SCHOOL DISTRICT (641 Samantha Ave)
+## OPTION 1: LANSING SCHOOL DISTRICT ([REDACTED_ADDR_2])
 
 ### Neighborhood Schools
 
@@ -51,7 +51,7 @@ On August 28, 2026, DaSean Mitchell:
 
 | Feature | Detail |
 |---------|--------|
-| **Bus** | Free school bus, picks up near 641 Samantha |
+| **Bus** | Free school bus, picks up near [REDACTED_ADDR_2] |
 | **Sisters together** | Both girls can ride the same bus for all grades |
 | **Free breakfast** | Yes — all students |
 | **Free lunch** | Yes — all students |
@@ -65,7 +65,7 @@ On August 28, 2026, DaSean Mitchell:
 | **Father toured facilities** | **Yes** |
 | **Father spoke with administrators** | **Yes** |
 
-### Community Resources (walkable/nearby from 641 Samantha)
+### Community Resources (walkable/nearby from [REDACTED_ADDR_2])
 
 | Resource | Location | Distance |
 |----------|----------|----------|
@@ -161,7 +161,7 @@ environment Shayla chose for her children when she moved them to Dresden.
 | **Grades** | K-8 |
 | **Status** | Brand new — 2026-2027 is launch year |
 | **Capacity** | 225 students (projected) |
-| **Distance from 641 Samantha (Lansing)** | **~90 miles** |
+| **Distance from [REDACTED_ADDR_2] (Lansing)** | **~90 miles** |
 | **Distance from Cornerstone (Detroit)** | **~5 miles** |
 | **Distance from Dresden (Smiths)** | **~7 miles** |
 | **Focus** | Law and public service, literacy |

@@ -18,9 +18,9 @@ Case No.: 2026-4349-CZ
 Judge: Hon. Wanda M. Stokes
 
 Plaintiff: Kevin Mok
-            4422 Southgate Ave
+            [REDACTED_ADDR_1]
             Lansing, MI 48910
-            (586) 453-7233
+            [REDACTED_PHONE]
 
 Defendant: Joseph Holland Jr.
             1968 Severn Rd
@@ -39,10 +39,10 @@ are notified:
    relief demanded in the complaint.
 
 Attorney/Party: Kevin Mok (pro se)
-                4422 Southgate Ave
+                [REDACTED_ADDR_1]
                 Lansing, MI 48910
-                (586) 453-7233
-                mokkevin@msu.edu
+                [REDACTED_PHONE]
+                eco.primal@pm.me
 
 Date: [Clerk stamps]
 
@@ -55,9 +55,9 @@ Case No.: 2026-4349-CZ
 Judge: Hon. Wanda M. Stokes
 
 Plaintiff: Kevin Mok
-            4422 Southgate Ave
+            [REDACTED_ADDR_1]
             Lansing, MI 48910
-            (586) 453-7233
+            [REDACTED_PHONE]
 
 Defendant: Purpose Foundation
             c/o Registered Agent
@@ -65,10 +65,10 @@ Defendant: Purpose Foundation
             Grosse Pointe Woods, MI 48236
 
 Attorney/Party: Kevin Mok (pro se)
-                4422 Southgate Ave
+                [REDACTED_ADDR_1]
                 Lansing, MI 48910
-                (586) 453-7233
-                mokkevin@msu.edu
+                [REDACTED_PHONE]
+                eco.primal@pm.me
 
 ================================================================
 SUMMONS #3 — TRACEY D. ELLIS d/b/a YECART ACCOUNTING SERVICES
@@ -79,9 +79,9 @@ Case No.: 2026-4349-CZ
 Judge: Hon. Wanda M. Stokes
 
 Plaintiff: Kevin Mok
-            4422 Southgate Ave
+            [REDACTED_ADDR_1]
             Lansing, MI 48910
-            (586) 453-7233
+            [REDACTED_PHONE]
 
 Defendant: Tracey D. Ellis
             d/b/a Yecart Accounting Services, LLC
@@ -90,10 +90,10 @@ Defendant: Tracey D. Ellis
             Grosse Pointe Woods, MI 48236
 
 Attorney/Party: Kevin Mok (pro se)
-                4422 Southgate Ave
+                [REDACTED_ADDR_1]
                 Lansing, MI 48910
-                (586) 453-7233
-                mokkevin@msu.edu
+                [REDACTED_PHONE]
+                eco.primal@pm.me
 
 ================================================================
 AT THE CLERK'S WINDOW:

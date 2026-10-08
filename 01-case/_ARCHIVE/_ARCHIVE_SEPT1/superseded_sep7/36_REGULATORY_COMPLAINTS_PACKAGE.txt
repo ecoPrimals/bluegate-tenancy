@@ -98,9 +98,9 @@ Print and include with each complaint:
 
 Complainant:
   Kevin Mok
-  4422 Southgate Ave
-  Lansing, MI 48910
-  (586) 453-7233
+  [REDACTED_ADDR_1]
+  [REDACTED_CITY]
+  [REDACTED_PHONE]
 
 Non-lawyer's name:
   Brian Roderick Banks (also uses "Dr. Brian Banks, J.D., Ph.D.")
@@ -374,10 +374,10 @@ Respectfully submitted,
 
 _________________________________
 Kevin Mok
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: September 1, 2026
 
@@ -485,10 +485,10 @@ Respectfully submitted,
 
 _________________________________
 Kevin Mok
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: September 1, 2026
 
@@ -596,8 +596,8 @@ Respectfully submitted,
 
 _________________________________
 Kevin Mok
-4422 Southgate Ave, Lansing, MI 48910
-(586) 453-7233
+[REDACTED_ADDR_1], [REDACTED_CITY]
+[REDACTED_PHONE]
 
 NOTARIZED: _____________ (date)
 NOTARY: _________________ (signature and seal)
@@ -694,8 +694,8 @@ Respectfully submitted,
 
 _________________________________
 Kevin Mok
-4422 Southgate Ave, Lansing, MI 48910
-(586) 453-7233
+[REDACTED_ADDR_1], [REDACTED_CITY]
+[REDACTED_PHONE]
 
 NOTARIZED: _____________ (date)
 NOTARY: _________________ (signature and seal)
@@ -852,10 +852,10 @@ Respectfully submitted,
 
 _________________________________
 Kevin Mok
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: September 1, 2026
 
@@ -890,7 +890,7 @@ AFTER SUBMITTING:
 [ ] Photograph each delivery receipt / certified mail receipt
 [ ] Save all receipts in bluegate-tenancy/records/
 [ ] Update FILING_LOG.md with dates, addresses, tracking numbers
-[ ] Email copies to self for backup (mokkevin@msu.edu)
+[ ] Email copies to self for backup (eco.primal@pm.me)
 
 =====================================================================
 END OF COMPLAINTS PACKAGE

@@ -39,11 +39,14 @@ documented:
 
 | Body | Filing | Status |
 |------|--------|--------|
-| Attorney Grievance Commission | 7 complaints (Meihn, Hall, Moreland, Miller, Gordon, Perkins, + 1 guidance notification) | In mail today |
-| Judicial Tenure Commission | 1 supplement (Judge Miller — PCA Board President) | In mail today |
+| Attorney Grievance Commission | 7 complaints (Meihn, Hall, Moreland, Miller, Gordon, Perkins, + 1 guidance notification) | Mailed Oct 5 |
+| Judicial Tenure Commission | 1 supplement (Judge Miller — PCA Board President) | Mailed Oct 5 |
 | DPSCD Board of Education | Institutional notification re: MCL 380.507/502 | Sent Oct 4 |
 | Chief Judge Ewell | Professional courtesy re: Miller Canon 4(C) | Sent Oct 4 |
 | Wayne State, Baker, NCC, Pahara | Institutional notifications | Sent Oct 4 |
+| Baker College | **Permanent severance** of relationship with operator | Confirmed Oct 5 |
+| CMU Charter Schools Office | Authorization review notification | Sent Oct 6 |
+| MDE Office of Educator Excellence | Supplemental credential notification | Sent Oct 6 |
 
 ## WHAT I AM ASKING
 
@@ -53,9 +56,15 @@ member, and connected community figures have documented ties to
 a network that is now under review by the AGC, JTC, and multiple
 institutions.
 
-You lead Detroit. The evidence is public. The filings are in
-process. I believe you should have this information directly
-rather than discover it through press coverage.
+At least one notified institution — Baker College — conducted
+its own review and permanently severed its relationship with
+the operator within 48 hours. CMU's Charter Schools Office and
+MDE's Office of Educator Excellence have both been notified and
+provided the full evidence base.
+
+You lead Detroit. The evidence is public. The institutions are
+already reviewing. I believe you should have this information
+directly rather than discover it through press coverage.
 
 ## EVIDENCE
 
@@ -63,5 +72,5 @@ https://detroit.primals.eco
 
 Kevin Mok
 eco.primal@pm.me
-(586) 453-7233
+[REDACTED_PHONE]
 https://detroit.primals.eco

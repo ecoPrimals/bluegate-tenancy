@@ -74,12 +74,12 @@ Plaintiff vacated the Bradford apartment.
 Michigan 48021, the residence of Tunezha Crowder. Eastpointe
 is in MACOMB COUNTY.
 
-    8.  Defendant secured a single-family home at 641 Samantha
+    8.  Defendant secured a single-family home at [REDACTED_ADDR_2]
 Ave, Lansing, Michigan 48910, in INGHAM COUNTY. Defendant holds
 a signed residential lease at this address.
 
     9.  From June 2026 to the present, the minor children have
-resided primarily with Defendant at 641 Samantha Ave, Lansing,
+resided primarily with Defendant at [REDACTED_ADDR_2], Lansing,
 Michigan 48910 (INGHAM COUNTY).
 
 
@@ -347,8 +347,8 @@ Respectfully submitted,
 
 ____________________________________
 DaSean Mitchell, in propria persona
-641 Samantha Ave
-Lansing, MI 48910
+[REDACTED_ADDR_2]
+[REDACTED_CITY]
 (313) 460-1092
 daseanmitchell1991@gmail.com
 

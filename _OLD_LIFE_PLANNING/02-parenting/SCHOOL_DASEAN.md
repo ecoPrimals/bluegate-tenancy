@@ -169,7 +169,7 @@ mother never told them.
 
 | Document | Why | Status |
 |----------|-----|--------|
-| **Temp driver's license (641 Samantha)** | Government ID proving you're DaSean Mitchell | **IN HAND** |
+| **Temp driver's license ([REDACTED_ADDR_2])** | Government ID proving you're DaSean Mitchell | **IN HAND** |
 | **Shayla's original Complaint (June 13)** | **SHE acknowledged paternity via affidavit for both girls in HER own filing.** This is the strongest document you can bring — the mother herself told the court you are the father. It predates everything. | Have Kevin print from photos (IMG_5393-5400) |
 | **Girls' birth certificates** | Proves paternity. Gold standard. If you're listed as father, no one can deny you access. | **GET BEFORE Aug 29 — Vital Records, 333 S Grand Ave, Lansing. $34 each. Tues/Thurs 10-2.** |
 | **Counterclaim (filed July 14)** | Shows active custody case and that you're the legal father with a pending order | Have Kevin print |
@@ -177,7 +177,7 @@ mother never told them.
 | **Sahana's DOB**: May 7, 2017 | For enrollment records | Know it |
 | **Allanna's DOB**: January 14, 2019 | For enrollment records | Know it |
 | **Your phone number and email** | To be added to ALL school communications | Write it down for them |
-| **641 Samantha Ave address** | Your home address for school records | On your DL |
+| **[REDACTED_ADDR_2] address** | Your home address for school records | On your DL |
 | **A notebook + pen** | Write down every name, every conversation, every detail | Bring it |
 
 **The strongest document in your folder is HER complaint.** Shayla
@@ -226,7 +226,7 @@ Kevin will also bring:
    - **Emergency contact card** — add yourself as primary or co-primary
    - **Authorized pickup list** — your name, DL number, phone
    - **Parent portal / app access** — your email for login
-   - **Mailing list / newsletter** — your email and 641 Samantha address
+   - **Mailing list / newsletter** — your email and [REDACTED_ADDR_2] address
    - **Report card recipient** — both parents should receive
    - **Teacher contact info** — who are their teachers, how to reach them
    - **School handbook** — physical copy if available
@@ -365,7 +365,7 @@ it to your neighborhood in Lansing. Here's what the numbers show:
 - Poverty rate in the zip code: **38%**
 - HoodScore rates the area as **"Extremely dangerous"**
 
-**Your neighborhood (641 Samantha Ave, Lansing 48910):**
+**Your neighborhood ([REDACTED_ADDR_2], Lansing 48910):**
 
 | Category | How Safe | Compared to National Average |
 |----------|---------|------------------------------|
@@ -411,9 +411,9 @@ Enrollment is open now through **September 15, 2026.**
 
 | Document | Status |
 |----------|--------|
-| **Your photo ID** | **DONE — temp DL at 641 Samantha** |
+| **Your photo ID** | **DONE — temp DL at [REDACTED_ADDR_2]** |
 | **Girls' birth certificates** | **GET THIS WEEK — Vital Records, 333 S Grand Ave, Lansing. $34/each. Tue/Thu 10-2.** |
-| **Proof of residence** | Lease at 641 Samantha (you have this) |
+| **Proof of residence** | Lease at [REDACTED_ADDR_2] (you have this) |
 | **Immunization records** | Request from Ingham County Health or previous school (MMSA) |
 | **Custody documentation** | Counterclaim (filed July 14) |
 
@@ -421,7 +421,7 @@ Enrollment is open now through **September 15, 2026.**
 Dr. Eva L. Evans Welcome Center, 2400 Pattengill Ave, Lansing 48910.
 Phone: (517) 755-2820.
 
-### Top Schools Near 641 Samantha Ave (48910)
+### Top Schools Near [REDACTED_ADDR_2] (48910)
 
 | School | Grades | Students | Ratio | Distance | Focus |
 |--------|--------|----------|-------|----------|-------|
@@ -444,7 +444,7 @@ Phone: (517) 755-2820.
   schools again for years. Stability.
 - ALL of these schools are **free public schools** with playgrounds,
   established programs, and years of track records.
-- ALL are within 2 miles of 641 Samantha.
+- ALL are within 2 miles of [REDACTED_ADDR_2].
 - ALL are in the Lansing School District (Everett HS feeder).
 
 ### PCA vs. ANY Lansing School
@@ -456,7 +456,7 @@ Phone: (517) 755-2820.
 | **Surroundings** | Boarded-up buildings | Residential neighborhoods |
 | **Track record** | Zero | Published test scores, reviews |
 | **Founder's other school** | Bottom 3% in Michigan | N/A |
-| **Distance from home** | 90 min from 641 Samantha | 1-2 miles |
+| **Distance from home** | 90 min from [REDACTED_ADDR_2] | 1-2 miles |
 | **DaSean on records** | Not listed (Shayla excluded) | He enrolls them himself |
 | **Tuition** | Free | Free |
 | **Student-teacher ratio** | Unknown | 12:1 to 17:1 |

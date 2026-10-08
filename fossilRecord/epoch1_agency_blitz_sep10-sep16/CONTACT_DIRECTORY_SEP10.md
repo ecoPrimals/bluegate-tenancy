@@ -8,7 +8,7 @@
 
 | Person | Phone | Email | Address |
 |--------|-------|-------|---------|
-| **Kevin Mok** | (586) 453-7233 | mokkevin@msu.edu | 4422 Southgate Ave, Lansing, MI 48910 |
+| **Kevin Mok** | [REDACTED_PHONE] | eco.primal@pm.me | [REDACTED_ADDR_1], [REDACTED_CITY] |
 | **DaSean Mitchell** | [on file] | [on file] | [on file] |
 | **Deanna Mitchell** | [on file] | [on file] | [on file] |
 

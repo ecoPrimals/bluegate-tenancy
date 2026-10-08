@@ -4,10 +4,10 @@ Attorney Grievance Commission / Michigan Attorney Discipline Board
 ---
 
 **From:** Kevin Mok
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 **To:** Attorney Grievance Commission
 755 W. Big Beaver Rd., Suite 2100

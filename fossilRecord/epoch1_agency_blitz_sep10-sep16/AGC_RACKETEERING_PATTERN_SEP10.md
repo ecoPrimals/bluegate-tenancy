@@ -1,8 +1,8 @@
 # Supplemental Filing — Pattern of Coordinated Enablement
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]
 
 September 10, 2026
 
@@ -72,5 +72,5 @@ This communication is provided in support of my filings with the Commission. It 
 Respectfully submitted,
 
 Kevin Mok  
-4422 Southgate Ave  
-Lansing, MI 48910
+[REDACTED_ADDR_1]  
+[REDACTED_CITY]

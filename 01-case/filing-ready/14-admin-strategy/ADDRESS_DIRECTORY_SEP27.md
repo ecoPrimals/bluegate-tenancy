@@ -8,7 +8,7 @@
 
 ```
 Kevin Mok
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
 detroit.primals.eco
 ```
@@ -720,7 +720,7 @@ No certified. PS 3665 is free, court-admissible, can't be intercepted.
 ## AVERY LABEL SHEETS
 
 ### Sheet 1: Return address (Avery 5160, 30/sheet)
-All same: Kevin Mok / 4422 Southgate Ave / Lansing, MI 48910 / detroit.primals.eco
+All same: Kevin Mok / [REDACTED_ADDR_1] / Lansing, MI 48910 / detroit.primals.eco
 
 ### Sheet 2: Defendants + Principals (Avery 5163, 10/sheet)
 1. Banks — 1968 Severn Rd, GPW 48236

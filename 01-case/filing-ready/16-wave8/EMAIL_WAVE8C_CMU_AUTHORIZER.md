@@ -1,4 +1,4 @@
-TO: [CMU Charter Schools Office — likely charterschools@cmich.edu or VP for Research]
+TO: charterschools@cmich.edu
 CC: admin@gllegalgroup.com, hello@clutchjustice.com, [elrick]
 BCC: eco.primal@pm.me
 SUBJECT: Formal Notification — MacDowell Preparatory Academy Operator Brian Roderick Banks (SID 2029469K)
@@ -91,7 +91,15 @@ the false attorney claims, or the MDE permit hold?
 | DPSCD Board | Institutional notification re: MCL 380.507/502 | Sent Oct 4 |
 | Chief Judge Ewell | Professional courtesy | Sent Oct 4 |
 | Wayne State, Baker College, NCC, Pahara | Institutional notifications | Sent Oct 4 |
+| Baker College | **Permanent severance** of relationship with operator | Confirmed Oct 5 |
 | Ingham County Circuit Court | 2 civil complaints pending | Filed Sep 2026 |
+
+**Note:** At least one affiliated institution — Baker College —
+conducted its own review and **permanently severed** its
+relationship with the operator within 48 hours of receiving
+notification. That decision was made independently by Baker's
+administration based on the same public-record evidence base
+linked below.
 
 ## WHAT I AM ASKING
 
@@ -121,5 +129,5 @@ https://detroit.primals.eco/analysis/corporate-network-lara/
 
 Kevin Mok
 eco.primal@pm.me
-(586) 453-7233
+[REDACTED_PHONE]
 https://detroit.primals.eco

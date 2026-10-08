@@ -50,7 +50,7 @@ support states as follows:
    - Defendant is NOT a resident of Wayne County (Answer ¶1)
    - The minor children do NOT reside at 17370 Dresden St,
      Detroit (Answer ¶2)
-   - Defendant resides at 641 Samantha Ave, Lansing, MI 48910,
+   - Defendant resides at [REDACTED_ADDR_2], Lansing, MI 48910,
      Ingham County (Answer ¶1)
 
 3. **That day has arrived.** Defendant now exercises his
@@ -90,7 +90,7 @@ support states as follows:
 
 ### A. Defendant and Children Reside in Ingham County
 
-9. Defendant has resided at 641 Samantha Ave, Lansing, MI 48910,
+9. Defendant has resided at [REDACTED_ADDR_2], Lansing, MI 48910,
    Ingham County, since June 2026 — more than three months
    before this motion and continuously to the present. Defendant
    holds a documented residential lease at this address.
@@ -261,7 +261,7 @@ Respectfully submitted,
 ______________________________
 DaSean Mitchell
 Defendant/Counter-Plaintiff, Pro Se
-641 Samantha Ave
+[REDACTED_ADDR_2]
 Lansing, MI 48910
 
 Date: _____________, 2026

@@ -41,7 +41,7 @@
 > Thank you for your assistance.
 >
 > Kevin Mok
-> mokkevin@msu.edu | (586) 453-7233
+> eco.primal@pm.me | [REDACTED_PHONE]
 > detroit.primals.eco
 
 ---
@@ -87,7 +87,7 @@
 > Under MCL 15.235(2), a response is required within 5 business days.
 >
 > Kevin Mok
-> mokkevin@msu.edu | (586) 453-7233
+> eco.primal@pm.me | [REDACTED_PHONE]
 > detroit.primals.eco
 
 ---
@@ -127,7 +127,7 @@
 > I request electronic delivery where possible and a fee waiver or reduction as this request primarily benefits the general public and is made in connection with active litigation.
 >
 > Kevin Mok
-> mokkevin@msu.edu | (586) 453-7233
+> eco.primal@pm.me | [REDACTED_PHONE]
 > detroit.primals.eco
 
 ---

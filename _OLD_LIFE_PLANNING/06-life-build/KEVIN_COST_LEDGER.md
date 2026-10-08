@@ -158,5 +158,5 @@ Difference = subsidy provided to support the children's housing.*
 
 ---
 
-*Kevin Mok | 4422 Southgate Dr, Lansing MI 48910 | (586) 453-7233*
+*Kevin Mok | [REDACTED_ADDR_1] Dr, [REDACTED_CITY] | [REDACTED_PHONE]*
 

@@ -376,7 +376,7 @@ Banks' connections are in Wayne County. His judges are in Wayne
 County. His network is in Detroit. None of that reaches Lansing.
 
 **DaSean's role:** Be the father. Show up to court. Be stable.
-Be in college. Be employed. Be at 641 Samantha with the girls'
+Be in college. Be employed. Be at [REDACTED_ADDR_2] with the girls'
 bedroom ready. Let Kevin draw the fire.
 
 **The strategic goal Kevin described to DaSean:**

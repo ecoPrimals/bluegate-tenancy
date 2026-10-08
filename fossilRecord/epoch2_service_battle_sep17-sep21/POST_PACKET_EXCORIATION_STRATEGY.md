@@ -138,7 +138,7 @@ What you do with this information is your choice.
 Respectfully,
 Kevin Mok
 U.S. Army Veteran | COIST Analyst | Sandia Fellow | M.S. Data Science, MSU
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 
@@ -250,7 +250,7 @@ she directed the dramatization of Tonesa's story. This deepens her involvement s
 > A beacon of hope for whom? Outstanding directing of what, exactly?
 >
 > Kevin Mok
-> U.S. Army Veteran | mokkevin@msu.edu
+> U.S. Army Veteran | eco.primal@pm.me
 
 ---
 
@@ -294,7 +294,7 @@ she directed the dramatization of Tonesa's story. This deepens her involvement s
 >
 > Respectfully,
 > Kevin Mok
-> U.S. Army Veteran | (586) 453-7233 | mokkevin@msu.edu
+> U.S. Army Veteran | [REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 
@@ -522,7 +522,7 @@ with ongoing credential fraud. I am available to provide supporting documentatio
 
 Respectfully,
 Kevin Mok
-MSU Alumnus | (586) 453-7233 | mokkevin@msu.edu
+MSU Alumnus | [REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 

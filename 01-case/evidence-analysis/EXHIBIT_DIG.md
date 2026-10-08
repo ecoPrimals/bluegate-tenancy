@@ -256,7 +256,7 @@ us the evidence of her own fraud.
   about neither.
 - **Address: 101 E. Canfield, Detroit 48214** — this is Midtown/East
   Detroit. Distance from Dresden (17370 Dresden, Detroit 48205) needs
-  mapping. Distance from 641 Samantha (Lansing) is ~90 miles.
+  mapping. Distance from [REDACTED_ADDR_2] (Lansing) is ~90 miles.
 - **Kevin noted**: "a little sketch, but giving the benefit of the
   doubt" — the school and its parent organization need further review.
   Quality of education is a best-interest factor.
@@ -951,7 +951,7 @@ She is scheduling medical appointments on his parenting time, confirming them wi
 - Open invitation for Simone, Amir, Journey to visit Lansing
 - Milestone update: "Allanna learned to ride without training wheels this morning! Leilani was teaching her and she just got it"
 - Gifts purchased for Journey's birthday (Simone's daughter)
-- Specific pickup confirmations: "5 PM tomorrow at 641 Samantha"
+- Specific pickup confirmations: "5 PM tomorrow at [REDACTED_ADDR_2]"
 - Photos of wrapped birthday gifts sent to Shayla
 
 **Shayla's messages demonstrate:**

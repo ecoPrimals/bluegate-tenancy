@@ -14,7 +14,7 @@ sensitive topics. Attach DD-214, transcripts, and other source documents to
 | Name | DaSean Eddie Mitchell | — |
 | Phone | (313) 458-6982 | — |
 | Email | Daseanmitchell1991@gmail.com | — |
-| Address | Detroit, MI | 641 Samantha Ave, Lansing MI 48910 |
+| Address | Detroit, MI | [REDACTED_ADDR_2], [REDACTED_CITY] |
 
 ---
 

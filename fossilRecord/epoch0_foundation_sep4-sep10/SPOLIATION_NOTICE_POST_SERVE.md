@@ -36,10 +36,10 @@ Grosse Pointe Woods, MI 48236
 **FROM:**
 
 Kevin Mok, Plaintiff, Pro Se
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 **RE:** Supplemental Litigation Hold — Expanded Preservation of Documents, Electronically Stored Information, and Tangible Things
 **Cases:** *Kevin Mok v. Brian Roderick Banks, et al.*, Case No. 2026-4349-CZ; *Kevin Mok v. Shayla Smith, et al.*, Case No. 2026-4301-CZ; Ingham County Circuit Court, 30th Judicial Circuit; and any related or anticipated litigation
@@ -143,7 +143,7 @@ All bank account records, wire transfers, ACH transactions, check images, deposi
 
 ### Category 11 — Property and Tenancy Records
 
-All documents relating to the real property at 4422 Southgate Avenue, Lansing, MI 48910, including leases, rental agreements, property management records, communications with tenants, co-defendants, and all related financial records, as previously identified in the September 2, 2026 Spoliation Notice.
+All documents relating to the real property at [REDACTED_ADDR_1]nue, [REDACTED_CITY], including leases, rental agreements, property management records, communications with tenants, co-defendants, and all related financial records, as previously identified in the September 2, 2026 Spoliation Notice.
 
 ## III. FORMS OF ELECTRONICALLY STORED INFORMATION (ESI)
 
@@ -186,10 +186,10 @@ Respectfully submitted,
 
 _________________________________
 **Kevin Mok**, Plaintiff, Pro Se
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: _______________
 

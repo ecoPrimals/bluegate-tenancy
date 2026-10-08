@@ -1,8 +1,8 @@
 # Custody Preparation — Documentation Framework
 
 **For**: DaSean Mitchell
-**Property**: 641 Samantha Ave, Lansing, MI 48910 ("bluegate")
-**Adjacent to**: 4422 Southgate (Kevin Mok, property owner)
+**Property**: [REDACTED_ADDR_2], [REDACTED_CITY] ("bluegate")
+**Adjacent to**: [REDACTED_ADDR_1] (Kevin Mok, property owner)
 
 ---
 
@@ -27,7 +27,7 @@ temporary arrangement.
 | Move-in date documented | ☐ | On lease |
 | Rent terms documented (phased schedule) | ☐ | On lease |
 | Utility accounts in tenant's name | ☐ | Phase 2 (Month 4) |
-| Mail delivered to 641 Samantha | ☐ | USPS change of address, bank statements, etc. |
+| Mail delivered to [REDACTED_ADDR_2] | ☐ | USPS change of address, bank statements, etc. |
 | Signed copies retained | ☐ | Both parties keep originals |
 | Payment records maintained | ☐ | Even $0 months — document with signed receipts |
 
@@ -112,13 +112,13 @@ evidence:
 | Factor | What to Document |
 |--------|-----------------|
 | **Established custodial environment** | How long DaSean has been primary caregiver — timeline with dates |
-| **School proximity** | Distance from 641 Samantha to children's school (measure and document) |
+| **School proximity** | Distance from [REDACTED_ADDR_2] to children's school (measure and document) |
 | **Transportation** | Vehicle, license, insurance — copies in `../records/` |
 | **School pickup capability** | Can DaSean reliably get children to/from school? Document the route/time |
 | **Childcare** | If needed: who, where, hours, relationship to child |
 | **Community ties** | Neighbors, church, family nearby, support network |
 | **Employment** | Current or planned — shows financial trajectory |
-| **Adjacent support** | Kevin Mok and Heather Hannon at 4422 Southgate (next door) — family friends, Army connection, additional adult support network |
+| **Adjacent support** | Kevin Mok and Heather Hannon at [REDACTED_ADDR_1] (next door) — family friends, Army connection, additional adult support network |
 
 ---
 
@@ -175,7 +175,7 @@ work.
 
 | When | What Happened | Who Did It | Evidence |
 |------|--------------|-----------|----------|
-| Jun 22 | Lease signed at 641 Samantha Ave, Lansing | DaSean + Heather | Signed lease |
+| Jun 22 | Lease signed at [REDACTED_ADDR_2], Lansing | DaSean + Heather | Signed lease |
 | Jun 21 | Father's Day — picked up girls, smores, BBQ | DaSean | Journal, photos |
 | Jun 21 | Served papers at exchange | Shayla (via sister) | Papers photographed |
 | Jun 17 | Shayla picked up girls from Lansing ~3 PM. Soiled underwear accusation that night. | | Text screenshot |
@@ -300,8 +300,8 @@ established custodial environment. That's what wins.
 
 ## OPERATIONAL NOTES
 
-- **Heather Hannon** is the landlord (641 Samantha owner). Kevin Mok owns the
-  adjacent 4422 Southgate. This is relevant: the children have a support network
+- **Heather Hannon** is the landlord ([REDACTED_ADDR_2] owner). Kevin Mok owns the
+  adjacent [REDACTED_ADDR_1]. This is relevant: the children have a support network
   next door, not just a rental unit.
 - **$0 rent receipts matter.** Document every month even when rent is zero.
   The point is an unbroken tenancy record.

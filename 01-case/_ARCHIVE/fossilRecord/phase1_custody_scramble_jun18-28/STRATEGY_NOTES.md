@@ -133,7 +133,7 @@ exactly as designed:
 - Kevin is next door and available within minutes.
 - The girls get an enrichment outing (baby chicks at the farm store)
   rather than being parked in front of a screen.
-- Two Rottweilers (Jolly + one other) at 4422 Southgate are familiar to
+- Two Rottweilers (Jolly + one other) at [REDACTED_ADDR_1] are familiar to
   and loved by the girls — the household is known to them, not new.
 - DaSean is letting his daughters sleep in during summer — relaxed,
   confident parenting. No stress. No crisis mode.
@@ -145,7 +145,7 @@ happy and sleeping in. This is what a functioning system looks like.
 ### Lake Trust Branch — Strategic Significance
 
 **Lake Trust branch discovery**: A Lake Trust CU branch exists near
-Heather's workplace, approximately 1 mile south of 641 Samantha off
+Heather's workplace, approximately 1 mile south of [REDACTED_ADDR_2] off
 Miller Road (near Meijer). This is relevant for two reasons:
 1. Shayla could have transferred to this branch if she'd accepted the
    offer to move to Lansing. Her job was not an obstacle.
@@ -240,7 +240,7 @@ before any strategy is built around this.
 
 ### Note on the Lease — Kevin Mok, June 25, 2026
 
-The lease at 641 Samantha was emailed to Heather a few days before it
+The lease at [REDACTED_ADDR_2] was emailed to Heather a few days before it
 was sent to DaSean. The concepts had been discussed verbally before
 that. When I drafted it and sent it to Heather, I considered it signed
 on my end. Heather agrees. DaSean read it through via text, and his
@@ -248,7 +248,7 @@ confirmation text was a delayed formality — the verbal agreement was
 already in place. I consider this a verbal contract, and so does
 Heather.
 
-For the record: 641 Samantha is entirely available. I want him there
+For the record: [REDACTED_ADDR_2] is entirely available. I want him there
 free. If Heather had her way, he'd be free for the whole year. But
 this is my brother, and I'd rather offer him dignity — a structured
 path from free to utilities to full rent — than charity. The phased
@@ -415,7 +415,7 @@ his mind is clearing. The previous indecision was paralysis from
 resource denial and access restriction. When those constraints are
 removed, he can think. His sleep schedule is normalizing — waking
 earlier, regular rhythm. He noted the same thing happened last
-time he visited 641 Samantha. The environment is stabilizing him.
+time he visited [REDACTED_ADDR_2]. The environment is stabilizing him.
 
 **College accounts**: Kevin asked if the girls have college savings
 accounts. DaSean: "No." Kevin: "$10 a month, we can get them
@@ -439,7 +439,7 @@ Dresden). If Shayla herself characterizes her family as unsupportive:
 
 1. How is her mother's house a suitable custodial environment?
 2. Why would the children be better off at an unsupportive family's
-   home vs. 641 Samantha where DaSean has a documented support
+   home vs. [REDACTED_ADDR_2] where DaSean has a documented support
    network?
 3. This undermines Factor (d) — permanence of the family unit —
    and Factor (h) — home, school, and community record.
@@ -1335,7 +1335,7 @@ so it doesn't destroy the co-parenting relationship."
 
 **DaSean's minimum terms (non-negotiable if consent order):**
 - Joint legal custody (true joint acceptable if she cooperates)
-- Primary physical to DaSean (641 Samantha = primary residence)
+- Primary physical to DaSean ([REDACTED_ADDR_2] = primary residence)
 - Alternating-week parenting time
 - Mutual passport restriction stays
 - Document sharing (she produces all vital records)

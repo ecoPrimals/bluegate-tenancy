@@ -55,7 +55,7 @@ I have hearings scheduled October 7 and October 9.
 **Phone:** [DaSean's phone]
 **Mailing address (if needed):**
 DaSean Mitchell
-641 Samantha St
+[REDACTED_ADDR_2] St
 Lansing, MI 48910
 
 Please let me know the cost and payment method. I can

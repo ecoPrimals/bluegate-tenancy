@@ -43,7 +43,7 @@
 
 | Date | Event | Source |
 |------|-------|--------|
-| 2020 | Kevin purchases 4422 Southgate, Lansing | Title records |
+| 2020 | Kevin purchases [REDACTED_ADDR_1], Lansing | Title records |
 | 2020 | Family begins residence at 37055 Bradford Rd Apt 214, Sterling Heights 48312 | Lease; MDHHS (Doc 6) |
 | ~2021 | DaSean invites Kevin to wedding | Kevin witness |
 
@@ -64,7 +64,7 @@
 | Date | Event | Source |
 |------|-------|--------|
 | ~02/2023 | Medical emergency (Shayla's grandmother). Kevin and DaSean coordinate; Kevin offers Lansing as refuge. | Comms: IMG_5607-5608 |
-| ~03/2023 | DaSean visits Kevin at 4422 Southgate Ave, Lansing. Kevin shares keypad code (3823). Established Lansing visits 3+ years before any custody action. | Comms: IMG_5609-5610 |
+| ~03/2023 | DaSean visits Kevin at [REDACTED_ADDR_1], Lansing. Kevin shares keypad code (3823). Established Lansing visits 3+ years before any custody action. | Comms: IMG_5609-5610 |
 | 08/16/2023 | Shayla formally leaves 17370 Dresden (per property report) | Property records |
 | ~08/2023 | DaSean → Kevin: "HAPPY BIRTHDAY BRO!!!" — ongoing consistent friendship | Comms: IMG_5611 |
 | 2022-2024 | Families socialize regularly (museums, holidays, Hawk Island) | Kevin/Heather witness |
@@ -72,7 +72,7 @@
 | 04/28/2024 | Kevin & Heather marry at Hawk Island; Sahana & Allanna are flower girls | Marriage cert; Kevin witness |
 | ~2024 | Kevin/Heather notice relationship strain; babysit for date night | Kevin witness |
 | ~09/2024 | Kevin visits DaSean at 3409 Cornerstone Blvd, Detroit 48224. DaSean already spending significant time at Deanna's. **DaSean explicitly asks Kevin NOT to tell Shayla about car insurance help** — reveals controlling dynamic 9+ months before filing. Kevin helps DaSean get car on the road. | Comms: IMG_5619-5621 |
-| ~09/2024 | Kevin invites DaSean to help with house projects at 641 Samantha Ave (newly acquired). First documented connection to the Samantha property. | Comms: IMG_5621 |
+| ~09/2024 | Kevin invites DaSean to help with house projects at [REDACTED_ADDR_2] (newly acquired). First documented connection to the Samantha property. | Comms: IMG_5621 |
 | 12/12/2024 | Girls' annual physicals — Dr. Marissa Catalan, M.D.; DaSean listed as parent | Doc 5 |
 | 2024-2025 school year | Girls attend MMSA Lorraine (Warren); Sahana 3rd grade, Allanna 1st grade | Doc 4; enrollment records |
 
@@ -95,12 +95,12 @@
 | 05/07/2025 | Sahana's 8th birthday celebration at MMSA | Doc 4 |
 | 05/07/2026 | **Sahana's 9th birthday dinner at Red Crab**, 35576 Van Dyke Ave, Sterling Heights. Hotel sleepover at SpringHill Suites May 9-10. DaSean excluded from planning. | Doc 7, Exhibits 9-10 (M-18/19), pp.24-25 |
 | ~Oct 2025 | Kevin hosts **Shayla AND the girls** at his Lansing house. Kevin welcomed the entire family — not anti-Shayla. Undercuts her "interference" narrative. | Comms: IMG_5622; Kevin witness |
-| ~Oct 2025 | DaSean brings his little brother **Malik** to Lansing. Open-door, welcoming household. Kevin provides keypad code **1983** (641 Samantha). DaSean has independent access. | Comms: IMG_5623-5626 |
-| ~Oct 2025 | **Halloween**: Kevin invites DaSean and girls for trick-or-treating in Lansing. DaSean has tire issue, Kevin helps, insists they stay the weekend. Kevin provides Wi-Fi password. Girls comfortable at 641 Samantha 6+ months before any custody action. | Comms: IMG_5627-5630 |
+| ~Oct 2025 | DaSean brings his little brother **Malik** to Lansing. Open-door, welcoming household. Kevin provides keypad code **1983** ([REDACTED_ADDR_2]). DaSean has independent access. | Comms: IMG_5623-5626 |
+| ~Oct 2025 | **Halloween**: Kevin invites DaSean and girls for trick-or-treating in Lansing. DaSean has tire issue, Kevin helps, insists they stay the weekend. Kevin provides Wi-Fi password. Girls comfortable at [REDACTED_ADDR_2] 6+ months before any custody action. | Comms: IMG_5627-5630 |
 | ~Oct 2025 | DaSean "leapfrogged" out; Heather stays ~1 week at Bradford with Shayla | Heather witness |
 | ~Oct 2025 | Heather confirms: brutal commutes, financial abuse (she feeds self+kids not DaSean, car rental fees) | Heather witness |
 | ~Oct 2025 | Heather learns they are NOT legally married despite two ceremonies | Heather witness |
-| ~2025 | Kevin/Heather offer 641 Samantha to DaSean AND Shayla as a couple — Shayla declines | Kevin witness |
+| ~2025 | Kevin/Heather offer [REDACTED_ADDR_2] to DaSean AND Shayla as a couple — Shayla declines | Kevin witness |
 | ~12/2025 | **Heather buys 4 Cinderella tickets** (Wharton Center, Lansing) as Christmas gift — for Heather, Shayla, Sahana, Allanna. Generous cross-family gesture. | Heather witness; receipt |
 | 11/20/2025 | Kamari's 8th birthday hotel slumber party — Sahana invited. Shayla RSVPs yes but juggling "another family event." Sterling Heights area. | Doc 7, Exhibit 7 (M-16), p.22 |
 | ~12/2025 | **DaSean starts at Vascor** — supervisor role, 7-day work schedule. "Good job." While here: sold car, Ubered to work, Shayla charged him car fees + didn't feed him | DaSean statement; IMG_5635 |
@@ -161,8 +161,8 @@
 | **05/16/2026** | **PCA "Inaugural Black Tie Gala" — "A Vision Realized: The Launch of Purpose Charter Academy."** Elevate at One Campus Martius, 16th Floor, Detroit. 6-11:30 PM. Hosted by **Brian Banks**. Eventbrite: 960 total attendees. This is the school's LAUNCH EVENT. It didn't exist as an operating school before this. **67 days later, Shayla enrolls the girls here without DaSean's consent.** | Eventbrite screenshot |
 | 05/17/2026 | **CRITICAL**: DaSean tells Kevin he has **"zero dollars"**, still being charged for car (stolen Kia). Kevin's immediate response: **"I want you here man, I got plenty of space."** Kevin offers to pick him up from Cornerstone. This is an emergency rescue, not a custody strategy. | Comms: IMG_5637-5639 |
 | ~05/2026 | Kevin picks DaSean up from Cornerstone. DaSean's summer plan: stay at Kevin's → commute to DSDT classes (Mon-Wed, stay at Deanna's/Cornerstone for Detroit days) → be near girls. NOT a permanent move — a summer visit. | DaSean/Kevin witness; Comms: IMG_5638-5639 |
-| ~05/2026 | Kevin shares house improvement photos with DaSean (TV setup, washer/dryer installation at 641 Samantha). Creating proper family environment. | Comms: IMG_5640-5641 |
-| ~late 05/2026 | **MASSIVE EVIDENCE**: Kevin shares photos of **kids' furniture set up in basement** of 641 Samantha. Kevin: **"we have plenty of room, and have been preparing for yall to come up."** Child-friendly space prepared BEFORE any custody filing. | Comms: IMG_5643-5645 |
+| ~05/2026 | Kevin shares house improvement photos with DaSean (TV setup, washer/dryer installation at [REDACTED_ADDR_2]). Creating proper family environment. | Comms: IMG_5640-5641 |
+| ~late 05/2026 | **MASSIVE EVIDENCE**: Kevin shares photos of **kids' furniture set up in basement** of [REDACTED_ADDR_2]. Kevin: **"we have plenty of room, and have been preparing for yall to come up."** Child-friendly space prepared BEFORE any custody filing. | Comms: IMG_5643-5645 |
 | ~05/2026 | DaSean aware of MHTCA (Catholic school) idea but NOT tuition, costs, or enrollment details. Said "yes" to have access to girls near his mom. **Not informed consent** — agreed without full information because it meant proximity to daughters. | DaSean statement |
 | 05/24/2026 | DaSean **returns home** to be with the girls before Memorial Day. He goes BACK to Detroit for the girls. Lansing is not a flight from fatherhood — it's a base of operations. | Comms: IMG_5642; Kevin witness |
 | 05/25/2026 | Meijer receipt (Fraser MI) — Shayla's Eastpointe address area | Doc 4 |
@@ -205,18 +205,18 @@
 | **06/21/2026 (Father's Day)** | **Simone serves DaSean custody papers at parents' house, in front of girls** | DaSean/Kevin witness; Exhibit M-12 |
 | 06/21-25/2026 | MHTCA assessment rescheduled for July 1 | Doc 4 |
 | 06/22/2026 7:46 PM | Kevin's first post-service Messenger outreach to Shayla | Screenshots; Doc 7 (Exhibit M-32) |
-| 06/22/2026 | Kevin sends DaSean lease document for 641 Samantha. DaSean asks for his old mailing address (Sterling Heights). Lease signed ONE DAY after Father's Day service — **response to being served, not pre-planned relocation.** Summer visit became permanent housing only after Shayla filed and served custody. | Lease; Comms: IMG_5657-5658 |
+| 06/22/2026 | Kevin sends DaSean lease document for [REDACTED_ADDR_2]. DaSean asks for his old mailing address (Sterling Heights). Lease signed ONE DAY after Father's Day service — **response to being served, not pre-planned relocation.** Summer visit became permanent housing only after Shayla filed and served custody. | Lease; Comms: IMG_5657-5658 |
 | 06/23/2026 5:21 PM | Kevin sends SMS to wrong number (Wayne County); establishes text protocol | Screenshots |
 | 06/23/2026 ~8:01 PM | Shayla responds on Messenger re: Monday pickup | Screenshots |
-| 06/23/2026 | DaSean interviews at Homegrown dispensary (0.5 mi from 641 Samantha) | Kevin witness |
-| 06/25/2026 | DaSean starts job at **Homegrown** dispensary (walkable from 641 Samantha). Employment secured within days of lease signing. | Comms: IMG_5659; employment records |
+| 06/23/2026 | DaSean interviews at Homegrown dispensary (0.5 mi from [REDACTED_ADDR_2]) | Kevin witness |
+| 06/25/2026 | DaSean starts job at **Homegrown** dispensary (walkable from [REDACTED_ADDR_2]). Employment secured within days of lease signing. | Comms: IMG_5659; employment records |
 | 06/25/2026 | Kevin purchases three ukuleles (Music Manor) for girls | Receipt |
 | 06/26/2026 10:01 AM | Shayla crisis response: false bio-mom move claim; demands July 4-12 | Screenshots |
 | 06/26/2026 11:42 PM | Shayla: "My plan is Monday to Sunday or Monday to Monday" | Screenshots |
 | 06/27/2026 | **Lansing Pride Festival** at Brenke Fish Ladder. DaSean's cousin visiting. **POLICE INCIDENT**: **Kevin victimized** (not DaSean). Incident #26-0 5409, Officer Boswell Badge #54. Det. Garrett Hamilton (517) 483-6808. Case pending Ingham County Prosecutor. Not directly custody-relevant but documents household's community presence. | Comms: IMG_5660, 5583; Lansing PD |
 | 06/27/2026 ~7:20 AM | Kevin → Simone: warm play invitation | Screenshots |
-| 06/28/2026 AM | Allanna learns to ride bike without training wheels at 641 Samantha (neighbor Leilani teaches) | Photos; Kevin witness |
-| 06/28/2026 ~12:30 PM | Kevin → Shayla: training wheels photo, confirms 5 PM Monday at 641 Samantha | Screenshots; Doc 7 (Exhibit M-40) |
+| 06/28/2026 AM | Allanna learns to ride bike without training wheels at [REDACTED_ADDR_2] (neighbor Leilani teaches) | Photos; Kevin witness |
+| 06/28/2026 ~12:30 PM | Kevin → Shayla: training wheels photo, confirms 5 PM Monday at [REDACTED_ADDR_2] | Screenshots; Doc 7 (Exhibit M-40) |
 | 06/28/2026 evening | Shayla confirms Monday 5 PM — first prompt cooperative response | Screenshots |
 | 06/30/2026 | DaSean starts work at Homegrown (walkable from home) | Employment records |
 
@@ -267,7 +267,7 @@
 | ~early Aug 2026 | Shayla tells the girls to tell DaSean he needs to buy their school uniforms — no direct communication to DaSean about school name, uniform requirements, or any details. Uses children as financial messengers. Triggered comms alignment effort. | DaSean (girls' text/verbal) |
 | 08/10/2026 | Kevin sends DaSean the **COMMS_BOUNDARY_GUIDE.md** document. Strategy: DaSean texts first, Kevin messages Messenger second. | Comms: IMG_5683, 5580 |
 | 08/11/2026 | DaSean sends communication protocol text to Shayla | Comms: IMG_5580; Screenshots |
-| 08/11/2026 | Kevin sends protocol message re: backup contact role via Messenger. **"You deleted a message"** notice visible at top — **Shayla deleted a message** before Kevin could read it. Kevin's message: "DaSean has told me you've had him blocked at times, which means he can't reach you about the girls..." Kevin provides phone (586) 453-7233. | Comms: IMG_5582, 5584 |
+| 08/11/2026 | Kevin sends protocol message re: backup contact role via Messenger. **"You deleted a message"** notice visible at top — **Shayla deleted a message** before Kevin could read it. Kevin's message: "DaSean has told me you've had him blocked at times, which means he can't reach you about the girls..." Kevin provides phone [REDACTED_PHONE]. | Comms: IMG_5582, 5584 |
 | 08/11-12/2026 | **Shayla responds**: "Please do not contact me regarding custody, school enrollment, medical decisions..." Claims "Dasean and I have continued to communicate... through family members." Claims "Dasean is aware that the girls are enrolled for school." **CONTRADICTIONS**: He's blocked. She changed schools without telling him. She uses children as messengers. Her own response proves the dysfunction she denies. | Comms: IMG_5586, 5587 |
 | 08/12/2026 15:20 | Kevin's follow-up: "DaSean was told earlier this summer that the girls were enrolled at the school Detroit school you'd discussed. If that's changed, or if they're enrolled somewhere different, can you let him know which school?" **Nails the contradiction without accusation.** | Comms: IMG_5589, 5590 |
 | 08/12/2026 ~15:30 | **Shayla's second response**: "Understood. Any necessary information regarding the children, including school information, will be communicated directly to their father." — **promises direct communication while DaSean is BLOCKED.** Thread shows 25 unread messages; Shayla "Active now" — available but choosing rejection. | Comms: IMG_5591 |
@@ -278,7 +278,7 @@
 | **08/14/2026** | **Request for Admissions (38 items) mailed — restricted certified** (tracking: 9589 0710 5270 3836 6398 47) | USPS |
 | 08/03/2026 2:18 PM | Shameka Griffin (Cali's Mom) sends **Cali's 9th birthday** party invitation to Shayla. Party: **Saturday Aug 8, 3:30-6pm, Urban Air, 18050 Hall Rd, Sterling Heights 48313.** Shayla responds: **"Ok. They're with their dad this week. Is it ok for me to send the invite to him?"** Shameka: "Yes that's fine." **SHE ADMITS IT'S HIS CUSTODY WEEK.** She submitted this exhibit (M-20) herself. | Doc 7, Exhibit 11 (M-20), p.26 |
 | **08/08/2026** | **DaSean's birthday** — Shayla "agreed" to forward Cali's party invite but DaSean learned about it from the girls, not Shayla (he's blocked). Party is in Sterling Heights = 90 min from Lansing, on his birthday, during his custody week. **Compare**: On HER birthday (Aug 18), DaSean voluntarily gave her the girls. On HIS birthday, she scheduled them at someone else's party 90 minutes away. Zero reciprocity. | Doc 7, Exhibit 11 (M-20); Comms: IMG_5681-5682 |
-| **08/15/2026** | **Proposed Consent Order** signed by DaSean (sole legal + primary physical custody, 641 Samantha). Good faith offer — Shayla's signature line blank. "No modifications effective unless separately agreed in writing by Defendant." | Comms: IMG_5599-5600 |
+| **08/15/2026** | **Proposed Consent Order** signed by DaSean (sole legal + primary physical custody, [REDACTED_ADDR_2]). Good faith offer — Shayla's signature line blank. "No modifications effective unless separately agreed in writing by Defendant." | Comms: IMG_5599-5600 |
 | **08/15/2026** | **Batch certified mail service** from Lansing PO (11:45 AM): Shayla Smith, Simone Smith, Leon Smith, Marquita H. Smith (all at 13370 Dresden), Tunezha Crowder (Eastpointe). Preservation letters to every household member. | Comms: IMG_5601 |
 | **08/15/2026** | Reply Brief + Preservation Letters prepared | Internal |
 | 08/15-16/2026 | Kevin coaches DaSean on text-only communication discipline. DaSean **"unsent a message"** — Kevin advises against (leave everything on record). Car financing discussion: Navy Federal, MSUFCU, potential cosign. | Comms: IMG_5684-5686 |
@@ -297,9 +297,9 @@
 | **08/20/2026** | **Motion for GAL (13) — E-FILED** (Motion). Requests independent investigation of both homes, PCA site assessment, identity security verification. Certified mail to Shayla at Dresden. | GAL_COMBINED_20260820.pdf; e-filing receipt |
 | **08/20/2026** | **Criminal referral documents prepared.** MDHHS fraud report + USPS OIG complaint drafted in CRIMINAL_REFERRAL_STRATEGY.md. Deanna framed as victim, not co-conspirator. | CRIMINAL_REFERRAL_STRATEGY.md |
 | **08/20/2026** | **Subpoena motions (15, 19) DELAYED to ~Sept 2-5.** Sequenced AFTER MDHHS/USPS fraud reports so DaSean is cooperating reporter, not ambush discoverer. | STRATEGY.md |
-| **08/20/2026** | **DaSean at SOS**: Temp DL at 641 Samantha — **IN HAND.** Vet ID, voter registration. | DaSean; temp DL |
+| **08/20/2026** | **DaSean at SOS**: Temp DL at [REDACTED_ADDR_2] — **IN HAND.** Vet ID, voter registration. | DaSean; temp DL |
 | **08/20/2026** | **Kevin reviews PCA on Google Earth.** No playground visible. Surrounding buildings boarded up. Enrolled site unseen. DaSean + Kevin will photograph conditions at Aug 29 Back to School Bash. | Google Maps/Earth |
-| **08/20/2026** | **Lansing School District enrollment researched.** 6+ schools within 2 miles of 641 Samantha: Cavanaugh (top-ranked, 14:1), Forest View (Environmental Science Magnet, 12:1), Lyons (~1 mi from home), Kendon, Cole, Holly Park (K-8). Enrollment open through **Sept 15, 2026.** All free, all with playgrounds, all established. | lansingschools.net |
+| **08/20/2026** | **Lansing School District enrollment researched.** 6+ schools within 2 miles of [REDACTED_ADDR_2]: Cavanaugh (top-ranked, 14:1), Forest View (Environmental Science Magnet, 12:1), Lyons (~1 mi from home), Kendon, Cole, Holly Park (K-8). Enrollment open through **Sept 15, 2026.** All free, all with playgrounds, all established. | lansingschools.net |
 | **08/20/2026** | **Admissions (38 items) still NOT picked up at Dresden.** Shayla appears out of town. Leon (USPS mail carrier) may see restricted notices piling up. | USPS tracking |
 | **~08/29/2026** | **PCA BACK TO SCHOOL BASH — DaSean + Kevin IN PERSON.** Photograph PCA site (playground absence, boarded-up surroundings). Meet staff, get on school records. Kevin walks DaSean through criminal referral strategy. DaSean decides whether to report. | CRIMINAL_REFERRAL_STRATEGY.md |
 | **~08/29/2026** | **SERVE 3: Interrogatories (35 questions)** — restricted certified. Served in person (Kevin in town). | filing-ready/09 |
@@ -343,7 +343,7 @@
 |--------|---------|--------|
 | 2020 – Feb 2026 | 37055 Bradford Rd Apt 214, Sterling Heights 48312 | Joint lease (collapsed) |
 | Early 2026 | 3409 Cornerstone Blvd, Detroit (bio mom Deanna) | Temporary |
-| June 22, 2026 → present | **641 Samantha Ave, Lansing 48910** | Signed lease (Heather landlord) |
+| June 22, 2026 → present | **[REDACTED_ADDR_2], Lansing 48910** | Signed lease (Heather landlord) |
 
 ### Shayla
 

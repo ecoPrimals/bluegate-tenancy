@@ -186,7 +186,7 @@ Source: `ELECTION_NOTIFICATION_PACKETS_SEP24.md`
 
 **BCC on ALL:**
 ```
-mokkevin@msu.edu
+eco.primal@pm.me
 mlelrick@freepress.com
 hello@clutchjustice.com
 ```

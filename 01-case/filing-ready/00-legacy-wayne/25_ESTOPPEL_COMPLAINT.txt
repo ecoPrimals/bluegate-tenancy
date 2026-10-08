@@ -23,7 +23,7 @@ Marquita L. Smith, and Simone Smith, and states as follows:
 PARTIES
 
 1. Plaintiff DaSean Eddie Mitchell is an adult resident of
-   Ingham County, Michigan, residing at 641 Samantha Ave,
+   Ingham County, Michigan, residing at [REDACTED_ADDR_2],
    Lansing, MI 48910.
 
 2. Defendant Shayla Smith is an adult resident of Wayne County,
@@ -48,7 +48,7 @@ PARTIES
     She is the sister of Defendant Shayla Smith. She is the
     mother of two children — Amir and Journey — both of whom
     Plaintiff has provided childcare for at Deanna Mitchell's
-    home on Cornerstone and at 641 Samantha Ave in Lansing.
+    home on Cornerstone and at [REDACTED_ADDR_2] in Lansing.
     Simone Smith served process on Plaintiff on Father's Day
     (June 21, 2026) on behalf of Defendant Shayla Smith.
 
@@ -619,7 +619,7 @@ Marquita L. Smith, and Simone Smith)
         Plaintiff has personally babysat both Amir and Journey
         at Deanna Mitchell's home on Cornerstone. Defendant
         Simone Smith has sent Amir to Plaintiff's residence at
-        641 Samantha Ave, Lansing, for Plaintiff's childcare.
+        [REDACTED_ADDR_2], Lansing, for Plaintiff's childcare.
         Plaintiff provided this care at no cost to Simone Smith,
         subsidizing her parenting obligations while she
         contributed nothing to Plaintiff;
@@ -849,7 +849,7 @@ B. Judgment against Defendants Leon A. Smith, Marquita L.
        Smith's children;
    (3) Fair market value of childcare services provided by
        Plaintiff for Simone Smith's children — Amir and
-       Journey — at Deanna Mitchell's home and at 641 Samantha
+       Journey — at Deanna Mitchell's home and at [REDACTED_ADDR_2]
        Ave, Lansing;
    (4) Reimbursement for financial resources — including
        groceries, household supplies, and diverted public
@@ -874,7 +874,7 @@ best of my knowledge, information, and belief.
 
 _________________________________
 DaSean Eddie Mitchell, Plaintiff
-641 Samantha Ave
+[REDACTED_ADDR_2]
 Lansing, MI 48910
 (313) 458-6982
 daseanmitchell1991@gmail.com

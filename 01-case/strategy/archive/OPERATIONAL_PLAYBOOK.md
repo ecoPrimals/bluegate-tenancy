@@ -147,7 +147,7 @@ feeds this moment.
 | Factor | Evidence at CMC |
 |--------|----------------|
 | **(a) Love/affection** | DaSean authorized Kevin. Shayla blocked phone |
-| **(b) Capacity to provide** | DaSean: 641 Samantha, Lansing (stable). Shayla: 3 addresses in 6 months |
+| **(b) Capacity to provide** | DaSean: [REDACTED_ADDR_2], Lansing (stable). Shayla: 3 addresses in 6 months |
 | **(c) Stability** | DaSean: stable. Shayla: Bradford → Eastpointe → Dresden, none disclosed |
 | **(d) Home/community** | DaSean: Lansing school district. PCA: 3% math proficiency |
 | **(f) Moral fitness** | Shayla: enrolled children with 8-felony administrator; perjury in filings |

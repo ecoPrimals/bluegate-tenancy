@@ -458,7 +458,7 @@ in the enclosed schedule.
 I strongly recommend you consult an attorney — together.
 
 Kevin Mok
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 ---
 

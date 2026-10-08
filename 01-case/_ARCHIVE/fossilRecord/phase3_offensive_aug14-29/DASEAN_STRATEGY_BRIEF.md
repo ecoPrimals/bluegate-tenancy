@@ -125,9 +125,9 @@ intercepting mail. She's intercepting accountability.
 | Date | What she did | What it means |
 |------|-------------|---------------|
 | Ongoing | DaSean babysits Amir and Journey at Deanna's on Cornerstone — for free | The Smiths extract free childcare from DaSean's family for Simone's kids |
-| June 12 | At Cornerstone with her kids. Watched Kevin interact with Amir. Kevin offered free summer housing at 641 Samantha and free computer lessons for Amir. Kevin bought gifts for Journey | Accepted generosity from the man she's about to ambush |
+| June 12 | At Cornerstone with her kids. Watched Kevin interact with Amir. Kevin offered free summer housing at [REDACTED_ADDR_2] and free computer lessons for Amir. Kevin bought gifts for Journey | Accepted generosity from the man she's about to ambush |
 | June 21 | **Nine days later:** Served DaSean with custody papers **on Father's Day** at Dresden | Simone was the process server. She chose to deliver the ambush personally |
-| Ongoing | Lives at Dresden. Benefits from the subsidized childcare DaSean, Kevin, and Deanna provide | Every week DaSean watches Amir and Journey is a week Simone doesn't pay for childcare. Kevin provided food, supervision, and gifts for her kids. Amir has visited Kevin's property at 641 Samantha in Lansing |
+| Ongoing | Lives at Dresden. Benefits from the subsidized childcare DaSean, Kevin, and Deanna provide | Every week DaSean watches Amir and Journey is a week Simone doesn't pay for childcare. Kevin provided food, supervision, and gifts for her kids. Amir has visited Kevin's property at [REDACTED_ADDR_2] in Lansing |
 
 **The question for DaSean:** Simone's son Amir has been in
 Kevin's home. Kevin bought Journey gifts. Kevin offered Amir
@@ -271,7 +271,7 @@ HER household full-time.
 ### What actually happens:
 During DaSean's parenting time — roughly half the month — the
 children are in LANSING:
-- **Sleeping** at 641 Samantha Ave (Kevin's property)
+- **Sleeping** at [REDACTED_ADDR_2] (Kevin's property)
 - **Eating** food Kevin and DaSean buy
 - **Supervised** by DaSean and Kevin
 - **Transported** at Kevin's expense (~180 miles round trip
@@ -414,7 +414,7 @@ emergency motion to Wayne County. DaSean needs to be ready.
   - What he wants (structure, schedule, shared decisions)
   - Why he's worried (convicted felon running the school,
     3% math proficiency, no communication, phone blocked)
-  - What he offers (stable housing at 641 Samantha, employed,
+  - What he offers (stable housing at [REDACTED_ADDR_2], employed,
     enrolled at LCC, Lansing schools still enrolling through
     Sept 15)
 - **If Shayla or Leon contacts DaSean:** Do not engage about

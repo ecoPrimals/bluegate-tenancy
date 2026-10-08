@@ -9,9 +9,9 @@ Any new document should reference this file before using a name.
 ## FILER
 | Full Name | Kevin Mok |
 |-----------|-----------|
-| Address | 4422 Southgate Ave, Lansing, MI 48910 |
-| Phone | (586) 453-7233 |
-| Email | mokkevin@msu.edu |
+| Address | [REDACTED_ADDR_1], Lansing, MI 48910 |
+| Phone | [REDACTED_PHONE] |
+| Email | eco.primal@pm.me |
 | Civil Cases | Mok v. Smith, 2026-4301-CZ (Ingham) / Mok v. Banks, 2026-4349-CZ (Ingham) |
 
 ## FRIEND IN CUSTODY DISPUTE

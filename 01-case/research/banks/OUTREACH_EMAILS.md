@@ -1,5 +1,5 @@
 # OUTREACH LOG — Signal Flare Campaign
-**September 1, 2026 | Kevin Mok | mokkevin@msu.edu | (586) 453-7233**
+**September 1, 2026 | Kevin Mok | eco.primal@pm.me | [REDACTED_PHONE]**
 **Status: ALL SENT**
 
 ---

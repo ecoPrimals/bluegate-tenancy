@@ -63,7 +63,7 @@ the evidentiary ones. The rest are supporting context.*
 Sit down with FORM_FILL_GUIDE.md and fill by hand:
 
 ### UPL Form (UPLcomplaintform.pdf)
-1. Your info: Kevin Mok, 4422 Southgate Ave, Lansing MI 48910, (586) 453-7233
+1. Your info: Kevin Mok, [REDACTED_ADDR_1], [REDACTED_CITY], [REDACTED_PHONE]
 2. Non-lawyer: Brian Roderick Banks, 1968 Severn Rd, Grosse Pointe Woods MI 48236
 3. In the description box, write:
    > On August 29, 2026, Brian Banks told me "I'm a lawyer" at
@@ -74,7 +74,7 @@ Sit down with FORM_FILL_GUIDE.md and fill by hand:
 4. Sign and date: August 31, 2026
 
 ### JTC Form #1 (Yancey)
-1. Part I: Kevin Mok, 4422 Southgate Ave, Lansing MI 48910
+1. Part I: Kevin Mok, [REDACTED_ADDR_1], [REDACTED_CITY]
 2. Part II: Tenisha R. Yancey, District Court
 3. How learned: "News media" + "Other" (see FORM_FILL_GUIDE.md for exact wording)
 4. Dates: "Ongoing since at least January 2023 through present"

@@ -287,7 +287,7 @@ The GAL is the strategic centerpiece. Here's why:
    and be himself.
 
 2. **It exposes Shayla's home.** The GAL visits BOTH homes. The
-   GAL sees DaSean's setup at 641 Samantha (stable, furnished,
+   GAL sees DaSean's setup at [REDACTED_ADDR_2] (stable, furnished,
    children's beds, neighbor friends, Lansing schools) vs.
    whatever is happening at Dresden (Leon and Marquita's house,
    Leon's assault history, Banks's involvement).

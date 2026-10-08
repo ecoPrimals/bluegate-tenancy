@@ -42,12 +42,12 @@ Lansing. These are documented retroactively with supporting evidence
 |----------------|--------|----------|
 | **June 5** | Bio mom (Shayla) departed — told DaSean "out of state." Did NOT disclose she left the country (Senegal). DaSean became sole parent for daughters. School year had just ended. | Text from Shayla to Heather Hannon (Kevin's partner) confirms international travel. DaSean has not been informed of Senegal to this day. |
 | June 5 onward | **DaSean sole caregiver for daughters.** This is the same period he had been stabilizing the girls through the end of the school year in Detroit — staying specifically so they could finish school without disruption. | Timeline alignment: school ends → Shayla leaves immediately → DaSean is parent. |
-| Early June | Kevin & Heather agreed to lease 641 Samantha to DaSean at phased rent (free → utilities → full) | Written lease prepared (see `../03-housing/LEASE_641_SAMANTHA.md`) |
-| Early June | Children's rooms at 641 Samantha set up — beds, storage, dedicated space | **Timestamped text photos on Kevin's phone** |
+| Early June | Kevin & Heather agreed to lease [REDACTED_ADDR_2] to DaSean at phased rent (free → utilities → full) | Written lease prepared (see `../03-housing/LEASE_641_SAMANTHA.md`) |
+| Early June | Children's rooms at [REDACTED_ADDR_2] set up — beds, storage, dedicated space | **Timestamped text photos on Kevin's phone** |
 | Early June | Property assessed for safety — smoke detectors, CO detectors, general condition | Photos to be extracted from phone |
 | Early–Mid June | DaSean attended job fairs (Michigan Works engagement) | Ongoing |
-| Mid June | Research: local schools, parks, community resources near 641 Samantha compiled | `../03-housing/ROUTES_AND_RESOURCES.md` |
-| Mid June | Research: stability comparison between Lansing (641 Samantha) and Detroit (bio mom's residence) | `../01-case/STABILITY_COMPARISON.md` |
+| Mid June | Research: local schools, parks, community resources near [REDACTED_ADDR_2] compiled | `../03-housing/ROUTES_AND_RESOURCES.md` |
+| Mid June | Research: stability comparison between Lansing ([REDACTED_ADDR_2]) and Detroit (bio mom's residence) | `../01-case/STABILITY_COMPARISON.md` |
 | Mid June | Custody preparation framework created based on Michigan law (MCL 722.23) | `../01-case/CUSTODY_PREP_CHECKLIST.md` |
 | Mid June | Document warehouse structure created for organizing records | `../06-life-build/DOCUMENT_WAREHOUSE.md`, `../records/` |
 | Mid June | DaSean's resume polished for job fairs and employment | `../05-employment/RESUME_DASEAN_MITCHELL.md` |
@@ -153,9 +153,9 @@ they lived at Dresden while knowing they were leaving with Kevin.
 |------|--------|------|
 | Custody requested | **SOLE legal and SOLE physical** to Plaintiff | Aggressive — not joint |
 | Child support | Per Michigan Child Support Formula | She lists income N/A, employer N/A, receiving public assistance |
-| DaSean's residence (per filing) | Mailing: 641 Samantha Ave, Lansing, MI 48810 (wrong zip — should be 48910). Residence: 3409 Cornerstone Blvd, Detroit, MI 48201 | Two different addresses listed. Lansing zip wrong. Detroit address may be stale. |
+| DaSean's residence (per filing) | Mailing: [REDACTED_ADDR_2], Lansing, MI 48810 (wrong zip — should be 48910). Residence: 3409 Cornerstone Blvd, Detroit, MI 48201 | Two different addresses listed. Lansing zip wrong. Detroit address may be stale. |
 | Jurisdiction claim | "Defendant is a resident of Wayne County, Michigan" | **Incorrect.** DaSean resides in Ingham County (Lansing). Attorney should evaluate venue challenge. |
-| Children's residence (per filing) | 17370 Dresden, Detroit, MI 48205 (Shayla's mother's house) | **False.** Children were with DaSean at Cornerstone (his mother's) for ~10 days while Shayla was in Senegal. The day she filed, they were physically at 641 Samantha, Lansing — with DaSean. Lansing arrival was delayed only due to her family's disruption tactics. Children have been with DaSean continuously. |
+| Children's residence (per filing) | 17370 Dresden, Detroit, MI 48205 (Shayla's mother's house) | **False.** Children were with DaSean at Cornerstone (his mother's) for ~10 days while Shayla was in Senegal. The day she filed, they were physically at [REDACTED_ADDR_2], Lansing — with DaSean. Lansing arrival was delayed only due to her family's disruption tactics. Children have been with DaSean continuously. |
 | Paternity | Acknowledged via affidavit for both Sahana and Allanna | DaSean is on birth certificates |
 | Health insurance | Shayla listed as policy holder; insurance company N/A, policy N/A | No current coverage documented |
 | International travel | Parenting time attachment requests Mother have authority to travel domestically and internationally, receive passport control | Given undisclosed Senegal trip, this is her trying to formalize unilateral international travel |
@@ -267,10 +267,10 @@ on Shayla's turf. Everything else was at Cornerstone.)
 | (Arrival) | Kevin arrives at Cornerstone. **DaSean's bio mom** greets him — hugs Kevin, calls him "baby." (In previous pickups of a despondent DaSean, Kevin thanked her for taking care of his family. Her response: "He's MY family." Kevin: "I know, and I want to thank you for taking care of my family.") |
 | (Waiting period) | Waiting for Shayla at Cornerstone. Simone and her children (Amir and Journey) also present. |
 | (While waiting) | **Kevin plays with Simone's children — Amir and Journey.** Amir asks Kevin about tech (has a Switch with busted joycon from attempting self-repair). Kevin offers to teach Amir to build computers someday. Journey plays constantly with DaSean and Kevin. Kevin brought a ukulele and strummed with the kids while waiting. |
-| (While waiting) | **Kevin tells Simone directly that 641 Samantha is a safe spot for any of the kids. Offers to put it on paper that the space is for the girls over the summer — Shayla and Simone could visit whenever, even overnight. DaSean would make himself scarce (crash in Kevin's basement). Kevin offered a summer of free, safe childcare with open access for both parents.** |
-| ~5–6 PM | Shayla arrives at Cornerstone (2–3 hours after reported 3 PM flight). Asks the KIDS if they're hungry (not DaSean, not Kevin). Orders pizza — further delays departure. Kevin had food waiting at 641 Samantha but they'd been delayed for hours already. **At no point did Shayla make any attempt to discuss future plans with Kevin, while Kevin shared his and DaSean's plans openly.** |
+| (While waiting) | **Kevin tells Simone directly that [REDACTED_ADDR_2] is a safe spot for any of the kids. Offers to put it on paper that the space is for the girls over the summer — Shayla and Simone could visit whenever, even overnight. DaSean would make himself scarce (crash in Kevin's basement). Kevin offered a summer of free, safe childcare with open access for both parents.** |
+| ~5–6 PM | Shayla arrives at Cornerstone (2–3 hours after reported 3 PM flight). Asks the KIDS if they're hungry (not DaSean, not Kevin). Orders pizza — further delays departure. Kevin had food waiting at [REDACTED_ADDR_2] but they'd been delayed for hours already. **At no point did Shayla make any attempt to discuss future plans with Kevin, while Kevin shared his and DaSean's plans openly.** |
 | (During pizza wait) | **DaSean stays upstairs inside his mother's house to keep the peace.** Voluntarily removes himself from the situation to avoid conflict in front of the children. |
-| (During pizza wait) | **Kevin talks with Shayla and Simone about summer camping plans** — offers to organize a group camping trip as neutral-ground activity where both parents and extended family could be around the kids. Same spirit as the 641 Samantha offer: facilitating co-parenting, not taking sides. |
+| (During pizza wait) | **Kevin talks with Shayla and Simone about summer camping plans** — offers to organize a group camping trip as neutral-ground activity where both parents and extended family could be around the kids. Same spirit as the [REDACTED_ADDR_2] offer: facilitating co-parenting, not taking sides. |
 | (During visit) | **Shayla talks negatively about DaSean to Kevin's face, in front of her daughter:** "He hasn't been sending me money." "He hasn't taken the girls." Kevin observes the contradiction: DaSean lives at his mother's house and IS the primary caregiver. |
 | (During visit) | **Shayla asks Kevin about DaSean's plans for Lansing for the summer.** Says nothing about her own plans. **She filed the custody complaint the next day.** |
 | (Departure) | **Shayla provides 1–2 sets of clothes** for the girls — after days of "we need to wash their clothes." |
@@ -282,7 +282,7 @@ on Shayla's turf. Everything else was at Cornerstone.)
 - Shayla disparaged DaSean in front of the children
 - Shayla's claims about DaSean contradicted reality
 - Minimal clothing provided after extended delay
-- Amir and the girls had already visited 641 Samantha with DaSean on
+- Amir and the girls had already visited [REDACTED_ADDR_2] with DaSean on
   prior occasions; rapport between Kevin and extended family was
   established and genuine
 
@@ -313,7 +313,7 @@ narrative context.
 | 2:38 PM | DaSean texted Kevin confirming he had his daughters. |
 | 2:38 PM | Shayla served DaSean papers via her sister at the exchange. |
 | (Afternoon) | DaSean spent time in Detroit at paternal grandmother's after pickup — discussed convalescing grandfather and other family matters. |
-| ~8:45 PM | DaSean arrived at Lansing (4422 Southgate / 641 Samantha area) with daughters. Girls in good spirits, freshly braided hair. |
+| ~8:45 PM | DaSean arrived at Lansing ([REDACTED_ADDR_1] / [REDACTED_ADDR_2] area) with daughters. Girls in good spirits, freshly braided hair. |
 | Evening | Father's Day smores with daughters, Kevin, Heather. Girls happy and comfortable. Photos taken. |
 
 **Notes**:
@@ -343,12 +343,12 @@ narrative context.
 
 ### Monday, June 22, 2026
 
-**Parenting time**: Girls with DaSean at 641 Samantha (overnight from June 21).
+**Parenting time**: Girls with DaSean at [REDACTED_ADDR_2] (overnight from June 21).
 
 | Event | Detail |
 |-------|--------|
-| Morning | **Allanna (7) wet the bed.** Per DaSean, bedwetting was **not common before the separation.** This is the first overnight at 641 Samantha following papers being served the day prior. |
-| Daytime | Kevin purchased a second bicycle and helmets for both daughters. Both girls now have bikes at 641 Samantha. |
+| Morning | **Allanna (7) wet the bed.** Per DaSean, bedwetting was **not common before the separation.** This is the first overnight at [REDACTED_ADDR_2] following papers being served the day prior. |
+| Daytime | Kevin purchased a second bicycle and helmets for both daughters. Both girls now have bikes at [REDACTED_ADDR_2]. |
 | Daytime | **Both daughters riding bikes and playing with a neighbor girl across the street (same age).** Community integration — the girls are making friends in the neighborhood organically. |
 | | DaSean has job interview scheduled for Tuesday June 23 with **Homegrown** (cannabis dispensary, Lansing). |
 
@@ -427,21 +427,21 @@ does), and the childcare plan loses its actual caregiver. Shayla's plan
 depends on DaSean's labor while simultaneously seeking to limit his
 parental rights. The attorney should probe this directly.
 
-*Evidence catalog for June 21–22 property photos: see `../02-evidence/EVIDENCE_INDEX_CUSTODY.md` — 641 Samantha Father's Day (IMG_5361–IMG_5389).*
+*Evidence catalog for June 21–22 property photos: see `../02-evidence/EVIDENCE_INDEX_CUSTODY.md` — [REDACTED_ADDR_2] Father's Day (IMG_5361–IMG_5389).*
 
 ---
 
 ### Tuesday, June 23, 2026
 
-**Parenting time**: Girls with DaSean at 641 Samantha (3rd consecutive night).
+**Parenting time**: Girls with DaSean at [REDACTED_ADDR_2] (3rd consecutive night).
 
 | Time | Event |
 |------|-------|
 | (Morning) | Girls sleeping in after playing with neighborhood kids the day before. DaSean lets them sleep — "because it's summer." He's been up, getting ready for his interview. |
 | ~10:15 AM | Kevin speaks with DaSean. He's alert, prepared, in good spirits. Kevin observes: "My brother is recovering." |
-| ~10:15 AM | Kevin tells DaSean to wake the girls up — Kevin is going to grab allergy meds for Jolly (one of two Rottweilers at 4422 Southgate; both dogs love the girls) and will take the daughters to the **farm store to see baby chicks** while DaSean interviews. |
+| ~10:15 AM | Kevin tells DaSean to wake the girls up — Kevin is going to grab allergy meds for Jolly (one of two Rottweilers at [REDACTED_ADDR_1]; both dogs love the girls) and will take the daughters to the **farm store to see baby chicks** while DaSean interviews. |
 | | DaSean's response: big grin. |
-| (Mid-morning) | **DaSean interviews at Homegrown** (cannabis dispensary, ~0.5 mi from 641 Samantha). |
+| (Mid-morning) | **DaSean interviews at Homegrown** (cannabis dispensary, ~0.5 mi from [REDACTED_ADDR_2]). |
 | (Mid-morning) | **Kevin takes Sahana and Allanna to farm store.** Enrichment activity, childcare covered, DaSean free to focus on employment. |
 
 *Strategic analysis moved to `STRATEGY_NOTES.md` — June 23, 2026 entry.*
@@ -455,13 +455,13 @@ parental rights. The attorney should probe this directly.
 | (At farm store) | Girls tour the store — see baby chicks at various developmental stages. **Photo taken of girls near giant metal chicken sculpture.** Allanna wanted the sunflower sculpture instead — sisters argued briefly, Kevin worked through communication (Allanna was whining/crying and hard to understand). Normal sibling dynamics, resolved with patience. |
 | (At farm store) | **Girls insisted Kevin take a selfie with them.** Spontaneous — shows comfort and affection with Kevin, not performative. |
 | (Drive back) | **DaSean called Kevin to check that the girls weren't giving him any trouble.** Active parenting — checking in on his daughters' welfare even when he's not with them. |
-| (Afternoon) | Kevin stopped by **Heather's workplace** (Tenant Resource Center, off Miller near the Meijer ~1 mile south of 641 Samantha) to move items inside. |
+| (Afternoon) | Kevin stopped by **Heather's workplace** (Tenant Resource Center, off Miller near the Meijer ~1 mile south of [REDACTED_ADDR_2]) to move items inside. |
 | (At Heather's work) | **Kevin noticed a Lake Trust Credit Union branch nearby.** Significance: if Shayla had accepted the offer to move to Lansing, she could have transferred to this branch. Her career wasn't location-dependent — she chose Detroit, not because of work, but because she chose her parents' house over the offered stability. |
 | (Afternoon) | **Kevin asked the girls casual family history questions**: |
 | | — "What is Lake Trust?" → Sahana paused, then answered: **"A bank company."** The children know their mother works at Lake Trust. |
 | | — "What branch of the military was daddy in?" → Confusion at first. Kevin listed Army, Navy, Air Force. **Girls shouted "Army!"** Kevin confirmed: "That's right, daddy and Kevin were in the Army." |
 | (Afternoon) | Kevin grocery-shopped at **Aldi**, picked up yard sprinklers and hose from **Menards**. |
-| (After return) | Girls dropped off at 641 Samantha. Went to play with **Leilani** (neighbor girl, whose mother Taylor has already interacted with DaSean and has his number from the day before). |
+| (After return) | Girls dropped off at [REDACTED_ADDR_2]. Went to play with **Leilani** (neighbor girl, whose mother Taylor has already interacted with DaSean and has his number from the day before). |
 | (Afternoon) | **Kevin had DaSean read the 02-parenting documents** (PARENTING_JOURNAL.md and RELATIONSHIP_TIMELINE.md as they exist). Kevin walked his dogs while DaSean read. Girls practiced riding bikes. |
 | (Late afternoon) | Kevin made a Menards trip. DaSean made snacks for his daughters and Leilani. **Leilani's mother (Taylor?) already has DaSean's number** — neighborhood parents trust him with their children within 48 hours of arrival. |
 
@@ -478,8 +478,8 @@ See **`SHAYLA_COMMS.md`** — wrong-number SMS incident (full text, screenshot p
 | Time (approx.) | Event |
 |-----------------|-------|
 | (After text sent) | Kevin went to brief DaSean on communication protocol (text only with Shayla, no phone calls, let Kevin route most of it). |
-| (Evening) | DaSean wasn't at 641 Samantha. Kevin rode a power scooter through the neighborhood and **found DaSean at the playground at Kendon Elementary** with his daughters and Leilani. Being a dad. |
-| | **Leilani** (neighbor girl) is now a regular friend by Day 2. DaSean has fed her multiple times. She's inside 641 Samantha with the girls whenever they're there. Her mother (Taylor) trusted DaSean after a 10-minute conversation the day before. |
+| (Evening) | DaSean wasn't at [REDACTED_ADDR_2]. Kevin rode a power scooter through the neighborhood and **found DaSean at the playground at Kendon Elementary** with his daughters and Leilani. Being a dad. |
+| | **Leilani** (neighbor girl) is now a regular friend by Day 2. DaSean has fed her multiple times. She's inside [REDACTED_ADDR_2] with the girls whenever they're there. Her mother (Taylor) trusted DaSean after a 10-minute conversation the day before. |
 | (Evening) | Kevin lit a campfire for the girls. Hot dogs again (second night in a row — campfire dinners becoming routine). |
 | | Kevin offered DaSean "adult food" (Kevin eating with Heather). DaSean: "You're good, I'm all set." Self-sufficient. Not dependent. Providing for his kids and their friend. |
 
@@ -632,7 +632,7 @@ marked **"Seen"** by Shayla. No response yet. Full message analysis:
 *Evidence catalog for this date: see `../02-evidence/EVIDENCE_INDEX_CUSTODY.md` — Wednesday June 25 (IMG_5431–IMG_5432). Messenger analysis: **`SHAYLA_COMMS.md`**.
 
 **Pending for DaSean**:
-- USPS change of address to 641 Samantha (establishes residency)
+- USPS change of address to [REDACTED_ADDR_2] (establishes residency)
 - Cell phone plan (independent line — critical for autonomy and
   communication with daughters)
 
@@ -724,9 +724,9 @@ Katie Cushman called Kevin.
 
 Kevin filed three INDIVIDUAL PS Form 3575 change of address forms:
 
-1. DaSean Mitchell — FROM Cornerstone (Detroit) → TO 641 Samantha (Lansing)
-2. [Daughter 1] Mitchell — FROM Cornerstone (Detroit) → TO 641 Samantha (Lansing)
-3. [Daughter 2] Mitchell — FROM Cornerstone (Detroit) → TO 641 Samantha (Lansing)
+1. DaSean Mitchell — FROM Cornerstone (Detroit) → TO [REDACTED_ADDR_2] (Lansing)
+2. [Daughter 1] Mitchell — FROM Cornerstone (Detroit) → TO [REDACTED_ADDR_2] (Lansing)
+3. [Daughter 2] Mitchell — FROM Cornerstone (Detroit) → TO [REDACTED_ADDR_2] (Lansing)
 
 **Why individual, not family**: DaSean's biological mother also
 shares the Mitchell surname and resides at/near Cornerstone. A
@@ -781,7 +781,7 @@ genuinely frightened.
 
 **Kevin's response**: Told her to talk to the parents. Walked away.
 Did not raise his voice, did not argue, did not engage further.
-Walked home, grabbed his coffee, walked to 641 Samantha, told
+Walked home, grabbed his coffee, walked to [REDACTED_ADDR_2], told
 DaSean what happened.
 
 **DaSean's response**: Walked out to the cul-de-sac immediately.
@@ -863,7 +863,7 @@ DaSean texted Kevin: first shift at Homegrown is Monday, June 30,
 
 *Strategic analysis moved to `STRATEGY_NOTES.md` — June 26, 2026 entry (employment significance).*
 
-**Childcare logistics**: Kevin provides childcare at 641 Samantha
+**Childcare logistics**: Kevin provides childcare at [REDACTED_ADDR_2]
 during DaSean's Monday 3-10 PM shift. This is the support network
 operating exactly as documented.
 
@@ -913,7 +913,7 @@ Addresses where DaSean and children lived (for UCCJEA):
 4. **17370 Dresden, Detroit, MI 48205** — Shayla's parents'
    residence. Shayla moved here after Bradford. Displaced Amir from
    his room. Listed as children's address on custody filing
-5. **641 Samantha Ave, Lansing, MI 48910** — current, since
+5. **[REDACTED_ADDR_2], [REDACTED_CITY]** — current, since
    June 12, 2026
 
 **CRITICAL: Location Tracking Surveillance**
@@ -966,7 +966,7 @@ division Friday morning for correct process.
   MI (family residence — police calls occurred here)
 - Feb 2026 to June 2026: DaSean → 3409 Cornerstone Blvd, Detroit;
   Shayla → 17370 Dresden, Detroit
-- June 13, 2026 to present: 641 Samantha Ave, Lansing, MI 48910
+- June 13, 2026 to present: [REDACTED_ADDR_2], [REDACTED_CITY]
 
 **Bradford apartment loss**: Shayla paid the last month. DaSean has
 evidence that VA funds were used for housing throughout the
@@ -1223,7 +1223,7 @@ See **`SHAYLA_COMMS.md`** — pre-filing Messenger history and analysis.
 ### Friday June 27 — Evening — Kendon Park + campfire
 
 Heather and Kevin took Sahana, Allanna, and Leilani to Kendon Park.
-Eli and Aubrey (neighbors on the other side of 641 Samantha) also
+Eli and Aubrey (neighbors on the other side of [REDACTED_ADDR_2]) also
 joined. DaSean with Eli, Allanna, and Leilani visible through
 Kevin's kitchen window. Kevin lit another campfire — the kids enjoy
 cooking hot dogs over the fire.
@@ -1270,7 +1270,7 @@ See **`SHAYLA_COMMS.md`** — goodwill + confirmation message, strategy,
 and Allanna training-wheels milestone documentation.
 
 **Parenting milestone** (same day): Allanna (age 7) learned to ride
-without training wheels — Sunday morning at 641 Samantha, taught by
+without training wheels — Sunday morning at [REDACTED_ADDR_2], taught by
 neighbor Leilani. Video on Kevin's phone.
 *Evidence catalog: `../02-evidence/EVIDENCE_INDEX_CUSTODY.md` — Pending.*
 
@@ -1279,7 +1279,7 @@ neighbor Leilani. Video on Kevin's phone.
 ### Sunday June 28, evening — Shayla confirms Monday pickup
 
 Shayla responded to Kevin's Messenger message within ~30 minutes.
-Confirmed Monday 5 PM pickup at 641 Samantha. No counter-demands.
+Confirmed Monday 5 PM pickup at [REDACTED_ADDR_2]. No counter-demands.
 
 See **`SHAYLA_COMMS.md`** — message #18.
 
@@ -1290,7 +1290,7 @@ See **`SHAYLA_COMMS.md`** — message #18.
 **DaSean**: First day at Homegrown (dispensary, $14/hr). Not
 present at handoff — at work.
 **Heather**: At work.
-**Kevin**: Handling handoff at 641 Samantha.
+**Kevin**: Handling handoff at [REDACTED_ADDR_2].
 
 Girls packed, presents wrapped (2 gifts going with the girls,
 1 reserved for Journey's birthday July 5).
@@ -1298,9 +1298,9 @@ Girls packed, presents wrapped (2 gifts going with the girls,
 | Time | Event |
 |------|-------|
 | 8:31 AM | Kevin called Lansing PD — re-confirmed case #26-0 5409, intent to press charges, prepared statement available. |
-| ~10:00 AM | **DaSean called Kevin**: stepping out to **Wilde Bill's Smoke Shop** (<1/4 mile walk from 641 Samantha). Had applied for counter position. **Manager wants him for assistant manager.** |
+| ~10:00 AM | **DaSean called Kevin**: stepping out to **Wilde Bill's Smoke Shop** (<1/4 mile walk from [REDACTED_ADDR_2]). Had applied for counter position. **Manager wants him for assistant manager.** |
 | (TBD) | Kevin wraps presents, girls pack |
-| 5:00 PM | Shayla pickup at 641 Samantha |
+| 5:00 PM | Shayla pickup at [REDACTED_ADDR_2] |
 | (TBD) | Document exchange: time, who was present, condition |
 
 **Employment trajectory (updated)**:
@@ -1322,7 +1322,7 @@ documented for herself.
 
 ### June 30 (Monday) — Shayla Pickup
 
-Shayla picked up girls at 641 Samantha at 5:00 PM as confirmed.
+Shayla picked up girls at [REDACTED_ADDR_2] at 5:00 PM as confirmed.
 DaSean at Homegrown (first day). Kevin handled handoff.
 Cooperative exchange. Girls packed, presents wrapped.
 

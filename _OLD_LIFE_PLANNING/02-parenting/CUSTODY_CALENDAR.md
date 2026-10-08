@@ -17,7 +17,7 @@ in the selection? This establishes paternal bond from before birth.
 | Pre-2017 – 2020 | 8102 Maxwell, Warren, MI | **DaSean** (stay-at-home father) | Shayla (Lake Trust CU) | DaSean's account |
 | 2020 – Feb 2026 | 37055 Bradford Rd Apt 214, Sterling Heights | **DaSean** (stay-at-home father) | Shayla (Lake Trust CU) | Multiple witnesses; Kevin, Heather, DaSean |
 | Feb 2026 – June 2026 | 3409 Cornerstone Blvd, Detroit | **DaSean** (sole caregiver post-split) | Shayla (Lake Trust CU) | DaSean; Kevin (picked up from here) |
-| June 13, 2026 – present | 641 Samantha Ave, Lansing | **DaSean** (sole caregiver) | DaSean starting employment | Kevin (homeowner); lease; USPS |
+| June 13, 2026 – present | [REDACTED_ADDR_2], Lansing | **DaSean** (sole caregiver) | DaSean starting employment | Kevin (homeowner); lease; USPS |
 | Entire school years (2022-2026) | Bradford / Cornerstone | **DaSean** managed school logistics, pickup/dropoff, extracurriculars | Shayla at work | DaSean's account; Heather witnessed ~Oct 2025 |
 | Evenings/weekends | All addresses | **DaSean** primary; Shayla present but breadwinner schedule | — | Pattern over 9 years |
 
@@ -143,7 +143,7 @@ gatekeeping — and it maps directly to Factor (j).
                      up 3PM                          FATHER'S
      Girls in        Shayla                          DAY
      Lansing at      picks up                       Served at
-     641 Samantha    girls in                       ~2:38 PM
+     [REDACTED_ADDR_2]    girls in                       ~2:38 PM
      with DaSean.    Lansing.                       Girls back
      PII addendum    Has                            to DaSean
      completed       summons                        same day.
@@ -227,13 +227,13 @@ She is requesting sole custody of children she has not been raising.
 
 | Date | Day | Code | Event |
 |------|-----|------|-------|
-| Jun 30 | Mon | D→S | Shayla picks up 5 PM at 641 Samantha. Cooperative. DaSean packs girls. |
+| Jun 30 | Mon | D→S | Shayla picks up 5 PM at [REDACTED_ADDR_2]. Cooperative. DaSean packs girls. |
 | Jul 1 | Tue | S | Girls with Shayla. **E-file all 4 uploads on 3rdcc.org.** |
 | Jul 2 | Wed | S | Girls with Shayla. Verify filing accepted. |
 | Jul 3 | Thu | S | Girls with Shayla. |
 | Jul 4 | Fri | S | July 4th. Girls with Shayla. |
 | Jul 5 | Sat | S→D | Journey's birthday. **Girls return to DaSean.** Natural exchange. |
-| Jul 6 | Sun | D | Girls back at 641 Samantha. Settled. |
+| Jul 6 | Sun | D | Girls back at [REDACTED_ADDR_2]. Settled. |
 | Jul 7 | Mon | D | Prep certified mail packet. |
 | Jul 8 | Tue | D | |
 | Jul 9 | Wed | D | **SERVE SHAYLA — certified mail to 17370 Dresden.** |

@@ -27,8 +27,8 @@ Smith, and Simone Smith, and states as follows:
 PARTIES
 
 1. Plaintiff Kevin Mok is an adult resident of Ingham County,
-   Michigan, residing at 4422 Southgate Dr, Lansing, MI 48910.
-   Plaintiff is the property owner of 641 Samantha Ave, Lansing,
+   Michigan, residing at [REDACTED_ADDR_1] Dr, Lansing, MI 48910.
+   Plaintiff is the property owner of [REDACTED_ADDR_2], Lansing,
    MI 48910, where Defendant's minor children currently reside
    during their father's parenting time.
 
@@ -56,7 +56,7 @@ PARTIES
    have been cared for by DaSean Mitchell and with whom
    Plaintiff Kevin Mok has an established relationship.
    Simone Smith's son Amir has visited DaSean Mitchell's home
-   at 641 Samantha Ave, Lansing. Simone Smith served process
+   at [REDACTED_ADDR_2], Lansing. Simone Smith served process
    on DaSean Mitchell on Father's Day (June 21, 2026) on
    behalf of Defendant Shayla Smith.
 
@@ -131,7 +131,7 @@ Plaintiff's Support of the Minor Children
    during their father's parenting time, including but not
    limited to:
 
-   (a) HOUSING: Plaintiff owns 641 Samantha Ave, Lansing, MI
+   (a) HOUSING: Plaintiff owns [REDACTED_ADDR_2], Lansing, MI
        48910, where the children reside during DaSean Mitchell's
        parenting time. Plaintiff leases the property to DaSean
        Mitchell at below-market rate. The property includes a
@@ -320,7 +320,7 @@ The Eavesdropping
     device.
 
 23. The eavesdropping was directed at conversations occurring
-    in Ingham County, Michigan (641 Samantha Ave, Lansing) and/
+    in Ingham County, Michigan ([REDACTED_ADDR_2], Lansing) and/
     or in transit between Lansing and Detroit.
 
 24. Defendant Shayla Smith's eavesdropping was not an isolated incident. By
@@ -481,7 +481,7 @@ Marquita L. Smith, and Simone Smith)
         Mitchell family home on Cornerstone with Simone Smith
         and her children present. Simone watched her children
         play and interact with Plaintiff. Plaintiff offered
-        Simone free summer housing at 641 Samantha Ave and
+        Simone free summer housing at [REDACTED_ADDR_2] and
         offered to teach Amir computers. Nine days later,
         Simone served DaSean Mitchell with the custody
         complaint on Father's Day;
@@ -891,10 +891,10 @@ my knowledge, information, and belief.
 
 _________________________________
 Kevin Mok, Plaintiff
-4422 Southgate Dr
+[REDACTED_ADDR_1] Dr
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: _______________
 
@@ -926,7 +926,7 @@ EXHIBITS TO BE PRODUCED IN DISCOVERY
 C. Kevin Mok's Messenger communications with Defendant
    (Aug 11-12, 2026; Aug 18, 2026) — cooperative outreach,
    rejection, and "do not contact me"
-D. Photographs of 641 Samantha Ave — children's room,
+D. Photographs of [REDACTED_ADDR_2] — children's room,
    common areas, living conditions
 E. Receipts for groceries, supplies, and gifts for children
 F. Wedding photographs — Defendant as guest, children as
@@ -940,7 +940,7 @@ J. Kevin Mok Cost Ledger — itemized expenditures, time,
    and services from June 2026 through present
 K. USPS tracking records — all 6 Restricted Delivery pieces
 L. Property records — 17370 Dresden St, Detroit (Defendants)
-M. Property records — 641 Samantha Ave, Lansing (Plaintiff)
+M. Property records — [REDACTED_ADDR_2], Lansing (Plaintiff)
 N. Defendant Shayla Smith's authenticated court signature —
    for comparison with return receipt forgeries
 O. USPS Restricted Delivery authorization requirements

@@ -100,6 +100,36 @@ RICO_SEARCH_QUEUE = [
     {"name": "Clora, Major", "court": "ALL", "priority": "LOW",
      "why": "NEW: PCA Asst. Treasurer. Clora Funeral Home CEO."},
 
+    # --- OCT 6 MINING ADDITIONS ---
+    {"name": "Turfe, Assad", "court": "ALL", "priority": "HIGHEST",
+     "why": "Deputy Wayne County Exec. On 2016 FBI wiretap target list. Now #2 in Wayne County."},
+    {"name": "Banks, Carol", "court": "ALL", "priority": "HIGHEST",
+     "why": "Eastside Slate VP + Save Detroit Jobs operative. FBI raided Aug 2021. Hub connecting dark money to political outcomes."},
+    {"name": "Benson, Scott", "court": "ALL", "priority": "HIGH",
+     "why": "Detroit City Council. FBI raided Aug 2021. Carol Banks chief of staff."},
+    {"name": "Ayers, Janee", "court": "ALL", "priority": "HIGH",
+     "why": "Former Detroit City Council. FBI raided Aug 2021. Fiore funneled billboard money via Primus."},
+    {"name": "Primus, Nicholas", "court": "ALL", "priority": "HIGH",
+     "why": "Intermediary between Fiore and Ayers/Sollars. Discussed disguising payments on wiretap."},
+    {"name": "Bettison, Todd", "court": "ALL", "priority": "HIGH",
+     "why": "Detroit Police Chief + DPSA Board Secretary. Under OIG investigation. FBI took over public corruption side."},
+    {"name": "Sheffield, Mary", "court": "ALL", "priority": "MEDIUM",
+     "why": "Mayor of Detroit. Dark money pipeline endpoint. Father (Sheffield III) ran 5Plus1."},
+    {"name": "Sheffield, Horace", "court": "ALL", "priority": "MEDIUM",
+     "why": "Father of Mayor Sheffield. Advised 5Plus1 ($151K to Detroit Next PAC)."},
+    {"name": "Gorman, Michael", "court": "ALL", "priority": "MEDIUM",
+     "why": "Wiretap target #13 (Michael Patrick Gorman). Unidentified."},
+    {"name": "Nicholson, Robert", "court": "ALL", "priority": "MEDIUM",
+     "why": "Wiretap target #18 (Robert Ray Nicholson). Unidentified."},
+    {"name": "Hussein, Louay", "court": "ALL", "priority": "MEDIUM",
+     "why": "Nationwide Towing. $272K political donor. Wiretap target."},
+    {"name": "Awad, Shady", "court": "ALL", "priority": "HIGH",
+     "why": "Contractor who bribed Sollars. Realty Transition owner."},
+    {"name": "Save Detroit Jobs", "court": "ALL", "priority": "HIGH",
+     "why": "Dykema-formed dark money entity. LARA 802002459. Funded Johnson + Sheffield."},
+    {"name": "Detroit Next", "court": "ALL", "priority": "MEDIUM",
+     "why": "PAC that spent $212K+ on pro-Sheffield ads. Funded by SDJ + 5Plus1."},
+
     # --- ENTITIES ---
     {"name": "Purpose Group", "court": "ALL", "priority": "HIGH",
      "why": "NEW: Banks' ESP entity per charter contract. Any federal litigation?"},
@@ -241,8 +271,13 @@ class PacerClient:
             )
 
             if response.status_code == 200:
-                data = response.json()
-                token = data.get("nextGenCSO", data.get("token", ""))
+                body = response.text
+                token = ""
+                if "<nextGenCSO>" in body:
+                    token = body.split("<nextGenCSO>")[1].split("</nextGenCSO>")[0]
+                elif body.strip().startswith("{"):
+                    data = response.json()
+                    token = data.get("nextGenCSO", data.get("token", ""))
                 if token:
                     self._save_token(token)
                     print(f"Authenticated successfully. Token cached until {self.token_expiry}")

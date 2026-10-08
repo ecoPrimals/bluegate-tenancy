@@ -12,7 +12,7 @@
 **CC:** oneomega1970@gmail.com (Leon — party — 4301)
 **CC:** oneomega1993@gmail.com (Marquita — party — 4301)
 **CC:** smithsimone27@yahoo.com (Simone — party — 4301)
-**BCC:** mokkevin@msu.edu (self — timestamp)
+**BCC:** eco.primal@pm.me (self — timestamp)
 
 **Subject:** RE: Case Nos. 2026-4349-CZ and 2026-4301-CZ —
 Non-Concurrence and Request for Clarification
@@ -158,10 +158,10 @@ Respectfully,
 
 Kevin Mok
 Plaintiff, Pro Se
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ## END OF EMAIL — DO NOT COPY BELOW THIS LINE
 

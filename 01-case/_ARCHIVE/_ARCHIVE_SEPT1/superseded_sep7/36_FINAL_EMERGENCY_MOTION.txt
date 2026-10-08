@@ -298,7 +298,7 @@ interest factors:
     (d) Factor (e) -- Permanence of custodial environment:
         Plaintiff has moved through three addresses in sixteen
         months. Defendant maintains stable housing at 641
-        Samantha Ave, Lansing, MI 48910 with a documented
+        Samantha Ave, [REDACTED_CITY] with a documented
         lease.
 
     (e) Factor (f) -- Moral fitness: Plaintiff enrolled the
@@ -341,8 +341,8 @@ breadwinner employed at Lake Trust Credit Union. Defendant managed
 all daily routines including meals, school preparation, bedtime,
 and medical appointments.
 
-24. Defendant maintains stable housing at 641 Samantha Ave,
-Lansing, MI 48910, with a documented lease. The children have
+24. Defendant maintains stable housing at [REDACTED_ADDR_2],
+[REDACTED_CITY], with a documented lease. The children have
 their own room. Defendant is enrolled at Lansing Community
 College. Defendant is employed.
 
@@ -418,7 +418,7 @@ WHEREFORE, Defendant respectfully and urgently requests this
 Court enter the following orders on an emergency ex parte basis:
 
 A. IMMEDIATE TEMPORARY PHYSICAL CUSTODY to Defendant at 641
-   Samantha Ave, Lansing, MI 48910, effective upon service of
+   Samantha Ave, [REDACTED_CITY], effective upon service of
    this Order on Plaintiff;
 
 B. ORDER REQUIRING PLAINTIFF TO RETURN THE MINOR CHILDREN to
@@ -516,8 +516,8 @@ camera footage of the incident is attached hereto as Exhibit 1.
 
 _________________________________
 DaSean Mitchell, Defendant/Counter-Plaintiff
-641 Samantha Ave
-Lansing, MI 48910
+[REDACTED_ADDR_2]
+[REDACTED_CITY]
 (313) 458-6982
 daseanmitchell1991@gmail.com
 
@@ -535,10 +535,10 @@ St, Detroit, MI 48205.
 
 _________________________________
 Kevin Mok, Authorized Agent for DaSean Mitchell
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: September _____, 2026
 

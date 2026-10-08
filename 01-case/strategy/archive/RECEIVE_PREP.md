@@ -21,7 +21,7 @@ her own discovery. Based on her pattern (mirror, delay, AI-draft):
 **Timeline**: She'll get our interrogatories ~Aug 29. If she mirrors
 within 1-2 weeks, her discovery hits ~mid-September. She has to serve
 DaSean directly (MCR 2.302(H)) — not e-file. So certified mail to
-641 Samantha.
+[REDACTED_ADDR_2].
 
 ---
 
@@ -47,18 +47,18 @@ to me or Kevin. Don't respond to it yourself."
 living arrangements and DaSean's caregiving → establishes Factor (b)
 from an independent witness.
 
-### Kevin Mok (641 Samantha, Lansing)
+### Kevin Mok ([REDACTED_ADDR_2], Lansing)
 
 **What to expect**: She may send a preservation letter or seek a
 subpoena. She's already framed Kevin as "friend" dismissively.
 
 **What Kevin has ready**:
-- Lease showing DaSean's tenancy at 641 Samantha (already filed)
+- Lease showing DaSean's tenancy at [REDACTED_ADDR_2] (already filed)
 - Text messages with Shayla (cooperative, 39:1 ratio — already in
   her own exhibits as M-32/37/40)
-- Mortgage documents for 641 Samantha (if requested)
+- Mortgage documents for [REDACTED_ADDR_2] (if requested)
 - Documentation of Kevin's investment in the children's care
-- Photos of the girls at 641 Samantha
+- Photos of the girls at [REDACTED_ADDR_2]
 
 **Kevin's posture**: Open book. Nothing to hide. Cooperation
 strengthens our Factor (i) and (e) argument. If she subpoenas Kevin,
@@ -89,10 +89,10 @@ respond under oath. Unlike her, we prepare BEFORE they arrive.
 | Her Likely Question | Our Answer | Supporting Evidence |
 |---------------------|------------|---------------------|
 | Income/employment | Uber self-employment + DSDT scholarship | Tax records, Uber earnings, DSDT enrollment email (already filed as Exhibit C) |
-| Housing arrangement with Kevin | Lease at 641 Samantha; $X/month; signed [date] | Lease (already filed as Exhibit A) |
+| Housing arrangement with Kevin | Lease at [REDACTED_ADDR_2]; $X/month; signed [date] | Lease (already filed as Exhibit A) |
 | Kevin's role / "friend" | Landlord, mentor, support network. Not a decision-maker. | Lease, texts, photos |
 | How long at Lansing | Since [date — confirm with DaSean] | Lease start date |
-| Prior addresses | Cornerstone + 641 Samantha (both disclosed in our filing) | Already in Counterclaim |
+| Prior addresses | Cornerstone + [REDACTED_ADDR_2] (both disclosed in our filing) | Already in Counterclaim |
 | Police incidents | [DaSean to provide: date, circumstances, zero charges] | Police records (request copies NOW) |
 | "No longer a couple" date | [DaSean to provide approximate date] | Context: no marriage = no legal "separation" |
 | Girls' daily routine | Meals, school drop-off/pickup, bedtime, activities — detailed | Parenting journal, photos, school records |
@@ -107,7 +107,7 @@ respond under oath. Unlike her, we prepare BEFORE they arrive.
 - [ ] Uber earnings statements (last 3 months minimum)
 - [ ] DSDT enrollment confirmation (already have email)
 - [ ] Bank statements (MSUFCU once opened)
-- [ ] Photos of girls' room at 641 Samantha (current, clean, decorated)
+- [ ] Photos of girls' room at [REDACTED_ADDR_2] (current, clean, decorated)
 - [ ] Photos of girls' room at Cornerstone
 - [ ] Daily log entries (parenting journal)
 - [ ] School enrollment confirmation (Lansing — when complete)
@@ -120,7 +120,7 @@ respond under oath. Unlike her, we prepare BEFORE they arrive.
 
 **From Kevin:**
 - [ ] Lease agreement (already filed)
-- [ ] Photos of 641 Samantha (girls' room, common areas, yard)
+- [ ] Photos of [REDACTED_ADDR_2] (girls' room, common areas, yard)
 - [ ] Trampoline, bikes, art station documentation
 - [ ] Kevin's investment receipts (furniture, supplies, activities)
 

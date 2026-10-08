@@ -70,10 +70,10 @@ Count XI — Interference with Advantageous Relationships (all)
 
 | Name | Contact | Subjects |
 |------|---------|----------|
-| **Kevin Mok** (Plaintiff) | 4422 Southgate Ave, Lansing MI 48910; (586) 453-7233; mokkevin@msu.edu | All claims — personal knowledge of all facts, financial expenditures, mail service, PCA visit, communications, retaliation |
-| **DaSean Eddie Mitchell** | 641 Samantha Ave, Lansing MI 48910; (313) 458-6982 | Custody dispute, parental rights, co-parenting history, Sep 2 assault victim, Plaintiff's authorized representative role, financial support received |
+| **Kevin Mok** (Plaintiff) | [REDACTED_ADDR_1], Lansing MI 48910; [REDACTED_PHONE]; eco.primal@pm.me | All claims — personal knowledge of all facts, financial expenditures, mail service, PCA visit, communications, retaliation |
+| **DaSean Eddie Mitchell** | [REDACTED_ADDR_2], Lansing MI 48910; (313) 458-6982 | Custody dispute, parental rights, co-parenting history, Sep 2 assault victim, Plaintiff's authorized representative role, financial support received |
 | **Deanna Mitchell** | 3409 Cornerstone Blvd, Lansing MI; [phone — to be disclosed] | Sep 2 assault at her home, children's living arrangements, DaSean's parenting |
-| **Heather Hannon** | [Address — landlord of 641 Samantha Ave]; [phone — to be disclosed] | Plaintiff's lease, DaSean's housing stability |
+| **Heather Hannon** | [Address — landlord of [REDACTED_ADDR_2]]; [phone — to be disclosed] | Plaintiff's lease, DaSean's housing stability |
 | **Shayla Smith** (Defendant) | 17370 Dresden St, Detroit MI 48205; smith.shayla2013@yahoo.com; (313) 957-1802 | All claims — PPO filing, 192-page custody motion, eavesdropping, school enrollment, coordinated filings, Banks relationship |
 | **Leon A. Smith** (Defendant) | 17370 Dresden St, Detroit MI 48205; oneomega1970@gmail.com | Mail forgery, Sep 2 assault, USPS employment, coordinated filings |
 | **Marquita L. Smith** (Defendant) | 17370 Dresden St, Detroit MI 48205; oneomega1993@gmail.com | PCA visit, police report #26-0829-0225, mail admission (Answer ¶36), coordinated filings |
@@ -140,7 +140,7 @@ Plaintiff claims the following categories of damages:
 | Court filing fees | ~$600 | Clerk receipts — complaints, amendments, motions across 3+ cases |
 | Travel costs | ~$2,400 | Mileage logs — Lansing ↔ Detroit round trips (~180 mi × $0.67/mi IRS rate × est. 20 trips) |
 | Cosigned auto loan exposure | ~$18,000 | Loan documents — remaining principal balance on cosigned vehicle |
-| Lease obligation exposure | ~$12,000 | Lease agreement — 641 Samantha Ave, remaining term |
+| Lease obligation exposure | ~$12,000 | Lease agreement — [REDACTED_ADDR_2], remaining term |
 | Emotional distress | To be determined | Testimony — targeted by PPO, police reports, defamation, exclusion |
 | Punitive damages | To be determined at trial | Pattern of willful, malicious, coordinated conduct by all Defendants |
 
@@ -179,10 +179,10 @@ Respectfully submitted,
 _______________________________
 Kevin Mok
 Plaintiff, Pro Se
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 Date: September 30, 2026
 

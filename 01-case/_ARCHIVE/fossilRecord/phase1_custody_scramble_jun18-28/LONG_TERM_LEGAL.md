@@ -112,7 +112,7 @@ See: `RESPONSE_TIMELINE.md`, `STABILITY_COMPARISON.md`,
 - Superior school zone (Ingham vs. Wayne)
 - Documented support network (two veterans, housing professional)
 - Undisclosed international travel (Senegal)
-- 641 Samantha offered to Shayla multiple times — declined
+- [REDACTED_ADDR_2] offered to Shayla multiple times — declined
 
 ---
 
@@ -220,7 +220,7 @@ a message for consultation when Shaw returns.
 
 **Connection to custody case**: The documentation being built for
 custody — DaSean's caregiving history, his stability post-crisis,
-his recovery trajectory at 641 Samantha, the support network — all
+his recovery trajectory at [REDACTED_ADDR_2], the support network — all
 directly supports a discharge upgrade application. The custody binder
 demonstrates:
 - Post-service rehabilitation and stability
@@ -272,7 +272,7 @@ settlement.
 ### C. Property at 641 Spokane Ave
 
 See `CREDIT_BUILD.md` for the 12-month path to mortgage readiness.
-The property adjacent to Kevin's home (4422 Southgate/645 Samantha)
+The property adjacent to Kevin's home ([REDACTED_ADDR_1]/645 Samantha)
 has been identified as a potential purchase. This is a long-term
 stability goal, not a custody argument — but it demonstrates that
 the support network is planning for DaSean's permanent independence,
@@ -390,7 +390,7 @@ filed June 13, 2026. DaSean counter-filed July 10, 2026.
 since at least June 2026 (and arguably for 9 years). Shayla
 has been employed and earning throughout. She has paid ZERO
 child support. She has contributed ZERO to the children's
-housing, food, clothing, or activities at 641 Samantha.
+housing, food, clothing, or activities at [REDACTED_ADDR_2].
 
 **Retroactive support request**:
 - From June 13, 2026 (her filing date) to present

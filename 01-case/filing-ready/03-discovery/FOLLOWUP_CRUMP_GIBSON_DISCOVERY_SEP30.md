@@ -12,7 +12,7 @@
 **CC:** oneomega1970@gmail.com (Leon — party — 4301)
 **CC:** oneomega1993@gmail.com (Marquita — party — 4301)
 **CC:** smithsimone27@yahoo.com (Simone — party — 4301)
-**BCC:** mokkevin@msu.edu
+**BCC:** eco.primal@pm.me
 
 **Subject:** Case Nos. 2026-4301-CZ and 2026-4349-CZ —
 Outstanding Discovery Demands and Preservation Notice
@@ -121,17 +121,17 @@ Given the scope of outstanding discovery, the pending Second
 Amended Complaint in 2026-4301-CZ, and the fact that no
 discovery has yet been conducted in either case, I request
 that we confer regarding a discovery schedule. I am available
-at your convenience and can be reached at (586) 453-7233 or
-mokkevin@msu.edu.
+at your convenience and can be reached at [REDACTED_PHONE] or
+eco.primal@pm.me.
 
 Respectfully,
 
 Kevin Mok
 Plaintiff, Pro Se
-4422 Southgate Ave
+[REDACTED_ADDR_1]
 Lansing, MI 48910
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 
 ## END OF EMAIL — DO NOT COPY BELOW THIS LINE
 

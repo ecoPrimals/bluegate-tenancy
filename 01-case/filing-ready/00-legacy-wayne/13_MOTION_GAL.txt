@@ -28,7 +28,7 @@ without a governing legal structure since the Complaint was filed
 on June 13, 2026 — over two months.
 
 2. The parties maintain separate households in different cities.
-Defendant resides at 641 Samantha Ave, Lansing, MI 48910 (Ingham
+Defendant resides at [REDACTED_ADDR_2], Lansing, MI 48910 (Ingham
 County), with a signed residential lease and dedicated space for
 the children. Plaintiff resides at 17370 Dresden St, Detroit, MI
 48205 (Wayne County), which she describes as a "temporary"
@@ -191,7 +191,7 @@ Respectfully submitted,
 
 _________________________________
 DaSean Mitchell, Defendant/Counter-Plaintiff
-641 Samantha Ave
+[REDACTED_ADDR_2]
 Lansing, MI 48910
 (313) 458-6982
 daseanmitchell1991@gmail.com

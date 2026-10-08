@@ -1,5 +1,5 @@
 # Cover Email — 8-Agency Federal Packet Dispersal
-## Draft for Kevin to send from mokkevin@msu.edu
+## Draft for Kevin to send from eco.primal@pm.me
 
 ---
 
@@ -7,7 +7,7 @@
 
 **To:** [See distribution list below — one email per agency with same body + attachment]
 
-**From:** Kevin Mok <mokkevin@msu.edu>
+**From:** Kevin Mok <eco.primal@pm.me>
 
 ---
 
@@ -32,8 +32,8 @@ I am submitting the attached federal referral packet documenting a 14-year insti
 
 **My contact:**
 Kevin Mok
-(586) 453-7233
-mokkevin@msu.edu
+[REDACTED_PHONE]
+eco.primal@pm.me
 Public record repository: git.primals.eco/publicRecord/detroit
 
 I will follow this email with a fax copy and certified mail within 48 hours. I will call each office the week of September 30 to confirm receipt and obtain reference numbers.
@@ -59,7 +59,7 @@ Kevin Mok
 ## Fax Protocol (GotFreeFax)
 
 **Account:** KLTSRKKCMK
-**Login:** mokkevin@msu.edu
+**Login:** eco.primal@pm.me
 **PIN:** 303456
 
 ### Fax Order:

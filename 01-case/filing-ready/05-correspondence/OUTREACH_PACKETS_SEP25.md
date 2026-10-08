@@ -2,7 +2,7 @@
 # Copy body → paste → set TO/SUBJECT/BCC → attach 9-LINE PDF → send
 
 BCC ALL EMAILS:
-  mokkevin@msu.edu
+  eco.primal@pm.me
   mlelrick@freepress.com
   hello@clutchjustice.com
 
@@ -20,7 +20,7 @@ TO:      LinkedIn DM: linkedin.com/in/shakira-hawkins-6754a4177
          ALT: US Mail — 10960 Craft St., Detroit MI 48224
          NOTE: hawkkinsforcongress2024@gmail.com BOUNCED (account closed)
 SUBJECT: Public records on your opponent Judge Miller — detroit.primals.eco
-BCC:     mokkevin@msu.edu; mlelrick@freepress.com; hello@clutchjustice.com
+BCC:     eco.primal@pm.me; mlelrick@freepress.com; hello@clutchjustice.com
 ATTACH:  9-LINE PDF
 
 --- COPY BELOW THIS LINE ---
@@ -54,7 +54,7 @@ The attached 9-LINE is a 3-page summary of the federal referral.
 Kevin Mok
 U.S. Army Veteran (25th Infantry Division, 2012–2015)
 M.S. Data Science, Michigan State University
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 --- END ---
 
@@ -65,7 +65,7 @@ EMAIL 2 of 14 — DETROIT BAR ASSOCIATION JCEC
 
 TO:      tcooley@detroitlawyer.org
 SUBJECT: Supplemental information — Judge Miller + Judge Sabree — detroit.primals.eco
-BCC:     mokkevin@msu.edu; mlelrick@freepress.com; hello@clutchjustice.com
+BCC:     eco.primal@pm.me; mlelrick@freepress.com; hello@clutchjustice.com
 ATTACH:  9-LINE PDF
 
 --- COPY BELOW THIS LINE ---
@@ -99,7 +99,7 @@ Eight federal agencies were notified September 22, 2026. Senator Slotkin's offic
 The JCEC evaluates "integrity, honesty, judicial temperament, and reputation." The attached 9-LINE summarizes all four in 3 pages.
 
 Kevin Mok
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_PHONE] | eco.primal@pm.me
 
 --- END ---
 
@@ -111,7 +111,7 @@ EMAIL 3 of 14 — WOLVERINE BAR ASSOCIATION
 TO:      info@wolverinebar.org; wolverine.bar.assn@gmail.com
          NOTE: president@wolverinebar.org BOUNCED — forwards to dead personal address
 SUBJECT: 9 judges, 4 courts, 1 convicted felon — detroit.primals.eco
-BCC:     mokkevin@msu.edu; mlelrick@freepress.com; hello@clutchjustice.com
+BCC:     eco.primal@pm.me; mlelrick@freepress.com; hello@clutchjustice.com
 ATTACH:  9-LINE PDF
 
 --- COPY BELOW THIS LINE ---
@@ -143,7 +143,7 @@ The attached 9-LINE is a 3-page summary of the federal referral.
 
 Kevin Mok
 U.S. Army Veteran | M.S. Data Science, Michigan State University
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 --- END ---
 
@@ -154,7 +154,7 @@ EMAIL 4 of 14 — LEAGUE OF WOMEN VOTERS MICHIGAN
 
 TO:      office@lwvmi.org; voterservice@lwvmi.org
 SUBJECT: Judicial conflicts of interest — 3rd Circuit Nov 3 — detroit.primals.eco
-BCC:     mokkevin@msu.edu; mlelrick@freepress.com; hello@clutchjustice.com
+BCC:     eco.primal@pm.me; mlelrick@freepress.com; hello@clutchjustice.com
 ATTACH:  9-LINE PDF
 
 --- COPY BELOW THIS LINE ---
@@ -183,7 +183,7 @@ Your staff can independently confirm any claim against the original public recor
 I'm not requesting an endorsement. I'm providing sourced, verifiable information for voter education — which is exactly what Vote411 exists to do. The attached 9-LINE is a 3-page summary.
 
 Kevin Mok
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 --- END ---
 
@@ -195,7 +195,7 @@ EMAIL 5 of 14 — BRIDGE DETROIT
 TO:      info@bridgedetroit.com; mwalker@bridgedetroit.com
          NOTE: editorial@bridgedetroit.com BOUNCED — does not exist
 SUBJECT: 9 judges connected to convicted felon's charter schools — detroit.primals.eco
-BCC:     mokkevin@msu.edu; mlelrick@freepress.com; hello@clutchjustice.com
+BCC:     eco.primal@pm.me; mlelrick@freepress.com; hello@clutchjustice.com
 ATTACH:  9-LINE PDF
 
 --- COPY BELOW THIS LINE ---
@@ -230,7 +230,7 @@ Eight federal agencies notified. Senator Slotkin's office submitted a DOE inquir
 The attached 9-LINE is a 3-page summary of the full referral.
 
 Kevin Mok
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 --- END ---
 
@@ -241,7 +241,7 @@ EMAIL 6 of 14 — WDET 101.9 FM
 
 TO:      jvaughn@wdet.org
 SUBJECT: Judicial election + charter school investigation — detroit.primals.eco
-BCC:     mokkevin@msu.edu; mlelrick@freepress.com; hello@clutchjustice.com
+BCC:     eco.primal@pm.me; mlelrick@freepress.com; hello@clutchjustice.com
 ATTACH:  9-LINE PDF
 
 --- COPY BELOW THIS LINE ---
@@ -266,7 +266,7 @@ Miller is on the ballot November 3. Sabree is uncontested but documented. Both a
 The attached 9-LINE is a 3-page summary of the federal referral.
 
 Kevin Mok
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 --- END ---
 
@@ -277,7 +277,7 @@ EMAIL 7 of 14 — CHALKBEAT DETROIT  ★ NEW
 
 TO:      hdellinger@chalkbeat.org; detroit.tips@chalkbeat.org
 SUBJECT: 3% math proficiency, $4.9M/yr to a convicted felon — detroit.primals.eco
-BCC:     mokkevin@msu.edu; mlelrick@freepress.com; hello@clutchjustice.com
+BCC:     eco.primal@pm.me; mlelrick@freepress.com; hello@clutchjustice.com
 ATTACH:  9-LINE PDF
 
 --- COPY BELOW THIS LINE ---
@@ -309,7 +309,7 @@ Your recent M-STEP coverage with Bridge showed DPSCD catching up to charters ove
 The attached 9-LINE is a 3-page summary. The site has 97 pages and links to 22 source databases.
 
 Kevin Mok
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 --- END ---
 
@@ -321,7 +321,7 @@ EMAIL 8 of 14 — DETROIT FREE PRESS EDUCATION  ★ NEW
 TO:      laltavena@gannett.com
          NOTE: laltavena@freepress.com BOUNCED — Gannett is parent company
 SUBJECT: Charter school fraud + judicial conflicts — detroit.primals.eco
-BCC:     mokkevin@msu.edu; mlelrick@freepress.com; hello@clutchjustice.com
+BCC:     eco.primal@pm.me; mlelrick@freepress.com; hello@clutchjustice.com
 ATTACH:  9-LINE PDF
 
 --- COPY BELOW THIS LINE ---
@@ -352,7 +352,7 @@ Your colleague M.L. Elrick is BCC'd. Eight federal agencies were notified Septem
 The attached 9-LINE is a 3-page summary.
 
 Kevin Mok
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 --- END ---
 
@@ -363,7 +363,7 @@ EMAIL 9 of 14 — NAACP DETROIT BRANCH  ★ NEW
 
 TO:      info@detroitnaacp.org
 SUBJECT: Charter school fraud targeting Black children — detroit.primals.eco
-BCC:     mokkevin@msu.edu; mlelrick@freepress.com; hello@clutchjustice.com
+BCC:     eco.primal@pm.me; mlelrick@freepress.com; hello@clutchjustice.com
 ATTACH:  9-LINE PDF
 
 --- COPY BELOW THIS LINE ---
@@ -395,7 +395,7 @@ The attached 9-LINE is a 3-page summary of the federal referral.
 
 Kevin Mok
 U.S. Army Veteran | M.S. Data Science, Michigan State University
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 --- END ---
 
@@ -412,7 +412,7 @@ TO:      board@detroitk12.org;
          bessie.harris@detroitk12.org;
          ida.short@detroitk12.org
 SUBJECT: PCA authorization records — public evidence now available
-BCC:     mokkevin@msu.edu; mlelrick@freepress.com; hello@clutchjustice.com
+BCC:     eco.primal@pm.me; mlelrick@freepress.com; hello@clutchjustice.com
 ATTACH:  9-LINE PDF
 
 --- COPY BELOW THIS LINE ---
@@ -449,7 +449,7 @@ Board members who voted to authorize PCA may face questions from parents, press,
 The attached 9-LINE is a 3-page summary.
 
 Kevin Mok
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 --- END ---
 
@@ -460,7 +460,7 @@ EMAIL 11 of 14 — DPSCD INSPECTOR GENERAL  ★ NEW
 
 TO:      inspectorgeneral@detroitk12.org; bernadette.kakooza@detroitk12.org
 SUBJECT: Public evidence library now available — PCA/Banks authorization
-BCC:     mokkevin@msu.edu; mlelrick@freepress.com; hello@clutchjustice.com
+BCC:     eco.primal@pm.me; mlelrick@freepress.com; hello@clutchjustice.com
 ATTACH:  9-LINE PDF
 
 --- COPY BELOW THIS LINE ---
@@ -490,7 +490,7 @@ Your office may have received supplemental material from me previously. This not
 The attached 9-LINE is a 3-page summary of the 243-page federal referral delivered to 8 agencies on September 22.
 
 Kevin Mok
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 --- END ---
 
@@ -501,7 +501,7 @@ EMAIL 12 of 14 — REP. McKINNEY'S OFFICE
 
 TO:      info@donavanforcongress.com  (or official .gov contact form)
 SUBJECT: Campaign finance + Banks association — public evidence at detroit.primals.eco
-BCC:     mokkevin@msu.edu; mlelrick@freepress.com; hello@clutchjustice.com
+BCC:     eco.primal@pm.me; mlelrick@freepress.com; hello@clutchjustice.com
 ATTACH:  9-LINE PDF
 
 --- COPY BELOW THIS LINE ---
@@ -526,7 +526,7 @@ Eight federal agencies received a 243-page RICO referral on September 22. The ev
 The attached 9-LINE is a 3-page summary.
 
 Kevin Mok
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 --- END ---
 
@@ -537,7 +537,7 @@ EMAIL 13 of 14 — HOUSE EDUCATION & WORKFORCE COMMITTEE
 
 TO:      edworkforce.house.gov/contact/ (form)
 SUBJECT: Federal education funding fraud — detroit.primals.eco
-BCC:     mokkevin@msu.edu; mlelrick@freepress.com; hello@clutchjustice.com
+BCC:     eco.primal@pm.me; mlelrick@freepress.com; hello@clutchjustice.com
 ATTACH:  9-LINE PDF  +  243-page federal referral packet PDF
 
 --- COPY BELOW THIS LINE ---
@@ -579,7 +579,7 @@ Request: Congressional oversight of DOE OIG investigation into federal education
 Kevin Mok
 U.S. Army Veteran (25th Infantry Division, 2012–2015)
 M.S. Data Science, Michigan State University
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 --- END ---
 
@@ -590,7 +590,7 @@ EMAIL 14 of 14 — SENATE HELP COMMITTEE
 
 TO:      help.senate.gov (member contact forms)
 SUBJECT: Federal education funding fraud — detroit.primals.eco
-BCC:     mokkevin@msu.edu; mlelrick@freepress.com; hello@clutchjustice.com
+BCC:     eco.primal@pm.me; mlelrick@freepress.com; hello@clutchjustice.com
 ATTACH:  9-LINE PDF  +  243-page federal referral packet PDF
 
 --- COPY BELOW THIS LINE ---
@@ -632,7 +632,7 @@ Request: Congressional oversight of DOE OIG investigation into federal education
 Kevin Mok
 U.S. Army Veteran (25th Infantry Division, 2012–2015)
 M.S. Data Science, Michigan State University
-mokkevin@msu.edu | (586) 453-7233
+eco.primal@pm.me | [REDACTED_PHONE]
 
 --- END ---
 
@@ -677,7 +677,7 @@ THREE-LAYER COVERAGE:
   Layer 3 — WEBSITE:       detroit.primals.eco (97 pages, full evidence)
   Bonus:   Emails 13-14 also attach 243-page federal referral packet
 
-BCC ALL: mokkevin@msu.edu; mlelrick@freepress.com; hello@clutchjustice.com
+BCC ALL: eco.primal@pm.me; mlelrick@freepress.com; hello@clutchjustice.com
 
 BEFORE SENDING:
   [ ] Convert 9-LINE (COVER_9LINE.md) to PDF

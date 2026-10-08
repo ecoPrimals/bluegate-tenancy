@@ -1,4 +1,4 @@
-TO: [MDE Office of Educator Excellence — MDE-OEE@michigan.gov or appropriate]
+TO: MDE-OEE@michigan.gov
 CC: admin@gllegalgroup.com, hello@clutchjustice.com, [elrick]
 BCC: eco.primal@pm.me
 SUBJECT: Supplemental Notification — Brian Roderick Banks, Permit #590606, SID 2029469K
@@ -79,9 +79,17 @@ includes:
 | AGC | 7 complaints | Mailed Oct 5, 2026 |
 | JTC | Supplement (Judge Miller) | Mailed Oct 5, 2026 |
 | Ingham County | 2 civil cases (2026-4301-CZ, 2026-4349-CZ) | Pending |
-| Wayne County FOC | Investigation motion (26-108221-DC) | Hearing Oct 8 |
+| Wayne County FOC | Investigation motion (26-108221-DC) | Hearing Oct 7 |
 | DPSCD Board | Institutional notification | Sent Oct 4 |
 | Chief Judge Ewell | Professional courtesy | Sent Oct 4 |
+| Baker College | **Permanent severance** of relationship with operator | Confirmed Oct 5 |
+
+**Note:** At least one affiliated institution — Baker College —
+conducted its own review and **permanently severed** its
+relationship with the operator within 48 hours of receiving
+notification. That decision was made independently by Baker's
+administration based on the same public-record evidence base
+provided here.
 
 ## WHAT I AM ASKING
 
@@ -111,5 +119,5 @@ court dockets.
 
 Kevin Mok
 eco.primal@pm.me
-(586) 453-7233
+[REDACTED_PHONE]
 https://detroit.primals.eco

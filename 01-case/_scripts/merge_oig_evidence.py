@@ -45,7 +45,7 @@ doc = SimpleDocTemplate(buf, pagesize=letter,
 story = []
 
 story.append(Paragraph("USPS OIG COMPLAINT — FULL EVIDENCE PACKAGE", title_style))
-story.append(Paragraph("Filed: August 27, 2026 | Kevin Mok | mokkevin@msu.edu | (586) 453-7233", body_style))
+story.append(Paragraph("Filed: August 27, 2026 | Kevin Mok | eco.primal@pm.me | [REDACTED_PHONE]", body_style))
 story.append(Spacer(1, 12))
 
 story.append(Paragraph("SECTION 1: WRITTEN COMPLAINT", heading_style))

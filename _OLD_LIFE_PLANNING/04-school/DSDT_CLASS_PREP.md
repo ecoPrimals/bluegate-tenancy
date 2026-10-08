@@ -7,7 +7,7 @@
 **Format**: Mon–Wed in-person, Detroit campus (distance learning also approved)
 **Funding**: VA VET TEC 2.0 — tuition covered, BAH $2,361/mo during enrollment
 **Total Hours**: 240 clock hours (core curriculum)
-**Home Station**: Swiftgate (dedicated computer at 641 Samantha)
+**Home Station**: Swiftgate (dedicated computer at [REDACTED_ADDR_2])
 **See also**: `STUDY_GUIDE.md` for active study plan + home lab setup
 
 ---
@@ -172,7 +172,7 @@ networking on simulators. DaSean learns on real hardware with real traffic.
 | OSI model layers | Walk each device: NIC (Layer 2), router (Layer 3), application (Layer 7). Identify which layer each device operates at. |
 | IP addressing & subnetting | Map every device's IP, subnet mask, default gateway. Calculate the network/broadcast addresses by hand. |
 | Switching & VLANs | If the mesh uses managed switches, examine VLAN configs. If not, discuss why/when you'd segment. |
-| Routing | Trace a packet from Bluegate (641 Samantha) to Southgate (Kevin's basement). Identify each hop, NAT translation, gateway. |
+| Routing | Trace a packet from Bluegate ([REDACTED_ADDR_2]) to Southgate (Kevin's basement). Identify each hop, NAT translation, gateway. |
 | Wireless topology | Map the APs between houses — channels, SSID, encryption type, signal overlap. |
 | DNS & DHCP | Check DHCP leases, DNS resolution, local DNS entries. Set up a Pi-hole or local DNS server as a project. |
 | Wireshark | Capture live traffic on the mesh. Filter by protocol. Find a DNS query. Find an HTTP request. Read packet headers. |

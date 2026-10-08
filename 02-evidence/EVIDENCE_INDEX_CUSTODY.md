@@ -71,7 +71,7 @@ binder/USB only — never move or rename originals on the source device.
 
 | Item | Source | Status |
 |------|--------|--------|
-| Early June room setup at 641 Samantha | Timestamped text photos on Kevin's phone | Pending transfer |
+| Early June room setup at [REDACTED_ADDR_2] | Timestamped text photos on Kevin's phone | Pending transfer |
 | Property safety assessment (smoke/CO detectors) | Kevin's phone | Photos to be extracted |
 | June 20 "morning" pickup confirmation | DaSean's phone texts | Screenshot needed |
 | June 21 waiting / "got the kids" texts | DaSean's phone texts | Screenshot needed |
@@ -87,11 +87,11 @@ on DaSean Mitchell, Father's Day (June 21, 2026) at ~2:38 PM.
 
 | File | Document | Key Content |
 |------|----------|-------------|
-| **IMG_5393** | **Summons** (MC 01) | State of Michigan, 3rd Judicial Circuit, Wayne County. Case 26-108221-DC. Hon. Regina Triplett. Issued 6/17/2026, expires 9/16/2026. Clerk: Cathy M. Garrett (Claire Oliver). Plaintiff: Shayla Smith, 17370 Dresden, Detroit MI 48205. Defendant: DaSean Eddie Mitchell, 641 Samantha Ave, Lansing MI 48810 [**wrong zip — should be 48910**]. |
+| **IMG_5393** | **Summons** (MC 01) | State of Michigan, 3rd Judicial Circuit, Wayne County. Case 26-108221-DC. Hon. Regina Triplett. Issued 6/17/2026, expires 9/16/2026. Clerk: Cathy M. Garrett (Claire Oliver). Plaintiff: Shayla Smith, 17370 Dresden, Detroit MI 48205. Defendant: DaSean Eddie Mitchell, [REDACTED_ADDR_2], Lansing MI 48810 [**wrong zip — should be 48910**]. |
 | **IMG_5394** | **Complaint for Custody, Parenting Time, and Child Support** (p.1) | Filed pro se. Requests SOLE legal and SOLE physical custody to Plaintiff. Children: Sahana Mitchell (age 9), Allanna Mitchell (age 7). Parties not married. Paternity acknowledged via affidavit. |
 | **IMG_5395** | **Complaint** (p.2 — signature page) | Requests: sole legal custody, sole physical custody, child support per MCSF, medical/dental/orthodontic coverage, fair division of costs. **Signed under penalties of perjury, June 13, 2026** by Shayla Smith. |
 | **IMG_5396** | **Parenting Time Attachment** (p.3 of 3) | Detailed parenting time schedule. Children reside primarily with Mother during school year. **Option A**: Father gets Wednesday pickup/overnight, return Thursday AM. **Option B**: Two weekdays after school to 7 PM. Plus alternating weekends. **CRITICAL**: DaSean's VET TEC classes are Mon-Tue-Wed in Detroit. Shayla learned this schedule from Kevin on June 12 (the day before filing). Option A gives Father Wednesday — when he's IN CLASS in Detroit — forcing a choice between education and parenting time. **Also requests**: Mother have authority to travel domestically and internationally. Passport control to Mother. Right of First Refusal (4-hr threshold). Location sharing on devices not permitted on other parent's time. |
-| **IMG_5397** | **Verified Statement** (FOC 23, p.1) | **PLAINTIFF'S SECTION**: Shayla Smith, DOB 08/17/1995, 17370 Dresden Detroit MI 48205, email smith.shayla2013@yahoo.com, mobile (313) 957-1802. **Business/Employer: LEFT BLANK. Gross weekly income: LEFT BLANK.** Eye color, hair color, height, weight, race: ALL LEFT BLANK. Gender: Female. Occupation: LEFT BLANK. Public assistance: **Yes** (checked). **DEFENDANT'S SECTION**: DaSean Eddie Mitchell, DOB 08/08/1991, SSN [REDACTED — visible on form], mailing 641 Samantha Ave Lansing MI 48810 [**wrong zip — should be 48910**], residence 3409 Cornerstone Blvd Detroit MI 48201, email daseanmitchell1991@gmail.com, mobile (313) 458-8982. **His employer: "N/A" (written). His income: "N/A" (written).** Height 5'9", African American, male, brown eyes, BRO hair. Scars/tattoos: See Addendum. Public assistance: **Unsure** (checked). **KEY DISTINCTION: Shayla LEFT HER OWN employment/income fields BLANK (strategic omission) but wrote "N/A" for DaSean's (affirmative false representation). She knows her own employer (Lake Trust CU) and income but refused to disclose. She put DaSean's SSN on the form — she has access to his PII, but he doesn't know the girls' SSNs (she controls them in her safe).** |
+| **IMG_5397** | **Verified Statement** (FOC 23, p.1) | **PLAINTIFF'S SECTION**: Shayla Smith, DOB 08/17/1995, 17370 Dresden Detroit MI 48205, email smith.shayla2013@yahoo.com, mobile (313) 957-1802. **Business/Employer: LEFT BLANK. Gross weekly income: LEFT BLANK.** Eye color, hair color, height, weight, race: ALL LEFT BLANK. Gender: Female. Occupation: LEFT BLANK. Public assistance: **Yes** (checked). **DEFENDANT'S SECTION**: DaSean Eddie Mitchell, DOB 08/08/1991, SSN [REDACTED — visible on form], mailing [REDACTED_ADDR_2] Lansing MI 48810 [**wrong zip — should be 48910**], residence 3409 Cornerstone Blvd Detroit MI 48201, email daseanmitchell1991@gmail.com, mobile (313) 458-8982. **His employer: "N/A" (written). His income: "N/A" (written).** Height 5'9", African American, male, brown eyes, BRO hair. Scars/tattoos: See Addendum. Public assistance: **Unsure** (checked). **KEY DISTINCTION: Shayla LEFT HER OWN employment/income fields BLANK (strategic omission) but wrote "N/A" for DaSean's (affirmative false representation). She knows her own employer (Lake Trust CU) and income but refused to disclose. She put DaSean's SSN on the form — she has access to his PII, but he doesn't know the girls' SSNs (she controls them in her safe).** |
 | **IMG_5398** | **Verified Statement** (FOC 23, p.2) | Children: Sahana Mitchell F, DOB 05/07/2017, age 9, 17370 Dresden Detroit MI 48205. Allanna Mitchell F, DOB 01/14/2019, age 7, same address. Health care: Shayla Smith listed as policy holder for both; insurance company N/A, policy N/A. **Signed under penalties of perjury, June 13, 2026** by Shayla Smith. |
 | **IMG_5399** | **Attachment to Verified Statement** | Field 37 (Scars, tattoos): "Lion Tattoo on upper arm, wedding band tattoo on left ring finger, Cross on forearm with road, Large tattoo on torso/chest." (Describes DaSean's identifying marks.) |
 | **IMG_5400** | **Addendum to Protected Personal Identifying Information** (MC 97a) | PII addendum. Lists DOBs and SSN partials for all parties. Shayla Smith 08/17/1195 [likely typo for 1995]. DaSean Eddie Mitchell 08/08/1991, SSN [REDACTED]. Sahana Mitchell 05/07/2017. Allanna Mitchell 01/14/2019. **Completed by Shayla Smith, dated 6/15/2026.** |
@@ -102,7 +102,7 @@ on DaSean Mitchell, Father's Day (June 21, 2026) at ~2:38 PM.
 |------|-------|----------------|
 | **Income: N/A for both** | IMG_5397 | Shayla is employed at Lake Trust CU. Listing N/A is potential perjury on sworn statement. She also listed DaSean's income as N/A — he's the stay-at-home caregiver; requesting child support FROM him is inverted. |
 | **Wrong zip code** | IMG_5393, 5397 | Lansing zip is 48910, not 48810. Pro se error — shows no attorney review. |
-| **Stale Detroit address for DaSean** | IMG_5397 | Lists 3409 Cornerstone as "residence" — this is his mother's address, not his current home. He lives at 641 Samantha, Lansing (Ingham County). Supports venue challenge. |
+| **Stale Detroit address for DaSean** | IMG_5397 | Lists 3409 Cornerstone as "residence" — this is his mother's address, not his current home. He lives at [REDACTED_ADDR_2], Lansing (Ingham County). Supports venue challenge. |
 | **International travel authority** | IMG_5396 | Requests Mother have full passport and international travel authority — after an undisclosed trip to Senegal. |
 | **Passport control** | IMG_5396 | "Mother shall maintain possession of the children's passports." Combined with travel authority = unilateral international movement. |
 | **Public assistance: hidden** | IMG_5397 | Shayla did NOT check public assistance for herself — left it unchecked. Checked "Unsure" for DaSean. In reality: DaSean does NOT receive public assistance (VA benefits only). The CHILDREN receive SNAP benefits, and the money "always goes to" Shayla per DaSean. She concealed the children's SNAP entirely and created false ambiguity about DaSean. |
@@ -113,10 +113,10 @@ on DaSean Mitchell, Father's Day (June 21, 2026) at ~2:38 PM.
 
 ---
 
-## Sunday–Monday, June 21–22, 2026 — 641 Samantha Property Photos
+## Sunday–Monday, June 21–22, 2026 — [REDACTED_ADDR_2] Property Photos
 
 **Location**: `photos/641samanthafathersday/`
-**Context**: Photos taken of 641 Samantha during/after Father's Day BBQ.
+**Context**: Photos taken of [REDACTED_ADDR_2] during/after Father's Day BBQ.
 Property in transition as DaSean finishes setting up the space. 27 photos
 (IMG_5361–IMG_5389). Kevin's phone, timestamped.
 
@@ -125,7 +125,7 @@ Property in transition as DaSean finishes setting up the space. 27 photos
 | File(s) | Subject | Custody Relevance |
 |---------|---------|-------------------|
 | IMG_5361, 5363, 5364 | Father's Day BBQ — smoked brisket, potatoes on smoker, coolers with hot dogs and supplies | Active family gathering; Father's Day with daughters |
-| IMG_5365, 5367 | Exterior of 641 Samantha — front/side views, white siding, sunflower yard decorations, green lawn | Property condition, residential neighborhood |
+| IMG_5365, 5367 | Exterior of [REDACTED_ADDR_2] — front/side views, white siding, sunflower yard decorations, green lawn | Property condition, residential neighborhood |
 | IMG_5368, 5375, 5389 | Backyard — fenced yard, covered porch, trampoline, kids' bicycle, picnic table, shed, clothesline | Safe outdoor play space for children |
 | IMG_5369 | Living room — couch, TV, ceiling fan, kitchen visible through doorway | Functional living space |
 | IMG_5370, 5371 | Bathroom — new modern vanity, clean tub/shower, kids' towels, child's toy vanity on floor | Clean, maintained; children's items present |
@@ -144,7 +144,7 @@ Property in transition as DaSean finishes setting up the space. 27 photos
 | **IMG_5361** | Exterior/BBQ | Father's Day BBQ — smoked brisket on smoker | Active family gathering |
 | **IMG_5363** | Exterior/BBQ | Potatoes on smoker, BBQ supplies | Father providing dinner for family |
 | **IMG_5364** | Exterior/BBQ | Coolers with hot dogs and supplies | Feeding children and guests |
-| **IMG_5365** | Exterior front | Front of 641 Samantha — white siding, sunflower yard decorations | Property condition, residential neighborhood |
+| **IMG_5365** | Exterior front | Front of [REDACTED_ADDR_2] — white siding, sunflower yard decorations | Property condition, residential neighborhood |
 | **IMG_5367** | Exterior side | Side view of house, green lawn | Maintained property |
 | **IMG_5368** | Backyard | Fenced backyard, covered porch | Safe enclosed outdoor space |
 | **IMG_5369** | Living room | Couch, TV, ceiling fan, kitchen visible | Functional living space |
@@ -196,7 +196,7 @@ Timestamped photos on Kevin's phone corroborate the preparation timeline.
 | File | Subject | What It Shows | Custody Relevance |
 |------|---------|---------------|-------------------|
 | **IMG_5407** | Bunk beds — DaSean with one daughter | DaSean lying on lower bunk with daughter (green braids). She's sitting up next to him. Blankets, pillows, Minnie Mouse pillow visible. | Father-daughter bonding in their bedroom. Dedicated sleeping area in use. |
-| **IMG_5408** | Neighborhood — kids on bikes | View from 641 Samantha yard. Children with bikes on the street under large shade trees. Blue/green bins visible. Sunny day. | Girls riding bikes in neighborhood. Community integration, safe residential street. |
+| **IMG_5408** | Neighborhood — kids on bikes | View from [REDACTED_ADDR_2] yard. Children with bikes on the street under large shade trees. Blue/green bins visible. Sunny day. | Girls riding bikes in neighborhood. Community integration, safe residential street. |
 | **IMG_5409** | Farm store — girls with chicken sculpture | Sahana (rainbow sparkle hoodie) smiling big, Allanna (pink sequin jacket, green braids) reaching toward giant metal rooster sculpture. Sunflower sculptures visible. | **Enrichment outing with Kevin.** Both girls happy, engaged, laughing. |
 | **IMG_5410** | Farm store — girls with chicken (Allanna covering face) | Same scene — Allanna playfully covering her face (shy/laughing), Sahana still grinning. | Candid moment. Kids being kids. |
 | **IMG_5412** | Farm store — girls posing | Allanna squish-face laughing, Sahana posing confidently. Both having fun. | Happy, healthy children on a community outing. |
@@ -224,7 +224,7 @@ Timestamped photos on Kevin's phone corroborate the preparation timeline.
 
 | File | Subject | What It Shows | Custody Relevance |
 |------|---------|---------------|-------------------|
-| **IMG_5422** | Kendon playground approach | Fenced school grounds, large green field, blue playground equipment in background, building with red trim | Community recreational facility near 641 Samantha. Clean, maintained, accessible. |
+| **IMG_5422** | Kendon playground approach | Fenced school grounds, large green field, blue playground equipment in background, building with red trim | Community recreational facility near [REDACTED_ADDR_2]. Clean, maintained, accessible. |
 | **IMG_5423** | **Lansing School District community sign** | "Welcome Community Members!" sign on fence. Lansing School District logo. Rules posted (no pets, weapons, tobacco, etc.) | Official Lansing School District community playground — open to neighborhood families. |
 | **IMG_5424** | Playground equipment | Full playground set — climbing structures, slides, blue/yellow equipment. Kids visible in the distance playing. | Active playground with children present. Normal, healthy, community-engaged parenting. |
 | **IMG_5425** | **Three bikes in the grass** | Two kids' bikes + one additional bike dropped in the grass near blue exercise/climbing equipment. | Kids dropped bikes and ran to play. Three bikes = the girls + Leilani (neighbor friend). Community integration. |
@@ -261,7 +261,7 @@ Timestamped photos on Kevin's phone corroborate the preparation timeline.
 | File | Subject | Description | Custody Relevance |
 |------|---------|-------------|-------------------|
 | **IMG_5442.jpeg** | **Leilani showing painted horse to Kevin** | Leilani proudly showing Kevin the horse she painted from an art kit Kevin bought for Allanna. Living room table with crafts, Rubik's cube, headphones. Allanna visible peeking from ground level. | Community integration: neighbor child uses art supplies Kevin provided. |
-| **IMG_5443.jpeg** | **DaSean with all kids at lunch** | DaSean seated on couch at 641 Samantha with Sahana, Allanna, and Leilani. All eating lunch together. Casual, comfortable, daily life. | **Factor (a)**: DaSean feeding all the children, including neighbor's daughter. Not a visitation — daily life. |
+| **IMG_5443.jpeg** | **DaSean with all kids at lunch** | DaSean seated on couch at [REDACTED_ADDR_2] with Sahana, Allanna, and Leilani. All eating lunch together. Casual, comfortable, daily life. | **Factor (a)**: DaSean feeding all the children, including neighbor's daughter. Not a visitation — daily life. |
 | **IMG_5444.jpeg** | **Leilani and Allanna with ukuleles — front of Leilani's house** | Leilani and Allanna on sidewalk in front of 710 Samantha holding ukuleles. Bikes in foreground. House number 720 visible. | **KEY PHOTO** — sent to Shayla in birthday pivot message. Taken moments before Erin confrontation. |
 | **IMG_5445.jpeg** | **Girls running to DaSean at playground** | One girl running across park grass toward DaSean while the other hugs him. Park equipment and fencing visible. Candid, taken from distance. | **Factor (a) — love, affection, emotional ties.** Girls ran to DaSean when he came to check on them. Cannot be staged. |
 
@@ -278,8 +278,8 @@ confrontation — evidence of girls' freedom and comfort in the neighborhood.
 
 | File | Subject | Description | Custody Relevance |
 |------|---------|-------------|-------------------|
-| **image0.jpeg** | **Signed lease — 641 Samantha Ave** | Printed Residential Lease Agreement. Signatures: Landlord Heather Hannon (06/22/26) and Tenant DaSean Mitchell (06/22/26). Address, terms, and included furnishings visible. Multi-page document photographed. | **Foundation document.** Proves documented residential lease at 641 Samantha Ave, Lansing MI 48910. Contradicts Shayla's filing (Cornerstone as residence). |
-| **image1.jpeg** | **DaSean smoking in driveway — away from the house** | View from side of 641 Samantha. DaSean smoking in driveway area, away from the house where girls are inside. | Proactive responsibility — smokes away from children. Factor (b) — healthy environment. |
+| **image0.jpeg** | **Signed lease — [REDACTED_ADDR_2]** | Printed Residential Lease Agreement. Signatures: Landlord Heather Hannon (06/22/26) and Tenant DaSean Mitchell (06/22/26). Address, terms, and included furnishings visible. Multi-page document photographed. | **Foundation document.** Proves documented residential lease at [REDACTED_ADDR_2], [REDACTED_CITY]. Contradicts Shayla's filing (Cornerstone as residence). |
+| **image1.jpeg** | **DaSean smoking in driveway — away from the house** | View from side of [REDACTED_ADDR_2]. DaSean smoking in driveway area, away from the house where girls are inside. | Proactive responsibility — smokes away from children. Factor (b) — healthy environment. |
 
 | **IMG_erin_meal.jpeg** | **Meal prepared for Erin** | Smoked pork butt, smoked sweet potatoes, and pita bread wrapped in tinfoil on Kevin's kitchen counter. Prepared for delivery to Erin at 722 Samantha. | Support network extends outward — community being actively built. |
 
@@ -331,7 +331,7 @@ IMG_5399.jpeg → 07_attachment_tattoos_identifying.jpeg
 IMG_5400.jpeg → 08_pii_addendum_mc97a.jpeg
 ```
 
-### 641 Samantha Father's Day
+### [REDACTED_ADDR_2] Father's Day
 ```
 IMG_5361.jpeg → 01_bbq_brisket_smoker.jpeg
 IMG_5363.jpeg → 02_bbq_potatoes.jpeg
@@ -389,7 +389,7 @@ to document.
 
 | File | Subject | Description | Custody Relevance |
 |------|---------|-------------|-------------------|
-| **01_kevin_to_shayla_protocol_msg1.png** | **Kevin → Shayla (Messenger) — Protocol message** | Kevin's initial message establishing himself as backup contact (586-453-7233), explaining DaSean's request, offering to coordinate schedules. Clarifies Deanna is for day-of pickup/dropoff only. | Documented attempt to establish reasonable communication. Factor (j) — willingness to facilitate relationship. |
+| **01_kevin_to_shayla_protocol_msg1.png** | **Kevin → Shayla (Messenger) — Protocol message** | Kevin's initial message establishing himself as backup contact ([REDACTED_PHONE]), explaining DaSean's request, offering to coordinate schedules. Clarifies Deanna is for day-of pickup/dropoff only. | Documented attempt to establish reasonable communication. Factor (j) — willingness to facilitate relationship. |
 | **02_kevin_to_shayla_protocol_msg2_seen.png** | **Kevin → Shayla (Messenger) — Seen receipt** | Shows Shayla saw Kevin's protocol message. Status: Seen. | Proof of receipt — she cannot claim she didn't receive it. |
 | **03_shayla_response_refuse_kevin_p1.png** | **Shayla → Kevin (Messenger) — Refusal, Part 1** | Shayla states she does not want Kevin to contact her regarding co-parenting matters. States she prefers to communicate through family members. | **Critical evidence**: Shayla explicitly refuses neutral communication and insists on routing through family — the exact control tactic being documented. Factor (j) violation. |
 | **04_shayla_response_refuse_kevin_p2.png** | **Shayla → Kevin (Messenger) — Refusal, Part 2** | Continuation of refusal message. "As previously stated, please do not contact me regarding co-parenting matters. Thank you." | Reinforces her pattern of refusing all reasonable communication channels except ones she controls. |

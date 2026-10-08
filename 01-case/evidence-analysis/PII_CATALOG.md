@@ -88,7 +88,7 @@ she filed it with the court. She has his SSN. He doesn't have the girls'.
 | **DL Issue/Exp** | Issued 04/23/2025, Exp 08/08/2029 | PDF_FILL_CHEATSHEET |
 | **Email** | daseanmitchell1991@gmail.com | FOC 23 (IMG_5397) |
 | **Phone** | (313) 458-6982 | Doc 5, IMG_5397 (scan artifact on FOC 23) |
-| **Mailing Address** | 641 Samantha Ave, Lansing, MI 48910 | FOC 23 (listed as 48810 — wrong zip by Shayla) |
+| **Mailing Address** | [REDACTED_ADDR_2], [REDACTED_CITY] | FOC 23 (listed as 48810 — wrong zip by Shayla) |
 | **Residence (per Shayla)** | 3409 Cornerstone Blvd, Detroit MI 48201 | FOC 23 (IMG_5397) — Deanna's Section 8 address |
 | **Height** | 5'9" (per Shayla's filing) / 5'10" (per MI license) | IMG_5397 vs. license |
 | **Eyes / Hair** | Brown / Brown | IMG_5397 |
@@ -261,7 +261,7 @@ notices proving his employment).
 | **22237 Virginia Ave, Eastpointe MI 48021-2345** | Shayla (~Feb–Jun 2026) | Amazon orders, Meijer proximity |
 | **17370 Dresden, Detroit MI 48205** | Leon + Marquita (owners); Shayla + girls + Simone + Amir + Journi + others | Filing address, actual 6-8 person household |
 | **3409 Cornerstone Blvd, Detroit MI 48201** | Deanna (Section 8) | Listed as DaSean's "residence" on FOC 23 |
-| **641 Samantha Ave, Lansing MI 48910** | DaSean + Kevin + Heather | Actual current residence |
+| **[REDACTED_ADDR_2], [REDACTED_CITY]** | DaSean + Kevin + Heather | Actual current residence |
 
 ---
 

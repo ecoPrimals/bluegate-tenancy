@@ -90,7 +90,7 @@ custody and parenting time investigation, including:
 - A meeting with me (as is my statutory right under MCL
   552.505(1)(g))
 - A meeting with the Plaintiff
-- A home visit to my residence (641 Samantha Ave, Lansing MI
+- A home visit to my residence ([REDACTED_ADDR_2], Lansing MI
   48910)
 - A home visit to the children's current residence
 - Assessment of the children's current educational placement
@@ -108,7 +108,7 @@ I have nothing to hide. I want what is best for my daughters.
 Respectfully,
 
 DaSean Eddie Mitchell
-641 Samantha Ave
+[REDACTED_ADDR_2]
 Lansing, MI 48910
 (313) 458-6982
 daseanmitchell1991@gmail.com
@@ -161,7 +161,7 @@ Oct 7 — FOC Hearing (Biggar)
   │
 F.A.M.E. Investigation (weeks)
   │
-  ├─ Investigator visits DaSean's home (641 Samantha)
+  ├─ Investigator visits DaSean's home ([REDACTED_ADDR_2])
   ├─ Investigator visits Shayla's home (Dresden)
   ├─ Investigator interviews both parents
   ├─ Investigator assesses children's needs

@@ -102,7 +102,7 @@ no-relocation provision. Plaintiff has moved the children through
 three addresses in approximately sixteen months: 37055 Bradford
 Rd, Sterling Heights → 22237 Virginia Ave, Eastpointe → 17370
 Dresden St, Detroit. Defendant has maintained a single address
-(641 Samantha Ave, Lansing) with a documented lease since
+([REDACTED_ADDR_2], Lansing) with a documented lease since
 June 22, 2026.
 
 10. "Third parties shall not make parenting decisions." Plaintiff
@@ -203,7 +203,7 @@ Respectfully submitted,
 
 _________________________________
 DaSean Mitchell, Defendant/Counter-Plaintiff
-641 Samantha Ave
+[REDACTED_ADDR_2]
 Lansing, MI 48910
 (313) 458-6982
 daseanmitchell1991@gmail.com

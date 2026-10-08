@@ -47,8 +47,8 @@ all purposes in this case.
 
 Mail your responses to:
   Kevin Mok
-  4422 Southgate Ave
-  Lansing, MI 48910
+  [REDACTED_ADDR_1]
+  [REDACTED_CITY]
 
 ---
 
@@ -198,9 +198,9 @@ Respectfully submitted,
 
 ______________________________
 Kevin Mok, Plaintiff (Pro Se)
-4422 Southgate Ave
-Lansing, MI 48910
-(586) 453-7233 | mokkevin@msu.edu
+[REDACTED_ADDR_1]
+[REDACTED_CITY]
+[REDACTED_PHONE] | eco.primal@pm.me
 
 Date: September 14, 2026
 

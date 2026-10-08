@@ -10,7 +10,7 @@ or revoked. The girls cannot lose healthcare.
 ## STEP 1: DaSean Opens New Medicaid Case in Ingham County
 
 DaSean applies for Medicaid for the girls under HIS address in
-Ingham County (641 Samantha Ave, Lansing, MI 48910).
+Ingham County ([REDACTED_ADDR_2], [REDACTED_CITY]).
 
 **How:**
 - Apply online: michigan.gov/mibridges (MI Bridges portal)
@@ -30,7 +30,7 @@ Ingham County (641 Samantha Ave, Lansing, MI 48910).
 
 **What to say on the application:**
 - DaSean is applying as the custodial parent
-- Children currently reside with him at 641 Samantha Ave
+- Children currently reside with him at [REDACTED_ADDR_2]
 - Children have existing Medicaid coverage under a different
   case but DaSean is opening his own case as the primary parent
 - DO NOT mention the fraud investigation at this stage —

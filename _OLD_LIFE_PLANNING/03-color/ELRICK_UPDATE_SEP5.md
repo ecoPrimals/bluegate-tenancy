@@ -63,7 +63,7 @@ This isn't one bad actor anymore. This is a sitting criminal judge chairing a co
 Are we still on for September 18 at 517 Coffee? I can bring the full packet — the network map is better in person. Or if you want to meet sooner given the pace of events, I'm flexible.
 
 Kevin Mok
-(586) 453-7233
+[REDACTED_PHONE]
 
 ---
 

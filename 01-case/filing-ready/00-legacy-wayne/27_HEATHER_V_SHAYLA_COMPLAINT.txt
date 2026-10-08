@@ -22,8 +22,8 @@ Marquita L. Smith, and Simone Smith, and states as follows:
 PARTIES
 
 1. Plaintiff Heather Hannon is an adult resident of Ingham
-   County, Michigan, residing at 4422 Southgate Dr, Lansing,
-   MI 48910. Plaintiff is the property owner of 641 Samantha
+   County, Michigan, residing at [REDACTED_ADDR_1] Dr, Lansing,
+   MI 48910. Plaintiff is the property owner of [REDACTED_ADDR_2]
    Ave, Lansing, MI 48910, where Defendant's minor children
    reside during their father's parenting time.
 
@@ -54,7 +54,7 @@ PARTIES
    Michigan, residing at 17370 Dresden St, Detroit, MI 48205.
    She is the sister of Defendant Shayla Smith and the mother
    of two children — Amir and Journey. Simone Smith has sent
-   her son Amir to Plaintiff's property at 641 Samantha Ave,
+   her son Amir to Plaintiff's property at [REDACTED_ADDR_2],
    Lansing, for childcare by DaSean Mitchell. Both of Simone
    Smith's children have been cared for at Plaintiff's property
    and at Deanna Mitchell's home, subsidized by Plaintiff's
@@ -105,7 +105,7 @@ The Relationship
    friendship, witnessing a commitment ceremony, and having
    the children in her wedding never occurred.
 
-Plaintiff's Property — 641 Samantha Ave
+Plaintiff's Property — [REDACTED_ADDR_2]
 
 8. Plaintiff is the titled owner of the real property at 641
    Samantha Ave, Lansing, MI 48910. Plaintiff purchased this
@@ -121,7 +121,7 @@ Plaintiff's Property — 641 Samantha Ave
    associated with ownership.
 
 10. Since approximately June 2026, Defendant's minor children
-    have resided at 641 Samantha Ave during their father's
+    have resided at [REDACTED_ADDR_2] during their father's
     parenting time (approximately 50% of the time under the
     alternating-week arrangement). The children have a dedicated
     bedroom with beds, dressers, and personal belongings.
@@ -147,7 +147,7 @@ Plaintiff's Direct Support of the Children
 
     (a) FOOD AND MEALS: Plaintiff has purchased groceries and
         prepared meals for the children during their time at
-        641 Samantha Ave on numerous occasions;
+        [REDACTED_ADDR_2] on numerous occasions;
 
     (b) HOUSEHOLD SUPPLIES: Plaintiff has provided household
         items, cleaning supplies, and domestic necessities for
@@ -181,7 +181,7 @@ Plaintiff's Direct Support of the Children
 15. Defendant has shown ZERO INTEREST in the children's life
     in Lansing. Defendant has never asked Plaintiff about the
     children's room, their meals, their friendships, their
-    activities, or their wellbeing at 641 Samantha Ave —
+    activities, or their wellbeing at [REDACTED_ADDR_2] —
     despite having visited the home in 2025 and knowing
     exactly where her children live during their father's time.
 
@@ -264,7 +264,7 @@ Marquita L. Smith, and Simone Smith)
     property and labor, including:
 
     (a) HOUSING SUBSIDY: Plaintiff's below-market lease of
-        641 Samantha Ave provided a stable home for
+        [REDACTED_ADDR_2] provided a stable home for
         Defendants' grandchildren during half of every month.
         Without Plaintiff's property, DaSean Mitchell would
         have needed market-rate housing — costs that would
@@ -294,7 +294,7 @@ Marquita L. Smith, and Simone Smith)
 
     (e) CHILDCARE FOR SIMONE SMITH'S CHILDREN: Defendant
         Simone Smith has sent her son Amir to Plaintiff's
-        property at 641 Samantha Ave for DaSean Mitchell's
+        property at [REDACTED_ADDR_2] for DaSean Mitchell's
         childcare. Amir has stayed at Plaintiff's home —
         eating Plaintiff's food, under Plaintiff's roof,
         supervised in Plaintiff's community. DaSean Mitchell
@@ -314,7 +314,7 @@ Marquita L. Smith, and Simone Smith)
 
 28. Defendant Simone Smith individually benefited from
     Plaintiff's property by sending her child Amir to live and
-    be cared for at 641 Samantha Ave — a home Plaintiff owns,
+    be cared for at [REDACTED_ADDR_2] — a home Plaintiff owns,
     maintains, and furnishes — at zero cost to Simone Smith.
 
 29. Under Michigan law, unjust enrichment requires: (1) receipt
@@ -342,7 +342,7 @@ A. Judgment against Defendant Shayla Smith in an amount to be
        services Plaintiff provided for Defendant's minor
        children;
    (4) Property maintenance costs attributable to the
-       children's residence at 641 Samantha Ave;
+       children's residence at [REDACTED_ADDR_2];
 
 As to Defendants Leon A. Smith, Marquita L. Smith, and Simone
 Smith (Count II):
@@ -374,7 +374,7 @@ of my knowledge, information, and belief.
 
 _________________________________
 Heather Hannon, Plaintiff
-4422 Southgate Dr
+[REDACTED_ADDR_1] Dr
 Lansing, MI 48910
 
 Date: _______________
@@ -382,9 +382,9 @@ Date: _______________
 
 EXHIBIT LIST (to be attached at filing)
 
-A. Property deed — 641 Samantha Ave, Lansing, MI 48910
+A. Property deed — [REDACTED_ADDR_2], Lansing, MI 48910
    (showing Plaintiff as owner)
-B. Photographs of 641 Samantha Ave — children's room,
+B. Photographs of [REDACTED_ADDR_2] — children's room,
    common areas, yard, neighborhood
 C. Photographs from Hawaii commitment ceremony (~2022) —
    showing Plaintiff as witness and participant
