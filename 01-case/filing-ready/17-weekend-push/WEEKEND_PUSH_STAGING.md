@@ -1,193 +1,196 @@
 # WEEKEND PUSH — October 11-12, 2026
-## "We record. The community decides."
-## Dykema is an illegal front. Statement of fact. Here's the data.
+## "The system requires identity instead of data. So here's just data."
+## Published by ecoPrimal. No identity. Just LARA entity IDs.
 
 ---
 
 ## PRINCIPLE
 
-Fully identify. Fully prove. Fully name.
-Not shame — that's for the community. ecoPrimal records.
+Internal systems don't work. They require identity — a name, a standing,
+a credential — rather than evaluating data. A complaint filed by a person
+gets processed based on who filed it, not what it contains.
 
-Every claim resolves to a LARA entity ID, a court docket number,
-or a campaign finance record. Truth is an absolute defense.
+So we skip the system. We publish from ecoPrimal. We email from
+eco.primal@pm.me. We give just data, no identity. LARA entity IDs.
+OTIS records. Campaign finance filings. Every recipient gets the same
+thing: facts they can verify in 60 seconds on a state website.
+
+And we make it clear: the regulators already have this data. It's in
+their own databases. They failed because the system requires a person
+to point at it before they'll look at their own records.
+
+**We don't ask permission. We don't file complaints. We publish.**
 
 ---
 
 ## THE STATEMENT
 
-Dykema Gossett PLLC (LARA 801886101) used its compliance infrastructure
-to form and maintain a dark money nonprofit (Save Detroit Jobs, LARA
-802002459) that was deployed to suppress journalists reporting on a
-network of convicted felons operating charter schools with public
-education dollars. This is documented in Michigan state government
-records maintained by LARA.
+Michigan LARA Entity 802002459 lists `compliance@dykema.com` as its
+registered email. This entity operates under three names. One of those
+names funded the campaign that replaced a journalist with a politician
+who now sits on a charter school board alongside the law firm's former
+associate. The school extracts 72.67% of public education revenue.
+The operator has 9 criminal convictions.
 
-**The evidence chain:**
-
-1. SDJ entity email = `compliance@dykema.com` (LARA record)
-2. SDJ mailing address = 201 Townsend Street, Lansing (Dykema's office)
-3. SDJ registered agent = The Corporation Company (same as Dykema PLLC)
-4. SDJ assumed names: "Detroit Leaders" (2021), "Impact Detroit" (2018)
-5. Detroit Leaders funded Latisha Johnson vs. journalist Steve Elrick
-6. Johnson now sits on PCA Board with Dykema's former associate Judge Miller
-7. PCA is run by Brian Roderick Banks — 9 convictions, 6 felony, never barred
+These are LARA entity IDs. Verify them yourself.
 
 ---
 
 ## DELIVERABLES
 
-### 1. SITE UPDATES (detroit.primals.eco)
+### 1. SITE — detroit.primals.eco
 
-| Page | Action | Status |
-|------|--------|--------|
-| `/analysis/corporate-network-lara/` | Update with Oct 8 LARA findings (Ellison, Sabree, Sheard, BCF, DPSA, We Care) | DRAFT |
-| `/analysis/dykema-infrastructure/` | NEW — dedicated Dykema page with full entity chain | DRAFT |
-| `/network/` graph | Update network-data.js with new LARA connections | TODO |
+| Page | Action |
+|------|--------|
+| `/analysis/dykema-infrastructure/` | NEW — the evidence chain, entity IDs only |
+| `/analysis/corporate-network-lara/` | Update with Oct 8 LARA data |
+| `/network/` graph | Update network-data.js |
 
-### 2. CEASE AND DESIST — Dykema Gossett
+Published from ecoPrimal infrastructure. No name on it. Just data.
 
-File: `CEASE_AND_DESIST_DYKEMA.md`
+### 2. EMAILS — All from eco.primal@pm.me
 
-TO: compliance@dykema.com
-CC: Michigan Attorney General
-BCC: nolant@butzel.com, eco.primal@pm.me
+Every email is the same format:
+- Public records data (LARA entity IDs, filing dates)
+- Link to the published analysis
+- No personal identity
+- No complaint language
+- No demands
+- Statement: "This data is in your own systems."
 
-Key demands:
-- Cease all compliance services for SDJ (802002459)
-- Preserve all records related to SDJ formation and maintenance
-- Identify the attorney who formed SDJ
-- Confirm or deny Dykema's role in SDJ annual report filings
+### 3. WHO GETS IT
 
-### 3. MASS NOTIFICATION — All LARA Emails
+**Dykema** — your compliance email is on a dark money entity. Here's the
+LARA record. It's published.
 
-Every email discovered in LARA filings gets a notification that their
-entity data has been published as part of a public records investigation.
-Not a threat. A notification. The data is already public — we're telling
-them we organized it.
+**Every email found in LARA** — your entity data has been organized and
+published. Here's the link.
 
-### 4. REGULATOR PACKAGE
+**Regulators** — this data is in your own databases. You didn't need us
+to find it. It's published now. The public can verify it.
 
-| Regulator | What They Get |
-|-----------|--------------|
-| Attorney General — Charitable Trust Section | SDJ compliance email = Dykema. Nonprofit self-dealing (Ross/RTP). Purpose Group 72.67% extraction. |
-| State Bar — AGC | Attorney conduct: Gordon (P35629) practices law under FBI investigation. Ellison ($73K sanctions, active entities). Moreland triple conflict. |
-| LARA — Bureau of Commercial Services | Entity compliance violations across 15+ entities in the network |
-| MDE — Office of Educator Excellence | Purpose Group LLC = extraction vehicle. 72.67% of MacDowell revenue. 3% math proficiency. |
-| IRS — Tax Exempt Organizations | SDJ nonprofit status + dark money operations. BCF 9 assumed names. Purpose Foundation nonprofit status. |
-| FEC | SDJ/Impact Detroit/Detroit Leaders campaign finance reporting |
+**Press** — here are LARA entity IDs. Verify them. Write what you want.
 
-### 5. PRESS PACKAGE
-
-One-page summary + full LARA findings + site link. To:
-- Detroit Free Press (investigative desk)
-- Bridge Michigan
-- Deadline Detroit
-- Michigan Radio
-- Steve Elrick (direct — he's been fighting SDJ for years)
-- ProPublica (tip line)
+**Main actors (Banks, Sabree, Ellison)** — you are fully identified and
+fully proven. Not shamed. Named. The data is published. The community
+decides.
 
 ---
 
-## EMAIL DISTRIBUTION LIST — All LARA Emails Found
+## EMAIL FORMAT — Universal Template
 
-### PRIMARY TARGETS (Named in investigation)
+FROM: eco.primal@pm.me
+SUBJECT: Public Records Publication Notice — [ENTITY_NAME] (LARA [ID])
 
-| Email | Entity | Person | Priority |
-|-------|--------|--------|----------|
-| compliance@dykema.com | Save Detroit Jobs / Dykema PLLC | Compliance Dept | CEASE AND DESIST |
-| BrianBanksJD@gmail.com | Purpose Group / Purpose Foundation | Brian Banks | NOTIFICATION |
-| BanksStrategy@gmail.com | Banks Strategy LLC | Brian Banks | NOTIFICATION |
-| BBesq06@aol.com | Right Turn Project | Brian Banks | NOTIFICATION |
-| JGordon@DeenLegal.com | Custom Promotions / Deen Legal | Jason Gordon | NOTIFICATION |
-| tperkins@perkinslawgroup.net | Perkins Law Group | Todd Perkins | NOTIFICATION |
-| lamarlemmons16@gmail.com | Original Eastside Slate | Lamar Lemmons | NOTIFICATION |
+```
+[ENTITY_NAME] (LARA Entity [ID])
 
-### INSTITUTIONAL CONTACTS
+Your entity data — maintained by the State of Michigan —
+has been cited in a public records analysis:
 
-| Email | Entity | Person | Priority |
-|-------|--------|--------|----------|
-| hwmcclarty@morganmcclarty.com | MacDowell Prep Academy | Homer McClarty | NOTIFICATION |
-| operationsexecutive@michiganblackcaucus.org | BCF Michigan | Operations | NOTIFICATION |
-| melinda.benkovsky@leonagroupmw.com | Leona Group / DPSA | Melinda Benkovsky | NOTIFICATION |
-| compliance@accordus.com | We Care Foster Care | Agent Service | NOTIFICATION |
-| tdari@promiseschools.org | Promise Schools (dissolved) | Tara Dari | NOTIFICATION |
-| larrythomasjr@the-inner-link.com | Inner Link LLC | Larry Thomas Jr | NOTIFICATION |
-| lakenet@lakenetmi.com | LakeNet LLC | Network | NOTIFICATION |
-| NAHMED@ISPU.ORG | ISPU | Nadia Ahmed | NOTIFICATION |
-| mcmllp1nm@aol.com | Greater Emmanuel COGIC | Church | NOTIFICATION |
+https://detroit.primals.eco/analysis/corporate-network-lara/
 
-### REGULATORS
+The analysis organizes LARA filing data, OTIS criminal records,
+and Michigan campaign finance records. All facts resolve to
+entity IDs and docket numbers verifiable on state websites.
 
-| Email | Body | What They Get |
-|-------|------|--------------|
-| ag-charities@michigan.gov | AG Charitable Trust | SDJ + Purpose Foundation + BCF |
-| grievance@agcmi.com | Attorney Grievance Commission | Already filed — supplement with LARA |
-| MDE-OEE@michigan.gov | MI Dept of Education | Purpose Group 72.67% extraction |
-| charterschools@cmich.edu | CMU Charter Schools | Already notified — supplement |
-| oig@detroitmi.gov | Detroit OIG | Already notified — supplement |
-| tips@fec.gov | Federal Election Commission | SDJ/Detroit Leaders campaign finance |
+This data was always public. We organized it.
 
-### PRESS
+If any fact is incorrect, reply with the correction.
 
-| Email/Contact | Outlet | Notes |
-|---------------|--------|-------|
-| [freep investigative desk] | Detroit Free Press | Tip line |
-| [bridge MI tips] | Bridge Michigan | Education beat |
-| [deadline detroit] | Deadline Detroit | Elrick connection |
-| [michigan radio] | Michigan Radio | NPR |
-| [propublica tips] | ProPublica | Nonprofit Tracker team |
+eco.primal@pm.me
+https://detroit.primals.eco
+```
 
-### LEGAL (BCC)
+No name. No case numbers. No legal posturing. Just data and a link.
 
-| Email | Person | Role |
-|-------|--------|------|
-| nolant@butzel.com | Thomas Nolan | Bryant v. Miller counsel |
-| eco.primal@pm.me | ecoPrimal | Record copy |
+---
+
+## EMAIL DISTRIBUTION
+
+### Tier 1 — Named Actors (Saturday)
+
+| TO | What They Get |
+|----|---------------|
+| compliance@dykema.com | "LARA 802002459 lists compliance@dykema.com. It's published." |
+| BrianBanksJD@gmail.com | "LARA 803295082, 803294855, 802070120, 800936257. Published." |
+| BanksStrategy@gmail.com | Same as above |
+| JGordon@DeenLegal.com | "LARA 802861635, 801895172. Same address. Published." |
+
+### Tier 2 — Institutional Contacts (Saturday)
+
+| TO | Entity |
+|----|--------|
+| hwmcclarty@morganmcclarty.com | MacDowell Prep (800933198) |
+| operationsexecutive@michiganblackcaucus.org | BCF Michigan (800823392) |
+| melinda.benkovsky@leonagroupmw.com | Leona Group / DPSA |
+| larrythomasjr@the-inner-link.com | Inner Link (801470477) |
+| lamarlemmons16@gmail.com | Original Eastside Slate (802434498) |
+| tperkins@perkinslawgroup.net | Perkins Law Group (801898350) |
+| tdari@promiseschools.org | Promise Schools dissolved (800941663) |
+| NAHMED@ISPU.ORG | ISPU (800895347) |
+
+### Tier 3 — Regulators (Sunday)
+
+Not complaints. Publications.
+
+| TO | Message |
+|----|---------|
+| ag-charities@michigan.gov | "This data is in your LARA database. It's published now." |
+| MDE-OEE@michigan.gov | "72.67% extraction. 3% math. Your data. Published." |
+| charterschools@cmich.edu | "LARA 800933198. Your authorized school. Published." |
+| grievance@agcmi.com | "LARA records for 6 licensed attorneys in the network. Published." |
+| oig@detroitmi.gov | "SDJ → Detroit Leaders → Johnson → PCA Board. Your city. Published." |
+
+### Tier 4 — Press (Sunday)
+
+| TO | Outlet |
+|----|--------|
+| Tips desks | Freep, Bridge MI, Deadline Detroit, Michigan Radio, ProPublica |
+
+They get the press one-pager: entity IDs, verification table, site link.
+
+### Tier 5 — Legal (BCC on everything)
+
+| TO | Why |
+|----|-----|
+| nolant@butzel.com | Bryant v. Miller — he sees what everyone got |
+| eco.primal@pm.me | Record copy |
 
 ---
 
 ## SEND ORDER
 
 ### FRIDAY Oct 10 (after DaSean CMC)
-
-| # | Action | Status |
-|---|--------|--------|
-| 1 | Update corporate-network-lara.md with Oct 8 data | TODO |
-| 2 | Create dykema-infrastructure.md new page | TODO |
-| 3 | Push site updates to git.primals.eco | TODO |
-| 4 | Verify pages render on detroit.primals.eco | TODO |
+- Push site updates live (dykema-infrastructure page + LARA updates)
+- Verify pages render
 
 ### SATURDAY Oct 11
-
-| # | Email | TO | CC | BCC |
-|---|-------|-----|-----|------|
-| 1 | Cease and Desist | compliance@dykema.com | ag-charities@michigan.gov | nolant@butzel.com, eco.primal@pm.me |
-| 2 | AG Charitable Trust | ag-charities@michigan.gov | — | eco.primal@pm.me |
-| 3 | Nolan Update | nolant@butzel.com | — | eco.primal@pm.me |
+- Tier 1: Named actors
+- Tier 2: Institutional contacts
 
 ### SUNDAY Oct 12
-
-| # | Email | TO | CC | BCC |
-|---|-------|-----|-----|------|
-| 4 | Banks Notification | BrianBanksJD@gmail.com | — | eco.primal@pm.me |
-| 5 | Gordon Notification | JGordon@DeenLegal.com | — | eco.primal@pm.me |
-| 6 | Press Package | [all press contacts] | — | eco.primal@pm.me |
-| 7 | Mass Notification | [all institutional emails] | — | eco.primal@pm.me |
+- Tier 3: Regulators (as publications, not complaints)
+- Tier 4: Press
+- Nolan gets BCC on everything
 
 ---
 
-## WHAT SUCCESS LOOKS LIKE
+## THE POINT
 
-1. Dykema distances from SDJ within 30 days
-2. AG Charitable Trust opens investigation into SDJ/Purpose Foundation
-3. Press picks up the LARA connection story
-4. CMU accelerates charter review
-5. Banks's entity infrastructure becomes public knowledge
-6. The 72.67% extraction rate enters public discourse
+The system failed. Regulators have LARA. They have OTIS. They have
+campaign finance records. They have all of it. The data showing a
+convicted felon extracting 72.67% from children who are 3% proficient
+in math is IN THEIR OWN DATABASES.
+
+They didn't need a complaint. They needed to look.
+
+We're not filing complaints. We're publishing their own data back at
+them and making it clear: you had this. You failed. The public can
+see it now.
+
+ecoPrimal records. The community decides.
 
 ---
-
-*"We don't cite authority. We cite LARA filing numbers."*
 
 *ecoPrimal, October 8, 2026*

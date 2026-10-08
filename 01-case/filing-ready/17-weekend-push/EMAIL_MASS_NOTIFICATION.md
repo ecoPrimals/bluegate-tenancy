@@ -1,50 +1,32 @@
-# MASS NOTIFICATION TEMPLATE
-## Sent to all LARA-discovered entity emails
-## Customized per recipient — [ENTITY_NAME] and [LARA_ID] filled in
+# MASS NOTIFICATION — Universal Template
+## FROM: eco.primal@pm.me
+## No identity. Just data and a link.
 
 ---
 
+FROM: eco.primal@pm.me
 TO: [RECIPIENT_EMAIL]
-CC: (none)
 BCC: eco.primal@pm.me
-SUBJECT: Public Records Notice — [ENTITY_NAME] (LARA [LARA_ID])
+SUBJECT: Publication Notice — [ENTITY_NAME] (LARA [LARA_ID])
 
 ---
 
-To the registered agent or contact for [ENTITY_NAME]:
+[ENTITY_NAME] (LARA Entity [LARA_ID])
 
-This is a courtesy notification that Michigan LARA business
-entity records for **[ENTITY_NAME]** (Entity ID [LARA_ID])
-have been cited in a public records investigation published at:
+Michigan LARA business entity records for [ENTITY_NAME]
+have been cited in a public records analysis:
 
-**https://detroit.primals.eco/analysis/corporate-network-lara/**
+https://detroit.primals.eco/analysis/corporate-network-lara/
 
-The investigation documents connections between Michigan
-business entities, charter school operations, and campaign
-finance records — all sourced from public records maintained
-by LARA, OTIS, Wayne County Register of Deeds, federal court
-dockets, and Michigan campaign finance databases.
+The analysis organizes LARA filing data, OTIS criminal
+records, and Michigan campaign finance records. All facts
+resolve to entity IDs and docket numbers verifiable on
+state websites.
 
-**What was published:** Entity name, LARA Entity ID, filing
-date, status, registered agent name, business address (which
-is legally public for service of process), and assumed names.
-This data is publicly available to anyone who searches the
-LARA Business Entity Search portal.
+This data was always public. We organized it.
 
-**What was NOT published:** Residential addresses for
-peripheral individuals, Social Security numbers, or any
-non-public information. All data comes exclusively from
-public government records.
+If any fact is incorrect, reply with the correction.
 
-**If any information is incorrect:** Please respond to this
-email with the specific correction. Accuracy matters more
-than being right. All corrections are documented in the
-public git repository and become part of the record.
-
-This is not an accusation. This is a notification that
-public records have been organized and published.
-
-Kevin Mok
 eco.primal@pm.me
 https://detroit.primals.eco
 
@@ -52,26 +34,38 @@ https://detroit.primals.eco
 
 ## SEND LIST
 
-| # | Recipient | Email | Entity | LARA ID |
-|---|-----------|-------|--------|---------|
-| 1 | Homer McClarty | hwmcclarty@morganmcclarty.com | MacDowell Prep Academy | 800933198 |
-| 2 | BCF Operations | operationsexecutive@michiganblackcaucus.org | Black Caucus Foundation MI | 800823392 |
-| 3 | Melinda Benkovsky | melinda.benkovsky@leonagroupmw.com | Leona Group / DPSA | 801082556 |
-| 4 | Larry Thomas Jr | larrythomasjr@the-inner-link.com | The Inner Link LLC | 801470477 |
-| 5 | Tara Dari | tdari@promiseschools.org | Promise Schools (dissolved) | 800941663 |
-| 6 | Nadia Ahmed | NAHMED@ISPU.ORG | ISPU | 800895347 |
-| 7 | Lamar Lemmons | lamarlemmons16@gmail.com | Original Eastside Slate | 802434498 |
-| 8 | LakeNet | lakenet@lakenetmi.com | LakeNet LLC | 801544054 |
+### Tier 1 — Named Actors (Saturday Oct 11)
 
-### NOT SENT (separate targeted emails instead)
+| # | Email | Entity | LARA ID |
+|---|-------|--------|---------|
+| 1 | compliance@dykema.com | Save Detroit Jobs / Dykema | 802002459 / 801886101 |
+| 2 | BrianBanksJD@gmail.com | Purpose Group / Foundation | 803295082 / 803294855 |
+| 3 | JGordon@DeenLegal.com | Custom Promotions / Deen Legal | 802861635 / 801895172 |
 
-| Email | Reason |
-|-------|--------|
-| compliance@dykema.com | Gets CEASE AND DESIST instead |
-| BrianBanksJD@gmail.com | Gets separate Banks notification |
-| BanksStrategy@gmail.com | Gets separate Banks notification |
-| BBesq06@aol.com | Gets separate Banks notification |
-| JGordon@DeenLegal.com | Gets separate Gordon notification |
-| tperkins@perkinslawgroup.net | Gets separate Perkins notification |
-| mcmllp1nm@aol.com | Church — notification only if Kevin approves |
-| compliance@accordus.com | Agent service, not a person |
+### Tier 2 — Institutional (Saturday Oct 11)
+
+| # | Email | Entity | LARA ID |
+|---|-------|--------|---------|
+| 4 | hwmcclarty@morganmcclarty.com | MacDowell Prep | 800933198 |
+| 5 | operationsexecutive@michiganblackcaucus.org | BCF Michigan | 800823392 |
+| 6 | melinda.benkovsky@leonagroupmw.com | Leona Group / DPSA | 801082556 |
+| 7 | larrythomasjr@the-inner-link.com | Inner Link | 801470477 |
+| 8 | lamarlemmons16@gmail.com | Original Eastside Slate | 802434498 |
+| 9 | tperkins@perkinslawgroup.net | Perkins Law Group | 801898350 |
+| 10 | tdari@promiseschools.org | Promise Schools | 800941663 |
+| 11 | NAHMED@ISPU.ORG | ISPU | 800895347 |
+
+### Tier 3 — Regulators as Publication (Sunday Oct 12)
+
+| # | Email | Entity | Message Variant |
+|---|-------|--------|-----------------|
+| 12 | ag-charities@michigan.gov | SDJ + Purpose Foundation + BCF | "This data is in your database." |
+| 13 | MDE-OEE@michigan.gov | Purpose Group (72.67%) | "Your data. Published." |
+| 14 | charterschools@cmich.edu | MacDowell (800933198) | "Your authorized school. Published." |
+| 15 | oig@detroitmi.gov | SDJ → Johnson → PCA | "Your city. Published." |
+
+### Tier 4 — Press (Sunday Oct 12)
+
+Press gets the one-pager with entity IDs and verification table.
+
+### BCC on everything: nolant@butzel.com, eco.primal@pm.me
