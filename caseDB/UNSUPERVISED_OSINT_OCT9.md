@@ -281,6 +281,35 @@ Right Turn Project ── $20K IN from MI Deserves Better
 
 ---
 
+## 🔴 NUCLEAR: SDJ's Phone Number IS Dykema's Phone Number
+
+SDJ's 2023 IRS 990EZ filing (siviq.co, raw XML data) reveals:
+
+| Field | Value | What It Means |
+|-------|-------|---------------|
+| Filer Phone | **517-374-9100** | **This is Dykema Gossett's Lansing office phone** |
+| Filer Address | 13560 E McNichols #131, Detroit MI 48205 | Detroit mailing address |
+| Preparer Firm | **DYKEMA GOSSETT PLLC** (EIN 381446628) | Dykema prepares SDJ's tax returns |
+| Preparer Address | 2723 S State St Ste 400, Ann Arbor MI 48104 | Dykema's Ann Arbor office |
+| Preparer Person | **Olivia RC A Flower** | Dykema employee |
+| Business Officer | **Ken Daniels, President** | Convicted felon signs the return |
+| Signed | November 11, 2024 | Date |
+
+**SDJ does not have its own phone number.** The phone number on its
+federal tax filing is Dykema's office. Dykema prepares the returns.
+A Dykema employee (Moore) is Asst Secretary. Another Dykema employee
+(Vykydal, formerly) was Asst Treasurer. The entity doesn't just USE
+Dykema — it IS Dykema wearing a 501(c)(4) mask.
+
+If you call SDJ, you reach Dykema. If you file a complaint about
+SDJ, it goes to Dykema. If you FOIA SDJ records, the response
+comes from Dykema's address.
+
+This is not a nonprofit with a law firm. This is a law firm with
+a nonprofit costume.
+
+---
+
 ## 🔴 NUCLEAR: Rebecca Vykydal — ALSO ex-Dykema + RFFW LLC
 
 Rebecca Vykydal (SDJ Asst Treasurer) LinkedIn shows:
